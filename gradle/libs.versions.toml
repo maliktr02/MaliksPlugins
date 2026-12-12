@@ -6,7 +6,7 @@ java = "21"
 hikari = "6.3.3"
 caffeine = "3.3.1"
 mariadb = "3.5.11"
-postgresql = "42.7.7"
+postgresql = "42.7.15"
 sqlite = "3.55.0.0"
 
 vault = "1.7"
