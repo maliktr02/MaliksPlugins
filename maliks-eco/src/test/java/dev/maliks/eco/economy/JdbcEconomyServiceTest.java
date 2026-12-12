@@ -44,7 +44,7 @@ class JdbcEconomyServiceTest {
 		storage.applyMigrations("eco", getClass().getClassLoader(),
 				List.of(new Migration(1, "db/sqlite/V1__init.sql")));
 
-		EcoSettings settings = new EcoSettings("money", "kredi", "kredi", STARTING, new BigDecimal("1000000"),
+		EcoSettings settings = new EcoSettings("money", "credit", "credits", STARTING, new BigDecimal("1000000"),
 				BigDecimal.ONE, 0, 10);
 		SimpleEventBus bus = new SimpleEventBus(Runnable::run, Logger.getLogger("EconomyTest"));
 		bus.subscribe(BalanceChangeEvent.class, events::add);

@@ -15,7 +15,9 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.command.TabExecutor;
 import org.jetbrains.annotations.NotNull;
 
-/** {@code /eco give|take|set|reset <oyuncu> <miktar>} yönetim komutu. */
+/**
+ * {@code /eco give|take|set|reset <player> <amount>} administration command.
+ */
 public final class EcoAdminCommand implements TabExecutor {
 
 	private static final List<String> SUBCOMMANDS = List.of("give", "take", "set", "reset");
@@ -35,14 +37,14 @@ public final class EcoAdminCommand implements TabExecutor {
 		}
 		if (args.length < 2) {
 			plugin.messages().send(sender, "general.usage",
-					Placeholder.of("usage", "/eco <give|take|set|reset> <oyuncu> <miktar>"));
+					Placeholder.of("usage", "/eco <give|take|set|reset> <player> <amount>"));
 			return true;
 		}
 
 		String action = args[0].toLowerCase(Locale.ROOT);
 		if (!SUBCOMMANDS.contains(action)) {
 			plugin.messages().send(sender, "general.usage",
-					Placeholder.of("usage", "/eco <give|take|set|reset> <oyuncu> <miktar>"));
+					Placeholder.of("usage", "/eco <give|take|set|reset> <player> <amount>"));
 			return true;
 		}
 		OfflinePlayer target = Bukkit.getOfflinePlayerIfCached(args[1]);
@@ -60,7 +62,7 @@ public final class EcoAdminCommand implements TabExecutor {
 		} else {
 			if (args.length < 3) {
 				plugin.messages().send(sender, "general.usage",
-						Placeholder.of("usage", "/eco " + action + " <oyuncu> <miktar>"));
+						Placeholder.of("usage", "/eco " + action + " <player> <amount>"));
 				return true;
 			}
 			amount = BalanceCommand.parseAmount(args[2]);

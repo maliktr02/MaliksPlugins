@@ -4,8 +4,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Basit SQL betik ayırıcı: {@code --} yorumlarını atar ve noktalı virgülden
- * böler.
+ * Simple SQL script splitter: strips {@code --} comments and splits on
+ * semicolons.
  */
 public final class SqlSplitter {
 

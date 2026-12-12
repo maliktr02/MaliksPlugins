@@ -1,32 +1,32 @@
-## Özet
+## Summary
 
-<!-- Bu PR ne yapıyor? Kısa ve net açıklayın. -->
+<!-- What does this pull request do? Keep it short and concrete. -->
 
-## İlgili issue
+## Related issue
 
-<!-- Örn. Closes #12 -->
+<!-- e.g. Closes #12 -->
 
-## Değişiklik türü
+## Type of change
 
-- [ ] Hata düzeltmesi
-- [ ] Yeni özellik
-- [ ] Kırıcı değişiklik
-- [ ] Dokümantasyon / bakım
-- [ ] Performans
+- [ ] Bug fix
+- [ ] New feature
+- [ ] Breaking change
+- [ ] Documentation / maintenance
+- [ ] Performance
 
-## Test
+## Testing
 
-<!-- Neyi nasıl test ettiniz? -->
+<!-- What did you test, and how? -->
 
 - [ ] `./gradlew build`
 - [ ] `./gradlew test`
 - [ ] `./gradlew spotlessApply`
-- [ ] Gerçek sunucu duman testi (`./scripts/smoke-test.ps1`) — gerekliyse
+- [ ] Real-server smoke test (`./scripts/smoke-test.ps1`) — if applicable
 
-## Kontrol listesi
+## Checklist
 
-- [ ] Yeni komut/izinler `docs/` içinde belgelendi
-- [ ] `CHANGELOG.md` güncellendi
-- [ ] Veritabanı değişiklikleri yeni migration olarak eklendi
-- [ ] Ana iş parçacığında bloklayan G/Ç yok
-- [ ] Kırıcı değişiklik veya geriye dönük uyumluluk notu eklendi
+- [ ] New commands and permissions are documented in `docs/`
+- [ ] `CHANGELOG.md` is updated
+- [ ] Database changes are added as a new migration
+- [ ] No blocking I/O on the main thread
+- [ ] Breaking changes or compatibility notes are called out

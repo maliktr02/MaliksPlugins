@@ -1,6 +1,6 @@
 package dev.maliks.eco.economy;
 
-/** Aktif veritabanı lehçesine göre SQL parçaları. */
+/** SQL fragments for the active database dialect. */
 final class DialectSql {
 
 	private DialectSql() {

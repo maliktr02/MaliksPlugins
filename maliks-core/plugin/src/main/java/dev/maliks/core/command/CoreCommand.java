@@ -13,7 +13,7 @@ import org.bukkit.command.TabCompleter;
 import org.bukkit.plugin.Plugin;
 import org.jetbrains.annotations.NotNull;
 
-/** {@code /maliks} yönetim komutu. */
+/** {@code /maliks} administration command. */
 public final class CoreCommand implements CommandExecutor, TabCompleter {
 
 	private static final List<String> SUBCOMMANDS = List.of("version", "modules", "doctor", "reload");
@@ -79,15 +79,21 @@ public final class CoreCommand implements CommandExecutor, TabCompleter {
 	private void doctor(CommandSender sender) {
 		plugin.messages().send(sender, "core.doctor-header");
 		List<String[]> rows = new ArrayList<>();
-		rows.add(new String[]{"Sunucu", Bukkit.getName() + " " + Bukkit.getMinecraftVersion()});
-		rows.add(new String[]{"Java", System.getProperty("java.version")});
-		rows.add(new String[]{"Folia", plugin.scheduler().isFolia() ? "evet" : "hayır"});
-		rows.add(new String[]{"Veritabanı",
-				plugin.storage().dialect() + " (" + (plugin.storage().isHealthy() ? "sağlıklı" : "sağlıksız") + ")"});
-		rows.add(new String[]{"TPS", formatTps()});
-		rows.add(new String[]{"Oyuncu", Bukkit.getOnlinePlayers().size() + "/" + Bukkit.getMaxPlayers()});
-		rows.add(new String[]{"Bellek", memoryUsage()});
-		rows.add(new String[]{"Modüller", String.valueOf(maliksModules().size())});
+		rows.add(
+				new String[]{label("core.doctor-label-server"), Bukkit.getName() + " " + Bukkit.getMinecraftVersion()});
+		rows.add(new String[]{label("core.doctor-label-java"), System.getProperty("java.version")});
+		rows.add(new String[]{label("core.doctor-label-folia"),
+				stripTags(plugin.messages().raw(plugin.scheduler().isFolia() ? "core.doctor-yes" : "core.doctor-no"))});
+		rows.add(new String[]{label("core.doctor-label-storage"),
+				plugin.storage().dialect() + " ("
+						+ stripTags(plugin.messages()
+								.raw(plugin.storage().isHealthy() ? "core.doctor-healthy" : "core.doctor-unhealthy"))
+						+ ")"});
+		rows.add(new String[]{label("core.doctor-label-tps"), formatTps()});
+		rows.add(new String[]{label("core.doctor-label-players"),
+				Bukkit.getOnlinePlayers().size() + "/" + Bukkit.getMaxPlayers()});
+		rows.add(new String[]{label("core.doctor-label-memory"), memoryUsage()});
+		rows.add(new String[]{label("core.doctor-label-modules"), String.valueOf(maliksModules().size())});
 
 		for (String[] row : rows) {
 			sender.sendMessage(plugin.messages().get("core.doctor-line", Placeholder.of("key", row[0]),
@@ -98,6 +104,10 @@ public final class CoreCommand implements CommandExecutor, TabCompleter {
 	private void reload(CommandSender sender) {
 		plugin.reloadEcosystem();
 		plugin.messages().send(sender, "general.reloaded");
+	}
+
+	private String label(String key) {
+		return stripTags(plugin.messages().raw(key));
 	}
 
 	private List<Plugin> maliksModules() {

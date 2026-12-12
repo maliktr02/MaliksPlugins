@@ -22,12 +22,12 @@ import java.util.logging.Logger;
 import java.util.regex.Pattern;
 
 /**
- * JDBC üzerinden çalışan ekonomi servisi.
+ * Economy service backed by JDBC.
  *
  * <p>
- * Bakiye değişiklikleri tek bir veritabanı işleminde (transaction) uygulanır ve
- * her değişiklik {@code eco_transactions} tablosuna yazılır. Transferler
- * idempotency anahtarıyla korunur.
+ * Balance changes are applied in a single database transaction and every change
+ * is written to the {@code eco_transactions} table. Transfers are protected by
+ * an idempotency key.
  */
 public final class JdbcEconomyService implements EconomyService {
 
@@ -59,7 +59,7 @@ public final class JdbcEconomyService implements EconomyService {
 						resultSet -> resultSet.getBigDecimal(1), uuid, currency)
 				.thenApply(found -> found.orElse(BigDecimal.ZERO.setScale(SCALE, RoundingMode.DOWN)))
 				.exceptionally(error -> {
-					logger.log(Level.SEVERE, "Bakiye okunamadı: " + uuid, error);
+					logger.log(Level.SEVERE, "Could not read balance: " + uuid, error);
 					return BigDecimal.ZERO;
 				});
 	}
@@ -81,7 +81,7 @@ public final class JdbcEconomyService implements EconomyService {
 				.thenApply(Optional::isPresent).exceptionally(error -> false);
 	}
 
-	/** Hesap yoksa başlangıç bakiyesiyle oluşturur. */
+	/** Creates the account with the starting balance if it does not exist yet. */
 	@Override
 	public CompletableFuture<Void> ensureAccount(UUID uuid, String currency) {
 		return storage.transaction(transaction -> {
@@ -89,7 +89,7 @@ public final class JdbcEconomyService implements EconomyService {
 			return Boolean.TRUE;
 		}).thenAccept(ignored -> {
 		}).exceptionally(error -> {
-			logger.log(Level.WARNING, "Hesap oluşturulamadı: " + uuid, error);
+			logger.log(Level.WARNING, "Could not create the account: " + uuid, error);
 			return null;
 		});
 	}
@@ -244,7 +244,7 @@ public final class JdbcEconomyService implements EconomyService {
 			BigDecimal balance = failure.balance() == null ? BigDecimal.ZERO : failure.balance();
 			return TransactionResult.failure(failure.reason(), balance);
 		}
-		logger.log(Level.SEVERE, "Ekonomi işlemi başarısız", cause);
+		logger.log(Level.SEVERE, "Economy operation failed", cause);
 		return TransactionResult.failure(FailureReason.STORAGE_ERROR, BigDecimal.ZERO);
 	}
 
@@ -253,7 +253,7 @@ public final class JdbcEconomyService implements EconomyService {
 			events.publish(new BalanceChangeEvent(change.uuid(), change.currency(), change.before(), change.after(),
 					reason, actor));
 		} catch (RuntimeException exception) {
-			logger.log(Level.WARNING, "Bakiye olayı yayınlanamadı", exception);
+			logger.log(Level.WARNING, "Could not publish the balance event", exception);
 		}
 	}
 

@@ -7,7 +7,7 @@ import dev.maliks.api.MaliksScheduler;
 import dev.maliks.api.MaliksServices;
 import dev.maliks.api.MaliksStorage;
 
-/** {@link MaliksAPI} uygulaması; tüm servisleri tek noktadan sunar. */
+/** {@link MaliksAPI} implementation exposing every service from one place. */
 public record CoreApi(String version, MaliksServices services, MaliksEvents events, MaliksScheduler scheduler,
 		MaliksMessages messages, MaliksStorage storage) implements MaliksAPI {
 }

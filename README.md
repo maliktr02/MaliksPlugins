@@ -1,91 +1,130 @@
 # MaliksPlugins
 
-Modern Paper sunucuları için sıfırdan tasarlanmış, yüksek performanslı ve modüler eklenti ekosistemi.
+A modular, high-performance plugin suite for modern Paper servers, designed from the ground up
+instead of being bolted onto a legacy all-in-one plugin.
 
-Tek bir hantal all-in-one eklenti yerine; her modül kendi alanında uzmanlaşır, aynı kod
-kalitesini ve yapılandırma dilini paylaşır ve **yalnızca ihtiyaç duyulan modüller** kurulur.
+Every module owns a single problem domain, shares the same code quality bar, configuration
+dialect and permission scheme, and can be installed **only when you actually need it**.
 
 <p>
   <img alt="Java 21" src="https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white">
-  <img alt="Paper 1.21.8+" src="https://img.shields.io/badge/Paper-1.21.8%20%E2%86%92%2026.3-1f8ceb">
+  <img alt="Paper 1.21.8+" src="https://img.shields.io/badge/Paper-1.21.8%20%E2%86%92%2026.4-1f8ceb">
   <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-green">
   <a href="https://github.com/maliktr02/MaliksPlugins/actions/workflows/build.yml"><img alt="Build" src="https://github.com/maliktr02/MaliksPlugins/actions/workflows/build.yml/badge.svg"></a>
   <a href="https://github.com/maliktr02/MaliksPlugins/actions/workflows/integration.yml"><img alt="Integration" src="https://github.com/maliktr02/MaliksPlugins/actions/workflows/integration.yml/badge.svg"></a>
 </p>
 
-## Modüller
+## Modules
 
-| Modül | Açıklama | Durum |
+| Module | Responsibility | Status |
 | --- | --- | --- |
-| [MaliksCore](docs/modules/core.md) | Veritabanı, önbellek, mesajlar, olay yolu, servis kaydı, komut altyapısı | ✅ v1.0 |
-| [MaliksEco](docs/modules/eco.md) | Loglanabilir oyuncu ekonomisi, Vault ve PlaceholderAPI entegrasyonu | ✅ v1.0 |
-| MaliksModeration | Ceza sistemleri, sohbet filtresi, oyuncu geçmişi | 🚧 Planlandı |
-| MaliksOpt | Varlık/chunk optimizasyonu, performans izleme | 🚧 Planlandı |
-| MaliksAC | Paket tabanlı anti-cheat | 🚧 Planlandı |
+| [MaliksCore](docs/modules/core.md) | Storage, schema migrations, messages, event bus, scheduler, service registry, `/maliks` command | ✅ v1.0 |
+| [MaliksEco](docs/modules/eco.md) | Auditable player economy with Vault and PlaceholderAPI integration | ✅ v1.0 |
+| MaliksModeration | Punishments, player history GUI, chat filter, anti-cheat bridge | 🚧 Planned |
+| MaliksOpt | Entity/chunk limits, hopper throttling, TPS/MSPT tooling | 🚧 Planned |
+| MaliksAC | Packet-level anti-cheat | 🚧 Planned |
 
-Bir modülü tek başına çalıştırmak için yalnızca **MaliksCore** ve o modülün jar'ı yeterlidir.
-Modüller birbirine derleme zamanında bağımlı değildir; isteğe bağlı entegrasyonlar
-`MaliksServices` üzerinden çalışır.
+To run a module you only need **MaliksCore** plus that module's jar. Modules never depend on each
+other at compile time; optional integrations are discovered at runtime through the
+`MaliksServices` registry, so a missing module degrades gracefully instead of breaking startup.
 
-## Neden MaliksPlugins?
+## Why MaliksPlugins?
 
-- **Sıfır çakışma:** Tüm modüller aynı izin (`maliks.*`) ve komut düzenini kullanır.
-- **Paper odaklı performans:** Ana iş parçacığı asla veritabanı beklemez; tüm G/Ç asenkron.
-- **Folia uyumlu:** Zamanlayıcı soyutlaması sayesinde Paper ve Folia'da aynı kod çalışır.
-- **Geniş sürüm desteği:** Tek JAR, Paper **1.21.8 → 26.3** aralığında çalışır.
-- **Loglanabilir ekonomi:** Her bakiye değişimi işlem geçmişine yazılır; transferler idempotent.
+- **Zero conflicts.** Every module shares the `maliks.*` permission namespace, one command layout
+  and one database connection pool.
+- **Paper-first performance.** The main thread never waits on the database. All I/O is asynchronous
+  and every balance mutation is a single atomic SQL transaction.
+- **Folia ready.** Scheduler access goes through an abstraction that maps to paper region schedulers
+  on Folia and to the main thread on Paper.
+- **One jar, wide support.** The same artifact runs on Paper **1.21.8 → 26.4**. It is compiled
+  against the `1.21` API surface, so servers running Java 21 and servers running Java 25 are both
+  covered.
+- **Auditable economy.** Every balance change is recorded, transfers are idempotent, and money is
+  handled as `BigDecimal` instead of `double`.
+- **Tested beyond unit tests.** CI boots real Paper servers, loads the jars and drives them over
+  RCON on every release.
 
-## Hızlı başlangıç
+## Quick start
 
-1. Sunucunuzun `plugins/` klasörüne `MaliksCore.jar` dosyasını kopyalayın.
-2. İhtiyaç duyduğunuz modülleri ekleyin (ör. `MaliksEco.jar`).
-3. Sunucuyu yeniden başlatın.
-4. `/maliks doctor` ile tanılama raporunu kontrol edin.
+1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
+2. Add the modules you want, for example `MaliksEco.jar`.
+3. Restart the server.
+4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 
-Varsayılan olarak SQLite kullanılır; MySQL/MariaDB veya PostgreSQL için
-`plugins/MaliksCore/config.yml` içindeki `storage` bölümünü düzenleyin.
+SQLite is used by default and needs no setup. To use MySQL, MariaDB or PostgreSQL, edit the
+`storage` block in `plugins/MaliksCore/config.yml`. Schema migrations are applied automatically on
+startup and are recorded in the `maliks_schema_migrations` table, so they never run twice.
 
-## Derleme
+## Requirements
 
-Gereksinimler: **JDK 21+** (Gradle wrapper dahildir).
+| Component | Requirement |
+| --- | --- |
+| Server | Paper 1.21.8 → 26.4 (Folia supported) |
+| Java | 21 on 1.21.x servers, 25+ on 26.x servers |
+| Database | SQLite (bundled), MySQL 8+, MariaDB 10.6+, PostgreSQL 14+ |
+
+## Building
+
+Requirements: **JDK 21+**. The Gradle wrapper is committed, so no local Gradle installation is
+needed.
 
 ```bash
 ./gradlew build
 ```
 
-Çıktılar:
+Artifacts:
 
 ```
-maliks-core/plugin/build/libs/MaliksCore-<sürüm>.jar
-maliks-eco/build/libs/MaliksEco-<sürüm>.jar
+maliks-core/plugin/build/libs/MaliksCore-<version>.jar
+maliks-eco/build/libs/MaliksEco-<version>.jar
 ```
 
-Gerçek sunucu duman testi (Paper indirir, eklentileri yükler, RCON ile komut çalıştırır):
+Useful tasks:
+
+```bash
+./gradlew spotlessApply      # apply formatting
+./gradlew test               # unit tests only
+./gradlew :maliks-eco:build  # build a single module
+```
+
+Real-server smoke test (downloads Paper, loads the jars, drives commands over RCON, inspects the
+log):
 
 ```powershell
 ./scripts/smoke-test.ps1
+./scripts/smoke-test.ps1 -PaperVersion 26.4 -Build 64
 ```
 
-## Geliştirme
+## Project layout
 
-```bash
-./gradlew spotlessApply   # biçimlendirme
-./gradlew test            # birim testleri
-./gradlew build           # tüm modüller
+```
+maliks-core/
+├── api/       Public contracts with no Paper dependency at the type level
+├── common/    JDBC storage, migration runner, event bus (unit tested, Paper-free)
+└── plugin/    Paper bootstrap, /maliks command, message service, scheduler
+maliks-eco/    Economy module (commands, Vault bridge, placeholders)
+build-logic/   Gradle convention plugins shared by every module
+docs/          Per-module documentation
+scripts/       Developer tooling (smoke test)
 ```
 
-- API modülü: `maliks-core/api` — dış modüller yalnızca bu modüle derlenir.
-- Ortak altyapı: `maliks-core/common` — Paper'dan bağımsız, test edilebilir çekirdek.
-- Build mantığı: `build-logic` — tüm modüller aynı convention plugin'leri kullanır.
+The split matters: `common` contains the interesting logic and compiles without Paper, which keeps
+tests fast and the design honest. `plugin` only wires Paper specifics.
 
-Katkı rehberi için [CONTRIBUTING.md](CONTRIBUTING.md), güvenlik bildirimleri için
-[SECURITY.md](SECURITY.md) dosyalarına bakın.
+## Development
 
-## Sürümleme
+- Public API: `maliks-core/api`. External modules compile against this module only.
+- Shared infrastructure: `maliks-core/common`.
+- Build logic: `build-logic`, one convention plugin pair used by every module.
 
-Tüm ekosistem tek bir SemVer sürümü paylaşır. `v1.0.0` etiketi tüm modüllerin uyumlu
-sürümlerini işaretler. Değişiklikler için [CHANGELOG.md](CHANGELOG.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for coding rules, commit conventions and the pull request
+checklist, and [SECURITY.md](SECURITY.md) for responsible disclosure.
 
-## Lisans
+## Versioning
+
+The whole suite shares a single SemVer version. A `v1.0.0` tag marks a set of mutually compatible
+module builds, and all modules are always released together. See [CHANGELOG.md](CHANGELOG.md).
+
+## License
 
 [MIT](LICENSE)

@@ -5,14 +5,14 @@ import java.nio.file.Path;
 import org.bukkit.configuration.file.FileConfiguration;
 
 /**
- * MaliksCore yapılandırmasının tip güvenli görünümü.
+ * Type-safe view over the MaliksCore configuration.
  *
  * @param storage
- *            veritabanı ayarları
+ *            database settings
  * @param locale
- *            mesaj dili
+ *            message locale
  * @param debug
- *            ayrıntılı log
+ *            verbose logging
  */
 public record CoreSettings(StorageConfig storage, String locale, boolean debug) {
 
@@ -22,7 +22,7 @@ public record CoreSettings(StorageConfig storage, String locale, boolean debug) 
 				config.getString("storage.database", "maliks"), config.getString("storage.username", "root"),
 				config.getString("storage.password", ""), Math.max(1, config.getInt("storage.pool-size", 10)),
 				config.getString("storage.sqlite-file", "data.db"));
-		return new CoreSettings(storage, config.getString("messages.locale", "tr"), config.getBoolean("debug", false));
+		return new CoreSettings(storage, config.getString("messages.locale", "en"), config.getBoolean("debug", false));
 	}
 
 	public record StorageConfig(String typeName, String host, int port, String database, String username,

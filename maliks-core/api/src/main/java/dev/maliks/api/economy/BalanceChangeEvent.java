@@ -5,20 +5,21 @@ import java.util.Objects;
 import java.util.UUID;
 
 /**
- * Bir hesabın bakiyesi değiştiğinde yayınlanan olay.
+ * Event published when an account balance changes.
  *
  * @param uuid
- *            etkilenen oyuncu
+ *            the affected player
  * @param currency
- *            para birimi anahtarı
+ *            currency key
  * @param oldBalance
- *            önceki bakiye
+ *            previous balance
  * @param newBalance
- *            sonraki bakiye
+ *            new balance
  * @param reason
- *            değişikliğin nedeni, örn. {@code pay}, {@code admin-give}
+ *            reason for the change, e.g. {@code pay}, {@code admin-give}
  * @param actor
- *            işlemi yapan oyuncu; sistem işlemlerinde {@code null}
+ *            the player performing the operation; {@code null} for system
+ *            operations
  */
 public record BalanceChangeEvent(UUID uuid, String currency, BigDecimal oldBalance, BigDecimal newBalance,
 		String reason, UUID actor) {
@@ -31,7 +32,7 @@ public record BalanceChangeEvent(UUID uuid, String currency, BigDecimal oldBalan
 		Objects.requireNonNull(reason, "reason");
 	}
 
-	/** Bakiye değişim miktarı (pozitif veya negatif). */
+	/** Balance change amount (positive or negative). */
 	public BigDecimal delta() {
 		return newBalance.subtract(oldBalance);
 	}

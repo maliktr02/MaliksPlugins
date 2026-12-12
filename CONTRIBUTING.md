@@ -1,13 +1,13 @@
-# Katkı Rehberi
+# Contributing
 
-Teşekkürler! MaliksPlugins'e katkı sağlamak istemeniz harika. Bu belge, kodun ekosistemle
-uyumlu kalması için uyulması gereken kuralları özetler.
+Thanks for taking the time to contribute. This document describes the rules that keep the suite
+consistent, reviewable and safe to ship.
 
-## Geliştirme ortamı
+## Development environment
 
-- **JDK 21** veya üstü
-- Gradle wrapper (`./gradlew`) — ayrıca Gradle kurulumu gerekmez
-- IDE: IntelliJ IDEA veya VS Code (Java eklentisiyle)
+- **JDK 21** or newer
+- The committed Gradle wrapper (`./gradlew`) — you do not need a local Gradle installation
+- Any IDE with Java 21 support (IntelliJ IDEA or VS Code with the Java extension pack)
 
 ```bash
 ./gradlew build
@@ -15,41 +15,83 @@ uyumlu kalması için uyulması gereken kuralları özetler.
 ./gradlew spotlessApply
 ```
 
-## Dal ve commit düzeni
+## Branching and commits
 
-- `main` korumalıdır; doğrudan push yerine dal + pull request kullanın.
-- Dal adları: `feat/eco-tax`, `fix/core-reload`, `docs/readme`.
-- Commit mesajları [Conventional Commits](https://www.conventionalcommits.org/) biçiminde:
-  `feat(eco): transfer vergisi ekle`, `fix(core): mesaj önbelleğini düzelt`.
+- `main` is protected: pull requests only, no direct pushes.
+- Branch names: `feat/eco-tax`, `fix/core-reload`, `docs/readme`.
+- Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/):
+  `feat(eco): add transfer tax`, `fix(core): reset message cache on reload`.
+- Keep commits focused. A commit that mixes a refactor with a behaviour change is hard to review
+  and hard to revert.
 
-## Kod kuralları
+## Code rules
 
-- Java 21 dil özellikleri serbesttir; kaynak kodu `release = 21` ile derlenir.
-- Paper API dışında yeni bağımlılık eklerken:
-  1. `gradle/libs.versions.toml` içine sürümü pinleyin.
-  2. Jar ile gelen kütüphaneleri `shadowJar` içinde **relocate** edin.
-  3. Paper'ın zaten sağladığı kütüphaneleri (Adventure, Gson, SnakeYAML, Guava) shade etmeyin.
-- Ana iş parçacığında veritabanı çağrısı yapmayın; `MaliksStorage` asenkron API'sini kullanın.
-- Paper'a özel sınıflar `maliks-core/plugin` içinde kalsın; `maliks-core/common` Paper'dan
-  bağımsız ve birim testlerle doğrulanabilir olmalıdır.
-- Yeni bir modül, yalnızca `maliks-core:api` modülüne derleme zamanında bağımlı olmalıdır.
+- Java 21 language features are welcome. Sources are compiled with `release = 21`.
+- When adding a dependency that is not provided by Paper:
+  1. Pin the version in `gradle/libs.versions.toml`.
+  2. Relocate it inside `shadowJar` so it cannot clash with another plugin.
+  3. Never shade libraries that Paper already provides (Adventure, Gson, SnakeYAML, Guava).
+- Never block the main thread on database or network I/O. Use the asynchronous `MaliksStorage`
+  API and hop back with `api.scheduler().runSync(...)` only to talk to the server.
+- Paper-specific classes belong in `maliks-core/plugin`. Code in `maliks-core/common` must stay
+  Paper-free and unit-testable.
+- A new module may only depend on `maliks-core:api` at compile time. Integration between modules
+  goes through `MaliksServices`, never through direct class references.
+- Keep comments, Javadoc and log messages in English.
 
-## Veritabanı değişiklikleri
+## Database changes
 
-- Şema değişiklikleri **yeni bir migration** olarak eklenir; mevcut dosyalar düzenlenmez.
-- Her lehçe için ayrı dosya: `db/sqlite/VN__ad.sql`, `db/mysql/...`, `db/postgres/...`.
-- Geriye dönük uyumluluk korunur; kolon silme yerine yeni kolon + veri taşıma tercih edilir.
+- Schema changes are always a **new** migration. Never edit a migration that has shipped.
+- Provide one file per dialect: `db/sqlite/VN__name.sql`, `db/mysql/...`, `db/postgres/...`.
+- Stay backwards compatible. Prefer adding a column plus a data backfill over dropping a column.
+- Add a test that runs the migration twice and asserts it is idempotent.
 
-## Testler
+## Tests
 
-- Yeni iş mantığı için birim testi zorunludur.
-- Ekonomi/veritabanı değişikliklerinde eşzamanlılık senaryolarını da test edin.
-- Gerçek sunucu doğrulaması: `./scripts/smoke-test.ps1`.
+- New business logic requires a unit test.
+- Economy, storage and concurrency changes must cover race conditions, not just the happy path.
+- Real-server verification: `./scripts/smoke-test.ps1` (Windows) or the `integration.yml`
+  workflow (Linux).
 
-## Pull request kontrol listesi
+## Pull request checklist
 
-- [ ] `./gradlew build` yeşil
-- [ ] `./gradlew spotlessApply` çalıştırıldı
-- [ ] Yeni komut/izinler `docs/` içinde belgelendi
-- [ ] `CHANGELOG.md` güncellendi
-- [ ] Geriye dönük uyumluluk veya kırıcı değişiklik notu eklendi
+- [ ] `./gradlew build` is green
+- [ ] `./gradlew spotlessApply` was run
+- [ ] New commands and permissions are documented in `docs/`
+- [ ] New message keys exist in both `messages/tr.yml` and `messages/en.yml`
+- [ ] `CHANGELOG.md` is updated
+- [ ] Breaking changes or migration notes are called out in the PR description
+- [ ] No secrets, tokens or server credentials are committed
+
+## Repository security settings
+
+Maintainers should keep the following GitHub settings enabled; they are part of the project's
+security posture even though they cannot be expressed in a committed file:
+
+- Branch protection on `main`: require pull requests, require status checks (`build`,
+  `integration`, `CodeQL`, `Dependency review`, `Scorecard`), require linear history, block force
+  pushes.
+- **Dependabot alerts** and **Dependabot security updates** enabled.
+- **Secret scanning** and **push protection** enabled.
+- **Private vulnerability reporting** enabled so [SECURITY.md](SECURITY.md) has a working channel.
+- **Grouped security updates** enabled so advisories arrive as one pull request instead of many.
+- Actions restricted to verified marketplace publishers, with "Require approval for first-time
+  contributors" enabled.
+
+The committed workflows already cover part of this posture, so keep them working:
+
+- Every `uses:` entry is pinned to a full commit SHA with the human-readable version in a trailing
+  comment. Dependabot rewrites both when it opens an update, so review the SHA, not only the tag.
+- `permissions` is set explicitly per workflow and per job; the default token starts read-only and
+  is escalated only where a job genuinely needs it.
+- `actions/checkout` runs with `persist-credentials: false`, so the token is not left behind in
+  `.git/config` for later steps.
+- `dependency-review.yml` blocks pull requests that introduce a high or critical advisory and
+  comments the findings on the pull request.
+- `scorecard.yml` publishes the OpenSSF Scorecard result weekly and on every push to `main`, so
+  regressions in branch protection or dependency hygiene show up in code scanning.
+
+## Reporting bugs and requesting features
+
+Use the issue templates under `.github/ISSUE_TEMPLATE`. Include the output of `/maliks doctor`,
+the affected module versions and the server/Java version; it removes most of the back and forth.

@@ -24,13 +24,12 @@ import org.bukkit.configuration.file.YamlConfiguration;
 import org.bukkit.plugin.Plugin;
 
 /**
- * MiniMessage tabanlı mesaj servisi.
+ * MiniMessage-based message service.
  *
  * <p>
- * Her modül kendi {@code messages/<locale>.yml} dosyasını kaydeder. Yükleme
- * sırası: paketle gelen {@code en}, paketle gelen yerel dil, veri klasöründeki
- * {@code en}, veri klasöründeki yerel dil. Sonraki her adım öncekini geçersiz
- * kılar.
+ * Every module registers its own {@code messages/<locale>.yml} file. Load
+ * order: bundled {@code en}, bundled locale, data-folder {@code en},
+ * data-folder locale. Each later step overrides the previous one.
  */
 public final class MessageService implements MaliksMessages {
 
@@ -42,7 +41,7 @@ public final class MessageService implements MaliksMessages {
 	private volatile Component prefix = Component.empty();
 
 	public MessageService(String locale) {
-		this.locale = locale == null || locale.isBlank() ? "tr" : locale.toLowerCase(Locale.ROOT);
+		this.locale = locale == null || locale.isBlank() ? "en" : locale.toLowerCase(Locale.ROOT);
 	}
 
 	@Override
@@ -86,7 +85,7 @@ public final class MessageService implements MaliksMessages {
 	public Component get(String key, Placeholder... placeholders) {
 		String template = messages.get(key);
 		if (template == null) {
-			return Component.text("[eksik mesaj: " + key + "]").color(NamedTextColor.RED);
+			return Component.text("[missing message: " + key + "]").color(NamedTextColor.RED);
 		}
 		List<TagResolver> resolvers = new ArrayList<>(1 + placeholders.length);
 		resolvers.add(prefixResolver());
@@ -136,7 +135,7 @@ public final class MessageService implements MaliksMessages {
 					.loadConfiguration(new InputStreamReader(stream, StandardCharsets.UTF_8));
 			collect(configuration);
 		} catch (IOException exception) {
-			plugin.getLogger().warning("Mesaj dosyası okunamadı (" + path + "): " + exception.getMessage());
+			plugin.getLogger().warning("Could not read message file (" + path + "): " + exception.getMessage());
 		}
 	}
 
@@ -150,7 +149,8 @@ public final class MessageService implements MaliksMessages {
 					.loadConfiguration(new InputStreamReader(stream, StandardCharsets.UTF_8));
 			collect(configuration);
 		} catch (IOException exception) {
-			plugin.getLogger().warning("Mesaj dosyası okunamadı (" + file.getName() + "): " + exception.getMessage());
+			plugin.getLogger()
+					.warning("Could not read message file (" + file.getName() + "): " + exception.getMessage());
 		}
 	}
 

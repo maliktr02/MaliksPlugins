@@ -19,9 +19,9 @@ class SqlSplitterTest {
 	@Test
 	void ignoresLineComments() {
 		String script = """
-				-- bu bir yorum; noktalı virgül içerir
+				-- this is a comment; it contains a semicolon
 				CREATE TABLE a (id INT);
-				-- başka yorum
+				-- another comment
 				CREATE TABLE b (id INT);
 				""";
 

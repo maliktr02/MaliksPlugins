@@ -1,21 +1,21 @@
-# MaliksEco yapılandırması
+# MaliksEco configuration
 
 config-version: 1
 
 currency:
-  # Veritabanında kullanılan anahtar; değiştirmek mevcut bakiyeleri etkiler.
+  # Key stored in the database; changing it affects existing balances.
   key: money
-  name: kredi
-  name-plural: kredi
+  name: credit
+  name-plural: credits
 
 economy:
-  # İlk kez giriş yapan oyuncuya verilen bakiye.
+  # Balance granted to a player on first join.
   starting-balance: '100'
-  # Bir hesabın ulaşabileceği üst sınır.
+  # Upper limit a single account may reach.
   max-balance: '1000000000'
-  # /pay için minimum tutar.
+  # Minimum amount accepted by /pay.
   min-transfer: '1'
-  # Transferden alınan yüzde vergi (0-100). Alıcıya kesintili tutar geçer.
+  # Percentage tax taken from each transfer (0-100). The receiver gets the net amount.
   transfer-tax: 0
-  # /baltop listesinde gösterilecek oyuncu sayısı.
+  # Number of players shown by /baltop.
   baltop-size: 10

@@ -7,8 +7,8 @@ import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
- * {@link MaliksServices} uygulaması; sınıf anahtarlı, iş parçacığı güvenli
- * kayıt defteri.
+ * {@link MaliksServices} implementation: a class-keyed, thread-safe service
+ * registry.
  */
 public final class ServiceRegistryImpl implements MaliksServices {
 

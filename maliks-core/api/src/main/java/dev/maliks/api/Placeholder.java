@@ -3,11 +3,11 @@ package dev.maliks.api;
 import java.util.Objects;
 
 /**
- * MiniMessage şablonlarında kullanılan güvenli yer tutucu.
+ * Safe placeholder used in MiniMessage templates.
  *
  * <p>
- * Değer her zaman düz metin olarak yerleştirilir; oyuncu adı gibi kullanıcı
- * girdileri MiniMessage etiketi olarak yorumlanmaz.
+ * The value is always inserted as plain text; user input such as player names
+ * is never interpreted as a MiniMessage tag.
  */
 public record Placeholder(String key, String value) {
 

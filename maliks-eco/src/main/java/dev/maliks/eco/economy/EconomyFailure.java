@@ -4,7 +4,8 @@ import dev.maliks.eco.api.FailureReason;
 import java.math.BigDecimal;
 
 /**
- * {@link FailureReason} ve (varsa) işlem anındaki bakiyeyi taşıyan iç istisna.
+ * Internal exception carrying a {@link FailureReason} and, when available, the
+ * balance at the time of the failure.
  */
 final class EconomyFailure extends RuntimeException {
 

@@ -1,36 +1,36 @@
 ---
-name: Hata bildirimi
-about: Beklenmeyen bir davranışı bildirin
+name: Bug report
+about: Report unexpected behaviour
 title: '[Bug] '
 labels: bug
 assignees: ''
 ---
 
-## Açıklama
+## Description
 
-<!-- Ne oldu? Ne bekliyordunuz? -->
+<!-- What happened? What did you expect instead? -->
 
-## Yeniden üretme adımları
+## Steps to reproduce
 
 1.
 2.
 3.
 
-## Ortam
+## Environment
 
-- Sunucu: Paper / Folia ve sürüm:
-- Java sürümü:
-- MaliksCore sürümü:
-- İlgili modüller ve sürümleri:
-- Veritabanı: SQLite / MySQL / MariaDB / PostgreSQL
+- Server: Paper / Folia and version
+- Java version
+- MaliksCore version
+- Affected modules and versions
+- Database: SQLite / MySQL / MariaDB / PostgreSQL
 
-## Günlük ve tanılama
+## Logs and diagnostics
 
-<!-- /maliks doctor çıktısı ve ilgili konsol satırları (SEVERE, stack trace) -->
+<!-- Output of /maliks doctor and the relevant console lines (SEVERE, stack trace) -->
 
 ```
 ```
 
-## Ek bilgiler
+## Additional context
 
-<!-- Ekran görüntüsü, yapılandırma dosyası, varsa diğer eklentiler -->
+<!-- Screenshots, configuration files, other plugins if relevant -->

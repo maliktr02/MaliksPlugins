@@ -10,7 +10,7 @@ import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
 import org.jetbrains.annotations.NotNull;
 
-/** {@code /baltop} komutu. */
+/** {@code /baltop} command. */
 public final class BaltopCommand implements CommandExecutor {
 
 	private final MaliksEcoPlugin plugin;

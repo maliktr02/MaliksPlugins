@@ -10,11 +10,11 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 /**
- * Asenkron, tip güvenli olay yolu.
+ * Asynchronous, type-safe event channel.
  *
  * <p>
- * Dinleyiciler kendi iş parçacığında çalıştığı için bir dinleyicinin yavaş
- * olması diğerlerini etkilemez. Dinleyici istisnaları yutulmaz, loglanır.
+ * Listeners run on their own thread, so a slow listener cannot affect the
+ * others. Listener exceptions are not swallowed; they are logged.
  */
 public final class SimpleEventBus implements MaliksEvents {
 
@@ -46,7 +46,7 @@ public final class SimpleEventBus implements MaliksEvents {
 					registration.handler.accept(event);
 				} catch (Throwable throwable) {
 					logger.log(Level.SEVERE,
-							"Olay dinleyicisi hata verdi: " + event.getClass().getName() + " -> " + registration.owner,
+							"Event listener failed: " + event.getClass().getName() + " -> " + registration.owner,
 							throwable);
 				}
 			}
@@ -69,7 +69,7 @@ public final class SimpleEventBus implements MaliksEvents {
 
 	private String callerName() {
 		return StackWalker.getInstance().walk(stream -> stream.skip(3).findFirst()
-				.map(frame -> frame.getClassName() + "#" + frame.getMethodName()).orElse("bilinmeyen"));
+				.map(frame -> frame.getClassName() + "#" + frame.getMethodName()).orElse("unknown"));
 	}
 
 	private static final class Registration {

@@ -6,12 +6,12 @@ import org.bukkit.Bukkit;
 import org.bukkit.plugin.Plugin;
 
 /**
- * Paper bölge zamanlayıcıları üzerinden çalışan uygulama.
+ * Implementation backed by Paper's region schedulers.
  *
  * <p>
- * Paper'da global bölge zamanlayıcısı ana iş parçacığına delege edilir;
- * Folia'da gerçek bölge zamanlayıcısı kullanılır. Böylece aynı kod iki
- * platformda da geçerlidir.
+ * On Paper the global region scheduler is delegated to the main thread; on
+ * Folia the real region scheduler is used. The same code therefore works on
+ * both platforms.
  */
 public final class PaperScheduler implements MaliksScheduler {
 

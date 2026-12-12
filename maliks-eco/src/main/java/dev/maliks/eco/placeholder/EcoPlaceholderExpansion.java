@@ -6,7 +6,7 @@ import me.clip.placeholderapi.expansion.PlaceholderExpansion;
 import org.bukkit.OfflinePlayer;
 import org.jetbrains.annotations.NotNull;
 
-/** PlaceholderAPI genişletmesi: {@code %maliks_<placeholder>%}. */
+/** PlaceholderAPI expansion: {@code %maliks_<placeholder>%}. */
 public final class EcoPlaceholderExpansion extends PlaceholderExpansion {
 
 	private final MaliksEcoPlugin plugin;

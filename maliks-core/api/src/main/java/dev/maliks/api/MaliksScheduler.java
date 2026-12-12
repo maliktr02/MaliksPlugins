@@ -3,40 +3,40 @@ package dev.maliks.api;
 import java.util.concurrent.TimeUnit;
 
 /**
- * Paper ve Folia üzerinde aynı şekilde çalışan zamanlayıcı.
+ * Scheduler that behaves the same on Paper and Folia.
  *
  * <p>
- * Paper'da bölge zamanlayıcıları ana iş parçacığına delege edilir; Folia'da
- * gerçek bölge zamanlayıcıları kullanılır. Modüller bu arayüzü kullandığı
- * sürece iki platformda da çalışır.
+ * On Paper, region schedulers are delegated to the main thread; on Folia, real
+ * region schedulers are used. As long as modules use this interface, they run
+ * on both platforms.
  */
 public interface MaliksScheduler {
 
-	/** Ana iş parçacığında hemen çalıştırır. */
+	/** Runs immediately on the main thread. */
 	MaliksTask runSync(Runnable task);
 
-	/** Ana iş parçacığında gecikmeli çalıştırır (tick). */
+	/** Runs after a delay on the main thread (ticks). */
 	MaliksTask runSyncLater(Runnable task, long delayTicks);
 
-	/** Ana iş parçacığında periyodik çalıştırır (tick). */
+	/** Runs periodically on the main thread (ticks). */
 	MaliksTask runSyncTimer(Runnable task, long delayTicks, long periodTicks);
 
-	/** Asenkron havuzda hemen çalıştırır. */
+	/** Runs immediately on the asynchronous pool. */
 	MaliksTask runAsync(Runnable task);
 
-	/** Asenkron havuzda gecikmeli çalıştırır. */
+	/** Runs after a delay on the asynchronous pool. */
 	MaliksTask runAsyncLater(Runnable task, long delay, TimeUnit unit);
 
-	/** Asenkron havuzda periyodik çalıştırır. */
+	/** Runs periodically on the asynchronous pool. */
 	MaliksTask runAsyncTimer(Runnable task, long delay, long period, TimeUnit unit);
 
-	/** Sunucu Folia mı? */
+	/** Is the server Folia? */
 	boolean isFolia();
 
-	/** İptal edilebilir görev tutamacı. */
+	/** Cancellable task handle. */
 	interface MaliksTask {
 
-		/** Görevi iptal eder. Birden fazla çağrı güvenlidir. */
+		/** Cancels the task. Calling it multiple times is safe. */
 		void cancel();
 
 		boolean isCancelled();

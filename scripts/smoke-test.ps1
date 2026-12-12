@@ -1,11 +1,11 @@
 <#
 .SYNOPSIS
-    MaliksPlugins duman testi (smoke test).
+    MaliksPlugins smoke test.
 
 .DESCRIPTION
-    Gerçek bir Paper sunucusunu geçici bir klasörde başlatır, MaliksCore ve MaliksEco
-    eklentilerini yükler, RCON üzerinden birkaç komut çalıştırır ve konsol günlüğünde
-    hata olup olmadığını kontrol eder.
+    Boots a real Paper server in a temporary directory, loads the MaliksCore and
+    MaliksEco jars, runs a few commands over RCON and checks the console log for
+    errors.
 
 .EXAMPLE
     ./scripts/smoke-test.ps1
@@ -38,7 +38,7 @@ function New-RconPacket {
     [System.BitConverter]::GetBytes([int]$Id).CopyTo($buffer, 4)
     [System.BitConverter]::GetBytes([int]$Type).CopyTo($buffer, 8)
     $payloadBytes.CopyTo($buffer, 12)
-    # Son iki bayt zaten 0 (string sonlandırıcı + boş ek).
+    # The last two bytes are already zero (string terminator + empty payload).
     return , $buffer
 }
 
@@ -50,7 +50,7 @@ function Read-Exact {
     while ($offset -lt $Count) {
         $read = $Stream.Read($buffer, $offset, $Count - $offset)
         if ($read -le 0) {
-            throw 'RCON bağlantısı beklenmedik şekilde kapandı.'
+            throw 'The RCON connection closed unexpectedly.'
         }
         $offset += $read
     }
@@ -85,14 +85,14 @@ $serverProcess = $null
 $client = $null
 
 if (-not (Test-Path $CoreJar)) {
-    throw "MaliksCore jar bulunamadı: $CoreJar (önce ./gradlew build çalıştırın)"
+    throw "MaliksCore jar not found: $CoreJar (run ./gradlew build first)"
 }
 if (-not (Test-Path $EcoJar)) {
-    throw "MaliksEco jar bulunamadı: $EcoJar (önce ./gradlew build çalıştırın)"
+    throw "MaliksEco jar not found: $EcoJar (run ./gradlew build first)"
 }
 
 try {
-    Write-Step "Test klasörü hazırlanıyor: $workDir"
+    Write-Step "Preparing the test directory: $workDir"
     if (Test-Path $workDir) {
         Remove-Item -Recurse -Force $workDir -ErrorAction SilentlyContinue
     }
@@ -102,14 +102,14 @@ try {
 
     $paperJar = Join-Path $cacheDir "paper-$PaperVersion-$Build.jar"
     if (-not (Test-Path $paperJar)) {
-        Write-Step "Paper $PaperVersion build $Build için indirme adresi alınıyor"
+        Write-Step "Resolving the download URL for Paper $PaperVersion build $Build"
         $builds = Invoke-RestMethod -Uri "https://fill.papermc.io/v3/projects/paper/versions/$PaperVersion/builds"
         $match = $builds | Where-Object { $_.id -eq $Build } | Select-Object -First 1
         if (-not $match) {
-            throw "Paper $PaperVersion build $Build bulunamadı."
+            throw "Paper $PaperVersion build $Build not found."
         }
         $url = $match.downloads.'server:default'.url
-        Write-Step "Paper indiriliyor: $url"
+        Write-Step "Downloading Paper: $url"
         Invoke-WebRequest -Uri $url -OutFile $paperJar
     }
 
@@ -130,7 +130,7 @@ rcon.password=$RconPassword
 broadcast-rcon-to-ops=false
 "@ | Set-Content -Path (Join-Path $workDir 'server.properties') -Encoding ASCII
 
-    Write-Step 'Sunucu başlatılıyor (ilk açılış biraz sürebilir)'
+    Write-Step 'Starting the server (the first boot can take a while)'
     $serverProcess = Start-Process -FilePath 'java' `
         -ArgumentList @('-Xms512M', '-Xmx1G', '-jar', $paperJar, '--nogui') `
         -WorkingDirectory $workDir `
@@ -151,17 +151,17 @@ broadcast-rcon-to-ops=false
 
     if (-not $started) {
         Write-Host (Get-Content $logFile -Raw -ErrorAction SilentlyContinue)
-        throw 'Sunucu zamanında başlamadı.'
+        throw 'The server did not start in time.'
     }
 
-    Write-Step 'Sunucu açıldı, RCON bağlantısı kuruluyor'
+    Write-Step 'Server is up, connecting over RCON'
     $client = New-Object System.Net.Sockets.TcpClient
     $client.Connect('127.0.0.1', $RconPort)
     $stream = $client.GetStream()
 
     $login = Invoke-RconCommand -Client $client -Stream $stream -Id 1 -Type 3 -Payload $RconPassword
     if ($login.Id -eq -1) {
-        throw 'RCON girişi başarısız (şifre reddedildi).'
+        throw 'RCON login failed (password rejected).'
     }
 
     $commands = @(
@@ -176,7 +176,7 @@ broadcast-rcon-to-ops=false
     $rconOutput = @()
     $id = 2
     foreach ($command in $commands) {
-        Write-Step "Komut: $command"
+        Write-Step "Command: $command"
         $response = Invoke-RconCommand -Client $client -Stream $stream -Id $id -Type 2 -Payload $command
         $rconOutput += "[$command] $($response.Body)"
         Write-Host $response.Body
@@ -192,51 +192,51 @@ finally {
     if ($serverProcess) {
         $serverProcess.WaitForExit(60000) | Out-Null
         if (-not $serverProcess.HasExited) {
-            # Java sarmalayıcı bir alt süreç başlatmış olabilir; ağacı birlikte kapat.
+            # The Java launcher may have spawned a child process; kill the whole tree.
             & taskkill /PID $serverProcess.Id /T /F 2>&1 | Out-Null
         }
     }
 }
 
-Write-Step 'Günlük kontrol ediliyor'
+Write-Step 'Checking the log'
 $log = Get-Content $logFile -Raw
 $problems = @()
 
 foreach ($plugin in @('MaliksCore', 'MaliksEco')) {
-    if ($log -notmatch "$plugin .* etkinle") {
-        $problems += "$plugin etkinleştirilmedi."
+    if ($log -notmatch "$plugin .* enabled") {
+        $problems += "$plugin was not enabled."
     }
 }
 if ($log -match '(?m)^.*SEVERE.*$') {
-    $problems += 'Günlükte SEVERE satırı var.'
+    $problems += 'The log contains a SEVERE line.'
 }
 if ($log -match 'Could not load') {
-    $problems += 'Eklenti yüklenemedi.'
+    $problems += 'A plugin could not be loaded.'
 }
-if ($log -notmatch "'eco'.*uyguland") {
-    $problems += "'eco' şema migration'ı uygulanmadı."
+if ($log -notmatch "Applied .*schema migrations for module 'eco'") {
+    $problems += "The 'eco' schema migration was not applied."
 }
 
 $joined = $rconOutput -join "`n"
 if ($joined -notmatch 'MaliksEco') {
-    $problems += 'RCON: /maliks modules çıktısında MaliksEco yok.'
+    $problems += 'RCON: /maliks modules did not list MaliksEco.'
 }
 if ($joined -notmatch 'sqlite') {
-    $problems += 'RCON: /maliks doctor çıktısında sqlite bulunamadı.'
+    $problems += 'RCON: /maliks doctor did not report sqlite.'
 }
 if ($joined -notmatch '1\.0\.0-SNAPSHOT') {
-    $problems += 'RCON: sürüm bilgisi alınamadı.'
+    $problems += 'RCON: the version could not be read.'
 }
 
 if ($problems.Count -gt 0) {
     Write-Host ''
-    Write-Host 'SORUNLAR:' -ForegroundColor Red
+    Write-Host 'PROBLEMS:' -ForegroundColor Red
     $problems | ForEach-Object { Write-Host " - $_" -ForegroundColor Red }
     Write-Host ''
-    Write-Host 'RCON çıktısı:'
+    Write-Host 'RCON output:'
     $rconOutput | ForEach-Object { Write-Host $_ }
     exit 1
 }
 
 Write-Host ''
-Write-Host 'Duman testi geçti: MaliksCore ve MaliksEco sağlıklı biçimde yüklendi.' -ForegroundColor Green
+Write-Host 'Smoke test passed: MaliksCore and MaliksEco loaded cleanly.' -ForegroundColor Green

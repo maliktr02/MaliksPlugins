@@ -4,14 +4,14 @@ import java.math.BigDecimal;
 import java.util.Objects;
 
 /**
- * Ekonomi işlemlerinin sonucu.
+ * Outcome of an economy operation.
  *
  * @param success
- *            işlem uygulandı mı
+ *            whether the operation was applied
  * @param balance
- *            işlem sonrası bakiye (başarısızlıkta mevcut bakiye)
+ *            balance after the operation (current balance on failure)
  * @param reason
- *            başarısızlık nedeni; başarılı işlemlerde {@code null}
+ *            failure reason; {@code null} for successful operations
  */
 public record TransactionResult(boolean success, BigDecimal balance, FailureReason reason) {
 

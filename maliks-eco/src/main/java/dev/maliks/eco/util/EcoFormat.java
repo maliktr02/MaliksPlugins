@@ -7,7 +7,7 @@ import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
 import java.util.Locale;
 
-/** Para miktarlarını sunucu ayarlarına göre biçimlendirir. */
+/** Formats monetary amounts according to the server configuration. */
 public final class EcoFormat {
 
 	private final EcoSettings settings;
@@ -16,18 +16,18 @@ public final class EcoFormat {
 	public EcoFormat(EcoSettings settings) {
 		this.settings = settings;
 		DecimalFormatSymbols symbols = DecimalFormatSymbols.getInstance(Locale.ROOT);
-		symbols.setGroupingSeparator('.');
-		symbols.setDecimalSeparator(',');
+		symbols.setGroupingSeparator(',');
+		symbols.setDecimalSeparator('.');
 		this.format = new DecimalFormat("#,##0.00", symbols);
 	}
 
-	/** {@code 1.234,50 kredi} biçiminde döndürür. */
+	/** Returns a value such as {@code 1,234.50 credits}. */
 	public String amount(BigDecimal value) {
 		BigDecimal normalized = value == null ? BigDecimal.ZERO : value.setScale(2, RoundingMode.DOWN);
 		return format.format(normalized) + " " + settings.displayNamePlural();
 	}
 
-	/** Yalnızca sayısal kısım. */
+	/** Numeric part only. */
 	public String number(BigDecimal value) {
 		return format.format(value == null ? BigDecimal.ZERO : value);
 	}

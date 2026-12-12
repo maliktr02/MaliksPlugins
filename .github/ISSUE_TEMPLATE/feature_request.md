@@ -1,23 +1,23 @@
 ---
-name: Özellik isteği
-about: Yeni bir özellik veya iyileştirme önerin
+name: Feature request
+about: Suggest a new feature or improvement
 title: '[Feature] '
 labels: enhancement
 assignees: ''
 ---
 
-## İhtiyaç
+## Problem
 
-<!-- Hangi sorunu çözmek istiyorsunuz? -->
+<!-- Which problem are you trying to solve? -->
 
-## Önerilen çözüm
+## Proposed solution
 
-<!-- Nasıl çalışmasını istersiniz? -->
+<!-- How would you like it to work? -->
 
-## Alternatifler
+## Alternatives
 
-<!-- Düşündüğünüz başka yaklaşımlar -->
+<!-- Other approaches you considered -->
 
-## Ek bilgiler
+## Additional context
 
-<!-- Örnek komutlar, yapılandırma, diğer eklentilerdeki benzer özellikler -->
+<!-- Example commands, configuration, similar features in other plugins -->

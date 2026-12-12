@@ -31,8 +31,8 @@ tasks.named<ShadowJar>("shadowJar") {
     archiveClassifier.set("")
     mergeServiceFiles()
     duplicatesStrategy = DuplicatesStrategy.INCLUDE
-    // Paper'ın plugin remapper'ı yinelenen girdileri reddediyor; lisans/imza
-    // dosyalarını tek kopyaya indirmek yerine tamamen çıkarıyoruz.
+    // Paper's plugin remapper rejects duplicate entries; license and signature
+    // files are removed entirely instead of being collapsed to a single copy.
     exclude(
         "META-INF/LICENSE",
         "META-INF/LICENSE.txt",
@@ -54,7 +54,7 @@ tasks.named<ShadowJar>("shadowJar") {
 
 val verifyShadedJar = tasks.register("verifyShadedJar") {
     group = "verification"
-    description = "Gölgelenmiş JAR'da yinelenen girdi olmadığını doğrular."
+    description = "Verifies that the shaded JAR contains no duplicate entries."
     val shadedJar = tasks.named<ShadowJar>("shadowJar").flatMap { it.archiveFile }
     inputs.file(shadedJar)
     doLast {
@@ -73,7 +73,7 @@ val verifyShadedJar = tasks.register("verifyShadedJar") {
             }
         }
         if (duplicates.isNotEmpty()) {
-            throw GradleException("Gölgelenmiş JAR yinelenen girdiler içeriyor: " + duplicates.joinToString(", "))
+            throw GradleException("Shaded JAR contains duplicate entries: " + duplicates.joinToString(", "))
         }
     }
 }
@@ -87,6 +87,6 @@ tasks.named("build") {
 }
 
 tasks.named<Jar>("sourcesJar") {
-    // sourcesJar, plugin.yml filtresini tekrar uygulamasın
+    // Do not apply the plugin.yml token filter to sourcesJar a second time.
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 }

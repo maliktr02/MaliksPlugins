@@ -23,12 +23,12 @@ import org.bukkit.plugin.ServicePriority;
 import org.bukkit.plugin.java.JavaPlugin;
 
 /**
- * MaliksPlugins çekirdeği.
+ * The MaliksPlugins core.
  *
  * <p>
- * Açılış sırası: yapılandırma → veritabanı → servisler → mesajlar → komutlar.
- * Herhangi bir adım başarısız olursa eklenti güvenli biçimde devre dışı
- * bırakılır; yarım kalmış bir ekosistem çalıştırılmaz.
+ * Startup order: configuration → database → services → messages → commands. If
+ * any step fails the plugin disables itself cleanly; a half-initialised
+ * ecosystem is never exposed.
  */
 public final class MaliksCorePlugin extends JavaPlugin {
 
@@ -59,7 +59,7 @@ public final class MaliksCorePlugin extends JavaPlugin {
 			prepareSqliteDirectory(databaseSettings);
 			this.dataSource = DatabaseFactory.create(databaseSettings);
 		} catch (RuntimeException exception) {
-			getLogger().log(Level.SEVERE, "Veritabanı bağlantısı kurulamadı (" + databaseSettings.dialect() + ")",
+			getLogger().log(Level.SEVERE, "Could not connect to the database (" + databaseSettings.dialect() + ")",
 					exception);
 			getServer().getPluginManager().disablePlugin(this);
 			return;
@@ -75,10 +75,10 @@ public final class MaliksCorePlugin extends JavaPlugin {
 			getCommand("maliks").setExecutor(coreCommand);
 			getCommand("maliks").setTabCompleter(coreCommand);
 		} else {
-			getLogger().warning("'maliks' komutu plugin.yml içinde tanımlı değil; komut kullanılamayacak.");
+			getLogger().warning("Command 'maliks' is not declared in plugin.yml; the command will be unavailable.");
 		}
 
-		getLogger().info(() -> "MaliksCore " + api.version() + " etkinleştirildi (" + databaseSettings.dialect() + ", "
+		getLogger().info(() -> "MaliksCore " + api.version() + " enabled (" + databaseSettings.dialect() + ", "
 				+ (System.currentTimeMillis() - startedAt) + " ms)");
 	}
 
@@ -97,8 +97,7 @@ public final class MaliksCorePlugin extends JavaPlugin {
 	}
 
 	/**
-	 * Yapılandırmayı ve mesajları yeniden yükler. Depolama ayarları için yeniden
-	 * başlatma gerekir.
+	 * Reloads configuration and messages. Storage settings require a restart.
 	 */
 	public void reloadEcosystem() {
 		String previousStorage = settings.storage().typeName();
@@ -106,7 +105,7 @@ public final class MaliksCorePlugin extends JavaPlugin {
 		this.settings = CoreSettings.load(getConfig());
 		this.messages.reload();
 		if (!previousStorage.equalsIgnoreCase(settings.storage().typeName())) {
-			getLogger().warning("Depolama türü değişti; etkili olması için sunucuyu yeniden başlatın.");
+			getLogger().warning("The storage type changed; restart the server for it to take effect.");
 		}
 	}
 
@@ -138,7 +137,7 @@ public final class MaliksCorePlugin extends JavaPlugin {
 		try {
 			Files.createDirectories(parent);
 		} catch (IOException exception) {
-			throw new UncheckedIOException("SQLite klasörü oluşturulamadı: " + parent, exception);
+			throw new UncheckedIOException("Could not create the SQLite directory: " + parent, exception);
 		}
 	}
 

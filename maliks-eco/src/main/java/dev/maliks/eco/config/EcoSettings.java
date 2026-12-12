@@ -3,32 +3,32 @@ package dev.maliks.eco.config;
 import org.bukkit.configuration.file.FileConfiguration;
 
 /**
- * MaliksEco yapılandırması.
+ * MaliksEco configuration.
  *
  * @param currency
- *            varsayılan para birimi anahtarı
+ *            default currency key
  * @param displayName
- *            mesajlarda görünen para birimi adı (tekil)
+ *            currency name shown in messages (singular)
  * @param displayNamePlural
- *            mesajlarda görünen para birimi adı (çoğul)
+ *            currency name shown in messages (plural)
  * @param startingBalance
- *            ilk kez giriş yapan oyuncunun bakiyesi
+ *            balance granted to a player on first join
  * @param maxBalance
- *            bir hesabın ulaşabileceği üst sınır
+ *            upper limit an account may reach
  * @param minTransfer
- *            minimum transfer tutarı
+ *            smallest amount accepted by a transfer
  * @param transferTax
- *            transferden alınan yüzde vergi (0–100)
+ *            percentage tax taken from a transfer (0–100)
  * @param baltopSize
- *            {@code /baltop} listesinde gösterilecek oyuncu sayısı
+ *            number of players shown by {@code /baltop}
  */
 public record EcoSettings(String currency, String displayName, String displayNamePlural,
 		java.math.BigDecimal startingBalance, java.math.BigDecimal maxBalance, java.math.BigDecimal minTransfer,
 		double transferTax, int baltopSize) {
 
 	public static EcoSettings load(FileConfiguration config) {
-		return new EcoSettings(config.getString("currency.key", "money"), config.getString("currency.name", "kredi"),
-				config.getString("currency.name-plural", "kredi"),
+		return new EcoSettings(config.getString("currency.key", "money"), config.getString("currency.name", "credit"),
+				config.getString("currency.name-plural", "credits"),
 				new java.math.BigDecimal(config.getString("economy.starting-balance", "100")),
 				new java.math.BigDecimal(config.getString("economy.max-balance", "1000000000")),
 				new java.math.BigDecimal(config.getString("economy.min-transfer", "1")),

@@ -16,12 +16,12 @@ out/
 .project
 .settings/
 
-# İşletim sistemi
+# Operating system
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Test sunucuları ve yerel dosyalar
+# Test servers and local files
 run/
 *.db
 *.db-journal
@@ -30,6 +30,6 @@ run/
 logs/
 *.log
 
-# Ortam değişkenleri
+# Environment variables
 .env
 .env.*

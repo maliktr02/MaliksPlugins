@@ -4,42 +4,42 @@ import net.kyori.adventure.text.Component;
 import org.bukkit.command.CommandSender;
 
 /**
- * MiniMessage tabanlı mesaj servisi.
+ * MiniMessage-based message service.
  *
  * <p>
- * Mesajlar {@code messages/<locale>.yml} dosyalarından yüklenir. Sunucu sahibi
- * aynı dosyayı veri klasörüne koyarak varsayılanları geçersiz kılabilir.
+ * Messages are loaded from {@code messages/<locale>.yml} files. Server owners
+ * can override the defaults by placing the same file in the data folder.
  */
 public interface MaliksMessages {
 
-	/** Verilen MiniMessage metnini bileşene çevirir. */
+	/** Converts the given MiniMessage text into a component. */
 	Component parse(String miniMessage);
 
-	/** Anahtarı, yer tutucularla birlikte bileşene çevirir. */
+	/** Resolves the key into a component together with its placeholders. */
 	Component get(String key, Placeholder... placeholders);
 
 	/**
-	 * Hedefin diline göre çözer. Dil desteği eklenene kadar
-	 * {@link #get(String, Placeholder...)} ile aynıdır.
+	 * Resolves according to the target's locale. Until locale support is added,
+	 * behaves the same as {@link #get(String, Placeholder...)}.
 	 */
 	Component get(CommandSender audience, String key, Placeholder... placeholders);
 
-	/** Çözülmüş mesajı hedefe gönderir. */
+	/** Sends the resolved message to the target. */
 	void send(CommandSender audience, String key, Placeholder... placeholders);
 
-	/** Ham (çözülmemiş) mesaj metnini döndürür. */
+	/** Returns the raw (unresolved) message text. */
 	String raw(String key);
 
 	/**
-	 * Eklentinin jar'ındaki {@code messages/<locale>.yml} dosyasını mevcut mesaj
-	 * kümesine ekler.
+	 * Adds the {@code messages/<locale>.yml} file from the plugin's jar to the
+	 * current message set.
 	 *
 	 * <p>
-	 * Sunucu sahibi, eklentinin veri klasöründeki aynı dosyayla varsayılanları
-	 * geçersiz kılabilir.
+	 * Server owners can override the defaults with the same file in the plugin's
+	 * data folder.
 	 */
 	void register(org.bukkit.plugin.Plugin plugin);
 
-	/** Tüm mesaj kaynaklarını diskten yeniden yükler. */
+	/** Reloads all message sources from disk. */
 	void reload();
 }

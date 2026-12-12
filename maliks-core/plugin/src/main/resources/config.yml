@@ -1,5 +1,5 @@
-# MaliksCore yapılandırması
-# Bu dosyadaki değerler tüm Maliks modülleri için ortak altyapıyı belirler.
+# MaliksCore configuration
+# The values in this file define the shared infrastructure used by every Maliks module.
 
 config-version: 1
 
@@ -12,12 +12,12 @@ storage:
   username: root
   password: ''
   pool-size: 10
-  # Yalnızca sqlite için kullanılır (eklenti klasörüne göre).
+  # Only used for sqlite, relative to the plugin data folder.
   sqlite-file: data.db
 
 messages:
-  # messages/<locale>.yml dosyası yüklenir. tr ve en paketle gelir.
-  locale: tr
+  # Loads messages/<locale>.yml. Both tr and en are bundled.
+  locale: en
 
-# Ayrıntılı log çıktısı.
+# Verbose log output.
 debug: false

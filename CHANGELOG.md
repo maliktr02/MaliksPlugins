@@ -1,27 +1,72 @@
-# Değişiklik Günlüğü
+# Changelog
 
-Tüm önemli değişiklikler bu dosyada belgelenir. Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/)
-ve sürümleme [SemVer](https://semver.org/lang/tr/) temellidir.
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to
+[Semantic Versioning](https://semver.org/).
 
-## [Yayınlanmadı]
+Because every module shares one version number, a release entry describes the suite as a whole and
+notes which module changed.
 
-## [1.0.0] - Planlanan
+## [Unreleased]
 
-### Eklendi
+### Planned
 
-- **MaliksCore**
-  - SQLite, MySQL/MariaDB ve PostgreSQL için HikariCP tabanlı asenkron depolama.
-  - Şema sürümlü migration çalıştırıcı (`maliks_schema_migrations`).
-  - MiniMessage tabanlı, modül başına genişletilebilir mesaj servisi (tr/en).
-  - Tip güvenli, asenkron olay yolu.
-  - Folia uyumlu zamanlayıcı soyutlaması.
-  - Merkezi `/maliks` komutu: `version`, `modules`, `doctor`, `reload`.
-  - Servis kayıt defteri (`MaliksServices`).
-- **MaliksEco**
-  - `BigDecimal` tabanlı bakiye yönetimi ve atomik transferler.
-  - İşlem geçmişi (`eco_transactions`) ve idempotent transfer koruması.
-  - `/balance`, `/pay`, `/baltop`, `/eco` komutları.
-  - Vault ekonomi sağlayıcısı ve PlaceholderAPI genişletmesi.
-  - Transfer vergisi, başlangıç bakiyesi, üst sınır yapılandırması.
-- Build altyapısı: Gradle 9.8.2 wrapper, version catalog, convention plugin'ler, Spotless.
-- GitHub Actions: derleme, testler ve gerçek Paper sunucusunda duman testi.
+- MaliksModeration: punishments, history GUI, chat filter, anti-cheat bridge.
+- MaliksOpt: entity and chunk limits, hopper throttling, TPS/MSPT diagnostics.
+- MaliksAC: packet-level movement and combat checks with setbacks.
+
+## [1.0.0] - Unreleased
+
+### Added
+
+**MaliksCore**
+
+- HikariCP-backed asynchronous storage for SQLite, MySQL/MariaDB and PostgreSQL.
+- Versioned migration runner with a `maliks_schema_migrations` tracking table and per-dialect SQL
+  files.
+- MiniMessage message service with bundled `tr` and `en` locales, per-module message registration
+  and reload support.
+- Type-safe asynchronous event bus where a failing listener cannot break other listeners.
+- Paper/Folia compatible scheduler abstraction.
+- Service registry for optional cross-module integration.
+- Central `/maliks` command (`version`, `modules`, `doctor`, `reload`), alias `/mlks`.
+- `/maliks doctor` diagnostics covering server, Java, Folia, storage health, TPS, memory and
+  loaded modules.
+
+**MaliksEco**
+
+- `BigDecimal` balance handling with atomic SQL updates and row locking.
+- Idempotent transfers backed by the `eco_transfers` table.
+- Complete transaction audit trail in `eco_transactions`.
+- `/balance`, `/pay`, `/baltop` and `/eco give|take|set|reset` commands with permission checks.
+- Vault economy provider registered at highest priority and a PlaceholderAPI expansion exposing
+  `%maliks_balance%`, `%maliks_balance_raw%` and `%maliks_currency%`.
+- Configurable currency key and display names, starting balance, maximum balance, minimum transfer
+  amount, transfer tax and baltop size.
+- Graceful shutdown: unregisters services and the placeholder expansion, closes the event
+  subscription and clears the balance cache.
+
+**Build and tooling**
+
+- Gradle 9.8.2 wrapper, Kotlin DSL `build-logic` composite build with `maliks.java` and
+  `maliks.paper-plugin` convention plugins, and a shared version catalog.
+- Spotless formatting enforced as part of `check`.
+- `shadowJar` relocation of HikariCP and Caffeine, plus a `verifyShadedJar` task that fails the
+  build if duplicate entries would break Paper's plugin remapper.
+- Unit tests for economy math, concurrent withdrawals, idempotency, migration idempotency and JDBC
+  storage transactions.
+
+**CI and repository hygiene**
+
+- `build.yml`: compile, format check and unit tests on JDK 21.
+- `integration.yml`: boots real Paper servers (1.21.11, 26.1, 26.3) in Docker, loads the jars and
+  asserts commands work over RCON.
+- `release.yml`: builds from a `v*` tag, attaches the jars and a zip bundle to the GitHub release.
+- `codeql.yml`: static analysis on push, pull request and a weekly schedule.
+- `dependency-review.yml`: blocks pull requests that introduce high or critical advisories.
+- `scorecard.yml`: OpenSSF Scorecard analysis published weekly, on push to `main` and on branch
+  protection changes.
+- Every workflow action is pinned to a full commit SHA and every workflow declares least-privilege
+  `permissions`; `actions/checkout` runs with `persist-credentials: false`.
+- Dependabot for Gradle and GitHub Actions, PR and issue templates, `.gitattributes` line-ending
+  policy and a PowerShell smoke test.

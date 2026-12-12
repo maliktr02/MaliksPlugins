@@ -2,7 +2,7 @@ name: MaliksEco
 version: '@version@'
 main: dev.maliks.eco.MaliksEcoPlugin
 api-version: '1.21'
-description: MaliksPlugins için hızlı, güvenli ve loglanabilir oyuncu ekonomisi.
+description: Fast, safe and fully audited player economy for MaliksPlugins.
 authors: [maliks]
 website: https://github.com/maliktr02/MaliksPlugins
 depend: [MaliksCore]
@@ -11,33 +11,33 @@ folia-supported: true
 
 commands:
   balance:
-    description: Bakiye görüntüler.
-    usage: /balance [oyuncu]
+    description: Shows a balance.
+    usage: /balance [player]
     aliases: [bal, money]
   pay:
-    description: Başka bir oyuncuya para gönderir.
-    usage: /pay <oyuncu> <miktar>
+    description: Sends money to another player.
+    usage: /pay <player> <amount>
   baltop:
-    description: En zengin oyuncuları listeler.
+    description: Lists the richest players.
     usage: /baltop
   eco:
-    description: Ekonomi yönetim komutu.
-    usage: /eco <give|take|set|reset> <oyuncu> <miktar>
+    description: Economy administration command.
+    usage: /eco <give|take|set|reset> <player> <amount>
     permission: maliks.eco.admin
 
 permissions:
   maliks.eco.balance:
-    description: Kendi bakiyesini görüntüler.
+    description: View your own balance.
     default: true
   maliks.eco.balance.others:
-    description: Başka oyuncuların bakiyesini görüntüler.
+    description: View another player's balance.
     default: op
   maliks.eco.pay:
-    description: Para transferi yapar.
+    description: Transfer money to another player.
     default: true
   maliks.eco.baltop:
-    description: Zenginlik sıralamasını görüntüler.
+    description: View the wealth leaderboard.
     default: true
   maliks.eco.admin:
-    description: Ekonomi yönetim komutları.
+    description: Economy administration commands.
     default: op

@@ -3,7 +3,7 @@ package dev.maliks.core.common.storage;
 import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
 
-/** {@link DatabaseSettings} değerlerinden HikariCP bağlantı havuzu üretir. */
+/** Creates a HikariCP connection pool from {@link DatabaseSettings} values. */
 public final class DatabaseFactory {
 
 	private DatabaseFactory() {

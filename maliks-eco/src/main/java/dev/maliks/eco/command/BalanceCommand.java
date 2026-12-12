@@ -12,7 +12,7 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
 
-/** {@code /balance [oyuncu]} komutu. */
+/** {@code /balance [player]} command. */
 public final class BalanceCommand implements CommandExecutor {
 
 	private final MaliksEcoPlugin plugin;

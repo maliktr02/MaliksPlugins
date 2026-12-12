@@ -5,25 +5,25 @@ import java.util.Optional;
 import java.util.concurrent.CompletableFuture;
 
 /**
- * Asenkron veritabanı erişimi.
+ * Asynchronous database access.
  *
  * <p>
- * Tüm sorgular ayrı bir iş parçacığı havuzunda çalışır; ana sunucu iş parçacığı
- * asla bloklanmaz. Dönen {@link CompletableFuture} değerleri ana iş
- * parçacığından okunabilir.
+ * All queries run on a separate thread pool; the main server thread is never
+ * blocked. The returned {@link CompletableFuture} values can be read from the
+ * main thread.
  *
  * <p>
- * SQLite, MySQL/MariaDB ve PostgreSQL desteklenir. Modül SQL'leri yazarken
- * aktif lehçeyi {@link #dialect()} ile kontrol edebilir.
+ * SQLite, MySQL/MariaDB and PostgreSQL are supported. When writing module SQL,
+ * you can check the active dialect via {@link #dialect()}.
  */
 public interface MaliksStorage {
 
-	/** Etkilenen satır sayısını döndürür. */
+	/** Returns the number of affected rows. */
 	CompletableFuture<Integer> update(String sql, Object... params);
 
 	/**
-	 * Oluşturulan satırın otomatik anahtarını döndürür; desteklenmiyorsa
-	 * {@code -1}.
+	 * Returns the auto-generated key of the inserted row; {@code -1} if it is not
+	 * supported.
 	 */
 	CompletableFuture<Long> insert(String sql, Object... params);
 
@@ -32,40 +32,40 @@ public interface MaliksStorage {
 	<T> CompletableFuture<Optional<T>> queryFirst(String sql, RowMapper<T> mapper, Object... params);
 
 	/**
-	 * Tek bir veritabanı işleminde (transaction) çalıştırır.
+	 * Runs within a single database transaction.
 	 *
 	 * <p>
-	 * İş blok içinde istisna fırlatırsa tüm değişiklikler geri alınır.
+	 * If the work block throws an exception, all changes are rolled back.
 	 */
 	<T> CompletableFuture<T> transaction(SqlTransaction<T> work);
 
-	/** Bağlantı sağlıklı mı? */
+	/** Is the connection healthy? */
 	boolean isHealthy();
 
 	/**
-	 * Modüle ait şema göçlerini uygular. Sunucu açılışında, modül etkinleşmeden
-	 * önce senkron olarak çağrılmalıdır.
+	 * Applies the module's schema migrations. Must be called synchronously during
+	 * server startup, before the module is enabled.
 	 *
 	 * @param module
-	 *            göçleri izleyen modül adı, örn. {@code eco}
+	 *            name of the module tracking the migrations, e.g. {@code eco}
 	 * @param resourceLoader
-	 *            göç dosyalarını çözecek sınıf yükleyici
+	 *            class loader used to resolve migration files
 	 * @param migrations
-	 *            sıralanacak göç listesi
-	 * @return bu çağrıda uygulanan göç sayısı
+	 *            list of migrations to be sorted
+	 * @return number of migrations applied in this call
 	 */
 	int applyMigrations(String module, ClassLoader resourceLoader, java.util.List<Migration> migrations);
 
-	/** Aktif lehçe: {@code sqlite}, {@code mysql} veya {@code postgres}. */
+	/** Active dialect: {@code sqlite}, {@code mysql} or {@code postgres}. */
 	String dialect();
 
-	/** Sonuç kümesinden nesne üretir. */
+	/** Creates an object from a result set. */
 	@FunctionalInterface
 	interface RowMapper<T> {
 		T map(java.sql.ResultSet resultSet) throws java.sql.SQLException;
 	}
 
-	/** Bir transaction içinde kullanılabilen senkron yürütücü. */
+	/** Synchronous executor usable inside a transaction. */
 	interface SqlExecutor {
 
 		int update(String sql, Object... params) throws java.sql.SQLException;
@@ -77,7 +77,7 @@ public interface MaliksStorage {
 		<T> Optional<T> queryFirst(String sql, RowMapper<T> mapper, Object... params) throws java.sql.SQLException;
 	}
 
-	/** Transaction gövdesi. */
+	/** Transaction body. */
 	@FunctionalInterface
 	interface SqlTransaction<T> {
 		T execute(SqlExecutor executor) throws java.sql.SQLException;

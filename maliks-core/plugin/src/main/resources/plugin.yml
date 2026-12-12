@@ -2,7 +2,7 @@ name: MaliksCore
 version: '@version@'
 main: dev.maliks.core.MaliksCorePlugin
 api-version: '1.21'
-description: MaliksPlugins ekosisteminin çekirdeği; veritabanı, mesaj, olay ve servis altyapısını sağlar.
+description: Core of the MaliksPlugins suite; provides storage, messages, the event bus and the service layer.
 authors: [maliks]
 website: https://github.com/maliktr02/MaliksPlugins
 load: STARTUP
@@ -10,14 +10,14 @@ folia-supported: true
 
 commands:
   maliks:
-    description: MaliksPlugins yönetim komutu.
+    description: MaliksPlugins administration command.
     usage: /maliks <version|modules|doctor|reload>
     aliases: [mlks]
     permission: maliks.core.admin
 
 permissions:
   maliks.core.admin:
-    description: MaliksCore yönetim komutlarına tam erişim.
+    description: Full access to the MaliksCore administration commands.
     default: op
     children:
       maliks.core.version: true
@@ -25,14 +25,14 @@ permissions:
       maliks.core.doctor: true
       maliks.core.reload: true
   maliks.core.version:
-    description: Ekosistem sürümünü görüntüler.
+    description: View the ecosystem version.
     default: op
   maliks.core.modules:
-    description: Yüklü Maliks modüllerini listeler.
+    description: List the loaded Maliks modules.
     default: op
   maliks.core.doctor:
-    description: Tanılama raporu alır.
+    description: Print a diagnostics report.
     default: op
   maliks.core.reload:
-    description: Yapılandırmayı ve mesajları yeniden yükler.
+    description: Reload configuration and messages.
     default: op

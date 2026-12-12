@@ -3,36 +3,38 @@ package dev.maliks.api;
 import java.util.Optional;
 
 /**
- * Modüllerin birbirine doğrudan bağımlı olmadan servis paylaşmasını sağlar.
+ * Lets modules share services without depending on each other directly.
  *
  * <p>
- * Servisler sınıf anahtarıyla kaydedilir. Bir modül yoksa {@link #find(Class)}
- * boş döner; bu sayede isteğe bağlı entegrasyonlar güvenle kontrol edilebilir.
+ * Services are registered by their class key. If a module is absent,
+ * {@link #find(Class)} returns empty; this lets optional integrations be
+ * checked safely.
  */
 public interface MaliksServices {
 
 	/**
-	 * Bir servisi kaydeder. Aynı tipte kayıt varsa üzerine yazılır.
+	 * Registers a service. An existing registration of the same type is
+	 * overwritten.
 	 *
 	 * @throws IllegalArgumentException
-	 *             servis {@code null} ise
+	 *             if the service is {@code null}
 	 */
 	<T> void register(Class<T> type, T service);
 
-	/** Kaydı kaldırır. Kayıt yoksa sessizce döner. */
+	/** Removes the registration. Returns silently if none exists. */
 	<T> void unregister(Class<T> type);
 
 	<T> Optional<T> find(Class<T> type);
 
 	/**
-	 * Servisi döndürür, yoksa {@link IllegalStateException} fırlatır.
+	 * Returns the service, or throws {@link IllegalStateException} if absent.
 	 *
 	 * <p>
-	 * Yalnızca servisin varlığı garanti edilen yerlerde kullanılmalıdır.
+	 * Should only be used where the service's presence is guaranteed.
 	 */
 	default <T> T require(Class<T> type) {
 		return find(type)
-				.orElseThrow(() -> new IllegalStateException("Gerekli servis kayıtlı değil: " + type.getName()));
+				.orElseThrow(() -> new IllegalStateException("Required service is not registered: " + type.getName()));
 	}
 
 	boolean isRegistered(Class<?> type);

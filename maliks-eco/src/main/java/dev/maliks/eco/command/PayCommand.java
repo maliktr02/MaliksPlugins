@@ -15,7 +15,7 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
 
-/** {@code /pay <oyuncu> <miktar>} komutu. */
+/** {@code /pay <player> <amount>} command. */
 public final class PayCommand implements CommandExecutor {
 
 	private final MaliksEcoPlugin plugin;
@@ -36,7 +36,7 @@ public final class PayCommand implements CommandExecutor {
 			return true;
 		}
 		if (args.length < 2) {
-			plugin.messages().send(player, "general.usage", Placeholder.of("usage", "/pay <oyuncu> <miktar>"));
+			plugin.messages().send(player, "general.usage", Placeholder.of("usage", "/pay <player> <amount>"));
 			return true;
 		}
 

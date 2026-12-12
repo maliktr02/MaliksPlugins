@@ -1,10 +1,10 @@
 package dev.maliks.api;
 
 /**
- * MaliksPlugins ekosisteminin çalışan sunucudaki giriş noktası.
+ * Entry point of the MaliksPlugins ecosystem on a running server.
  *
  * <p>
- * Herhangi bir modül, Bukkit servis kayıt defteri üzerinden bu arayüze ulaşır:
+ * Any module reaches this interface through the Bukkit service registry:
  *
  * <pre>{@code
  * MaliksAPI api = Bukkit.getServicesManager().load(MaliksAPI.class);
@@ -12,21 +12,21 @@ package dev.maliks.api;
  */
 public interface MaliksAPI {
 
-	/** Ekosistem sürümü, örn. {@code 1.0.0}. */
+	/** Ecosystem version, e.g. {@code 1.0.0}. */
 	String version();
 
-	/** Modüller arası servis paylaşımı. */
+	/** Cross-module service sharing. */
 	MaliksServices services();
 
-	/** Tip güvenli, asenkron olay yolu. */
+	/** Type-safe, asynchronous event channel. */
 	MaliksEvents events();
 
-	/** Paper ve Folia üzerinde çalışan zamanlayıcı soyutlaması. */
+	/** Scheduler abstraction that works on Paper and Folia. */
 	MaliksScheduler scheduler();
 
-	/** MiniMessage tabanlı, yerelleştirilebilir mesaj servisi. */
+	/** MiniMessage-based, localizable message service. */
 	MaliksMessages messages();
 
-	/** Asenkron veritabanı erişimi. */
+	/** Asynchronous database access. */
 	MaliksStorage storage();
 }

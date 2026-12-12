@@ -29,12 +29,12 @@ import org.bukkit.plugin.ServicePriority;
 import org.bukkit.plugin.java.JavaPlugin;
 
 /**
- * MaliksEco: oyuncu ekonomisi.
+ * MaliksEco: player economy.
  *
  * <p>
- * MaliksCore servislerini kullanır: depolama, mesajlar, olaylar ve zamanlayıcı.
- * Core yoksa eklenti açılmaz; yarım çalışan bir ekonomi veri kaybına yol
- * açabilir.
+ * Uses the MaliksCore services: storage, messages, events and the scheduler.
+ * The plugin refuses to start without Core, because a half-working economy can
+ * lead to data loss.
  */
 public final class MaliksEcoPlugin extends JavaPlugin {
 
@@ -50,7 +50,7 @@ public final class MaliksEcoPlugin extends JavaPlugin {
 	public void onEnable() {
 		this.api = getServer().getServicesManager().load(MaliksAPI.class);
 		if (api == null) {
-			getLogger().severe("MaliksCore bulunamadı. MaliksEco, MaliksCore olmadan çalışamaz.");
+			getLogger().severe("MaliksCore not found. MaliksEco cannot run without MaliksCore.");
 			getServer().getPluginManager().disablePlugin(this);
 			return;
 		}
@@ -64,7 +64,7 @@ public final class MaliksEcoPlugin extends JavaPlugin {
 			api.storage().applyMigrations("eco", getClassLoader(),
 					List.of(new Migration(1, "db/" + api.storage().dialect() + "/V1__init.sql")));
 		} catch (RuntimeException exception) {
-			getLogger().log(Level.SEVERE, "Ekonomi şeması hazırlanamadı", exception);
+			getLogger().log(Level.SEVERE, "Could not prepare the economy schema", exception);
 			getServer().getPluginManager().disablePlugin(this);
 			return;
 		}
@@ -84,9 +84,8 @@ public final class MaliksEcoPlugin extends JavaPlugin {
 		hookVault();
 		hookPlaceholderApi();
 
-		getLogger().info(
-				() -> "MaliksEco " + getPluginMeta().getVersion() + " etkinleştirildi (" + settings.displayNamePlural()
-						+ ", başlangıç: " + economyFormat.amount(settings.startingBalance()) + ")");
+		getLogger().info(() -> "MaliksEco " + getPluginMeta().getVersion() + " enabled (" + settings.displayNamePlural()
+				+ ", starting balance: " + economyFormat.amount(settings.startingBalance()) + ")");
 	}
 
 	@Override
@@ -120,7 +119,7 @@ public final class MaliksEcoPlugin extends JavaPlugin {
 	private void setExecutor(String name, org.bukkit.command.CommandExecutor executor) {
 		PluginCommand command = getCommand(name);
 		if (command == null) {
-			getLogger().warning("'" + name + "' komutu plugin.yml içinde tanımlı değil.");
+			getLogger().warning("Command '" + name + "' is not declared in plugin.yml.");
 			return;
 		}
 		command.setExecutor(executor);
@@ -135,9 +134,9 @@ public final class MaliksEcoPlugin extends JavaPlugin {
 			VaultEconomyBridge bridge = new VaultEconomyBridge(this);
 			getServer().getServicesManager().register(net.milkbowl.vault.economy.Economy.class, bridge, this,
 					ServicePriority.Highest);
-			getLogger().info("Vault ekonomi sağlayıcısı olarak kaydedildi.");
+			getLogger().info("Registered as the Vault economy provider.");
 		} catch (ClassNotFoundException exception) {
-			getLogger().warning("Vault bulundu ancak ekonomi API'si yüklenemedi.");
+			getLogger().warning("Vault is present but its economy API could not be loaded.");
 		}
 	}
 
@@ -147,21 +146,21 @@ public final class MaliksEcoPlugin extends JavaPlugin {
 		}
 		this.placeholderExpansion = new EcoPlaceholderExpansion(this);
 		if (placeholderExpansion.register()) {
-			getLogger().info("PlaceholderAPI genişletmesi kaydedildi (%maliks_balance%).");
+			getLogger().info("Registered the PlaceholderAPI expansion (%maliks_balance%).");
 		} else {
 			this.placeholderExpansion = null;
 		}
 	}
 
 	/**
-	 * Önbellekteki bakiye; yoksa sıfır. PlaceholderAPI gibi sık çağrılan yerler
-	 * için.
+	 * Cached balance, or zero when absent. Intended for often-queried places such
+	 * as PlaceholderAPI.
 	 */
 	public BigDecimal cachedBalance(UUID uuid) {
 		return balanceCache.getOrDefault(uuid, BigDecimal.ZERO);
 	}
 
-	/** Varsayılan para biriminin önbelleğini günceller. */
+	/** Updates the cached balance for the default currency. */
 	public void cacheBalance(UUID uuid, BigDecimal balance) {
 		if (balance == null) {
 			balanceCache.remove(uuid);

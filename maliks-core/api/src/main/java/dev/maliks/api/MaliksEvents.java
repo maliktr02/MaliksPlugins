@@ -3,27 +3,26 @@ package dev.maliks.api;
 import java.util.function.Consumer;
 
 /**
- * Modüller arası tip güvenli olay yolu.
+ * Type-safe event channel between modules.
  *
  * <p>
- * Olaylar varsayılan olarak asenkron teslim edilir; bu sayede ana sunucu iş
- * parçacığı (main thread) yorulmaz. Ana iş parçacığında çalışması zorunlu işler
- * dinleyici tarafında {@link MaliksScheduler#runSync(Runnable)} ile
- * planlanmalıdır.
+ * Events are delivered asynchronously by default, so the main server thread is
+ * never burdened. Work that must run on the main thread should be scheduled on
+ * the listener side via {@link MaliksScheduler#runSync(Runnable)}.
  */
 public interface MaliksEvents {
 
-	/** Olayı yayınlar. Hiçbir dinleyici yoksa sessizce döner. */
+	/** Publishes the event. Returns silently if there are no listeners. */
 	void publish(Object event);
 
 	/**
-	 * Belirtilen tip (ve alt tipleri) için dinleyici kaydeder.
+	 * Registers a listener for the given type (and its subtypes).
 	 *
-	 * @return kaydı iptal etmek için kullanılan abonelik
+	 * @return subscription used to cancel the registration
 	 */
 	<T> Subscription subscribe(Class<T> type, Consumer<T> handler);
 
-	/** Aboneliği sonlandırır. Birden fazla çağrı güvenlidir. */
+	/** Ends the subscription. Calling it multiple times is safe. */
 	interface Subscription extends AutoCloseable {
 		@Override
 		void close();

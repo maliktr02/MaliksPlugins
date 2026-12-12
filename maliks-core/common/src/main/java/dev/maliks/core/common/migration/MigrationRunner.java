@@ -19,12 +19,12 @@ import java.util.logging.Logger;
 import javax.sql.DataSource;
 
 /**
- * Modül başına sürümlenmiş şema göçlerini uygular.
+ * Applies versioned schema migrations per module.
  *
  * <p>
- * Uygulanan göçler {@code maliks_schema_migrations} tablosunda tutulur; aynı
- * göç iki kez çalıştırılmaz. Göçler sunucu açılışında senkron olarak, modül
- * etkinleşmeden önce uygulanır.
+ * Applied migrations are tracked in the {@code maliks_schema_migrations} table,
+ * so the same migration is never run twice. Migrations are applied
+ * synchronously during server startup, before the module is enabled.
  */
 public final class MigrationRunner {
 
@@ -46,9 +46,9 @@ public final class MigrationRunner {
 	}
 
 	/**
-	 * Verilen göçleri uygular.
+	 * Applies the given migrations.
 	 *
-	 * @return bu çağrıda uygulanan göç sayısı
+	 * @return number of migrations applied in this call
 	 */
 	public int run(String module, ClassLoader resourceLoader, List<Migration> migrations) {
 		List<Migration> ordered = new ArrayList<>(migrations);
@@ -72,11 +72,11 @@ public final class MigrationRunner {
 
 			if (appliedNow > 0) {
 				int appliedCount = appliedNow;
-				logger.info(() -> "'" + module + "' modülü için " + appliedCount + " şema göçü uygulandı.");
+				logger.info(() -> "Applied " + appliedCount + " schema migrations for module '" + module + "'.");
 			}
 			return appliedNow;
 		} catch (SQLException exception) {
-			throw new IllegalStateException("'" + module + "' modülü şema göçleri uygulanamadı", exception);
+			throw new IllegalStateException("Failed to apply schema migrations for module '" + module + "'", exception);
 		}
 	}
 
@@ -85,7 +85,7 @@ public final class MigrationRunner {
 		String script = read(loader, migration.resource());
 		List<String> statements = SqlSplitter.split(script);
 		if (statements.isEmpty()) {
-			logger.warning(() -> "Boş göç dosyası atlandı: " + migration.resource());
+			logger.warning(() -> "Skipped empty migration file: " + migration.resource());
 		}
 
 		boolean previousAutoCommit = connection.getAutoCommit();
@@ -97,7 +97,7 @@ public final class MigrationRunner {
 						statement.execute(sql);
 					} catch (SQLException exception) {
 						throw new SQLException(
-								"Göç " + migration.version() + " (" + migration.resource() + ") başarısız: " + sql,
+								"Migration " + migration.version() + " (" + migration.resource() + ") failed: " + sql,
 								exception);
 					}
 				}
@@ -112,7 +112,7 @@ public final class MigrationRunner {
 			}
 
 			connection.commit();
-			logger.info(() -> "'" + module + "' modülü göçü uygulandı: V" + migration.version());
+			logger.info(() -> "Applied migration for module '" + module + "': V" + migration.version());
 		} catch (SQLException | RuntimeException failure) {
 			try {
 				connection.rollback();
@@ -124,7 +124,7 @@ public final class MigrationRunner {
 			try {
 				connection.setAutoCommit(previousAutoCommit);
 			} catch (SQLException ignored) {
-				// bağlantı kapanıyorsa yok sayılabilir
+				// safe to ignore if the connection is closing
 			}
 		}
 	}
@@ -146,12 +146,12 @@ public final class MigrationRunner {
 	private String read(ClassLoader loader, String resource) {
 		try (InputStream stream = loader.getResourceAsStream(resource)) {
 			if (stream == null) {
-				throw new IllegalStateException("Göç dosyası bulunamadı: " + resource);
+				throw new IllegalStateException("Migration file not found: " + resource);
 			}
 			return new String(stream.readAllBytes(), StandardCharsets.UTF_8);
 		} catch (IOException exception) {
-			logger.log(Level.SEVERE, "Göç dosyası okunamadı: " + resource, exception);
-			throw new IllegalStateException("Göç dosyası okunamadı: " + resource, exception);
+			logger.log(Level.SEVERE, "Failed to read migration file: " + resource, exception);
+			throw new IllegalStateException("Failed to read migration file: " + resource, exception);
 		}
 	}
 }

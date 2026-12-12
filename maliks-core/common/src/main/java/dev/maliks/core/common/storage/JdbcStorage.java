@@ -22,11 +22,11 @@ import java.util.logging.Logger;
 import javax.sql.DataSource;
 
 /**
- * JDBC üzerinden çalışan {@link MaliksStorage} uygulaması.
+ * {@link MaliksStorage} implementation backed by JDBC.
  *
  * <p>
- * Paper'dan bağımsızdır; yalnızca bir {@link DataSource} ister. Bu sayede birim
- * testlerinde SQLite ile doğrudan doğrulanabilir.
+ * Independent of Paper; it only needs a {@link DataSource}. This makes it
+ * directly verifiable in unit tests using SQLite.
  */
 public final class JdbcStorage implements MaliksStorage, AutoCloseable {
 
@@ -110,7 +110,7 @@ public final class JdbcStorage implements MaliksStorage, AutoCloseable {
 					try {
 						connection.setAutoCommit(previousAutoCommit);
 					} catch (SQLException ignored) {
-						// bağlantı kapanıyorsa yok sayılabilir
+						// safe to ignore if the connection is closing
 					}
 				}
 			}
@@ -147,7 +147,7 @@ public final class JdbcStorage implements MaliksStorage, AutoCloseable {
 
 	private <T> CompletableFuture<T> supply(SqlCallable<T> callable) {
 		if (closed) {
-			return CompletableFuture.failedFuture(new IllegalStateException("Veritabanı bağlantısı kapalı"));
+			return CompletableFuture.failedFuture(new IllegalStateException("Database connection is closed"));
 		}
 		return CompletableFuture.supplyAsync(() -> {
 			try {

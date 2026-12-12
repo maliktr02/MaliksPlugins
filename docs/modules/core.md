@@ -1,31 +1,31 @@
 # MaliksCore
 
-MaliksPlugins ekosisteminin çekirdeği. Veritabanı bağlantısı, şema yönetimi, mesajlar,
-olay yolu, zamanlayıcı ve servis kayıt defterini sağlar. Diğer tüm modüller bu altyapının
-üzerine kurulur.
+The foundation of the MaliksPlugins suite. MaliksCore owns the database connection, schema
+management, messaging, the event bus, the scheduler abstraction and the service registry. Every
+other module is built on top of it.
 
-> **Not:** MaliksCore tek başına oyuncuya dönük bir özellik sunmaz; ancak diğer modüller
-> onsuz çalışmaz. Sunucuda her zaman kurulu olmalıdır.
+> **Note:** MaliksCore exposes no player-facing features of its own, but no other module works
+> without it. It must always be installed.
 
-## Gereksinimler
+## Requirements
 
-| Gereksinim | Değer |
+| Requirement | Value |
 | --- | --- |
-| Sunucu | Paper **1.21.8 → 26.3** (Folia destekli) |
-| Java | Sunucu sürümüne göre Java 21 veya 25+ |
-| Veritabanı | SQLite (varsayılan), MySQL 8+, MariaDB 10.6+, PostgreSQL 14+ |
+| Server | Paper **1.21.8 → 26.4** (Folia supported) |
+| Java | 21 on 1.21.x, 25+ on 26.x |
+| Database | SQLite (default), MySQL 8+, MariaDB 10.6+, PostgreSQL 14+ |
 
-## Kurulum
+## Installation
 
-1. `MaliksCore.jar` dosyasını `plugins/` klasörüne kopyalayın.
-2. Sunucuyu başlatın. `plugins/MaliksCore/config.yml` ve `data.db` otomatik oluşturulur.
-3. `/maliks doctor` ile bağlantı ve ortam bilgilerini doğrulayın.
+1. Copy `MaliksCore.jar` into `plugins/`.
+2. Start the server. `plugins/MaliksCore/config.yml` and `data.db` are created automatically.
+3. Run `/maliks doctor` to verify storage health and environment details.
 
-İlk açılışta şema migration'ları senkron olarak uygulanır. Şema sürümleri
-`maliks_schema_migrations` tablosunda `(module, version, applied_at)` olarak izlenir;
-aynı migration ikinci kez çalıştırılmaz.
+Schema migrations are applied synchronously on first start. Applied versions are tracked in
+`maliks_schema_migrations` as `(module, version, applied_at)`, so a migration never runs twice, and
+two modules can migrate independently of each other.
 
-## Yapılandırma
+## Configuration
 
 `plugins/MaliksCore/config.yml`:
 
@@ -44,67 +44,71 @@ storage:
   sqlite-file: data.db
 
 messages:
-  locale: tr   # tr | en
+  locale: en   # en | tr
 
 debug: false
 ```
 
-| Anahtar | Açıklama |
+| Key | Description |
 | --- | --- |
-| `storage.type` | `sqlite`, `mysql` veya `postgres`. `mariadb` yazılırsa MySQL sürücüsü kullanılır. |
-| `storage.pool-size` | HikariCP bağlantı havuzu boyutu. |
-| `storage.sqlite-file` | SQLite dosyasının eklenti klasörüne göre adı. |
-| `messages.locale` | `tr` veya `en`. Modüller kendi `messages/<locale>.yml` dosyalarını sağlar. |
-| `debug` | Ayrıntılı günlük çıktısı. |
+| `storage.type` | `sqlite`, `mysql` or `postgres`. `mariadb` is accepted and uses the MySQL driver. |
+| `storage.pool-size` | HikariCP connection pool size. Keep it small; a plugin rarely needs more than 10. |
+| `storage.sqlite-file` | SQLite file name, relative to the plugin data folder. |
+| `messages.locale` | `en` (default) or `tr`. Modules ship their own `messages/<locale>.yml`. |
+| `debug` | Verbose logging. |
 
-> `storage.type` değiştirildiğinde sunucunun yeniden başlatılması gerekir; `/maliks reload`
-> yalnızca yapılandırmayı ve mesajları yeniler.
+> Changing `storage.type` requires a server restart. `/maliks reload` only reloads configuration
+> and messages; it never swaps the database connection.
 
-## Komutlar
+## Commands
 
-| Komut | Açıklama |
+| Command | Description |
 | --- | --- |
-| `/maliks version` | Ekosistem sürümünü gösterir. |
-| `/maliks modules` | Yüklü Maliks modüllerini ve durumlarını listeler. |
-| `/maliks doctor` | Sunucu, Java, Folia, veritabanı sağlığı, TPS, bellek ve modül sayısını raporlar. |
-| `/maliks reload` | `config.yml` ve mesaj dosyalarını yeniden yükler. |
+| `/maliks version` | Prints the suite version. |
+| `/maliks modules` | Lists loaded Maliks modules and whether each is enabled. |
+| `/maliks doctor` | Reports server, Java, Folia, storage health, TPS, memory and module count. |
+| `/maliks reload` | Reloads `config.yml` and all message files. |
 
-Takma ad: `/mlks`.
+Alias: `/mlks`.
 
-## İzinler
+## Permissions
 
-| İzin | Varsayılan | Açıklama |
+| Permission | Default | Description |
 | --- | --- | --- |
-| `maliks.core.admin` | op | Tüm alt izinleri kapsar. |
+| `maliks.core.admin` | op | Grants every child permission below. |
 | `maliks.core.version` | op | `/maliks version` |
 | `maliks.core.modules` | op | `/maliks modules` |
 | `maliks.core.doctor` | op | `/maliks doctor` |
 | `maliks.core.reload` | op | `/maliks reload` |
 
-## Geliştirici API'si
+## Developer API
 
-Modüller `MaliksCore`'a derleme zamanında bağımlı olmaz; yalnızca `maliks-core:api`
-modülüne derlenir ve çalışma zamanında servisi `ServicesManager` üzerinden bulur:
+Modules never compile against MaliksCore itself. They depend on the `maliks-core:api` module and
+discover the running implementation through Bukkit's `ServicesManager`:
 
 ```java
 MaliksAPI api = getServer().getServicesManager().load(MaliksAPI.class);
 if (api == null) {
-    // MaliksCore yüklü değil
+    // MaliksCore is not installed; disable or degrade this module.
+    return;
 }
 ```
 
+Looking the service up instead of casting a plugin instance is what allows modules to be installed
+in any order and to be tested with a fake API.
+
 ### `MaliksAPI`
 
-| Erişim | Dönen | Açıklama |
+| Accessor | Returns | Purpose |
 | --- | --- | --- |
-| `api.version()` | `String` | Ekosistem sürümü. |
-| `api.storage()` | `MaliksStorage` | Asenkron SQL yürütücü ve migration uygulayıcı. |
-| `api.events()` | `MaliksEvents` | Tip güvenli, asenkron olay yolu. |
-| `api.scheduler()` | `MaliksScheduler` | Paper/Folia uyumlu zamanlayıcı. |
-| `api.messages()` | `MaliksMessages` | MiniMessage tabanlı mesaj servisi. |
-| `api.services()` | `MaliksServices` | Modüller arası servis kayıt defteri. |
+| `api.version()` | `String` | Suite version. |
+| `api.storage()` | `MaliksStorage` | Asynchronous SQL executor and migration runner. |
+| `api.events()` | `MaliksEvents` | Type-safe asynchronous event bus. |
+| `api.scheduler()` | `MaliksScheduler` | Paper/Folia compatible scheduler. |
+| `api.messages()` | `MaliksMessages` | MiniMessage-based message service. |
+| `api.services()` | `MaliksServices` | Cross-module service registry. |
 
-### Veritabanı
+### Storage
 
 ```java
 api.storage().applyMigrations(
@@ -117,80 +121,107 @@ List<UUID> ids = api.storage()
         .join();
 ```
 
-- Tüm sorgular `CompletableFuture` döner; ana iş parçacığı bloklanmaz.
-- `transaction(...)` bloğu hata durumunda otomatik geri alınır.
-- Migration dosyaları lehçe başına ayrıdır: `db/sqlite`, `db/mysql`, `db/postgres`.
-- Yeni şema değişiklikleri **yeni** bir `VN__ad.sql` dosyası olarak eklenir; mevcut dosya
-  düzenlenmez.
+- Every method returns a `CompletableFuture`; nothing blocks the calling thread.
+- `transaction(...)` rolls back automatically when the block throws and commits when it returns.
+- Migration files are per dialect: `db/sqlite`, `db/mysql`, `db/postgres`.
+- Additive schema changes go into a **new** `VN__name.sql` file. Never edit a migration that has
+  shipped, because existing servers have already recorded it as applied.
+- Bind parameters instead of concatenating values. `UUID`, enums and `null` are handled by the
+  parameter binder.
 
-### Olaylar
+```java
+long id = api.storage()
+        .insert("INSERT INTO eco_accounts (uuid, balance) VALUES (?, ?)", uuid, amount)
+        .join();
+
+Optional<BigDecimal> balance = api.storage()
+        .queryFirst("SELECT balance FROM eco_accounts WHERE uuid = ?", rs -> rs.getBigDecimal(1), uuid)
+        .join();
+```
+
+### Events
 
 ```java
 MaliksEvents.Subscription subscription = api.events()
         .subscribe(BalanceChangeEvent.class, event -> {
-            // asenkron çalışır
+            // Runs asynchronously; do not touch the Bukkit API here.
         });
-// kapanışta:
+
+// In onDisable:
 subscription.close();
 ```
 
-Olaylar `SimpleEventBus` üzerinden asenkron dağıtılır; dinleyici istisnaları diğer
-dinleyicileri etkilemez. Ekonomi modülü `dev.maliks.api.economy.BalanceChangeEvent`
-yayınlar.
+Events are dispatched asynchronously by `SimpleEventBus`. A listener that throws is logged and
+isolated; it cannot prevent other listeners from running. If you need to react on the main thread,
+hop back with `api.scheduler().runSync(...)`.
 
-### Mesajlar
-
-```java
-api.messages().register(this); // messages/tr.yml, messages/en.yml dosyalarını yükler
-
-api.messages().send(sender, "eco.balance", Placeholder.of("amount", "1.250,00"));
-sender.sendMessage(api.messages().get("eco.balance", Placeholder.of("amount", "...")));
-```
-
-Mesajlar MiniMessage biçimindedir. `prefix` anahtarı tüm modüllerde ortaktır; bir modülün
-mesaj dosyasındaki anahtarlar diğerleriyle çakışmamalıdır (modül adını önek olarak kullanın).
-
-### Zamanlayıcı
+### Messages
 
 ```java
-api.scheduler().runSync(task);                                  // ana iş parçacığı
-api.scheduler().runSyncLater(task, 20L);                        // 1 saniye sonra
-api.scheduler().runSyncTimer(task, 20L, 20L);                   // her saniye
-api.scheduler().runAsync(task);                                 // asenkron havuz
-api.scheduler().runAsyncLater(task, 5, TimeUnit.SECONDS);       // gecikmeli asenkron
-api.scheduler().runAsyncTimer(task, 0, 30, TimeUnit.SECONDS);   // periyodik asenkron
+api.messages().register(this); // loads messages/tr.yml and messages/en.yml from the jar
+
+api.messages().send(sender, "eco.balance", Placeholder.of("amount", "1,250.00"));
+Component line = api.messages().get("eco.balance", Placeholder.of("amount", "1,250.00"));
 ```
 
-Folia'da `runSync*` çağrıları bölge iş parçacığına delege edilir; Paper'da ana iş
-parçacığında çalışır.
+Messages are MiniMessage components. The `prefix` key is shared by every module. Prefix your own
+keys with the module name (`eco.`, `mod.`, `ac.`) so two modules can never collide on one key.
 
-### Servis kaydı
+`register(Plugin)` merges the jar defaults with an optional override file in the plugin data
+folder, so server owners can edit text without rebuilding the jar. Calling `reload()` re-reads every
+registered source.
+
+### Scheduler
+
+```java
+api.scheduler().runSync(task);                                  // main thread
+api.scheduler().runSyncLater(task, 20L);                        // one second later
+api.scheduler().runSyncTimer(task, 20L, 20L);                   // every second
+api.scheduler().runAsync(task);                                 // async pool
+api.scheduler().runAsyncLater(task, 5, TimeUnit.SECONDS);       // delayed async
+api.scheduler().runAsyncTimer(task, 0, 30, TimeUnit.SECONDS);   // periodic async
+```
+
+On Folia, `runSync*` is delegated to the appropriate region scheduler; on Paper it runs on the main
+thread. Modules that only use this interface work on both platforms without conditional code.
+
+### Service registry
 
 ```java
 api.services().register(EconomyService.class, economy);
+
 EconomyService economy = api.services().find(EconomyService.class).orElse(null);
+if (economy == null) {
+    return; // MaliksEco is not installed; skip the optional integration.
+}
 ```
 
-Servisler modüller arası **isteğe bağlı** entegrasyonun tek yoludur; modüller birbirinin
-sınıflarına doğrudan bağımlı olmamalıdır.
+The registry is the only supported way for modules to integrate. Never reference another module's
+classes directly: it creates a hard dependency, breaks standalone installs and makes load order
+matter.
 
-## Mimari
+## Architecture
 
 ```
 maliks-core/
-├── api/      → Paper'dan bağımsız sözleşmeler (MaliksAPI, MaliksStorage, olaylar)
-├── common/   → JDBC, migration, olay yolu (birim testli, Paper'sız)
-└── plugin/   → Paper başlatma, /maliks komutu, mesaj servisi, zamanlayıcı
+├── api/      Paper-free contracts (MaliksAPI, MaliksStorage, events, messages)
+├── common/   JDBC storage, migration runner, event bus (unit tested, no Paper)
+└── plugin/   Paper bootstrap, /maliks command, message service, scheduler
 ```
 
-`common` modülü Paper API'sine bağlı değildir; bu sayede hızlı birim testleri yazılabilir.
-`plugin` modülü yalnızca Paper'a özgü bağlantıyı yapar.
+`common` has no Paper dependency at the type level, which is why it can be covered by fast unit
+tests. `plugin` contains only the glue code that needs a running server.
 
-## Sorun giderme
+Startup order in `MaliksCorePlugin` is intentional: configuration → database → services → messages
+→ command. Registering the API with `ServicesManager` last prevents a module from seeing a
+half-initialised core.
 
-| Belirti | Çözüm |
+## Troubleshooting
+
+| Symptom | Cause and fix |
 | --- | --- |
-| Modül açılmıyor, "MaliksCore bulunamadı" | Core'un modülden önce yüklendiğinden emin olun (`depend: [MaliksCore]`). |
-| `doctor` veritabanını "sağlıksız" gösteriyor | Kullanıcı/şifre, host/port ve güvenlik duvarını kontrol edin. |
-| Türkçe karakterler bozuk | Dosyalar UTF-8 olmalı; `config.yml` ve mesaj dosyalarını UTF-8 olarak kaydedin. |
-| MySQL'de `Unknown database` | `database` alanındaki veritabanını önceden oluşturun. |
+| A module logs "MaliksCore not found" | The module was installed without Core, or Core failed to enable. Check the log above the message. |
+| `doctor` reports storage as unhealthy | Wrong credentials, unreachable host, or a firewall. Verify the `storage` block first. |
+| Turkish characters render incorrectly | Save `config.yml` and message files as UTF-8 (no BOM). |
+| MySQL reports `Unknown database` | Create the database first; the plugin creates tables, not databases. |
+| Migrations keep re-running | The `maliks_schema_migrations` table was dropped or the database was switched. Restore a backup before restarting. |

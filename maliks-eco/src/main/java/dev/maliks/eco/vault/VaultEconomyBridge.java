@@ -14,11 +14,11 @@ import org.bukkit.Bukkit;
 import org.bukkit.OfflinePlayer;
 
 /**
- * Vault köprüsü.
+ * Vault bridge.
  *
  * <p>
- * Vault API senkrondur; bu köprü işlemleri kısa bir bekleme ile sonuçlandırır
- * ve hata durumunda {@link EconomyResponse} içinde açıklayıcı mesaj döner.
+ * The Vault API is synchronous; this bridge completes operations with a short
+ * wait and returns a descriptive {@link EconomyResponse} message on failure.
  */
 public final class VaultEconomyBridge implements Economy {
 
@@ -266,18 +266,18 @@ public final class VaultEconomyBridge implements Economy {
 
 	private static String describe(FailureReason reason) {
 		return switch (reason) {
-			case INSUFFICIENT_FUNDS -> "Yetersiz bakiye";
-			case SELF_TRANSFER -> "Kendine transfer yapılamaz";
-			case INVALID_AMOUNT -> "Geçersiz tutar";
-			case LIMIT_EXCEEDED -> "Bakiye üst sınırı aşıldı";
-			case DUPLICATE_OPERATION -> "İşlem zaten uygulanmış";
-			case STORAGE_ERROR -> "Veritabanı hatası";
+			case INSUFFICIENT_FUNDS -> "Insufficient funds";
+			case SELF_TRANSFER -> "You cannot transfer to yourself";
+			case INVALID_AMOUNT -> "Invalid amount";
+			case LIMIT_EXCEEDED -> "Balance limit exceeded";
+			case DUPLICATE_OPERATION -> "The operation was already applied";
+			case STORAGE_ERROR -> "Database error";
 		};
 	}
 
 	private static EconomyResponse notSupported(String bank) {
 		return new EconomyResponse(0, 0, EconomyResponse.ResponseType.NOT_IMPLEMENTED,
-				"MaliksEco banka hesaplarını desteklemiyor: " + bank);
+				"MaliksEco does not support bank accounts: " + bank);
 	}
 
 	private static <T> T await(CompletableFuture<T> future, T fallback) {
@@ -287,7 +287,7 @@ public final class VaultEconomyBridge implements Economy {
 			Thread.currentThread().interrupt();
 			return fallback;
 		} catch (Exception exception) {
-			Bukkit.getLogger().log(Level.WARNING, "MaliksEco: Vault çağrısı tamamlanamadı", exception);
+			Bukkit.getLogger().log(Level.WARNING, "MaliksEco: Vault call did not complete", exception);
 			return fallback;
 		}
 	}

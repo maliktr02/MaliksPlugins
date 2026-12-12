@@ -5,25 +5,25 @@ import java.util.Locale;
 import java.util.Objects;
 
 /**
- * Veritabanı bağlantı ayarları. Paper'dan bağımsızdır; birim testlerinde
- * doğrudan oluşturulabilir.
+ * Database connection settings. Independent of Paper; can be created directly
+ * in unit tests.
  *
  * @param type
- *            desteklenen veritabanı türü
+ *            supported database type
  * @param host
- *            sunucu adresi (SQLite için kullanılmaz)
+ *            server address (unused for SQLite)
  * @param port
- *            bağlantı noktası (SQLite için kullanılmaz)
+ *            connection port (unused for SQLite)
  * @param database
- *            veritabanı adı
+ *            database name
  * @param username
- *            kullanıcı adı (SQLite için kullanılmaz)
+ *            username (unused for SQLite)
  * @param password
- *            parola (SQLite için kullanılmaz)
+ *            password (unused for SQLite)
  * @param poolSize
- *            bağlantı havuzu boyutu
+ *            connection pool size
  * @param file
- *            SQLite dosyasının yolu
+ *            path to the SQLite file
  */
 public record DatabaseSettings(Type type, String host, int port, String database, String username, String password,
 		int poolSize, Path file) {
@@ -45,7 +45,7 @@ public record DatabaseSettings(Type type, String host, int port, String database
 		return new DatabaseSettings(Type.POSTGRES, host, port, database, username, password, 10, null);
 	}
 
-	/** Modül SQL'lerinde kullanılan lehçe adı. */
+	/** Dialect name used in module SQL. */
 	public String dialect() {
 		return type.dialect;
 	}

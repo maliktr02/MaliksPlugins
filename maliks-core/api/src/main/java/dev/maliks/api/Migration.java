@@ -1,12 +1,12 @@
 package dev.maliks.api;
 
 /**
- * Tek bir şema göçü (migration).
+ * A single schema migration.
  *
  * @param version
- *            sıralı sürüm numarası
+ *            sequential version number
  * @param resource
- *            sınıf yolundaki SQL dosyası, örn. {@code db/mysql/V1__init.sql}
+ *            SQL file on the classpath, e.g. {@code db/mysql/V1__init.sql}
  */
 public record Migration(int version, String resource) {
 }

@@ -8,7 +8,10 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
 
-/** Oyuncu katıldığında ekonomi hesabını oluşturur ve önbelleği tazeler. */
+/**
+ * Creates the economy account when a player joins and refreshes the cached
+ * balance.
+ */
 public final class PlayerJoinListener implements Listener {
 
 	private final MaliksEcoPlugin plugin;

@@ -1,5 +1,5 @@
 [versions]
-# Derleme hedefi. Sunucu tarafında 1.21.8+ tüm sürümler desteklenir.
+# Compile target. Every 1.21.8+ server version is supported at runtime.
 paper = "1.21.11-R0.1-SNAPSHOT"
 java = "21"
 
