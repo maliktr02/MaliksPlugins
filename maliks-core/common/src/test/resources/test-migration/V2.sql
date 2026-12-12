@@ -1,0 +1,1 @@
+CREATE TABLE demo_extra (id INTEGER PRIMARY KEY);

@@ -1,0 +1,23 @@
+# MaliksCore yapılandırması
+# Bu dosyadaki değerler tüm Maliks modülleri için ortak altyapıyı belirler.
+
+config-version: 1
+
+storage:
+  # sqlite | mysql | postgres
+  type: sqlite
+  host: localhost
+  port: 3306
+  database: maliks
+  username: root
+  password: ''
+  pool-size: 10
+  # Yalnızca sqlite için kullanılır (eklenti klasörüne göre).
+  sqlite-file: data.db
+
+messages:
+  # messages/<locale>.yml dosyası yüklenir. tr ve en paketle gelir.
+  locale: tr
+
+# Ayrıntılı log çıktısı.
+debug: false

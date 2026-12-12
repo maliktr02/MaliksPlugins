@@ -1,0 +1,21 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+
+general:
+  no-permission: '<prefix><red>You do not have permission to use this command.</red>'
+  player-only: '<prefix><red>This command can only be used by players.</red>'
+  unknown-player: '<prefix><red>Player not found: <white><name></white></red>'
+  invalid-number: '<prefix><red>Invalid number: <white><input></white></red>'
+  reloaded: '<prefix><green>Configuration and messages reloaded.</green>'
+  usage: '<prefix><gray>Usage: <white><usage></white></gray>'
+
+core:
+  version: '<prefix><gray>Ecosystem version: <white><version></white></gray>'
+  state-enabled: '<green>enabled</green>'
+  state-disabled: '<red>disabled</red>'
+  modules-empty: '<prefix><yellow>No Maliks modules are loaded.</yellow>'
+  modules-header: '<prefix><gray>Loaded Maliks modules:</gray>'
+  module-line: '<dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>'
+  doctor-header: '<prefix><gray>Diagnostics report:</gray>'
+  doctor-line: '<dark_gray> • <gray><key>:</gray> <white><value></white>'
+  doctor-healthy: '<green>healthy</green>'
+  doctor-unhealthy: '<red>unhealthy</red>'

@@ -1,0 +1,21 @@
+# MaliksEco yapılandırması
+
+config-version: 1
+
+currency:
+  # Veritabanında kullanılan anahtar; değiştirmek mevcut bakiyeleri etkiler.
+  key: money
+  name: kredi
+  name-plural: kredi
+
+economy:
+  # İlk kez giriş yapan oyuncuya verilen bakiye.
+  starting-balance: '100'
+  # Bir hesabın ulaşabileceği üst sınır.
+  max-balance: '1000000000'
+  # /pay için minimum tutar.
+  min-transfer: '1'
+  # Transferden alınan yüzde vergi (0-100). Alıcıya kesintili tutar geçer.
+  transfer-tax: 0
+  # /baltop listesinde gösterilecek oyuncu sayısı.
+  baltop-size: 10

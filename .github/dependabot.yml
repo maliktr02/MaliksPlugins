@@ -1,0 +1,35 @@
+version: 2
+
+updates:
+  - package-ecosystem: gradle
+    directory: '/'
+    schedule:
+      interval: weekly
+      day: monday
+      time: '06:00'
+    open-pull-requests-limit: 5
+    groups:
+      gradle-plugins:
+        patterns:
+          - 'com.gradleup.shadow*'
+          - 'com.diffplug.spotless*'
+      paper:
+        patterns:
+          - 'io.papermc.paper*'
+      test:
+        patterns:
+          - 'org.junit*'
+          - 'org.assertj*'
+    labels:
+      - dependencies
+
+  - package-ecosystem: github-actions
+    directory: '/'
+    schedule:
+      interval: weekly
+      day: monday
+      time: '06:15'
+    open-pull-requests-limit: 5
+    labels:
+      - dependencies
+      - ci

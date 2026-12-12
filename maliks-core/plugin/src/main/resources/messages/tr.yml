@@ -1,0 +1,21 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+
+general:
+  no-permission: '<prefix><red>Bu komutu kullanma iznin yok.</red>'
+  player-only: '<prefix><red>Bu komut yalnızca oyuncular tarafından kullanılabilir.</red>'
+  unknown-player: '<prefix><red>Oyuncu bulunamadı: <white><name></white></red>'
+  invalid-number: '<prefix><red>Geçersiz sayı: <white><input></white></red>'
+  reloaded: '<prefix><green>Yapılandırma ve mesajlar yeniden yüklendi.</green>'
+  usage: '<prefix><gray>Kullanım: <white><usage></white></gray>'
+
+core:
+  version: '<prefix><gray>Ekosistem sürümü: <white><version></white></gray>'
+  state-enabled: '<green>etkin</green>'
+  state-disabled: '<red>devre dışı</red>'
+  modules-empty: '<prefix><yellow>Yüklü Maliks modülü bulunamadı.</yellow>'
+  modules-header: '<prefix><gray>Yüklü Maliks modülleri:</gray>'
+  module-line: '<dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>'
+  doctor-header: '<prefix><gray>Tanılama raporu:</gray>'
+  doctor-line: '<dark_gray> • <gray><key>:</gray> <white><value></white>'
+  doctor-healthy: '<green>sağlıklı</green>'
+  doctor-unhealthy: '<red>sağlıksız</red>'

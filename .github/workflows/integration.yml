@@ -1,0 +1,143 @@
+name: Integration
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'maliks-core/**'
+      - 'maliks-eco/**'
+      - 'build-logic/**'
+      - 'gradle/**'
+      - '.github/workflows/integration.yml'
+  schedule:
+    - cron: '0 4 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: integration-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  paper:
+    name: Paper ${{ matrix.paper }} (Java ${{ matrix.java }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - paper: '1.21.11'
+            java: '21'
+            image: 'itzg/minecraft-server:java21'
+          - paper: '26.1'
+            java: '25'
+            image: 'itzg/minecraft-server:java25'
+          - paper: '26.3'
+            java: '25'
+            image: 'itzg/minecraft-server:java25'
+
+    env:
+      CONTAINER: maliks-smoke-${{ strategy.job-index }}
+
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+
+      - name: JDK 21 kur
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Gradle önbelleği
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Gradle wrapper izni
+        run: chmod +x gradlew
+
+      - name: Eklentileri derle
+        run: ./gradlew build --no-daemon
+
+      - name: Eklenti klasörünü hazırla
+        run: |
+          mkdir -p smoke/plugins
+          core_jar=$(find maliks-core/plugin/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
+          eco_jar=$(find maliks-eco/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
+          test -n "$core_jar" && test -n "$eco_jar"
+          cp "$core_jar" smoke/plugins/MaliksCore.jar
+          cp "$eco_jar" smoke/plugins/MaliksEco.jar
+          ls -l smoke/plugins
+
+      - name: Sunucuyu başlat
+        run: |
+          docker run -d --name "$CONTAINER" \
+            -p 25565:25565 \
+            -e EULA=TRUE \
+            -e TYPE=PAPER \
+            -e VERSION="${{ matrix.paper }}" \
+            -e ONLINE_MODE=FALSE \
+            -e ENABLE_RCON=TRUE \
+            -e RCON_PASSWORD=maliks-smoke \
+            -e LEVEL_TYPE=FLAT \
+            -e MEMORY=1G \
+            -v "$PWD/smoke/plugins:/plugins" \
+            "${{ matrix.image }}"
+
+      - name: Sunucunun açılmasını bekle
+        run: |
+          for attempt in $(seq 1 90); do
+            if docker logs "$CONTAINER" 2>&1 | grep -q 'Done ('; then
+              echo "Sunucu açıldı."
+              exit 0
+            fi
+            if [ "$(docker inspect -f '{{.State.Running}}' "$CONTAINER")" != "true" ]; then
+              echo "Konteyner beklenmedik şekilde kapandı."
+              docker logs "$CONTAINER"
+              exit 1
+            fi
+            sleep 5
+          done
+          echo "Sunucu zamanında açılmadı."
+          docker logs "$CONTAINER"
+          exit 1
+
+      - name: Eklentileri ve komutları doğrula
+        run: |
+          set -euo pipefail
+          docker exec "$CONTAINER" rcon-cli maliks version | tee out-version.txt
+          docker exec "$CONTAINER" rcon-cli maliks modules | tee out-modules.txt
+          docker exec "$CONTAINER" rcon-cli maliks doctor | tee out-doctor.txt
+          docker exec "$CONTAINER" rcon-cli eco | tee out-eco.txt
+          docker exec "$CONTAINER" rcon-cli baltop | tee out-baltop.txt
+
+          grep -q 'MaliksEco' out-modules.txt
+          grep -q 'sqlite' out-doctor.txt
+          grep -qi 'Kullanım\|Usage' out-eco.txt
+
+      - name: Günlükte hata ara
+        run: |
+          set -euo pipefail
+          docker logs "$CONTAINER" > server.log 2>&1 || true
+          grep -q 'MaliksCore .*etkinle' server.log
+          grep -q 'MaliksEco .*etkinle' server.log
+          if grep -qE 'Could not load|Error occurred while enabling|SEVERE' server.log; then
+            echo "Sunucu günlüğünde hata bulundu:"
+            grep -nE 'Could not load|Error occurred while enabling|SEVERE' server.log
+            exit 1
+          fi
+
+      - name: Tanılama çıktısını yükle
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: integration-logs-${{ matrix.paper }}
+          path: |
+            server.log
+            out-*.txt
+          if-no-files-found: ignore
+
+      - name: Temizle
+        if: always()
+        run: docker rm -f "$CONTAINER" || true

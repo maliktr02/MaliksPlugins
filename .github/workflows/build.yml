@@ -1,0 +1,50 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Derle ve test et
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+
+      - name: JDK 21 kur
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Gradle önbelleği
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Gradle wrapper izni
+        run: chmod +x gradlew
+
+      - name: Derle, biçimlendirme ve testler
+        run: ./gradlew build --no-daemon --stacktrace
+
+      - name: JAR'ları yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: maliks-jars
+          path: |
+            maliks-core/plugin/build/libs/MaliksCore-*.jar
+            maliks-eco/build/libs/MaliksEco-*.jar
+            !**/*-plain.jar
+            !**/*-sources.jar
+          if-no-files-found: error
+          retention-days: 14

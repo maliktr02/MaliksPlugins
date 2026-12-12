@@ -1,0 +1,30 @@
+pluginManagement {
+    includeBuild("build-logic")
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        mavenCentral()
+        maven("https://repo.papermc.io/repository/maven-public/") {
+            name = "papermc"
+        }
+        maven("https://jitpack.io") {
+            name = "jitpack"
+        }
+        maven("https://repo.extendedclip.com/content/repositories/placeholderapi/") {
+            name = "placeholderapi"
+        }
+    }
+}
+
+rootProject.name = "MaliksPlugins"
+
+include(":maliks-core:api")
+include(":maliks-core:common")
+include(":maliks-core:plugin")
+include(":maliks-eco")

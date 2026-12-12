@@ -1,0 +1,60 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Sürüm yayınla
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: JDK 21 kur
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Gradle önbelleği
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Gradle wrapper izni
+        run: chmod +x gradlew
+
+      - name: Sürüm numarasını etiketten al
+        id: version
+        run: echo "value=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+
+      - name: Sürüm numarasıyla derle
+        run: ./gradlew build --no-daemon -Pversion=${{ steps.version.outputs.value }}
+
+      - name: JAR'ları paketle
+        run: |
+          mkdir -p dist
+          cp maliks-core/plugin/build/libs/MaliksCore-*.jar dist/
+          cp maliks-eco/build/libs/MaliksEco-*.jar dist/
+          rm -f dist/*-plain.jar dist/*-sources.jar
+          cd dist
+          zip -r MaliksPlugins-${{ steps.version.outputs.value }}.zip ./*.jar
+
+      - name: GitHub sürümü oluştur
+        uses: softprops/action-gh-release@v2
+        with:
+          name: MaliksPlugins ${{ github.ref_name }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: |
+            dist/MaliksCore-*.jar
+            dist/MaliksEco-*.jar
+            dist/MaliksPlugins-${{ steps.version.outputs.value }}.zip
