@@ -12,6 +12,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
   <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-green">
   <a href="https://github.com/maliktr02/MaliksPlugins/actions/workflows/build.yml"><img alt="Build" src="https://github.com/maliktr02/MaliksPlugins/actions/workflows/build.yml/badge.svg"></a>
   <a href="https://github.com/maliktr02/MaliksPlugins/actions/workflows/integration.yml"><img alt="Integration" src="https://github.com/maliktr02/MaliksPlugins/actions/workflows/integration.yml/badge.svg"></a>
+  <a href="https://scorecard.dev/viewer/?uri=github.com/maliktr02/MaliksPlugins"><img alt="OpenSSF Scorecard" src="https://api.securityscorecards.dev/projects/github.com/maliktr02/MaliksPlugins/badge"></a>
 </p>
 
 ## Modules

@@ -158,7 +158,7 @@ hop back with `api.scheduler().runSync(...)`.
 ### Messages
 
 ```java
-api.messages().register(this); // loads messages/tr.yml and messages/en.yml from the jar
+api.messages().register(this); // loads messages/<locale>.yml from the jar
 
 api.messages().send(sender, "eco.balance", Placeholder.of("amount", "1,250.00"));
 Component line = api.messages().get("eco.balance", Placeholder.of("amount", "1,250.00"));
