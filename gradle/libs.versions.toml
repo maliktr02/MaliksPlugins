@@ -12,8 +12,8 @@ sqlite = "3.55.0.0"
 vault = "1.7"
 placeholderapi = "2.11.6"
 
-junit = "5.14.1"
-assertj = "3.27.6"
+junit = "6.1.3"
+assertj = "3.27.7"
 
 [libraries]
 paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
