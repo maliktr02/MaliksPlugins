@@ -20,6 +20,13 @@ updates:
         patterns:
           - 'org.junit*'
           - 'org.assertj*'
+    ignore:
+      # The suite compiles against the oldest supported API surface (1.21.11)
+      # so one jar keeps working on 1.21.8 through 26.x. Newer paper-api
+      # artifacts are compiled for a newer JDK and cannot be used here.
+      - dependency-name: 'io.papermc.paper:paper-api'
+        update-types:
+          - 'version-update:semver-major'
     labels:
       - dependencies
 
@@ -30,6 +37,10 @@ updates:
       day: monday
       time: '06:15'
     open-pull-requests-limit: 5
+    groups:
+      actions:
+        patterns:
+          - '*'
     labels:
       - dependencies
       - ci
