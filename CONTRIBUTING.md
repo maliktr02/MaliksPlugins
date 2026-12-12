@@ -87,7 +87,9 @@ The committed workflows already cover part of this posture, so keep them working
 - `actions/checkout` runs with `persist-credentials: false`, so the token is not left behind in
   `.git/config` for later steps.
 - `dependency-review.yml` blocks pull requests that introduce a high or critical advisory and
-  comments the findings on the pull request.
+  comments the findings on the pull request. It reads the repository's dependency graph, so
+  **Dependency graph** must stay enabled under Settings → Code security and analysis; without it
+  the job fails with `Forbidden - .../dependency-review`.
 - `scorecard.yml` publishes the OpenSSF Scorecard result weekly and on every push to `main`, so
   regressions in branch protection or dependency hygiene show up in code scanning.
 

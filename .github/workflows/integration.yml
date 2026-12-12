@@ -28,10 +28,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - paper: '1.21.8'
+            java: '21'
+            image: 'itzg/minecraft-server:java21'
           - paper: '1.21.11'
             java: '21'
             image: 'itzg/minecraft-server:java21'
-          - paper: '26.1'
+          - paper: '26.2'
             java: '25'
             image: 'itzg/minecraft-server:java25'
           - paper: '26.3'

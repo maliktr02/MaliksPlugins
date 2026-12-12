@@ -59,8 +59,8 @@ notes which module changed.
 **CI and repository hygiene**
 
 - `build.yml`: compile, format check and unit tests on JDK 21.
-- `integration.yml`: boots real Paper servers (1.21.11, 26.1, 26.3) in Docker, loads the jars and
-  asserts commands work over RCON.
+- `integration.yml`: boots real Paper servers (1.21.8, 1.21.11, 26.2, 26.3) in Docker, loads the
+  jars and asserts commands work over RCON.
 - `release.yml`: builds from a `v*` tag, attaches the jars and a zip bundle to the GitHub release.
 - `codeql.yml`: static analysis on push, pull request and a weekly schedule.
 - `dependency-review.yml`: blocks pull requests that introduce high or critical advisories.
