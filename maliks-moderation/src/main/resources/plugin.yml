@@ -1,0 +1,96 @@
+name: MaliksModeration
+version: '@version@'
+main: dev.maliks.moderation.MaliksModerationPlugin
+api-version: '1.21'
+description: Punishments, chat filtering and player history for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  ban:
+    description: Permanently bans a player.
+    usage: /ban <player> [reason]
+    permission: maliks.mod.ban
+  tempban:
+    description: Bans a player for a limited time.
+    usage: /tempban <player> <duration> [reason]
+    permission: maliks.mod.tempban
+  unban:
+    description: Revokes a ban by player name or punishment id.
+    usage: /unban <player|id>
+    permission: maliks.mod.unban
+  mute:
+    description: Mutes a player.
+    usage: /mute <player> [reason]
+    permission: maliks.mod.mute
+  tempmute:
+    description: Mutes a player for a limited time.
+    usage: /tempmute <player> <duration> [reason]
+    permission: maliks.mod.tempmute
+  unmute:
+    description: Revokes a mute by player name or punishment id.
+    usage: /unmute <player|id>
+    permission: maliks.mod.unmute
+  kick:
+    description: Kicks an online player.
+    usage: /kick <player> [reason]
+    permission: maliks.mod.kick
+  warn:
+    description: Records a warning for a player.
+    usage: /warn <player> [reason]
+    permission: maliks.mod.warn
+  warnings:
+    description: Lists the warnings of a player.
+    usage: /warnings <player> [limit]
+    permission: maliks.mod.warnings
+  history:
+    description: Lists the punishment history of a player.
+    usage: /history <player> [limit]
+    permission: maliks.mod.history
+  mod:
+    description: Moderation administration command.
+    usage: /mod reload
+    permission: maliks.mod.admin
+
+permissions:
+  maliks.mod.ban:
+    description: Permanently ban players.
+    default: op
+  maliks.mod.tempban:
+    description: Temporarily ban players.
+    default: op
+  maliks.mod.unban:
+    description: Revoke bans.
+    default: op
+  maliks.mod.mute:
+    description: Mute players.
+    default: op
+  maliks.mod.tempmute:
+    description: Temporarily mute players.
+    default: op
+  maliks.mod.unmute:
+    description: Revoke mutes.
+    default: op
+  maliks.mod.kick:
+    description: Kick online players.
+    default: op
+  maliks.mod.warn:
+    description: Warn players.
+    default: op
+  maliks.mod.warnings:
+    description: View player warnings.
+    default: op
+  maliks.mod.history:
+    description: View player punishment history.
+    default: op
+  maliks.mod.notify:
+    description: Receive staff notifications about punishments.
+    default: op
+  maliks.mod.bypass:
+    description: Bypass the chat filter (mutes still apply).
+    default: op
+  maliks.mod.admin:
+    description: Reload the module configuration.
+    default: op

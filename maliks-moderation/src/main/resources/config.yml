@@ -1,0 +1,48 @@
+# MaliksModeration configuration
+
+config-version: 1
+
+# Stored with every punishment so a shared database can tell servers apart.
+server-name: 'server'
+
+punishment:
+  # Used when staff run a command without a reason.
+  default-reason: 'No reason given'
+  # Longer reasons are truncated, keeping the column size bounded.
+  max-reason-length: 200
+  # Kick an online player immediately after a ban.
+  kick-on-ban: true
+  # Notify holders of maliks.mod.notify about every punishment.
+  notify-staff: true
+
+chat-filter:
+  enabled: true
+
+  # Literal words, matched case-insensitively and ignoring simple leet-speak
+  # (for example "0" for "o") and repeated characters.
+  blocked-words: []
+
+  # Regular expressions, matched case-insensitively against the raw message.
+  blocked-patterns: []
+
+  # Reject every URL that is not listed in allowed-domains.
+  block-links: true
+  allowed-domains:
+    - youtube.com
+    - youtu.be
+    - twitch.tv
+    - github.com
+
+  caps:
+    enabled: true
+    # Messages shorter than this many letters are ignored.
+    min-length: 8
+    # Maximum percentage of upper-case letters.
+    max-percent: 70
+
+  spam:
+    enabled: true
+    window-seconds: 5
+    max-messages: 5
+    # Automatically mute a spammer for this many seconds; 0 disables it.
+    auto-mute-seconds: 0

@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Oyuncu bulunamadı: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Kullanım: <white>/ban <oyuncu> [sebep]</white></gray>'
+    tempban: '<prefix><gray>Kullanım: <white>/tempban <oyuncu> <süre> [sebep]</white></gray>'
+    unban: '<prefix><gray>Kullanım: <white>/unban <oyuncu|id></white></gray>'
+    mute: '<prefix><gray>Kullanım: <white>/mute <oyuncu> [sebep]</white></gray>'
+    tempmute: '<prefix><gray>Kullanım: <white>/tempmute <oyuncu> <süre> [sebep]</white></gray>'
+    unmute: '<prefix><gray>Kullanım: <white>/unmute <oyuncu|id></white></gray>'
+    kick: '<prefix><gray>Kullanım: <white>/kick <oyuncu> [sebep]</white></gray>'
+    warn: '<prefix><gray>Kullanım: <white>/warn <oyuncu> [sebep]</white></gray>'
+    warnings: '<prefix><gray>Kullanım: <white>/warnings <oyuncu> [adet]</white></gray>'
+    history: '<prefix><gray>Kullanım: <white>/history <oyuncu> [adet]</white></gray>'
+    mod: '<prefix><gray>Kullanım: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Geçersiz süre: <white><input></white></red> <gray>Örnek: <white>1d12h</white>, <white>30m</white> veya <white>2w</white>.</gray>'
+  ban:
+    applied: '<prefix><green><white><player></white> yasaklandı:</green> <white><reason></white> <gray>(<duration>, ID <id>)</gray>'
+    notify: '<prefix><red><actor>, <white><player></white> oyuncusunu yasakladı</red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>'
+    denied: "<prefix><red>Bu sunucudan yasaklandınız.</red>\n<gray>Sebep: <white><reason></white></gray>\n<gray>Bitiş: <white><duration></white></gray>\n<gray>Yasak ID: <white><id></white></gray>"
+    kick: '<red>Bu sunucudan yasaklandınız.</red>'
+  mute:
+    applied: '<prefix><green><white><player></white> susturuldu:</green> <white><reason></white> <gray>(<duration>, ID <id>)</gray>'
+    notify: '<prefix><yellow><actor>, <white><player></white> oyuncusunu susturdu</yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>'
+    received: '<prefix><yellow>Susturuldunuz:</yellow> <white><reason></white> <gray>(<duration>)</gray>'
+    denied: '<prefix><red>Susturuldunuz.</red> <gray>Kalan: <white><remaining></white></gray>'
+  unban:
+    done: '<prefix><green><white><player></white> oyuncusunun yasağı kaldırıldı.</green>'
+    not-banned: '<prefix><yellow><player> yasaklı değil.</yellow>'
+  unmute:
+    done: '<prefix><green><white><player></white> oyuncusunun susturması kaldırıldı.</green>'
+    not-muted: '<prefix><yellow><player> susturulmuş değil.</yellow>'
+  kick:
+    applied: '<prefix><green><white><player></white> sunucudan atıldı:</green> <white><reason></white>'
+    notify: '<prefix><yellow><actor>, <white><player></white> oyuncusunu attı</yellow> <dark_gray>-</dark_gray> <white><reason></white>'
+    reason: "<prefix><red>Sunucudan atıldınız.</red>\n<gray>Sebep: <white><reason></white></gray>"
+  warn:
+    applied: '<prefix><green><white><player></white> uyarıldı:</green> <white><reason></white> <gray>(ID <id>)</gray>'
+    notify: '<prefix><yellow><actor>, <white><player></white> oyuncusunu uyardı</yellow> <dark_gray>-</dark_gray> <white><reason></white>'
+    received: '<prefix><yellow>Bir uyarı aldınız:</yellow> <white><reason></white>'
+  warnings:
+    header: '<prefix><gray><white><player></white> oyuncusunun uyarıları <dark_gray>(<count>)</dark_gray></gray>'
+    line: '<dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>'
+    empty: '<prefix><green><player> oyuncusunun uyarısı yok.</green>'
+  history:
+    header: '<prefix><gray><white><player></white> oyuncusunun geçmişi <dark_gray>(<count>)</dark_gray></gray>'
+    line: '<dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>'
+    empty: '<prefix><green><player> oyuncusunun kayıtlı cezası yok.</green>'
+  filter:
+    blocked-word: '<prefix><red>Mesajınız engellenen bir kelime içeriyor.</red>'
+    blocked-link: '<prefix><red>Sohbette bağlantı paylaşamazsınız.</red>'
+    caps: '<prefix><red>Lütfen tamamı büyük harfle yazmayın.</red>'
+    spam: '<prefix><red>Yavaşlayın, çok hızlı mesaj gönderiyorsunuz.</red>'
+    auto-mute-reason: 'Otomatik susturma: sohbet spamı'
+  active: 'aktif'
+  expired: 'süresi doldu'
+  revoked: 'kaldırıldı'
+  permanent: 'kalıcı'

@@ -8,7 +8,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 
 <p>
   <img alt="Java 21" src="https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white">
-  <img alt="Paper 1.21.8+" src="https://img.shields.io/badge/Paper-1.21.8%20%E2%86%92%2026.4-1f8ceb">
+  <img alt="Paper 1.21.8+" src="https://img.shields.io/badge/Paper-1.21.8%20%E2%86%92%2026.3-1f8ceb">
   <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-green">
   <a href="https://github.com/maliktr02/MaliksPlugins/actions/workflows/build.yml"><img alt="Build" src="https://github.com/maliktr02/MaliksPlugins/actions/workflows/build.yml/badge.svg"></a>
   <a href="https://github.com/maliktr02/MaliksPlugins/actions/workflows/integration.yml"><img alt="Integration" src="https://github.com/maliktr02/MaliksPlugins/actions/workflows/integration.yml/badge.svg"></a>
@@ -21,7 +21,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | --- | --- | --- |
 | [MaliksCore](docs/modules/core.md) | Storage, schema migrations, messages, event bus, scheduler, service registry, `/maliks` command | ✅ v1.0 |
 | [MaliksEco](docs/modules/eco.md) | Auditable player economy with Vault and PlaceholderAPI integration | ✅ v1.0 |
-| MaliksModeration | Punishments, player history GUI, chat filter, anti-cheat bridge | 🚧 Planned |
+| MaliksModeration | Punishments, chat filter, player history, anti-cheat bridge | 🚧 v1.1 |
 | MaliksOpt | Entity/chunk limits, hopper throttling, TPS/MSPT tooling | 🚧 Planned |
 | MaliksAC | Packet-level anti-cheat | 🚧 Planned |
 
@@ -37,7 +37,7 @@ other at compile time; optional integrations are discovered at runtime through t
   and every balance mutation is a single atomic SQL transaction.
 - **Folia ready.** Scheduler access goes through an abstraction that maps to paper region schedulers
   on Folia and to the main thread on Paper.
-- **One jar, wide support.** The same artifact runs on Paper **1.21.8 → 26.4**. It is compiled
+- **One jar, wide support.** The same artifact runs on Paper **1.21.8 → 26.3**. It is compiled
   against the `1.21` API surface, so servers running Java 21 and servers running Java 25 are both
   covered.
 - **Auditable economy.** Every balance change is recorded, transfers are idempotent, and money is
@@ -48,7 +48,7 @@ other at compile time; optional integrations are discovered at runtime through t
 ## Quick start
 
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
-2. Add the modules you want, for example `MaliksEco.jar`.
+2. Add the modules you want, for example `MaliksEco.jar` and `MaliksModeration.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 
@@ -60,7 +60,7 @@ startup and are recorded in the `maliks_schema_migrations` table, so they never 
 
 | Component | Requirement |
 | --- | --- |
-| Server | Paper 1.21.8 → 26.4 (Folia supported) |
+| Server | Paper 1.21.8 → 26.3 (Folia supported) |
 | Java | 21 on 1.21.x servers, 25+ on 26.x servers |
 | Database | SQLite (bundled), MySQL 8+, MariaDB 10.6+, PostgreSQL 14+ |
 
@@ -78,6 +78,7 @@ Artifacts:
 ```
 maliks-core/plugin/build/libs/MaliksCore-<version>.jar
 maliks-eco/build/libs/MaliksEco-<version>.jar
+maliks-moderation/build/libs/MaliksModeration-<version>.jar
 ```
 
 Useful tasks:
@@ -93,7 +94,7 @@ log):
 
 ```powershell
 ./scripts/smoke-test.ps1
-./scripts/smoke-test.ps1 -PaperVersion 26.4 -Build 64
+./scripts/smoke-test.ps1 -PaperVersion 26.3 -Build 273
 ```
 
 ## Project layout
@@ -104,6 +105,7 @@ maliks-core/
 ├── common/    JDBC storage, migration runner, event bus (unit tested, Paper-free)
 └── plugin/    Paper bootstrap, /maliks command, message service, scheduler
 maliks-eco/    Economy module (commands, Vault bridge, placeholders)
+maliks-moderation/  Punishments, chat filter, history commands
 build-logic/   Gradle convention plugins shared by every module
 docs/          Per-module documentation
 scripts/       Developer tooling (smoke test)

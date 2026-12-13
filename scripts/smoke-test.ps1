@@ -3,9 +3,9 @@
     MaliksPlugins smoke test.
 
 .DESCRIPTION
-    Boots a real Paper server in a temporary directory, loads the MaliksCore and
-    MaliksEco jars, runs a few commands over RCON and checks the console log for
-    errors.
+    Boots a real Paper server in a temporary directory, loads the MaliksCore,
+    MaliksEco and MaliksModeration jars, runs a few commands over RCON and
+    checks the console log for errors.
 
 .EXAMPLE
     ./scripts/smoke-test.ps1
@@ -14,8 +14,9 @@
 param(
     [string]$PaperVersion = '1.21.11',
     [int]$Build = 132,
-    [string]$CoreJar = (Join-Path $PSScriptRoot '..\maliks-core\plugin\build\libs\MaliksCore-1.0.0-SNAPSHOT.jar'),
-    [string]$EcoJar = (Join-Path $PSScriptRoot '..\maliks-eco\build\libs\MaliksEco-1.0.0-SNAPSHOT.jar'),
+    [string]$CoreJar = (Join-Path $PSScriptRoot '..\maliks-core\plugin\build\libs\MaliksCore-1.1.0-SNAPSHOT.jar'),
+    [string]$EcoJar = (Join-Path $PSScriptRoot '..\maliks-eco\build\libs\MaliksEco-1.1.0-SNAPSHOT.jar'),
+    [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.1.0-SNAPSHOT.jar'),
     [int]$RconPort = 25575,
     [string]$RconPassword = 'maliks-smoke',
     [int]$StartupTimeoutSeconds = 300
@@ -90,6 +91,9 @@ if (-not (Test-Path $CoreJar)) {
 if (-not (Test-Path $EcoJar)) {
     throw "MaliksEco jar not found: $EcoJar (run ./gradlew build first)"
 }
+if (-not (Test-Path $ModerationJar)) {
+    throw "MaliksModeration jar not found: $ModerationJar (run ./gradlew build first)"
+}
 
 try {
     Write-Step "Preparing the test directory: $workDir"
@@ -115,6 +119,7 @@ try {
 
     Copy-Item $CoreJar (Join-Path $workDir 'plugins\MaliksCore.jar') -Force
     Copy-Item $EcoJar (Join-Path $workDir 'plugins\MaliksEco.jar') -Force
+    Copy-Item $ModerationJar (Join-Path $workDir 'plugins\MaliksModeration.jar') -Force
 
     Set-Content -Path (Join-Path $workDir 'eula.txt') -Value 'eula=true' -Encoding ASCII
     @"
@@ -170,7 +175,8 @@ broadcast-rcon-to-ops=false
         'maliks doctor',
         'eco',
         'baltop',
-        'eco give 00000000-0000-0000-0000-000000000000 10'
+        'eco give 00000000-0000-0000-0000-000000000000 10',
+        'mod'
     )
 
     $rconOutput = @()
@@ -202,7 +208,7 @@ Write-Step 'Checking the log'
 $log = Get-Content $logFile -Raw
 $problems = @()
 
-foreach ($plugin in @('MaliksCore', 'MaliksEco')) {
+foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksModeration')) {
     if ($log -notmatch "$plugin .* enabled") {
         $problems += "$plugin was not enabled."
     }
@@ -216,15 +222,21 @@ if ($log -match 'Could not load') {
 if ($log -notmatch "Applied .*schema migrations for module 'eco'") {
     $problems += "The 'eco' schema migration was not applied."
 }
+if ($log -notmatch "Applied .*schema migrations for module 'moderation'") {
+    $problems += "The 'moderation' schema migration was not applied."
+}
 
 $joined = $rconOutput -join "`n"
 if ($joined -notmatch 'MaliksEco') {
     $problems += 'RCON: /maliks modules did not list MaliksEco.'
 }
+if ($joined -notmatch 'MaliksModeration') {
+    $problems += 'RCON: /maliks modules did not list MaliksModeration.'
+}
 if ($joined -notmatch 'sqlite') {
     $problems += 'RCON: /maliks doctor did not report sqlite.'
 }
-if ($joined -notmatch '1\.0\.0-SNAPSHOT') {
+if ($joined -notmatch '1\.1\.0-SNAPSHOT') {
     $problems += 'RCON: the version could not be read.'
 }
 
@@ -239,4 +251,4 @@ if ($problems.Count -gt 0) {
 }
 
 Write-Host ''
-Write-Host 'Smoke test passed: MaliksCore and MaliksEco loaded cleanly.' -ForegroundColor Green
+Write-Host 'Smoke test passed: MaliksCore, MaliksEco and MaliksModeration loaded cleanly.' -ForegroundColor Green

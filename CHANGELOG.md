@@ -9,9 +9,24 @@ notes which module changed.
 
 ## [Unreleased]
 
+### Added
+
+**MaliksModeration** (in progress)
+
+- Permanent and temporary bans, mutes and warnings, recorded kicks, and revocation by player name
+  or punishment id.
+- Async pre-login ban enforcement and an in-memory mute cache primed on join.
+- Chat filter with blocked words (leet-speak and repeated-character normalisation), regular
+  expressions, domain-aware link blocking, capital-letter and spam checks, and optional auto-mute.
+- `/ban`, `/tempban`, `/unban`, `/mute`, `/tempmute`, `/unmute`, `/kick`, `/warn`, `/warnings`,
+  `/history` and `/mod reload`.
+- `PunishmentService` API with `PunishmentAppliedEvent` and `PunishmentRevokedEvent`, intended for
+  the future anti-cheat bridge.
+- `mod_punishments` migration for SQLite, MySQL/MariaDB and PostgreSQL.
+- English and Turkish message files; docs in `docs/modules/moderation.md`.
+
 ### Planned
 
-- MaliksModeration: punishments, history GUI, chat filter, anti-cheat bridge.
 - MaliksOpt: entity and chunk limits, hopper throttling, TPS/MSPT diagnostics.
 - MaliksAC: packet-level movement and combat checks with setbacks.
 

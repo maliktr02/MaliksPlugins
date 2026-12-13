@@ -6,6 +6,7 @@ on:
     paths:
       - 'maliks-core/**'
       - 'maliks-eco/**'
+      - 'maliks-moderation/**'
       - 'build-logic/**'
       - 'gradle/**'
       - '.github/workflows/integration.yml'
@@ -70,9 +71,11 @@ jobs:
           mkdir -p smoke/plugins
           core_jar=$(find maliks-core/plugin/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           eco_jar=$(find maliks-eco/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
-          test -n "$core_jar" && test -n "$eco_jar"
+          moderation_jar=$(find maliks-moderation/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
+          test -n "$core_jar" && test -n "$eco_jar" && test -n "$moderation_jar"
           cp "$core_jar" smoke/plugins/MaliksCore.jar
           cp "$eco_jar" smoke/plugins/MaliksEco.jar
+          cp "$moderation_jar" smoke/plugins/MaliksModeration.jar
           ls -l smoke/plugins
 
       - name: Start the server
@@ -116,10 +119,13 @@ jobs:
           docker exec "$CONTAINER" rcon-cli maliks doctor | tee out-doctor.txt
           docker exec "$CONTAINER" rcon-cli eco | tee out-eco.txt
           docker exec "$CONTAINER" rcon-cli baltop | tee out-baltop.txt
+          docker exec "$CONTAINER" rcon-cli mod | tee out-mod.txt
 
           grep -q 'MaliksEco' out-modules.txt
+          grep -q 'MaliksModeration' out-modules.txt
           grep -q 'sqlite' out-doctor.txt
           grep -qi 'Usage' out-eco.txt
+          grep -qi 'Usage' out-mod.txt
 
       - name: Scan the log for errors
         run: |
@@ -127,6 +133,7 @@ jobs:
           docker logs "$CONTAINER" > server.log 2>&1 || true
           grep -q 'MaliksCore .*enabled' server.log
           grep -q 'MaliksEco .*enabled' server.log
+          grep -q 'MaliksModeration .*enabled' server.log
           if grep -qE 'Could not load|Error occurred while enabling|SEVERE' server.log; then
             echo "Errors found in the server log:"
             grep -nE 'Could not load|Error occurred while enabling|SEVERE' server.log
