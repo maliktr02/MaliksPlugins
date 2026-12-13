@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>사용법: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>성능 보고서:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1분 / 5분 / 15분)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(<window> 동안 최고 <peak>)</dark_gray>
+    limits: <dark_gray> • <gray>엔티티 제한:</gray> <white><state></white> <dark_gray>(<blocked>회 생성 차단)</dark_gray>
+    hoppers: <dark_gray> • <gray>호퍼 제한:</gray> <white><state></white> <dark_gray>(<throttled> 지연, <tracked> 추적)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><chunks></white>개 청크에 <white><entities></white>개 엔티티
+    total: <dark_gray> • <gray>합계:</gray> <white><chunks></white>개 청크에 <white><entities></white>개 엔티티
+  chunks:
+    header: <prefix><gray>엔티티가 가장 많은 청크 (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white>개 엔티티
+    empty: <prefix><yellow><world>에 로드된 엔티티가 없습니다.</yellow>
+    all-worlds: 모든 월드
+  unknown-world: '<prefix><red>월드를 찾을 수 없습니다: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Folia에서는 엔티티 수를 사용할 수 없습니다. 청크별 검사는 Paper가 필요합니다.</yellow>
+  enabled: 켜짐
+  disabled: 꺼짐

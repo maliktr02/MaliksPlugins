@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Użycie: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Raport wydajności:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(szczyt <peak> w <window>)</dark_gray>
+    limits: '<dark_gray> • <gray>Limity encji:</gray> <white><state></white> <dark_gray>(zablokowane spawny: <blocked>)</dark_gray>'
+    hoppers: '<dark_gray> • <gray>Ograniczanie lejków:</gray> <white><state></white> <dark_gray>(opóźnione: <throttled>, śledzone: <tracked>)</dark_gray>'
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> encji w <white><chunks></white> chunkach
+    total: <dark_gray> • <gray>Razem:</gray> <white><entities></white> encji w <white><chunks></white> chunkach
+  chunks:
+    header: <prefix><gray>Chunki z największą liczbą encji (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> encji
+    empty: <prefix><yellow>W świecie <world> nie ma załadowanych encji.</yellow>
+    all-worlds: wszystkie światy
+  unknown-world: '<prefix><red>Nie znaleziono świata: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Liczenie encji jest niedostępne na Folia; inspekcja chunków wymaga Paper.</yellow>
+  enabled: włączone
+  disabled: wyłączone

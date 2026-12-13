@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Penggunaan: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Laporan performa:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(puncak <peak> dalam <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Batas entitas:</gray> <white><state></white> <dark_gray>(<blocked> spawn diblokir)</dark_gray>
+    hoppers: <dark_gray> • <gray>Pembatasan hopper:</gray> <white><state></white> <dark_gray>(<throttled> tertunda, <tracked> dilacak)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entitas dalam <white><chunks></white> chunk
+    total: <dark_gray> • <gray>Total:</gray> <white><entities></white> entitas dalam <white><chunks></white> chunk
+  chunks:
+    header: <prefix><gray>Chunk dengan entitas terbanyak (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entitas
+    empty: <prefix><yellow>Tidak ada entitas yang dimuat di <world>.</yellow>
+    all-worlds: semua dunia
+  unknown-world: '<prefix><red>Dunia tidak ditemukan: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Jumlah entitas tidak tersedia di Folia; pemeriksaan per chunk memerlukan Paper.</yellow>
+  enabled: aktif
+  disabled: nonaktif

@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: <prefix><red>未找到玩家：<white><name></white></red>
+  usage:
+    ban: <prefix><gray>用法：<white>/ban <player> [reason]</white></gray>
+    tempban: <prefix><gray>用法：<white>/tempban <player> <duration> [reason]</white></gray>
+    unban: <prefix><gray>用法：<white>/unban <player|id></white></gray>
+    mute: <prefix><gray>用法：<white>/mute <player> [reason]</white></gray>
+    tempmute: <prefix><gray>用法：<white>/tempmute <player> <duration> [reason]</white></gray>
+    unmute: <prefix><gray>用法：<white>/unmute <player|id></white></gray>
+    kick: <prefix><gray>用法：<white>/kick <player> [reason]</white></gray>
+    warn: <prefix><gray>用法：<white>/warn <player> [reason]</white></gray>
+    warnings: <prefix><gray>用法：<white>/warnings <player> [limit]</white></gray>
+    history: <prefix><gray>用法：<white>/history <player> [limit]</white></gray>
+    mod: <prefix><gray>用法：<white>/mod reload</white></gray>
+  invalid-duration: <prefix><red>无效的时长：<white><input></white></red> <gray>请尝试 <white>1d12h</white>、<white>30m</white> 或 <white>2w</white>。</gray>
+  ban:
+    applied: <prefix><green>已封禁 <white><player></white>，原因：<white><reason></white>。</green> <gray>（<duration>，ID <id>）</gray>
+    notify: <prefix><red><actor> 封禁了 <white><player></white></red> <gray>（<duration>）</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>你已被本服务器封禁。</red>\n<gray>原因：<white><reason></white></gray>\n<gray>到期：<white><duration></white></gray>\n<gray>封禁 ID：<white><id></white></gray>"
+    kick: <red>你已被本服务器封禁。</red>
+  mute:
+    applied: <prefix><green>已禁言 <white><player></white>，原因：<white><reason></white>。</green> <gray>（<duration>，ID <id>）</gray>
+    notify: <prefix><yellow><actor> 禁言了 <white><player></white></yellow> <gray>（<duration>）</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>你已被禁言：</yellow> <white><reason></white> <gray>（<duration>）</gray>
+    denied: <prefix><red>你已被禁言。</red> <gray>剩余：<white><remaining></white></gray>
+  unban:
+    done: <prefix><green>已解除 <white><player></white> 的封禁。</green>
+    not-banned: <prefix><yellow><player> 未被封禁。</yellow>
+  unmute:
+    done: <prefix><green>已解除 <white><player></white> 的禁言。</green>
+    not-muted: <prefix><yellow><player> 未被禁言。</yellow>
+  kick:
+    applied: <prefix><green>已踢出 <white><player></white>：</green> <white><reason></white>
+    notify: <prefix><yellow><actor> 踢出了 <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>你已被踢出服务器。</red>\n<gray>原因：<white><reason></white></gray>"
+  warn:
+    applied: <prefix><green>已警告 <white><player></white>：</green> <white><reason></white> <gray>（ID <id>）</gray>
+    notify: <prefix><yellow><actor> 警告了 <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>你收到一个警告：</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray><white><player></white> 的警告 <dark_gray>（<count>）</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>（<status>）</dark_gray>
+    empty: <prefix><green><player> 没有警告。</green>
+  history:
+    header: <prefix><gray><white><player></white> 的记录 <dark_gray>（<count>）</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>（<actor>，<duration>，<status>）</dark_gray>
+    empty: <prefix><green><player> 没有记录的处罚。</green>
+  filter:
+    blocked-word: <prefix><red>该消息包含被屏蔽的词。</red>
+    blocked-link: <prefix><red>聊天中不允许链接。</red>
+    caps: <prefix><red>请不要全部使用大写字母。</red>
+    spam: <prefix><red>慢一点，你发送消息太快了。</red>
+    auto-mute-reason: 自动禁言：聊天刷屏
+  active: 生效中
+  expired: 已过期
+  revoked: 已撤销
+  permanent: 永久

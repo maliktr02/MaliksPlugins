@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Использование: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Отчёт о производительности:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1м / 5м / 15м)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(пик <peak> за <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Лимиты сущностей:</gray> <white><state></white> <dark_gray>(<blocked> спавнов заблокировано)</dark_gray>
+    hoppers: <dark_gray> • <gray>Ограничение воронок:</gray> <white><state></white> <dark_gray>(<throttled> задержано, <tracked> отслеживается)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> сущностей в <white><chunks></white> чанках
+    total: <dark_gray> • <gray>Всего:</gray> <white><entities></white> сущностей в <white><chunks></white> чанках
+  chunks:
+    header: <prefix><gray>Чанки с наибольшим числом сущностей (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> сущностей
+    empty: <prefix><yellow>В мире <world> нет загруженных сущностей.</yellow>
+    all-worlds: все миры
+  unknown-world: '<prefix><red>Мир не найден: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Подсчёт сущностей недоступен на Folia; проверка по чанкам требует Paper.</yellow>
+  enabled: включено
+  disabled: выключено

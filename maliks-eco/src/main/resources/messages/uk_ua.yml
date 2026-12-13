@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Ваш баланс: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Баланс <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Ви надіслали <amount>.</green> <gray>(<player> отримує: <white><received></white>, податок: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> надіслав вам <amount>.</green>
+  pay-insufficient: '<prefix><red>Недостатньо коштів. Потрібно: <white><amount></white>, доступно: <white><balance></white></red>'
+  pay-self: <prefix><red>Ви не можете заплатити собі.</red>
+  pay-min: '<prefix><red>Мінімальна сума переказу: <white><min></white></red>'
+  pay-failed: <prefix><red>Не вдалося завершити переказ.</red>
+  baltop-header: <prefix><gray>Найбагатші гравці:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Ще немає зареєстрованих акаунтів.</yellow>
+  admin-give: <prefix><green>Додано <amount> гравцю <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Знято <amount> у гравця <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Баланс <player> встановлено на <amount>.</green>
+  admin-reset: <prefix><green>Баланс <player> скинуто.</green>
+  admin-failed: '<prefix><red>Операція не вдалася. Баланс <player>: <white><balance></white></red>'

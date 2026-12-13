@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>使い方: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>アンチチートレポート:</gray>
+    state: <dark_gray> • <gray>チェック:</gray> <white><state></white> <dark_gray>(無効なワールド <worlds> 件)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>自動処罰:</gray> <white><state></white> <dark_gray>(<level> 回の検知後に <type>)</dark_gray>
+    total: <dark_gray> • <gray>起動後の違反:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>あなたのレベル:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray><white><player></white> の最近の違反:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(レベル <level>、<time>)</dark_gray>
+    empty: <prefix><yellow><white><player></white> の違反記録はありません。</yellow>
+    unknown: '<prefix><red>プレイヤーが見つかりません: <white><name></white></red>'
+  reset:
+    done: <prefix><green><white><player></white> のすべての違反レベルを消去しました。</green>
+  alerts:
+    enabled: <prefix><green>スタッフへの通知を有効にしました。</green>
+    disabled: <prefix><yellow>スタッフへの通知を無効にしました。</yellow>
+    players-only: <prefix><red>自分の通知を切り替えられるのはプレイヤーだけです。</red>
+  alert: <prefix><red><player></red> <gray>が失敗</gray> <white><check></white> <dark_gray>(<detail>、レベル <level>)</dark_gray>
+  punished:
+    auto: <prefix><red><check> による自動処罰。</red>
+  enabled: オン
+  disabled: オフ

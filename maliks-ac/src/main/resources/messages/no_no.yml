@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Bruk: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Antijuksrapport:</gray>
+    state: <dark_gray> • <gray>Sjekker:</gray> <white><state></white> <dark_gray>(<worlds> deaktiverte verdener)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automatisk straff:</gray> <white><state></white> <dark_gray>(<type> etter <level> flagg)</dark_gray>
+    total: <dark_gray> • <gray>Brudd siden oppstart:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Dine nivåer:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Siste brudd av <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(nivå <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Ingen brudd registrert for <white><player></white>.</yellow>
+    unknown: '<prefix><red>Fant ikke spilleren: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Alle bruddsnivåer for <white><player></white> er slettet.</green>
+  alerts:
+    enabled: <prefix><green>Varsler til personalet aktivert.</green>
+    disabled: <prefix><yellow>Varsler til personalet deaktivert.</yellow>
+    players-only: <prefix><red>Bare spillere kan slå sine egne varsler av eller på.</red>
+  alert: <prefix><red><player></red> <gray>mislyktes</gray> <white><check></white> <dark_gray>(<detail>, nivå <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Automatisk straff for <check>.</red>
+  enabled: på
+  disabled: av

@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Употреба: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Отчет за производителността:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1м / 5м / 15м)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(пик <peak> за <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Лимити на обекти:</gray> <white><state></white> <dark_gray>(<blocked> спавна блокирани)</dark_gray>
+    hoppers: <dark_gray> • <gray>Ограничаване на фунии:</gray> <white><state></white> <dark_gray>(<throttled> забавени, <tracked> проследени)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> обекта в <white><chunks></white> чънка
+    total: <dark_gray> • <gray>Общо:</gray> <white><entities></white> обекта в <white><chunks></white> чънка
+  chunks:
+    header: <prefix><gray>Чънкове с най-много обекти (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> обекта
+    empty: <prefix><yellow>В <world> няма заредени обекти.</yellow>
+    all-worlds: всички светове
+  unknown-world: '<prefix><red>Светът не е намерен: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Броят на обектите не е достъпен на Folia; проверката по чънк изисква Paper.</yellow>
+  enabled: включено
+  disabled: изключено

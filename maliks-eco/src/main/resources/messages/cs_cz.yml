@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Tvůj zůstatek: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Zůstatek hráče <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Poslal jsi <amount>.</green> <gray>(<player> obdrží: <white><received></white>, daň: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> ti poslal <amount>.</green>
+  pay-insufficient: '<prefix><red>Nedostatek prostředků. Požadováno: <white><amount></white>, dostupné: <white><balance></white></red>'
+  pay-self: <prefix><red>Nemůžeš zaplatit sám sobě.</red>
+  pay-min: '<prefix><red>Minimální částka převodu: <white><min></white></red>'
+  pay-failed: <prefix><red>Převod se nepodařilo dokončit.</red>
+  baltop-header: <prefix><gray>Nejbohatší hráči:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Zatím nejsou registrovány žádné účty.</yellow>
+  admin-give: <prefix><green>Přidáno <amount> hráči <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Odebráno <amount> hráči <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Zůstatek hráče <player> nastaven na <amount>.</green>
+  admin-reset: <prefix><green>Zůstatek hráče <player> resetován.</green>
+  admin-failed: '<prefix><red>Operace selhala. Zůstatek hráče <player>: <white><balance></white></red>'

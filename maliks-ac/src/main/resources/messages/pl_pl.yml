@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Użycie: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Raport anty-cheat:</gray>
+    state: '<dark_gray> • <gray>Kontrole:</gray> <white><state></white> <dark_gray>(wyłączone światy: <worlds>)</dark_gray>'
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automatyczna kara:</gray> <white><state></white> <dark_gray>(<type> po <level> oznaczeniach)</dark_gray>
+    total: <dark_gray> • <gray>Naruszenia od startu:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Twoje poziomy:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Ostatnie naruszenia gracza <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(poziom <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Brak zarejestrowanych naruszeń gracza <white><player></white>.</yellow>
+    unknown: '<prefix><red>Nie znaleziono gracza: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Wyczyszczono wszystkie poziomy naruszeń gracza <white><player></white>.</green>
+  alerts:
+    enabled: <prefix><green>Powiadomienia dla administracji włączone.</green>
+    disabled: <prefix><yellow>Powiadomienia dla administracji wyłączone.</yellow>
+    players-only: <prefix><red>Tylko gracze mogą przełączać własne powiadomienia.</red>
+  alert: <prefix><red><player></red> <gray>nie przeszedł</gray> <white><check></white> <dark_gray>(<detail>, poziom <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Automatyczna kara za <check>.</red>
+  enabled: włączone
+  disabled: wyłączone

@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Joueur introuvable : <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Utilisation : <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Utilisation : <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Utilisation : <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Utilisation : <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Utilisation : <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Utilisation : <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Utilisation : <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Utilisation : <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Utilisation : <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Utilisation : <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Utilisation : <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Durée invalide : <white><input></white></red> <gray>Essayez <white>1d12h</white>, <white>30m</white> ou <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> a été banni pour <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> a banni <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Vous êtes banni de ce serveur.</red>\n<gray>Raison : <white><reason></white></gray>\n<gray>Expire : <white><duration></white></gray>\n<gray>ID du bannissement : <white><id></white></gray>"
+    kick: <red>Vous avez été banni de ce serveur.</red>
+  mute:
+    applied: <prefix><green><white><player></white> a été réduit au silence pour <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> a réduit <white><player></white> au silence</yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Vous avez été réduit au silence :</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Vous êtes réduit au silence.</red> <gray>Restant : <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Le bannissement de <white><player></white> a été levé.</green>
+    not-banned: <prefix><yellow><player> n'est pas banni.</yellow>
+  unmute:
+    done: <prefix><green>Le silence de <white><player></white> a été levé.</green>
+    not-muted: <prefix><yellow><player> n'est pas réduit au silence.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> a été expulsé :</green> <white><reason></white>
+    notify: <prefix><yellow><actor> a expulsé <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Vous avez été expulsé du serveur.</red>\n<gray>Raison : <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> a été averti :</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> a averti <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Vous avez reçu un avertissement :</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Avertissements de <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> n'a aucun avertissement.</green>
+  history:
+    header: <prefix><gray>Historique de <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> n'a aucune sanction enregistrée.</green>
+  filter:
+    blocked-word: <prefix><red>Ce message contient un mot bloqué.</red>
+    blocked-link: <prefix><red>Les liens ne sont pas autorisés dans le chat.</red>
+    caps: <prefix><red>Merci de ne pas écrire tout en majuscules.</red>
+    spam: <prefix><red>Doucement, vous envoyez des messages trop vite.</red>
+    auto-mute-reason: 'Silence automatique : spam du chat'
+  active: actif
+  expired: expiré
+  revoked: révoqué
+  permanent: permanent

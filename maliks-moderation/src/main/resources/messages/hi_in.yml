@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>खिलाड़ी नहीं मिला: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>उपयोग: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>उपयोग: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>उपयोग: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>उपयोग: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>उपयोग: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>उपयोग: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>उपयोग: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>उपयोग: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>उपयोग: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>उपयोग: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>उपयोग: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>अमान्य अवधि: <white><input></white></red> <gray><white>1d12h</white>, <white>30m</white> या <white>2w</white> आज़माएँ।</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> को <white><reason></white> के लिए प्रतिबंधित किया गया।</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> ने <white><player></white> को प्रतिबंधित किया</red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>आप इस सर्वर से प्रतिबंधित हैं।</red>\n<gray>कारण: <white><reason></white></gray>\n<gray>समाप्ति: <white><duration></white></gray>\n<gray>प्रतिबंध ID: <white><id></white></gray>"
+    kick: <red>आप इस सर्वर से प्रतिबंधित कर दिए गए हैं।</red>
+  mute:
+    applied: <prefix><green><white><player></white> को <white><reason></white> के लिए म्यूट किया गया।</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> ने <white><player></white> को म्यूट किया</yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>आपको म्यूट किया गया:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>आप म्यूट हैं।</red> <gray>शेष: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green><white><player></white> का प्रतिबंध हटाया गया।</green>
+    not-banned: <prefix><yellow><player> प्रतिबंधित नहीं है।</yellow>
+  unmute:
+    done: <prefix><green><white><player></white> का म्यूट हटाया गया।</green>
+    not-muted: <prefix><yellow><player> म्यूट नहीं है।</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> को किक किया गया:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> ने <white><player></white> को किक किया</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>आपको सर्वर से किक कर दिया गया।</red>\n<gray>कारण: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> को चेतावनी दी गई:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> ने <white><player></white> को चेतावनी दी</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>आपको एक चेतावनी मिली:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray><white><player></white> की चेतावनियाँ <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> की कोई चेतावनी नहीं है।</green>
+  history:
+    header: <prefix><gray><white><player></white> का इतिहास <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> की कोई दर्ज सज़ा नहीं है।</green>
+  filter:
+    blocked-word: <prefix><red>उस संदेश में एक अवरुद्ध शब्द है।</red>
+    blocked-link: <prefix><red>चैट में लिंक की अनुमति नहीं है।</red>
+    caps: <prefix><red>कृपया सब कुछ बड़े अक्षरों में न लिखें।</red>
+    spam: <prefix><red>धीरे करें, आप बहुत तेज़ी से संदेश भेज रहे हैं।</red>
+    auto-mute-reason: 'स्वचालित म्यूट: चैट स्पैम'
+  active: सक्रिय
+  expired: समाप्त
+  revoked: रद्द
+  permanent: स्थायी

@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>잔액: <white><amount></white></gray>'
+  balance-other: '<prefix><gray><player>의 잔액: <white><amount></white></gray>'
+  pay-sent: '<prefix><green><amount>을(를) 보냈습니다.</green> <gray>(<player> 수령: <white><received></white>, 세금: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player>이(가) <amount>을(를) 보냈습니다.</green>
+  pay-insufficient: '<prefix><red>잔액이 부족합니다. 필요: <white><amount></white>, 사용 가능: <white><balance></white></red>'
+  pay-self: <prefix><red>자신에게 송금할 수 없습니다.</red>
+  pay-min: '<prefix><red>최소 송금 금액: <white><min></white></red>'
+  pay-failed: <prefix><red>송금을 완료할 수 없습니다.</red>
+  baltop-header: <prefix><gray>가장 부유한 플레이어:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>아직 등록된 계정이 없습니다.</yellow>
+  admin-give: <prefix><green><player>에게 <amount>을(를) 추가했습니다.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green><player>에게서 <amount>을(를) 회수했습니다.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green><player>의 잔액을 <amount>(으)로 설정했습니다.</green>
+  admin-reset: <prefix><green><player>의 잔액을 초기화했습니다.</green>
+  admin-failed: '<prefix><red>작업 실패. <player>의 잔액: <white><balance></white></red>'

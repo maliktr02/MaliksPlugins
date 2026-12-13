@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Soldul tău: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Soldul lui <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Ai trimis <amount>.</green> <gray>(<player> primește: <white><received></white>, taxă: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> ți-a trimis <amount>.</green>
+  pay-insufficient: '<prefix><red>Fonduri insuficiente. Necesar: <white><amount></white>, disponibil: <white><balance></white></red>'
+  pay-self: <prefix><red>Nu îți poți plăti singur.</red>
+  pay-min: '<prefix><red>Suma minimă de transfer: <white><min></white></red>'
+  pay-failed: <prefix><red>Transferul nu a putut fi finalizat.</red>
+  baltop-header: <prefix><gray>Cei mai bogați jucători:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Nu există încă conturi înregistrate.</yellow>
+  admin-give: <prefix><green>Adăugat <amount> lui <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Retras <amount> de la <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Soldul lui <player> setat la <amount>.</green>
+  admin-reset: <prefix><green>Soldul lui <player> resetat.</green>
+  admin-failed: '<prefix><red>Operațiunea a eșuat. Soldul lui <player>: <white><balance></white></red>'

@@ -16,7 +16,8 @@ half-configured; a partially working economy is worse than a stopped one.
 - Vault economy provider and a PlaceholderAPI expansion.
 - Configurable currency key, display names, starting balance, maximum balance, minimum transfer,
   transfer tax and baltop size.
-- Bundled Turkish and English message files, English by default.
+- Bundled message files in all 31 locales, English (`en_us`) by default; players see their own
+  client language when `messages.player-locale` is enabled.
 
 ## Installation
 

@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Jucătorul nu a fost găsit: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Utilizare: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Utilizare: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Utilizare: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Utilizare: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Utilizare: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Utilizare: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Utilizare: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Utilizare: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Utilizare: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Utilizare: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Utilizare: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Durată invalidă: <white><input></white></red> <gray>Încearcă <white>1d12h</white>, <white>30m</white> sau <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> a fost banat pentru <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> l-a banat pe <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Ești banat pe acest server.</red>\n<gray>Motiv: <white><reason></white></gray>\n<gray>Expiră: <white><duration></white></gray>\n<gray>ID ban: <white><id></white></gray>"
+    kick: <red>Ai fost banat pe acest server.</red>
+  mute:
+    applied: <prefix><green><white><player></white> a fost redus la tăcere pentru <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> l-a redus la tăcere pe <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Ai fost redus la tăcere:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Ești redus la tăcere.</red> <gray>Rămas: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Banul lui <white><player></white> a fost ridicat.</green>
+    not-banned: <prefix><yellow><player> nu este banat.</yellow>
+  unmute:
+    done: <prefix><green>Tăcerea lui <white><player></white> a fost ridicată.</green>
+    not-muted: <prefix><yellow><player> nu este redus la tăcere.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> a fost dat afară:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> l-a dat afară pe <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Ai fost dat afară de pe server.</red>\n<gray>Motiv: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> a fost avertizat:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> l-a avertizat pe <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Ai primit un avertisment:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Avertismente pentru <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> nu are avertismente.</green>
+  history:
+    header: <prefix><gray>Istoricul lui <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> nu are sancțiuni înregistrate.</green>
+  filter:
+    blocked-word: <prefix><red>Acel mesaj conține un cuvânt blocat.</red>
+    blocked-link: <prefix><red>Linkurile nu sunt permise în chat.</red>
+    caps: <prefix><red>Nu scrie totul cu majuscule.</red>
+    spam: <prefix><red>Încetinește, trimiți mesaje prea repede.</red>
+    auto-mute-reason: 'Tăcere automată: spam în chat'
+  active: activ
+  expired: expirat
+  revoked: revocat
+  permanent: permanent

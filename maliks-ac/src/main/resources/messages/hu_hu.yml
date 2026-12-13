@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Használat: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Csalásvédelmi jelentés:</gray>
+    state: <dark_gray> • <gray>Ellenőrzések:</gray> <white><state></white> <dark_gray>(<worlds> kikapcsolt világ)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automatikus büntetés:</gray> <white><state></white> <dark_gray>(<type> <level> jelzés után)</dark_gray>
+    total: <dark_gray> • <gray>Szabálysértések indítás óta:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Szintjeid:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray><white><player></white> legutóbbi szabálysértései:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(szint <level>, <time>)</dark_gray>
+    empty: <prefix><yellow><white><player></white> nem rendelkezik rögzített szabálysértéssel.</yellow>
+    unknown: '<prefix><red>A játékos nem található: <white><name></white></red>'
+  reset:
+    done: <prefix><green><white><player></white> összes szabálysértési szintje törölve.</green>
+  alerts:
+    enabled: <prefix><green>A személyzeti riasztások bekapcsolva.</green>
+    disabled: <prefix><yellow>A személyzeti riasztások kikapcsolva.</yellow>
+    players-only: <prefix><red>Csak játékosok kapcsolhatják ki a saját riasztásaikat.</red>
+  alert: <prefix><red><player></red> <gray>megbukott</gray> <white><check></white> <dark_gray>(<detail>, szint <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Automatikus büntetés <check> miatt.</red>
+  enabled: bekapcsolva
+  disabled: kikapcsolva

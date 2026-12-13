@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>使い方: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>パフォーマンスレポート:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1分 / 5分 / 15分)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(<window> のピーク <peak>)</dark_gray>
+    limits: <dark_gray> • <gray>エンティティ制限:</gray> <white><state></white> <dark_gray>(<blocked> 件のスポーンを阻止)</dark_gray>
+    hoppers: <dark_gray> • <gray>ホッパー制限:</gray> <white><state></white> <dark_gray>(<throttled> 件遅延、<tracked> 件追跡)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><chunks></white> チャンクに <white><entities></white> 体
+    total: <dark_gray> • <gray>合計:</gray> <white><chunks></white> チャンクに <white><entities></white> 体
+  chunks:
+    header: <prefix><gray>エンティティが多いチャンク (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> 体
+    empty: <prefix><yellow><world> にはエンティティが読み込まれていません。</yellow>
+    all-worlds: すべてのワールド
+  unknown-world: '<prefix><red>ワールドが見つかりません: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Folia ではエンティティ数を取得できません。チャンク単位の検査には Paper が必要です。</yellow>
+  enabled: オン
+  disabled: オフ

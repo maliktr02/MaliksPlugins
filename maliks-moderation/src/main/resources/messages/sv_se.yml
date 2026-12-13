@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Spelaren hittades inte: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Användning: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Användning: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Användning: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Användning: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Användning: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Användning: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Användning: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Användning: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Användning: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Användning: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Användning: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Ogiltig varaktighet: <white><input></white></red> <gray>Prova <white>1d12h</white>, <white>30m</white> eller <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> bannades för <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> bannade <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Du är bannad från den här servern.</red>\n<gray>Anledning: <white><reason></white></gray>\n<gray>Upphör: <white><duration></white></gray>\n<gray>Ban-ID: <white><id></white></gray>"
+    kick: <red>Du har bannats från den här servern.</red>
+  mute:
+    applied: <prefix><green><white><player></white> tystades för <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> tystade <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Du har tystats:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Du är tystad.</red> <gray>Återstår: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green><white><player></white>s ban har hävts.</green>
+    not-banned: <prefix><yellow><player> är inte bannad.</yellow>
+  unmute:
+    done: <prefix><green><white><player></white>s tystning har hävts.</green>
+    not-muted: <prefix><yellow><player> är inte tystad.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> sparkades:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> sparkade <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Du har sparkats från servern.</red>\n<gray>Anledning: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> varnades:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> varnade <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Du har fått en varning:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Varningar för <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> har inga varningar.</green>
+  history:
+    header: <prefix><gray>Historik för <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> har inga registrerade bestraffningar.</green>
+  filter:
+    blocked-word: <prefix><red>Det meddelandet innehåller ett blockerat ord.</red>
+    blocked-link: <prefix><red>Länkar är inte tillåtna i chatten.</red>
+    caps: <prefix><red>Skriv inte allt i versaler.</red>
+    spam: <prefix><red>Lugna ner dig, du skickar meddelanden för snabbt.</red>
+    auto-mute-reason: 'Automatisk tystning: chattskam'
+  active: aktiv
+  expired: utgången
+  revoked: återkallad
+  permanent: permanent

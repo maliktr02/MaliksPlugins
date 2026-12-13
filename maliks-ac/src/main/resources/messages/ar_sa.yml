@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>الاستخدام: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>تقرير مكافحة الغش:</gray>
+    state: <dark_gray> • <gray>الفحوصات:</gray> <white><state></white> <dark_gray>(<worlds> عالم معطّل)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>العقوبة التلقائية:</gray> <white><state></white> <dark_gray>(<type> بعد <level> إشارة)</dark_gray>
+    total: <dark_gray> • <gray>المخالفات منذ التشغيل:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>مستوياتك:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>أحدث مخالفات <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(المستوى <level>، <time>)</dark_gray>
+    empty: <prefix><yellow>لا توجد مخالفات مسجلة لـ <white><player></white>.</yellow>
+    unknown: '<prefix><red>اللاعب غير موجود: <white><name></white></red>'
+  reset:
+    done: <prefix><green>تم مسح جميع مستويات المخالفات لـ <white><player></white>.</green>
+  alerts:
+    enabled: <prefix><green>تم تفعيل تنبيهات الطاقم.</green>
+    disabled: <prefix><yellow>تم تعطيل تنبيهات الطاقم.</yellow>
+    players-only: <prefix><red>يمكن للاعبين فقط تبديل تنبيهاتهم الخاصة.</red>
+  alert: <prefix><red><player></red> <gray>فشل في</gray> <white><check></white> <dark_gray>(<detail>، المستوى <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>عقوبة تلقائية بسبب <check>.</red>
+  enabled: مفعّل
+  disabled: معطّل

@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Használat: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Teljesítményjelentés:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1p / 5p / 15p)</dark_gray>
+    mspt: '<dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(csúcs <peak> ekkor: <window>)</dark_gray>'
+    limits: <dark_gray> • <gray>Entitáskorlátok:</gray> <white><state></white> <dark_gray>(<blocked> spawn blokkolva)</dark_gray>
+    hoppers: <dark_gray> • <gray>Tölcsér-korlátozás:</gray> <white><state></white> <dark_gray>(<throttled> késleltetve, <tracked> követve)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entitás <white><chunks></white> chunkban
+    total: <dark_gray> • <gray>Összesen:</gray> <white><entities></white> entitás <white><chunks></white> chunkban
+  chunks:
+    header: <prefix><gray>A legtöbb entitást tartalmazó chunkok (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entitás
+    empty: <prefix><yellow>A(z) <world> világban nincsenek betöltött entitások.</yellow>
+    all-worlds: minden világ
+  unknown-world: '<prefix><red>A világ nem található: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Az entitásszámok Folia alatt nem érhetők el; a chunkonkénti vizsgálathoz Paper szükséges.</yellow>
+  enabled: bekapcsolva
+  disabled: kikapcsolva

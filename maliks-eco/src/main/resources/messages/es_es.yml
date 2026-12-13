@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Tu saldo: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Saldo de <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Enviaste <amount>.</green> <gray>(<player> recibe: <white><received></white>, impuesto: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> te envió <amount>.</green>
+  pay-insufficient: '<prefix><red>Fondos insuficientes. Necesario: <white><amount></white>, disponible: <white><balance></white></red>'
+  pay-self: <prefix><red>No puedes pagarte a ti mismo.</red>
+  pay-min: '<prefix><red>Importe mínimo de transferencia: <white><min></white></red>'
+  pay-failed: <prefix><red>No se pudo completar la transferencia.</red>
+  baltop-header: <prefix><gray>Jugadores más ricos:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Aún no hay cuentas registradas.</yellow>
+  admin-give: <prefix><green>Se añadieron <amount> a <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Se quitaron <amount> a <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Saldo de <player> establecido en <amount>.</green>
+  admin-reset: <prefix><green>Saldo de <player> reiniciado.</green>
+  admin-failed: '<prefix><red>La operación falló. Saldo de <player>: <white><balance></white></red>'

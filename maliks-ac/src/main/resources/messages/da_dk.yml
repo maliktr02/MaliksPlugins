@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Brug: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Anti-cheat-rapport:</gray>
+    state: <dark_gray> • <gray>Tjek:</gray> <white><state></white> <dark_gray>(<worlds> deaktiverede verdener)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automatisk straf:</gray> <white><state></white> <dark_gray>(<type> efter <level> flag)</dark_gray>
+    total: <dark_gray> • <gray>Overtrædelser siden start:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Dine niveauer:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Seneste overtrædelser af <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(niveau <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Ingen overtrædelser registreret for <white><player></white>.</yellow>
+    unknown: '<prefix><red>Spilleren blev ikke fundet: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Alle overtrædelsesniveauer for <white><player></white> er ryddet.</green>
+  alerts:
+    enabled: <prefix><green>Advarsler til personalet aktiveret.</green>
+    disabled: <prefix><yellow>Advarsler til personalet deaktiveret.</yellow>
+    players-only: <prefix><red>Kun spillere kan slå deres egne advarsler til eller fra.</red>
+  alert: <prefix><red><player></red> <gray>fejlede</gray> <white><check></white> <dark_gray>(<detail>, niveau <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Automatisk straf for <check>.</red>
+  enabled: til
+  disabled: fra

@@ -1,0 +1,17 @@
+eco:
+  balance: <prefix><gray>你的余额：<white><amount></white></gray>
+  balance-other: <prefix><gray><player> 的余额：<white><amount></white></gray>
+  pay-sent: <prefix><green>你发送了 <amount>。</green> <gray>（<player> 收到：<white><received></white>，税费：<white><tax></white>）</gray>
+  pay-received: <prefix><green><player> 给你发送了 <amount>。</green>
+  pay-insufficient: <prefix><red>余额不足。需要：<white><amount></white>，可用：<white><balance></white></red>
+  pay-self: <prefix><red>你不能向自己付款。</red>
+  pay-min: <prefix><red>最低转账金额：<white><min></white></red>
+  pay-failed: <prefix><red>无法完成转账。</red>
+  baltop-header: <prefix><gray>最富有的玩家：</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>尚未注册任何账户。</yellow>
+  admin-give: <prefix><green>已向 <player> 添加 <amount>。</green> <gray>（<balance>）</gray>
+  admin-take: <prefix><green>已从 <player> 扣除 <amount>。</green> <gray>（<balance>）</gray>
+  admin-set: <prefix><green>已将 <player> 的余额设为 <amount>。</green>
+  admin-reset: <prefix><green>已重置 <player> 的余额。</green>
+  admin-failed: <prefix><red>操作失败。<player> 的余额：<white><balance></white></red>

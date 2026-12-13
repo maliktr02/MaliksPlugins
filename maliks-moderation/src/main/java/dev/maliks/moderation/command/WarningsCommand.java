@@ -52,7 +52,7 @@ public final class WarningsCommand implements CommandExecutor, TabCompleter {
 				plugin.messages().send(sender, "moderation.warnings.line", Placeholder.of("id", warning.id()),
 						Placeholder.of("date", TimeFormat.date(warning.createdAt())),
 						Placeholder.of("reason", warning.reason()),
-						Placeholder.of("status", plugin.statusText(warning)));
+						Placeholder.of("status", plugin.statusText(sender, warning)));
 			}
 		}));
 		return true;

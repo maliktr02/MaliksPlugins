@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>プレイヤーが見つかりません: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>使い方: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>使い方: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>使い方: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>使い方: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>使い方: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>使い方: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>使い方: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>使い方: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>使い方: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>使い方: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>使い方: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>無効な期間: <white><input></white></red> <gray><white>1d12h</white>、<white>30m</white>、<white>2w</white> を試してください。</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> を <white><reason></white> で禁止しました。</green> <gray>(<duration>、ID <id>)</gray>
+    notify: <prefix><red><actor> が <white><player></white> を禁止しました</red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>このサーバーから禁止されています。</red>\n<gray>理由: <white><reason></white></gray>\n<gray>期限: <white><duration></white></gray>\n<gray>禁止 ID: <white><id></white></gray>"
+    kick: <red>このサーバーから禁止されました。</red>
+  mute:
+    applied: <prefix><green><white><player></white> を <white><reason></white> でミュートしました。</green> <gray>(<duration>、ID <id>)</gray>
+    notify: <prefix><yellow><actor> が <white><player></white> をミュートしました</yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>ミュートされました:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>ミュートされています。</red> <gray>残り: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green><white><player></white> の禁止を解除しました。</green>
+    not-banned: <prefix><yellow><player> は禁止されていません。</yellow>
+  unmute:
+    done: <prefix><green><white><player></white> のミュートを解除しました。</green>
+    not-muted: <prefix><yellow><player> はミュートされていません。</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> をキックしました:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> が <white><player></white> をキックしました</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>サーバーからキックされました。</red>\n<gray>理由: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> に警告しました:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> が <white><player></white> に警告しました</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>警告を受けました:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray><white><player></white> への警告 <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> に警告はありません。</green>
+  history:
+    header: <prefix><gray><white><player></white> の履歴 <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> に記録された処罰はありません。</green>
+  filter:
+    blocked-word: <prefix><red>このメッセージにはブロックされた単語が含まれています。</red>
+    blocked-link: <prefix><red>チャットでリンクは許可されていません。</red>
+    caps: <prefix><red>すべて大文字で書かないでください。</red>
+    spam: <prefix><red>落ち着いてください、メッセージの送信が速すぎます。</red>
+    auto-mute-reason: '自動ミュート: チャットスパム'
+  active: 有効
+  expired: 期限切れ
+  revoked: 取り消し済み
+  permanent: 永久

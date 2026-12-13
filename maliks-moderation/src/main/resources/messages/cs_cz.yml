@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Hráč nenalezen: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Použití: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Použití: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Použití: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Použití: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Použití: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Použití: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Použití: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Použití: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Použití: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Použití: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Použití: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Neplatná doba: <white><input></white></red> <gray>Zkuste <white>1d12h</white>, <white>30m</white> nebo <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green>Hráč <white><player></white> byl zabanován za <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> zabanoval <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Jsi zabanován na tomto serveru.</red>\n<gray>Důvod: <white><reason></white></gray>\n<gray>Vyprší: <white><duration></white></gray>\n<gray>ID banu: <white><id></white></gray>"
+    kick: <red>Byl jsi zabanován na tomto serveru.</red>
+  mute:
+    applied: <prefix><green>Hráč <white><player></white> byl umlčen za <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> umlčel <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Byl jsi umlčen:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Jsi umlčen.</red> <gray>Zbývá: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Ban hráče <white><player></white> byl zrušen.</green>
+    not-banned: <prefix><yellow><player> není zabanován.</yellow>
+  unmute:
+    done: <prefix><green>Umlčení hráče <white><player></white> bylo zrušeno.</green>
+    not-muted: <prefix><yellow><player> není umlčen.</yellow>
+  kick:
+    applied: <prefix><green>Hráč <white><player></white> byl vykopnut:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> vykopnul <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Byl jsi vykopnut ze serveru.</red>\n<gray>Důvod: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green>Hráč <white><player></white> byl varován:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> varoval <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Dostal jsi varování:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Varování hráče <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> nemá žádná varování.</green>
+  history:
+    header: <prefix><gray>Historie hráče <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> nemá zaznamenané tresty.</green>
+  filter:
+    blocked-word: <prefix><red>Tato zpráva obsahuje blokované slovo.</red>
+    blocked-link: <prefix><red>Odkazy v chatu nejsou povoleny.</red>
+    caps: <prefix><red>Nepiš všechno velkými písmeny.</red>
+    spam: <prefix><red>Zpomal, posíláš zprávy příliš rychle.</red>
+    auto-mute-reason: 'Automatické umlčení: spam v chatu'
+  active: aktivní
+  expired: vypršelo
+  revoked: zrušeno
+  permanent: trvalé

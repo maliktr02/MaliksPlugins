@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>วิธีใช้: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>รายงานป้องกันการโกง:</gray>
+    state: <dark_gray> • <gray>การตรวจสอบ:</gray> <white><state></white> <dark_gray>(<worlds> โลกที่ปิดใช้งาน)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>การลงโทษอัตโนมัติ:</gray> <white><state></white> <dark_gray>(<type> หลัง <level> สัญญาณ)</dark_gray>
+    total: <dark_gray> • <gray>การละเมิดตั้งแต่เริ่มระบบ:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>ระดับของคุณ:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>การละเมิดล่าสุดของ <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(ระดับ <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>ไม่มีการบันทึกการละเมิดของ <white><player></white></yellow>
+    unknown: '<prefix><red>ไม่พบผู้เล่น: <white><name></white></red>'
+  reset:
+    done: <prefix><green>ล้างระดับการละเมิดทั้งหมดของ <white><player></white> แล้ว</green>
+  alerts:
+    enabled: <prefix><green>เปิดการแจ้งเตือนสำหรับทีมงานแล้ว</green>
+    disabled: <prefix><yellow>ปิดการแจ้งเตือนสำหรับทีมงานแล้ว</yellow>
+    players-only: <prefix><red>ผู้เล่นเท่านั้นที่สามารถสลับการแจ้งเตือนของตนเองได้</red>
+  alert: <prefix><red><player></red> <gray>ล้มเหลว</gray> <white><check></white> <dark_gray>(<detail>, ระดับ <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>ลงโทษอัตโนมัติเนื่องจาก <check></red>
+  enabled: เปิด
+  disabled: ปิด

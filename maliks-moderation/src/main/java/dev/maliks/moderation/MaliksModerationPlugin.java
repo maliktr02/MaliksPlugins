@@ -28,6 +28,7 @@ import java.util.List;
 import java.util.logging.Level;
 import org.bukkit.Bukkit;
 import org.bukkit.command.CommandExecutor;
+import org.bukkit.command.CommandSender;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.command.TabCompleter;
 import org.bukkit.entity.Player;
@@ -152,20 +153,41 @@ public final class MaliksModerationPlugin extends JavaPlugin {
 		}
 	}
 
-	/** Localized text for a duration; {@code null} means permanent. */
+	/**
+	 * Localized text for a duration in the default locale; {@code null} means
+	 * permanent.
+	 */
 	public String durationText(Duration duration) {
-		return duration == null ? messages().raw("moderation.permanent") : DurationParser.format(duration);
+		return durationText((CommandSender) null, duration);
 	}
 
-	/** Localized status of a stored punishment. */
+	/**
+	 * Localized text for a duration in the viewer's locale; {@code null} means
+	 * permanent.
+	 */
+	public String durationText(CommandSender viewer, Duration duration) {
+		if (duration != null) {
+			return DurationParser.format(duration);
+		}
+		return viewer == null ? messages().raw("moderation.permanent") : messages().raw(viewer, "moderation.permanent");
+	}
+
+	/** Localized status of a stored punishment in the default locale. */
 	public String statusText(Punishment punishment) {
+		return statusText((CommandSender) null, punishment);
+	}
+
+	/** Localized status of a stored punishment in the viewer's locale. */
+	public String statusText(CommandSender viewer, Punishment punishment) {
+		String key;
 		if (punishment.revoked()) {
-			return messages().raw("moderation.revoked");
+			key = "moderation.revoked";
+		} else if (punishment.expired(System.currentTimeMillis())) {
+			key = "moderation.expired";
+		} else {
+			key = "moderation.active";
 		}
-		if (punishment.expired(System.currentTimeMillis())) {
-			return messages().raw("moderation.expired");
-		}
-		return messages().raw("moderation.active");
+		return viewer == null ? messages().raw(key) : messages().raw(viewer, key);
 	}
 
 	public MaliksAPI api() {

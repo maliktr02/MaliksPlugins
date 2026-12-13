@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Utilisation : <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Rapport anti-triche :</gray>
+    state: <dark_gray> • <gray>Vérifications :</gray> <white><state></white> <dark_gray>(<worlds> mondes désactivés)</dark_gray>
+    tps: <dark_gray> • <gray>TPS :</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Sanction automatique :</gray> <white><state></white> <dark_gray>(<type> après <level> signalements)</dark_gray>
+    total: <dark_gray> • <gray>Infractions depuis le démarrage :</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Vos niveaux :</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Infractions récentes de <white><player></white> :</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(niveau <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Aucune infraction enregistrée pour <white><player></white>.</yellow>
+    unknown: '<prefix><red>Joueur introuvable : <white><name></white></red>'
+  reset:
+    done: <prefix><green>Tous les niveaux d'infraction de <white><player></white> ont été effacés.</green>
+  alerts:
+    enabled: <prefix><green>Alertes pour le staff activées.</green>
+    disabled: <prefix><yellow>Alertes pour le staff désactivées.</yellow>
+    players-only: <prefix><red>Seuls les joueurs peuvent basculer leurs propres alertes.</red>
+  alert: <prefix><red><player></red> <gray>a échoué</gray> <white><check></white> <dark_gray>(<detail>, niveau <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Sanction automatique pour <check>.</red>
+  enabled: activé
+  disabled: désactivé

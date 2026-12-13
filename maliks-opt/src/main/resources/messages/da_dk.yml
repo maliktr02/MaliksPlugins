@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Brug: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Ydelsesrapport:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(top <peak> over <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Entitetsgrænser:</gray> <white><state></white> <dark_gray>(<blocked> spawns blokeret)</dark_gray>
+    hoppers: <dark_gray> • <gray>Tragtbegrænsning:</gray> <white><state></white> <dark_gray>(<throttled> forsinket, <tracked> sporet)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entiteter i <white><chunks></white> chunks
+    total: <dark_gray> • <gray>I alt:</gray> <white><entities></white> entiteter i <white><chunks></white> chunks
+  chunks:
+    header: <prefix><gray>Chunks med flest entiteter (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entiteter
+    empty: <prefix><yellow>Der er ingen indlæste entiteter i <world>.</yellow>
+    all-worlds: alle verdener
+  unknown-world: '<prefix><red>Verdenen blev ikke fundet: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Entitetsantal er ikke tilgængelige på Folia; inspektion per chunk kræver Paper.</yellow>
+  enabled: til
+  disabled: fra

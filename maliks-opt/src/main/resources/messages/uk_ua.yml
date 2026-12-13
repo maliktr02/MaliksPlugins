@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Використання: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Звіт про продуктивність:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1х / 5х / 15х)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(пік <peak> за <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Ліміти сутностей:</gray> <white><state></white> <dark_gray>(<blocked> спавнів заблоковано)</dark_gray>
+    hoppers: <dark_gray> • <gray>Обмеження воронок:</gray> <white><state></white> <dark_gray>(<throttled> затримано, <tracked> відстежується)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> сутностей у <white><chunks></white> чанках
+    total: <dark_gray> • <gray>Усього:</gray> <white><entities></white> сутностей у <white><chunks></white> чанках
+  chunks:
+    header: <prefix><gray>Чанки з найбільшою кількістю сутностей (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> сутностей
+    empty: <prefix><yellow>У світі <world> немає завантажених сутностей.</yellow>
+    all-worlds: усі світи
+  unknown-world: '<prefix><red>Світ не знайдено: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Підрахунок сутностей недоступний на Folia; перевірка за чанками потребує Paper.</yellow>
+  enabled: увімкнено
+  disabled: вимкнено

@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Không tìm thấy người chơi: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Cách dùng: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Cách dùng: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Cách dùng: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Cách dùng: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Cách dùng: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Cách dùng: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Cách dùng: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Cách dùng: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Cách dùng: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Cách dùng: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Cách dùng: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Thời hạn không hợp lệ: <white><input></white></red> <gray>Hãy thử <white>1d12h</white>, <white>30m</white> hoặc <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> đã bị cấm vì <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> đã cấm <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Bạn bị cấm khỏi máy chủ này.</red>\n<gray>Lý do: <white><reason></white></gray>\n<gray>Hết hạn: <white><duration></white></gray>\n<gray>ID cấm: <white><id></white></gray>"
+    kick: <red>Bạn đã bị cấm khỏi máy chủ này.</red>
+  mute:
+    applied: <prefix><green><white><player></white> đã bị tắt tiếng vì <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> đã tắt tiếng <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Bạn đã bị tắt tiếng:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Bạn đang bị tắt tiếng.</red> <gray>Còn lại: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Đã gỡ cấm cho <white><player></white>.</green>
+    not-banned: <prefix><yellow><player> không bị cấm.</yellow>
+  unmute:
+    done: <prefix><green>Đã gỡ tắt tiếng cho <white><player></white>.</green>
+    not-muted: <prefix><yellow><player> không bị tắt tiếng.</yellow>
+  kick:
+    applied: <prefix><green>Đã đuổi <white><player></white>:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> đã đuổi <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Bạn đã bị đuổi khỏi máy chủ.</red>\n<gray>Lý do: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green>Đã cảnh cáo <white><player></white>:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> đã cảnh cáo <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Bạn đã nhận một cảnh cáo:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Cảnh cáo của <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> không có cảnh cáo.</green>
+  history:
+    header: <prefix><gray>Lịch sử của <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> không có hình phạt nào được ghi.</green>
+  filter:
+    blocked-word: <prefix><red>Tin nhắn đó chứa từ bị chặn.</red>
+    blocked-link: <prefix><red>Không cho phép liên kết trong trò chuyện.</red>
+    caps: <prefix><red>Vui lòng không viết toàn chữ hoa.</red>
+    spam: <prefix><red>Chậm lại, bạn gửi tin nhắn quá nhanh.</red>
+    auto-mute-reason: 'Tắt tiếng tự động: spam trò chuyện'
+  active: đang hiệu lực
+  expired: đã hết hạn
+  revoked: đã thu hồi
+  permanent: vĩnh viễn

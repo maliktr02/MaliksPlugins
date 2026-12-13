@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>ไม่พบผู้เล่น: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>วิธีใช้: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>วิธีใช้: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>วิธีใช้: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>วิธีใช้: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>วิธีใช้: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>วิธีใช้: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>วิธีใช้: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>วิธีใช้: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>วิธีใช้: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>วิธีใช้: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>วิธีใช้: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>ระยะเวลาไม่ถูกต้อง: <white><input></white></red> <gray>ลองใช้ <white>1d12h</white>, <white>30m</white> หรือ <white>2w</white></gray>'
+  ban:
+    applied: <prefix><green><white><player></white> ถูกแบนเนื่องจาก <white><reason></white></green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> แบน <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>คุณถูกแบนจากเซิร์ฟเวอร์นี้</red>\n<gray>เหตุผล: <white><reason></white></gray>\n<gray>หมดอายุ: <white><duration></white></gray>\n<gray>ID การแบน: <white><id></white></gray>"
+    kick: <red>คุณถูกแบนจากเซิร์ฟเวอร์นี้</red>
+  mute:
+    applied: <prefix><green><white><player></white> ถูกปิดเสียงเนื่องจาก <white><reason></white></green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> ปิดเสียง <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>คุณถูกปิดเสียง:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>คุณถูกปิดเสียง</red> <gray>เหลือ: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>ยกเลิกการแบนของ <white><player></white> แล้ว</green>
+    not-banned: <prefix><yellow><player> ไม่ได้ถูกแบน</yellow>
+  unmute:
+    done: <prefix><green>ยกเลิกการปิดเสียงของ <white><player></white> แล้ว</green>
+    not-muted: <prefix><yellow><player> ไม่ได้ถูกปิดเสียง</yellow>
+  kick:
+    applied: <prefix><green>เตะ <white><player></white> แล้ว:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> เตะ <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>คุณถูกเตะออกจากเซิร์ฟเวอร์</red>\n<gray>เหตุผล: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green>เตือน <white><player></white> แล้ว:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> เตือน <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>คุณได้รับคำเตือน:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>คำเตือนของ <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> ไม่มีคำเตือน</green>
+  history:
+    header: <prefix><gray>ประวัติของ <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> ไม่มีการลงโทษที่บันทึกไว้</green>
+  filter:
+    blocked-word: <prefix><red>ข้อความนั้นมีคำที่ถูกบล็อก</red>
+    blocked-link: <prefix><red>ไม่อนุญาตให้ใช้ลิงก์ในแชท</red>
+    caps: <prefix><red>กรุณาอย่าพิมพ์เป็นตัวพิมพ์ใหญ่ทั้งหมด</red>
+    spam: <prefix><red>ช้าลงหน่อย คุณส่งข้อความเร็วเกินไป</red>
+    auto-mute-reason: 'ปิดเสียงอัตโนมัติ: สแปมแชท'
+  active: ใช้งานอยู่
+  expired: หมดอายุ
+  revoked: เพิกถอนแล้ว
+  permanent: ถาวร

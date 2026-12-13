@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: <prefix><gray>用法：<white>/opt <status|chunks|reload></white></gray>
+  status:
+    header: <prefix><gray>性能报告：</gray>
+    tps: <dark_gray> • <gray>TPS：</gray> <white><tps></white> <dark_gray>(1分 / 5分 / 15分)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT：</gray> <white><mspt></white> <dark_gray>(<window> 内峰值 <peak>)</dark_gray>
+    limits: <dark_gray> • <gray>实体限制：</gray> <white><state></white> <dark_gray>(已阻止 <blocked> 次生成)</dark_gray>
+    hoppers: <dark_gray> • <gray>漏斗限流：</gray> <white><state></white> <dark_gray>(延迟 <throttled>，跟踪 <tracked>)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><chunks></white> 个区块内有 <white><entities></white> 个实体
+    total: <dark_gray> • <gray>总计：</gray> <white><chunks></white> 个区块内有 <white><entities></white> 个实体
+  chunks:
+    header: <prefix><gray>实体最多的区块（<world>）：</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>：</gray> <white><count></white> 个实体
+    empty: <prefix><yellow><world> 中没有已加载的实体。</yellow>
+    all-worlds: 所有世界
+  unknown-world: <prefix><red>未找到世界：<white><name></white></red>
+  folia-entities: <prefix><yellow>Folia 上无法统计实体数量；按区块检查需要 Paper。</yellow>
+  enabled: 已启用
+  disabled: 已禁用

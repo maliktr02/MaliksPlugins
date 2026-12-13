@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Pemain tidak ditemukan: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Penggunaan: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Penggunaan: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Penggunaan: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Penggunaan: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Penggunaan: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Penggunaan: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Penggunaan: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Penggunaan: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Penggunaan: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Penggunaan: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Penggunaan: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Durasi tidak valid: <white><input></white></red> <gray>Coba <white>1d12h</white>, <white>30m</white>, atau <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> dilarang karena <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> melarang <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Anda dilarang dari server ini.</red>\n<gray>Alasan: <white><reason></white></gray>\n<gray>Berakhir: <white><duration></white></gray>\n<gray>ID larangan: <white><id></white></gray>"
+    kick: <red>Anda telah dilarang dari server ini.</red>
+  mute:
+    applied: <prefix><green><white><player></white> dibisukan karena <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> membisukan <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Anda dibisukan:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Anda dibisukan.</red> <gray>Sisa: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Larangan <white><player></white> telah dicabut.</green>
+    not-banned: <prefix><yellow><player> tidak dilarang.</yellow>
+  unmute:
+    done: <prefix><green>Bisu <white><player></white> telah dicabut.</green>
+    not-muted: <prefix><yellow><player> tidak dibisukan.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> dikeluarkan:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> mengeluarkan <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Anda dikeluarkan dari server.</red>\n<gray>Alasan: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> diperingatkan:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> memperingatkan <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Anda menerima peringatan:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Peringatan <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> tidak memiliki peringatan.</green>
+  history:
+    header: <prefix><gray>Riwayat <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> tidak memiliki hukuman tercatat.</green>
+  filter:
+    blocked-word: <prefix><red>Pesan itu mengandung kata yang diblokir.</red>
+    blocked-link: <prefix><red>Tautan tidak diizinkan di obrolan.</red>
+    caps: <prefix><red>Jangan menulis semuanya dengan huruf kapital.</red>
+    spam: <prefix><red>Pelan-pelan, Anda mengirim pesan terlalu cepat.</red>
+    auto-mute-reason: 'Bisu otomatis: spam obrolan'
+  active: aktif
+  expired: kedaluwarsa
+  revoked: dicabut
+  permanent: permanen

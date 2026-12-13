@@ -78,12 +78,13 @@ public final class AcCommand implements TabExecutor {
 	private void sendStatus(CommandSender sender) {
 		AcSettings settings = plugin.settings();
 		plugin.messages().send(sender, "ac.status.header");
-		plugin.messages().send(sender, "ac.status.state", Placeholder.of("state", state(settings.enabled())),
+		plugin.messages().send(sender, "ac.status.state", Placeholder.of("state", state(sender, settings.enabled())),
 				Placeholder.of("worlds", settings.disabledWorlds().size()));
 		plugin.messages().send(sender, "ac.status.tps",
 				Placeholder.of("tps", String.format(Locale.ROOT, "%.2f", plugin.tps())));
 		AcSettings.ViolationSettings violations = settings.violations();
-		plugin.messages().send(sender, "ac.status.auto", Placeholder.of("state", state(violations.autoPunish())),
+		plugin.messages().send(sender, "ac.status.auto",
+				Placeholder.of("state", state(sender, violations.autoPunish())),
 				Placeholder.of("type", violations.autoPunishType().key()),
 				Placeholder.of("level", violations.autoPunishAfter()));
 		plugin.messages().send(sender, "ac.status.total", Placeholder.of("total", plugin.totalViolations()));
@@ -154,8 +155,8 @@ public final class AcCommand implements TabExecutor {
 		plugin.messages().send(sender, enabled ? "ac.alerts.enabled" : "ac.alerts.disabled");
 	}
 
-	private String state(boolean enabled) {
-		return plugin.messages().raw(enabled ? "ac.enabled" : "ac.disabled");
+	private String state(CommandSender sender, boolean enabled) {
+		return plugin.messages().raw(sender, enabled ? "ac.enabled" : "ac.disabled");
 	}
 
 	@Override

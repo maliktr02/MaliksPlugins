@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Saldoen din: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Saldoen til <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Du sendte <amount>.</green> <gray>(<player> mottar: <white><received></white>, skatt: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> sendte deg <amount>.</green>
+  pay-insufficient: '<prefix><red>Utilstrekkelige midler. Påkrevd: <white><amount></white>, tilgjengelig: <white><balance></white></red>'
+  pay-self: <prefix><red>Du kan ikke betale deg selv.</red>
+  pay-min: '<prefix><red>Minste overføringsbeløp: <white><min></white></red>'
+  pay-failed: <prefix><red>Overføringen kunne ikke fullføres.</red>
+  baltop-header: <prefix><gray>Rikeste spillere:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Ingen kontoer er registrert ennå.</yellow>
+  admin-give: <prefix><green>La til <amount> til <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Fjernet <amount> fra <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Saldoen til <player> satt til <amount>.</green>
+  admin-reset: <prefix><green>Saldoen til <player> tilbakestilt.</green>
+  admin-failed: '<prefix><red>Handlingen mislyktes. Saldoen til <player>: <white><balance></white></red>'

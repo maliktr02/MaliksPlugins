@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Käyttö: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Suorituskykyraportti:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(huippu <peak> aikana <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Entiteettirajat:</gray> <white><state></white> <dark_gray>(<blocked> spawnia estetty)</dark_gray>
+    hoppers: <dark_gray> • <gray>Suppiloiden rajoitus:</gray> <white><state></white> <dark_gray>(<throttled> viivästetty, <tracked> seurattu)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entiteettiä <white><chunks></white> chunkissa
+    total: <dark_gray> • <gray>Yhteensä:</gray> <white><entities></white> entiteettiä <white><chunks></white> chunkissa
+  chunks:
+    header: <prefix><gray>Chunkit, joissa on eniten entiteettejä (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entiteettiä
+    empty: <prefix><yellow>Maailmassa <world> ei ole ladattuja entiteettejä.</yellow>
+    all-worlds: kaikki maailmat
+  unknown-world: '<prefix><red>Maailmaa ei löytynyt: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Entiteettimäärät eivät ole saatavilla Folia-alustalla; chunkkohtainen tarkastelu vaatii Paperin.</yellow>
+  enabled: päällä
+  disabled: pois

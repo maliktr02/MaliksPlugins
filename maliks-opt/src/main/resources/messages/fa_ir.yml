@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>استفاده: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>گزارش عملکرد:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1د / 5د / 15د)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(اوج <peak> در <window>)</dark_gray>
+    limits: <dark_gray> • <gray>محدودیت موجودیت‌ها:</gray> <white><state></white> <dark_gray>(<blocked> اسپاون مسدود شد)</dark_gray>
+    hoppers: <dark_gray> • <gray>محدودیت قیف‌ها:</gray> <white><state></white> <dark_gray>(<throttled> تأخیر، <tracked> ردیابی‌شده)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> موجودیت در <white><chunks></white> چانک
+    total: <dark_gray> • <gray>مجموع:</gray> <white><entities></white> موجودیت در <white><chunks></white> چانک
+  chunks:
+    header: <prefix><gray>چانک‌هایی با بیشترین موجودیت (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> موجودیت
+    empty: <prefix><yellow>هیچ موجودیتی در <world> بارگذاری نشده است.</yellow>
+    all-worlds: همه دنیاها
+  unknown-world: '<prefix><red>دنیا پیدا نشد: <white><name></white></red>'
+  folia-entities: <prefix><yellow>شمارش موجودیت‌ها در Folia در دسترس نیست؛ بررسی هر چانک به Paper نیاز دارد.</yellow>
+  enabled: روشن
+  disabled: خاموش

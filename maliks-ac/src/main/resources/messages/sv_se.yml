@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Användning: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Antifuskrapport:</gray>
+    state: <dark_gray> • <gray>Kontroller:</gray> <white><state></white> <dark_gray>(<worlds> inaktiverade världar)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automatiskt straff:</gray> <white><state></white> <dark_gray>(<type> efter <level> flaggor)</dark_gray>
+    total: <dark_gray> • <gray>Överträdelser sedan start:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Dina nivåer:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Senaste överträdelser för <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(nivå <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Inga överträdelser registrerade för <white><player></white>.</yellow>
+    unknown: '<prefix><red>Spelaren hittades inte: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Alla överträdelsenivåer för <white><player></white> har rensats.</green>
+  alerts:
+    enabled: <prefix><green>Varningar till personalen aktiverade.</green>
+    disabled: <prefix><yellow>Varningar till personalen inaktiverade.</yellow>
+    players-only: <prefix><red>Endast spelare kan växla sina egna varningar.</red>
+  alert: <prefix><red><player></red> <gray>misslyckades</gray> <white><check></white> <dark_gray>(<detail>, nivå <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Automatiskt straff för <check>.</red>
+  enabled: på
+  disabled: av

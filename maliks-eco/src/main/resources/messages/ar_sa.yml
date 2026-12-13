@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>رصيدك: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>رصيد <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>أرسلت <amount>.</green> <gray>(يستلم <player>: <white><received></white>، الضريبة: <white><tax></white>)</gray>'
+  pay-received: <prefix><green>أرسل لك <player> مبلغ <amount>.</green>
+  pay-insufficient: '<prefix><red>رصيد غير كافٍ. المطلوب: <white><amount></white>، المتاح: <white><balance></white></red>'
+  pay-self: <prefix><red>لا يمكنك الدفع لنفسك.</red>
+  pay-min: '<prefix><red>الحد الأدنى للتحويل: <white><min></white></red>'
+  pay-failed: <prefix><red>تعذّر إتمام التحويل.</red>
+  baltop-header: <prefix><gray>أغنى اللاعبين:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>لا توجد حسابات مسجلة بعد.</yellow>
+  admin-give: <prefix><green>تمت إضافة <amount> إلى <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>تم خصم <amount> من <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>تم تعيين رصيد <player> إلى <amount>.</green>
+  admin-reset: <prefix><green>تمت إعادة تعيين رصيد <player>.</green>
+  admin-failed: '<prefix><red>فشلت العملية. رصيد <player>: <white><balance></white></red>'

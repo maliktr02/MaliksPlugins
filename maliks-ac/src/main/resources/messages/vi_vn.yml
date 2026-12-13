@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Cách dùng: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Báo cáo chống gian lận:</gray>
+    state: <dark_gray> • <gray>Kiểm tra:</gray> <white><state></white> <dark_gray>(<worlds> thế giới bị tắt)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Xử phạt tự động:</gray> <white><state></white> <dark_gray>(<type> sau <level> lần gắn cờ)</dark_gray>
+    total: <dark_gray> • <gray>Vi phạm từ khi khởi động:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Cấp độ của bạn:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Vi phạm gần đây của <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(cấp <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Không có vi phạm nào được ghi cho <white><player></white>.</yellow>
+    unknown: '<prefix><red>Không tìm thấy người chơi: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Đã xóa mọi cấp độ vi phạm của <white><player></white>.</green>
+  alerts:
+    enabled: <prefix><green>Đã bật cảnh báo cho nhân viên.</green>
+    disabled: <prefix><yellow>Đã tắt cảnh báo cho nhân viên.</yellow>
+    players-only: <prefix><red>Chỉ người chơi mới có thể bật tắt cảnh báo của chính mình.</red>
+  alert: <prefix><red><player></red> <gray>đã vượt</gray> <white><check></white> <dark_gray>(<detail>, cấp <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Xử phạt tự động vì <check>.</red>
+  enabled: bật
+  disabled: tắt

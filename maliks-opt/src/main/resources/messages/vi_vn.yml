@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Cách dùng: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Báo cáo hiệu suất:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1 phút / 5 phút / 15 phút)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(đỉnh <peak> trong <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Giới hạn thực thể:</gray> <white><state></white> <dark_gray>(đã chặn <blocked> lần sinh)</dark_gray>
+    hoppers: <dark_gray> • <gray>Giới hạn phễu:</gray> <white><state></white> <dark_gray>(<throttled> bị trễ, <tracked> được theo dõi)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> thực thể trong <white><chunks></white> chunk
+    total: <dark_gray> • <gray>Tổng:</gray> <white><entities></white> thực thể trong <white><chunks></white> chunk
+  chunks:
+    header: <prefix><gray>Các chunk có nhiều thực thể nhất (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> thực thể
+    empty: <prefix><yellow>Không có thực thể nào được tải trong <world>.</yellow>
+    all-worlds: tất cả thế giới
+  unknown-world: '<prefix><red>Không tìm thấy thế giới: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Không thể đếm thực thể trên Folia; kiểm tra theo chunk cần Paper.</yellow>
+  enabled: bật
+  disabled: tắt

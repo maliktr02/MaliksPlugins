@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>لم يتم العثور على اللاعب: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>الاستخدام: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>الاستخدام: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>الاستخدام: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>الاستخدام: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>الاستخدام: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>الاستخدام: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>الاستخدام: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>الاستخدام: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>الاستخدام: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>الاستخدام: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>الاستخدام: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>مدة غير صالحة: <white><input></white></red> <gray>جرّب <white>1d12h</white> أو <white>30m</white> أو <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green>تم حظر <white><player></white> بسبب <white><reason></white>.</green> <gray>(<duration>، ID <id>)</gray>
+    notify: <prefix><red><actor> حظر <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>أنت محظور من هذا الخادم.</red>\n<gray>السبب: <white><reason></white></gray>\n<gray>ينتهي: <white><duration></white></gray>\n<gray>معرّف الحظر: <white><id></white></gray>"
+    kick: <red>تم حظرك من هذا الخادم.</red>
+  mute:
+    applied: <prefix><green>تم كتم <white><player></white> بسبب <white><reason></white>.</green> <gray>(<duration>، ID <id>)</gray>
+    notify: <prefix><yellow><actor> كتم <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>تم كتمك:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>أنت مكتوم.</red> <gray>المتبقي: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>تم رفع الحظر عن <white><player></white>.</green>
+    not-banned: <prefix><yellow><player> غير محظور.</yellow>
+  unmute:
+    done: <prefix><green>تم رفع الكتم عن <white><player></white>.</green>
+    not-muted: <prefix><yellow><player> غير مكتوم.</yellow>
+  kick:
+    applied: <prefix><green>تم طرد <white><player></white>:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> طرد <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>تم طردك من الخادم.</red>\n<gray>السبب: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green>تم تحذير <white><player></white>:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> حذّر <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>تلقيت تحذيرًا:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>تحذيرات <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green>ليس لدى <player> أي تحذيرات.</green>
+  history:
+    header: <prefix><gray>سجل <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green>ليس لدى <player> أي عقوبات مسجلة.</green>
+  filter:
+    blocked-word: <prefix><red>تحتوي هذه الرسالة على كلمة محظورة.</red>
+    blocked-link: <prefix><red>الروابط غير مسموح بها في الدردشة.</red>
+    caps: <prefix><red>يرجى عدم الكتابة بحروف كبيرة بالكامل.</red>
+    spam: <prefix><red>تمهّل، أنت ترسل الرسائل بسرعة كبيرة.</red>
+    auto-mute-reason: 'كتم تلقائي: إزعاج الدردشة'
+  active: نشط
+  expired: منتهي
+  revoked: ملغى
+  permanent: دائم

@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Ο παίκτης δεν βρέθηκε: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Χρήση: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Χρήση: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Χρήση: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Χρήση: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Χρήση: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Χρήση: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Χρήση: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Χρήση: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Χρήση: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Χρήση: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Χρήση: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Μη έγκυρη διάρκεια: <white><input></white></red> <gray>Δοκίμασε <white>1d12h</white>, <white>30m</white> ή <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green>Ο <white><player></white> αποκλείστηκε για <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red>Ο <actor> απέκλεισε τον <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Έχεις αποκλειστεί από αυτόν τον διακομιστή.</red>\n<gray>Αιτία: <white><reason></white></gray>\n<gray>Λήγει: <white><duration></white></gray>\n<gray>ID αποκλεισμού: <white><id></white></gray>"
+    kick: <red>Έχεις αποκλειστεί από αυτόν τον διακομιστή.</red>
+  mute:
+    applied: <prefix><green>Ο <white><player></white> φιμώθηκε για <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow>Ο <actor> φίμωσε τον <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Έχεις φιμωθεί:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Είσαι φιμωμένος.</red> <gray>Απομένει: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Ο αποκλεισμός του <white><player></white> άρθηκε.</green>
+    not-banned: <prefix><yellow>Ο <player> δεν είναι αποκλεισμένος.</yellow>
+  unmute:
+    done: <prefix><green>Η φίμωση του <white><player></white> άρθηκε.</green>
+    not-muted: <prefix><yellow>Ο <player> δεν είναι φιμωμένος.</yellow>
+  kick:
+    applied: <prefix><green>Ο <white><player></white> εκδιώχθηκε:</green> <white><reason></white>
+    notify: <prefix><yellow>Ο <actor> έδιωξε τον <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Εκδιώχθηκες από τον διακομιστή.</red>\n<gray>Αιτία: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green>Ο <white><player></white> προειδοποιήθηκε:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow>Ο <actor> προειδοποίησε τον <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Έλαβες μια προειδοποίηση:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Προειδοποιήσεις του <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green>Ο <player> δεν έχει προειδοποιήσεις.</green>
+  history:
+    header: <prefix><gray>Ιστορικό του <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green>Ο <player> δεν έχει καταγεγραμμένες ποινές.</green>
+  filter:
+    blocked-word: <prefix><red>Αυτό το μήνυμα περιέχει μια αποκλεισμένη λέξη.</red>
+    blocked-link: <prefix><red>Οι σύνδεσμοι δεν επιτρέπονται στη συνομιλία.</red>
+    caps: <prefix><red>Μην γράφεις όλα κεφαλαία.</red>
+    spam: <prefix><red>Πιο αργά, στέλνεις μηνύματα πολύ γρήγορα.</red>
+    auto-mute-reason: 'Αυτόματη φίμωση: spam στη συνομιλία'
+  active: ενεργό
+  expired: έληξε
+  revoked: ανακλήθηκε
+  permanent: μόνιμο

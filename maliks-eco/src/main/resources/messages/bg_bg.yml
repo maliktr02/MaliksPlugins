@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Вашият баланс: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Баланс на <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Изпратихте <amount>.</green> <gray>(<player> получава: <white><received></white>, данък: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> ви изпрати <amount>.</green>
+  pay-insufficient: '<prefix><red>Недостатъчни средства. Необходими: <white><amount></white>, налични: <white><balance></white></red>'
+  pay-self: <prefix><red>Не можете да платите на себе си.</red>
+  pay-min: '<prefix><red>Минимална сума за превод: <white><min></white></red>'
+  pay-failed: <prefix><red>Преводът не можа да бъде завършен.</red>
+  baltop-header: <prefix><gray>Най-богати играчи:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Все още няма регистрирани акаунти.</yellow>
+  admin-give: <prefix><green>Добавени <amount> на <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Отнети <amount> от <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Балансът на <player> е зададен на <amount>.</green>
+  admin-reset: <prefix><green>Балансът на <player> е нулиран.</green>
+  admin-failed: '<prefix><red>Операцията е неуспешна. Баланс на <player>: <white><balance></white></red>'

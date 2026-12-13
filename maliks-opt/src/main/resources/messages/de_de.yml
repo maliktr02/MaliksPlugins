@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Verwendung: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Leistungsbericht:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(Spitze <peak> über <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Entitätslimits:</gray> <white><state></white> <dark_gray>(<blocked> Spawns blockiert)</dark_gray>
+    hoppers: <dark_gray> • <gray>Trichter-Drosselung:</gray> <white><state></white> <dark_gray>(<throttled> verzögert, <tracked> verfolgt)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> Entitäten in <white><chunks></white> Chunks
+    total: <dark_gray> • <gray>Gesamt:</gray> <white><entities></white> Entitäten in <white><chunks></white> Chunks
+  chunks:
+    header: <prefix><gray>Chunks mit den meisten Entitäten (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> Entitäten
+    empty: <prefix><yellow>In <world> sind keine Entitäten geladen.</yellow>
+    all-worlds: alle Welten
+  unknown-world: '<prefix><red>Welt nicht gefunden: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Entitätszahlen sind auf Folia nicht verfügbar; die Prüfung pro Chunk erfordert Paper.</yellow>
+  enabled: an
+  disabled: aus

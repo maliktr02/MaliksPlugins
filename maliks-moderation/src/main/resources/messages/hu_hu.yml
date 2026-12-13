@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>A játékos nem található: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Használat: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Használat: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Használat: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Használat: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Használat: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Használat: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Használat: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Használat: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Használat: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Használat: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Használat: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Érvénytelen időtartam: <white><input></white></red> <gray>Próbáld: <white>1d12h</white>, <white>30m</white> vagy <white>2w</white>.</gray>'
+  ban:
+    applied: '<prefix><green><white><player></white> kitiltva: <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>'
+    notify: <prefix><red><actor> kitiltotta <white><player></white> játékost</red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Ki vagy tiltva erről a szerverről.</red>\n<gray>Ok: <white><reason></white></gray>\n<gray>Lejár: <white><duration></white></gray>\n<gray>Kitiltás ID: <white><id></white></gray>"
+    kick: <red>Ki lettél tiltva erről a szerverről.</red>
+  mute:
+    applied: '<prefix><green><white><player></white> némítva lett: <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>'
+    notify: <prefix><yellow><actor> némította <white><player></white> játékost</yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Némítva lettél:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Némítva vagy.</red> <gray>Hátralévő: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green><white><player></white> kitiltása feloldva.</green>
+    not-banned: <prefix><yellow><player> nincs kitiltva.</yellow>
+  unmute:
+    done: <prefix><green><white><player></white> némítása feloldva.</green>
+    not-muted: <prefix><yellow><player> nincs némítva.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> kirúgva:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> kirúgta <white><player></white> játékost</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Ki lettél rúgva a szerverről.</red>\n<gray>Ok: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> figyelmeztetve:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> figyelmeztette <white><player></white> játékost</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Figyelmeztetést kaptál:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray><white><player></white> figyelmeztetései <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> nem rendelkezik figyelmeztetéssel.</green>
+  history:
+    header: <prefix><gray><white><player></white> előzményei <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> nem rendelkezik rögzített büntetéssel.</green>
+  filter:
+    blocked-word: <prefix><red>Ez az üzenet tiltott szót tartalmaz.</red>
+    blocked-link: <prefix><red>A csevegésben a hivatkozások nem engedélyezettek.</red>
+    caps: <prefix><red>Kérlek, ne írj mindent nagybetűvel.</red>
+    spam: <prefix><red>Lassíts, túl gyorsan küldöd az üzeneteket.</red>
+    auto-mute-reason: 'Automatikus némítás: csevegési spam'
+  active: aktív
+  expired: lejárt
+  revoked: visszavonva
+  permanent: végleges

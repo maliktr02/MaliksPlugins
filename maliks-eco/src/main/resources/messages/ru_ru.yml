@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Ваш баланс: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Баланс <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Вы отправили <amount>.</green> <gray>(<player> получает: <white><received></white>, налог: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> отправил вам <amount>.</green>
+  pay-insufficient: '<prefix><red>Недостаточно средств. Требуется: <white><amount></white>, доступно: <white><balance></white></red>'
+  pay-self: <prefix><red>Вы не можете заплатить самому себе.</red>
+  pay-min: '<prefix><red>Минимальная сумма перевода: <white><min></white></red>'
+  pay-failed: <prefix><red>Не удалось завершить перевод.</red>
+  baltop-header: <prefix><gray>Самые богатые игроки:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Пока нет зарегистрированных аккаунтов.</yellow>
+  admin-give: <prefix><green>Добавлено <amount> игроку <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Списано <amount> у игрока <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Баланс <player> установлен на <amount>.</green>
+  admin-reset: <prefix><green>Баланс <player> сброшен.</green>
+  admin-failed: '<prefix><red>Операция не удалась. Баланс <player>: <white><balance></white></red>'

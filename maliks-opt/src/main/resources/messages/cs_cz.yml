@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Použití: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Zpráva o výkonu:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(špička <peak> za <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Limity entit:</gray> <white><state></white> <dark_gray>(<blocked> spawnů zablokováno)</dark_gray>
+    hoppers: <dark_gray> • <gray>Omezení trychtýřů:</gray> <white><state></white> <dark_gray>(<throttled> zpožděno, <tracked> sledováno)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entit v <white><chunks></white> chuncích
+    total: <dark_gray> • <gray>Celkem:</gray> <white><entities></white> entit v <white><chunks></white> chuncích
+  chunks:
+    header: <prefix><gray>Chunky s nejvíce entitami (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entit
+    empty: <prefix><yellow>Ve světě <world> nejsou načteny žádné entity.</yellow>
+    all-worlds: všechny světy
+  unknown-world: '<prefix><red>Svet nenalezen: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Počty entit nejsou na Folia dostupné; kontrola po chuncích vyžaduje Paper.</yellow>
+  enabled: zapnuto
+  disabled: vypnuto

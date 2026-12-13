@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>आपका बैलेंस: <white><amount></white></gray>'
+  balance-other: '<prefix><gray><player> का बैलेंस: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>आपने <amount> भेजे।</green> <gray>(<player> को मिलेगा: <white><received></white>, कर: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> ने आपको <amount> भेजे।</green>
+  pay-insufficient: '<prefix><red>अपर्याप्त धन। आवश्यक: <white><amount></white>, उपलब्ध: <white><balance></white></red>'
+  pay-self: <prefix><red>आप स्वयं को भुगतान नहीं कर सकते।</red>
+  pay-min: '<prefix><red>न्यूनतम स्थानांतरण राशि: <white><min></white></red>'
+  pay-failed: <prefix><red>स्थानांतरण पूरा नहीं हो सका।</red>
+  baltop-header: <prefix><gray>सबसे अमीर खिलाड़ी:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>अभी कोई खाता पंजीकृत नहीं है।</yellow>
+  admin-give: <prefix><green><player> को <amount> जोड़े गए।</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green><player> से <amount> घटाए गए।</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green><player> का बैलेंस <amount> पर सेट किया गया।</green>
+  admin-reset: <prefix><green><player> का बैलेंस रीसेट किया गया।</green>
+  admin-failed: '<prefix><red>कार्रवाई विफल। <player> का बैलेंस: <white><balance></white></red>'

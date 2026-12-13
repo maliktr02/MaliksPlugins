@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Použití: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Zpráva anti-cheatu:</gray>
+    state: '<dark_gray> • <gray>Kontroly:</gray> <white><state></white> <dark_gray>(vypnuté světy: <worlds>)</dark_gray>'
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automatický trest:</gray> <white><state></white> <dark_gray>(<type> po <level> označeních)</dark_gray>
+    total: <dark_gray> • <gray>Porušení od spuštění:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Tvé úrovně:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Nedávná porušení hráče <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(úroveň <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Pro hráče <white><player></white> nejsou zaznamenána žádná porušení.</yellow>
+    unknown: '<prefix><red>Hráč nenalezen: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Všechny úrovně porušení hráče <white><player></white> byly vymazány.</green>
+  alerts:
+    enabled: <prefix><green>Upozornění pro personál zapnuta.</green>
+    disabled: <prefix><yellow>Upozornění pro personál vypnuta.</yellow>
+    players-only: <prefix><red>Pouze hráči mohou přepínat svá vlastní upozornění.</red>
+  alert: <prefix><red><player></red> <gray>selhal</gray> <white><check></white> <dark_gray>(<detail>, úroveň <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Automatický trest za <check>.</red>
+  enabled: zapnuto
+  disabled: vypnuto

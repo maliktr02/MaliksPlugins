@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Käyttö: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Huijauksentorjuntaraportti:</gray>
+    state: <dark_gray> • <gray>Tarkistukset:</gray> <white><state></white> <dark_gray>(<worlds> poistettua maailmaa)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automaattinen rangaistus:</gray> <white><state></white> <dark_gray>(<type> <level> merkinnän jälkeen)</dark_gray>
+    total: <dark_gray> • <gray>Rikkomukset käynnistyksestä:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Tasosi:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Pelaajan <white><player></white> viimeisimmät rikkomukset:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(taso <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Pelaajalle <white><player></white> ei ole kirjattu rikkomuksia.</yellow>
+    unknown: '<prefix><red>Pelaajaa ei löytynyt: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Kaikki pelaajan <white><player></white> rikkomustasot on tyhjennetty.</green>
+  alerts:
+    enabled: <prefix><green>Henkilökunnan hälytykset käytössä.</green>
+    disabled: <prefix><yellow>Henkilökunnan hälytykset poissa käytöstä.</yellow>
+    players-only: <prefix><red>Vain pelaajat voivat vaihtaa omia hälytyksiään.</red>
+  alert: <prefix><red><player></red> <gray>epäonnistui</gray> <white><check></white> <dark_gray>(<detail>, taso <level>)</dark_gray>
+  punished:
+    auto: '<prefix><red>Automaattinen rangaistus: <check>.</red>'
+  enabled: päällä
+  disabled: pois

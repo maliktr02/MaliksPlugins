@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Gebruik: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Anti-cheatrapport:</gray>
+    state: <dark_gray> • <gray>Controles:</gray> <white><state></white> <dark_gray>(<worlds> uitgeschakelde werelden)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automatische straf:</gray> <white><state></white> <dark_gray>(<type> na <level> meldingen)</dark_gray>
+    total: <dark_gray> • <gray>Overtredingen sinds de start:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Jouw niveaus:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Recente overtredingen van <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(niveau <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Geen overtredingen geregistreerd voor <white><player></white>.</yellow>
+    unknown: '<prefix><red>Speler niet gevonden: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Alle overtredingsniveaus van <white><player></white> gewist.</green>
+  alerts:
+    enabled: <prefix><green>Meldingen voor personeel ingeschakeld.</green>
+    disabled: <prefix><yellow>Meldingen voor personeel uitgeschakeld.</yellow>
+    players-only: <prefix><red>Alleen spelers kunnen hun eigen meldingen aanpassen.</red>
+  alert: <prefix><red><player></red> <gray>faalde</gray> <white><check></white> <dark_gray>(<detail>, niveau <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Automatische straf voor <check>.</red>
+  enabled: aan
+  disabled: uit

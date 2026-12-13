@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Je saldo: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Saldo van <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Je hebt <amount> verzonden.</green> <gray>(<player> ontvangt: <white><received></white>, belasting: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> heeft je <amount> gestuurd.</green>
+  pay-insufficient: '<prefix><red>Onvoldoende saldo. Vereist: <white><amount></white>, beschikbaar: <white><balance></white></red>'
+  pay-self: <prefix><red>Je kunt jezelf niet betalen.</red>
+  pay-min: '<prefix><red>Minimaal overdrachtsbedrag: <white><min></white></red>'
+  pay-failed: <prefix><red>De overdracht kon niet worden voltooid.</red>
+  baltop-header: <prefix><gray>Rijkste spelers:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Er zijn nog geen accounts geregistreerd.</yellow>
+  admin-give: <prefix><green><amount> toegevoegd aan <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green><amount> afgenomen van <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Saldo van <player> ingesteld op <amount>.</green>
+  admin-reset: <prefix><green>Saldo van <player> gereset.</green>
+  admin-failed: '<prefix><red>Bewerking mislukt. Saldo van <player>: <white><balance></white></red>'

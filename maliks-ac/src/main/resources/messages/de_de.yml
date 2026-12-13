@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Verwendung: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Anti-Cheat-Bericht:</gray>
+    state: <dark_gray> • <gray>Prüfungen:</gray> <white><state></white> <dark_gray>(<worlds> deaktivierte Welten)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automatische Strafe:</gray> <white><state></white> <dark_gray>(<type> nach <level> Markierungen)</dark_gray>
+    total: <dark_gray> • <gray>Verstöße seit dem Start:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Deine Stufen:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Letzte Verstöße von <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(Stufe <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Für <white><player></white> sind keine Verstöße erfasst.</yellow>
+    unknown: '<prefix><red>Spieler nicht gefunden: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Alle Verstoßstufen von <white><player></white> wurden gelöscht.</green>
+  alerts:
+    enabled: <prefix><green>Team-Hinweise aktiviert.</green>
+    disabled: <prefix><yellow>Team-Hinweise deaktiviert.</yellow>
+    players-only: <prefix><red>Nur Spieler können ihre eigenen Hinweise umschalten.</red>
+  alert: <prefix><red><player></red> <gray>ist gescheitert an</gray> <white><check></white> <dark_gray>(<detail>, Stufe <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Automatische Strafe für <check>.</red>
+  enabled: an
+  disabled: aus

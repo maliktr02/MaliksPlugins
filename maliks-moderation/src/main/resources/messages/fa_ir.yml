@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>بازیکن پیدا نشد: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>استفاده: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>استفاده: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>استفاده: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>استفاده: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>استفاده: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>استفاده: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>استفاده: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>استفاده: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>استفاده: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>استفاده: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>استفاده: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>مدت نامعتبر: <white><input></white></red> <gray><white>1d12h</white>، <white>30m</white> یا <white>2w</white> را امتحان کنید.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> به دلیل <white><reason></white> مسدود شد.</green> <gray>(<duration>، ID <id>)</gray>
+    notify: <prefix><red><actor> <white><player></white> را مسدود کرد</red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>شما از این سرور مسدود شده‌اید.</red>\n<gray>دلیل: <white><reason></white></gray>\n<gray>انقضا: <white><duration></white></gray>\n<gray>شناسه مسدودی: <white><id></white></gray>"
+    kick: <red>شما از این سرور مسدود شده‌اید.</red>
+  mute:
+    applied: <prefix><green><white><player></white> به دلیل <white><reason></white> بی‌صدا شد.</green> <gray>(<duration>، ID <id>)</gray>
+    notify: <prefix><yellow><actor> <white><player></white> را بی‌صدا کرد</yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>شما بی‌صدا شده‌اید:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>شما بی‌صدا هستید.</red> <gray>باقی‌مانده: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>مسدودی <white><player></white> برداشته شد.</green>
+    not-banned: <prefix><yellow><player> مسدود نیست.</yellow>
+  unmute:
+    done: <prefix><green>بی‌صدایی <white><player></white> برداشته شد.</green>
+    not-muted: <prefix><yellow><player> بی‌صدا نیست.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> اخراج شد:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> <white><player></white> را اخراج کرد</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>شما از سرور اخراج شدید.</red>\n<gray>دلیل: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> اخطار گرفت:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> به <white><player></white> اخطار داد</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>شما اخطار دریافت کردید:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>اخطارهای <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> هیچ اخطاری ندارد.</green>
+  history:
+    header: <prefix><gray>تاریخچه <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> هیچ مجازات ثبت‌شده‌ای ندارد.</green>
+  filter:
+    blocked-word: <prefix><red>این پیام شامل یک کلمه مسدودشده است.</red>
+    blocked-link: <prefix><red>لینک‌ها در چت مجاز نیستند.</red>
+    caps: <prefix><red>لطفاً همه چیز را با حروف بزرگ ننویسید.</red>
+    spam: <prefix><red>آرام‌تر، شما پیام‌ها را خیلی سریع می‌فرستید.</red>
+    auto-mute-reason: 'بی‌صدا کردن خودکار: هرزنامه چت'
+  active: فعال
+  expired: منقضی شده
+  revoked: لغو شده
+  permanent: دائمی

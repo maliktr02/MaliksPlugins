@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>استفاده: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>گزارش ضد تقلب:</gray>
+    state: <dark_gray> • <gray>بررسی‌ها:</gray> <white><state></white> <dark_gray>(<worlds> دنیای غیرفعال)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>مجازات خودکار:</gray> <white><state></white> <dark_gray>(<type> پس از <level> نشانه)</dark_gray>
+    total: <dark_gray> • <gray>تخلف‌ها از زمان راه‌اندازی:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>سطوح شما:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>تخلف‌های اخیر <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(سطح <level>، <time>)</dark_gray>
+    empty: <prefix><yellow>هیچ تخلفی برای <white><player></white> ثبت نشده است.</yellow>
+    unknown: '<prefix><red>بازیکن پیدا نشد: <white><name></white></red>'
+  reset:
+    done: <prefix><green>همه سطوح تخلف <white><player></white> پاک شد.</green>
+  alerts:
+    enabled: <prefix><green>هشدارهای کارکنان فعال شد.</green>
+    disabled: <prefix><yellow>هشدارهای کارکنان غیرفعال شد.</yellow>
+    players-only: <prefix><red>فقط بازیکنان می‌توانند هشدارهای خود را تغییر دهند.</red>
+  alert: <prefix><red><player></red> <gray>ناموفق بود در</gray> <white><check></white> <dark_gray>(<detail>، سطح <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>مجازات خودکار برای <check>.</red>
+  enabled: روشن
+  disabled: خاموش

@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Upotreba: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Izvješće protiv varanja:</gray>
+    state: <dark_gray> • <gray>Provjere:</gray> <white><state></white> <dark_gray>(<worlds> onemogućenih svjetova)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Automatska kazna:</gray> <white><state></white> <dark_gray>(<type> nakon <level> oznaka)</dark_gray>
+    total: <dark_gray> • <gray>Kršenja od pokretanja:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Tvoje razine:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Nedavna kršenja igrača <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(razina <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Nema zabilježenih kršenja za <white><player></white>.</yellow>
+    unknown: '<prefix><red>Igrač nije pronađen: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Obrisane su sve razine kršenja igrača <white><player></white>.</green>
+  alerts:
+    enabled: <prefix><green>Upozorenja za osoblje uključena.</green>
+    disabled: <prefix><yellow>Upozorenja za osoblje isključena.</yellow>
+    players-only: <prefix><red>Samo igrači mogu mijenjati vlastita upozorenja.</red>
+  alert: <prefix><red><player></red> <gray>nije prošao</gray> <white><check></white> <dark_gray>(<detail>, razina <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Automatska kazna zbog <check>.</red>
+  enabled: uključeno
+  disabled: isključeno

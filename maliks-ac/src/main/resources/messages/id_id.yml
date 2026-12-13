@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Penggunaan: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Laporan anti-cheat:</gray>
+    state: <dark_gray> • <gray>Pemeriksaan:</gray> <white><state></white> <dark_gray>(<worlds> dunia dinonaktifkan)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Hukuman otomatis:</gray> <white><state></white> <dark_gray>(<type> setelah <level> tanda)</dark_gray>
+    total: <dark_gray> • <gray>Pelanggaran sejak mulai:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Level Anda:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Pelanggaran terbaru <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(level <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Tidak ada pelanggaran tercatat untuk <white><player></white>.</yellow>
+    unknown: '<prefix><red>Pemain tidak ditemukan: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Semua level pelanggaran <white><player></white> telah dihapus.</green>
+  alerts:
+    enabled: <prefix><green>Peringatan staf diaktifkan.</green>
+    disabled: <prefix><yellow>Peringatan staf dinonaktifkan.</yellow>
+    players-only: <prefix><red>Hanya pemain yang dapat mengubah peringatan mereka sendiri.</red>
+  alert: <prefix><red><player></red> <gray>gagal</gray> <white><check></white> <dark_gray>(<detail>, level <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Hukuman otomatis untuk <check>.</red>
+  enabled: aktif
+  disabled: nonaktif

@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>残高: <white><amount></white></gray>'
+  balance-other: '<prefix><gray><player> の残高: <white><amount></white></gray>'
+  pay-sent: '<prefix><green><amount> を送金しました。</green> <gray>(<player> の受取額: <white><received></white>、手数料: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> が <amount> を送金しました。</green>
+  pay-insufficient: '<prefix><red>残高が不足しています。必要額: <white><amount></white>、利用可能額: <white><balance></white></red>'
+  pay-self: <prefix><red>自分自身に支払うことはできません。</red>
+  pay-min: '<prefix><red>最低送金額: <white><min></white></red>'
+  pay-failed: <prefix><red>送金を完了できませんでした。</red>
+  baltop-header: <prefix><gray>最も裕福なプレイヤー:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>登録済みのアカウントはまだありません。</yellow>
+  admin-give: <prefix><green><player> に <amount> を追加しました。</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green><player> から <amount> を差し引きました。</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green><player> の残高を <amount> に設定しました。</green>
+  admin-reset: <prefix><green><player> の残高をリセットしました。</green>
+  admin-failed: '<prefix><red>操作に失敗しました。<player> の残高: <white><balance></white></red>'

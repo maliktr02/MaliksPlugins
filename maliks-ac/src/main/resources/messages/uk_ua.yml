@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Використання: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Звіт анти-чіту:</gray>
+    state: <dark_gray> • <gray>Перевірки:</gray> <white><state></white> <dark_gray>(<worlds> вимкнених світів)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Автоматичне покарання:</gray> <white><state></white> <dark_gray>(<type> після <level> позначок)</dark_gray>
+    total: <dark_gray> • <gray>Порушень із запуску:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Ваші рівні:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Останні порушення <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(рівень <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Для <white><player></white> порушень не записано.</yellow>
+    unknown: '<prefix><red>Гравця не знайдено: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Усі рівні порушень <white><player></white> скинуто.</green>
+  alerts:
+    enabled: <prefix><green>Сповіщення для персоналу увімкнено.</green>
+    disabled: <prefix><yellow>Сповіщення для персоналу вимкнено.</yellow>
+    players-only: <prefix><red>Лише гравці можуть перемикати власні сповіщення.</red>
+  alert: <prefix><red><player></red> <gray>провалив</gray> <white><check></white> <dark_gray>(<detail>, рівень <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Автоматичне покарання за <check>.</red>
+  enabled: увімкнено
+  disabled: вимкнено

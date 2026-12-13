@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Tvoje stanje: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Stanje igrača <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Poslao si <amount>.</green> <gray>(<player> prima: <white><received></white>, porez: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> ti je poslao <amount>.</green>
+  pay-insufficient: '<prefix><red>Nedovoljno sredstava. Potrebno: <white><amount></white>, dostupno: <white><balance></white></red>'
+  pay-self: <prefix><red>Ne možeš platiti sam sebi.</red>
+  pay-min: '<prefix><red>Najmanji iznos prijenosa: <white><min></white></red>'
+  pay-failed: <prefix><red>Prijenos nije mogao biti dovršen.</red>
+  baltop-header: <prefix><gray>Najbogatiji igrači:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Još nema registriranih računa.</yellow>
+  admin-give: <prefix><green>Dodano <amount> igraču <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Oduzeto <amount> igraču <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Stanje igrača <player> postavljeno na <amount>.</green>
+  admin-reset: <prefix><green>Stanje igrača <player> resetirano.</green>
+  admin-failed: '<prefix><red>Radnja nije uspjela. Stanje igrača <player>: <white><balance></white></red>'

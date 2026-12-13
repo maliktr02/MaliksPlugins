@@ -19,7 +19,8 @@ database, so there is no schema to migrate.
   counts.
 - `/opt chunks [world]` listing the ten chunks with the most entities.
 - `OptService` API for other modules that want the same numbers.
-- English and Turkish messages, English by default.
+- Bundled messages in all 31 locales, English (`en_us`) by default; players see their own client
+  language when `messages.player-locale` is enabled.
 
 ## Installation
 

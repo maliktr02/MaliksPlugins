@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Uso: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Relatório de desempenho:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(pico <peak> em <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Limites de entidades:</gray> <white><state></white> <dark_gray>(<blocked> spawns bloqueados)</dark_gray>
+    hoppers: <dark_gray> • <gray>Limitação de funis:</gray> <white><state></white> <dark_gray>(<throttled> atrasados, <tracked> rastreados)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entidades em <white><chunks></white> chunks
+    total: <dark_gray> • <gray>Total:</gray> <white><entities></white> entidades em <white><chunks></white> chunks
+  chunks:
+    header: <prefix><gray>Chunks com mais entidades (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entidades
+    empty: <prefix><yellow>Nenhuma entidade está carregada em <world>.</yellow>
+    all-worlds: todos os mundos
+  unknown-world: '<prefix><red>Mundo não encontrado: <white><name></white></red>'
+  folia-entities: <prefix><yellow>As contagens de entidades não estão disponíveis no Folia; a inspeção por chunk exige Paper.</yellow>
+  enabled: ativado
+  disabled: desativado

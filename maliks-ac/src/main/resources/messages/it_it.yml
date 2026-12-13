@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Utilizzo: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Rapporto anticheat:</gray>
+    state: <dark_gray> • <gray>Controlli:</gray> <white><state></white> <dark_gray>(<worlds> mondi disattivati)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Punizione automatica:</gray> <white><state></white> <dark_gray>(<type> dopo <level> segnalazioni)</dark_gray>
+    total: <dark_gray> • <gray>Violazioni dall'avvio:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>I tuoi livelli:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Violazioni recenti di <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(livello <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Nessuna violazione registrata per <white><player></white>.</yellow>
+    unknown: '<prefix><red>Giocatore non trovato: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Azzerati tutti i livelli di violazione di <white><player></white>.</green>
+  alerts:
+    enabled: <prefix><green>Avvisi per lo staff attivati.</green>
+    disabled: <prefix><yellow>Avvisi per lo staff disattivati.</yellow>
+    players-only: <prefix><red>Solo i giocatori possono attivare o disattivare i propri avvisi.</red>
+  alert: <prefix><red><player></red> <gray>ha fallito</gray> <white><check></white> <dark_gray>(<detail>, livello <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Punizione automatica per <check>.</red>
+  enabled: attivato
+  disabled: disattivato

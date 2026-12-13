@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Upotreba: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Izvješće o izvedbi:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(vrh <peak> tijekom <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Ograničenja entiteta:</gray> <white><state></white> <dark_gray>(<blocked> spawnova blokirano)</dark_gray>
+    hoppers: <dark_gray> • <gray>Ograničenje lijevka:</gray> <white><state></white> <dark_gray>(<throttled> odgođeno, <tracked> praćeno)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entiteta u <white><chunks></white> chunkova
+    total: <dark_gray> • <gray>Ukupno:</gray> <white><entities></white> entiteta u <white><chunks></white> chunkova
+  chunks:
+    header: <prefix><gray>Chunkovi s najviše entiteta (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entiteta
+    empty: <prefix><yellow>U svijetu <world> nema učitanih entiteta.</yellow>
+    all-worlds: svi svjetovi
+  unknown-world: '<prefix><red>Svijet nije pronađen: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Brojanje entiteta nije dostupno na Folia; provjera po chunku zahtijeva Paper.</yellow>
+  enabled: uključeno
+  disabled: isključeno

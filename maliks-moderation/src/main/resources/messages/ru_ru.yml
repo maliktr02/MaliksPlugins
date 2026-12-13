@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Игрок не найден: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Использование: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Использование: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Использование: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Использование: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Использование: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Использование: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Использование: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Использование: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Использование: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Использование: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Использование: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Неверная длительность: <white><input></white></red> <gray>Попробуйте <white>1d12h</white>, <white>30m</white> или <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> забанен за <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> забанил <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Вы забанены на этом сервере.</red>\n<gray>Причина: <white><reason></white></gray>\n<gray>Истекает: <white><duration></white></gray>\n<gray>ID бана: <white><id></white></gray>"
+    kick: <red>Вы забанены на этом сервере.</red>
+  mute:
+    applied: <prefix><green><white><player></white> заглушён за <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> заглушил <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Вы заглушены:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Вы заглушены.</red> <gray>Осталось: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Бан <white><player></white> снят.</green>
+    not-banned: <prefix><yellow><player> не забанен.</yellow>
+  unmute:
+    done: <prefix><green>Заглушение <white><player></white> снято.</green>
+    not-muted: <prefix><yellow><player> не заглушён.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> выгнан:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> выгнал <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Вы выгнаны с сервера.</red>\n<gray>Причина: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> предупреждён:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> предупредил <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Вы получили предупреждение:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Предупреждения <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green>У <player> нет предупреждений.</green>
+  history:
+    header: <prefix><gray>История <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green>У <player> нет записанных наказаний.</green>
+  filter:
+    blocked-word: <prefix><red>Это сообщение содержит запрещённое слово.</red>
+    blocked-link: <prefix><red>Ссылки в чате запрещены.</red>
+    caps: <prefix><red>Пожалуйста, не пишите всё заглавными буквами.</red>
+    spam: <prefix><red>Помедленнее, вы отправляете сообщения слишком быстро.</red>
+    auto-mute-reason: 'Автоматическое заглушение: спам в чате'
+  active: активен
+  expired: истёк
+  revoked: отозван
+  permanent: навсегда

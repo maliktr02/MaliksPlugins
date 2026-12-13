@@ -70,7 +70,7 @@ public final class ChatListener implements Listener {
 		Optional<Long> expiry = plugin.service().muteExpiresAt(uuid);
 		String remaining = expiry.filter(value -> value != Long.MAX_VALUE).map(
 				value -> DurationParser.format(Duration.ofMillis(Math.max(0L, value - System.currentTimeMillis()))))
-				.orElse(plugin.messages().raw("moderation.permanent"));
+				.orElse(plugin.messages().raw(player, "moderation.permanent"));
 		plugin.messages().send(player, "moderation.mute.denied", Placeholder.of("remaining", remaining));
 	}
 
@@ -85,9 +85,9 @@ public final class ChatListener implements Listener {
 		plugin.service().apply(request).thenAccept(punishment -> plugin.scheduler().runSync(() -> {
 			plugin.notifyStaff("moderation.mute.notify", Placeholder.of("actor", "Chat filter"),
 					Placeholder.of("player", player.getName()), Placeholder.of("reason", punishment.reason()),
-					Placeholder.of("duration", plugin.durationText(Duration.ofSeconds(seconds))));
+					Placeholder.of("duration", plugin.durationText(player, Duration.ofSeconds(seconds))));
 			plugin.messages().send(player, "moderation.mute.received", Placeholder.of("reason", punishment.reason()),
-					Placeholder.of("duration", plugin.durationText(Duration.ofSeconds(seconds))));
+					Placeholder.of("duration", plugin.durationText(player, Duration.ofSeconds(seconds))));
 		}));
 	}
 }

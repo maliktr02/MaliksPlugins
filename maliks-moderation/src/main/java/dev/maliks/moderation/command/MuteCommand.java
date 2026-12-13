@@ -57,6 +57,7 @@ public final class MuteCommand implements CommandExecutor, TabCompleter {
 			}
 			reasonFrom = 2;
 		}
+		Duration muteDuration = duration;
 
 		Optional<CommandSupport.Target> resolved = CommandSupport.resolveTarget(args[0]);
 		if (resolved.isEmpty()) {
@@ -65,22 +66,22 @@ public final class MuteCommand implements CommandExecutor, TabCompleter {
 		}
 		CommandSupport.Target target = resolved.get();
 		String reason = CommandSupport.reason(args, reasonFrom, plugin.settings());
-		String durationText = plugin.durationText(duration);
 		PunishmentRequest request = new PunishmentRequest(PunishmentType.MUTE, target.uuid(), target.name(),
 				CommandSupport.actorUuid(sender), CommandSupport.actorName(sender), reason, duration);
 
 		plugin.service().apply(request).thenAccept(punishment -> plugin.scheduler().runSync(() -> {
 			plugin.messages().send(sender, "moderation.mute.applied", Placeholder.of("player", target.name()),
-					Placeholder.of("reason", reason), Placeholder.of("duration", durationText),
+					Placeholder.of("reason", reason),
+					Placeholder.of("duration", plugin.durationText(sender, muteDuration)),
 					Placeholder.of("id", punishment.id()));
 			plugin.notifyStaff("moderation.mute.notify", Placeholder.of("actor", CommandSupport.actorName(sender)),
 					Placeholder.of("player", target.name()), Placeholder.of("reason", reason),
-					Placeholder.of("duration", durationText));
+					Placeholder.of("duration", plugin.durationText(muteDuration)));
 
 			Player online = Bukkit.getPlayer(target.uuid());
 			if (online != null) {
 				plugin.messages().send(online, "moderation.mute.received", Placeholder.of("reason", reason),
-						Placeholder.of("duration", durationText));
+						Placeholder.of("duration", plugin.durationText(online, muteDuration)));
 			}
 		}));
 		return true;

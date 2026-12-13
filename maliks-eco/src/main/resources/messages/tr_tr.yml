@@ -1,17 +1,17 @@
 eco:
-  balance: '<prefix><gray>Bakiyen: <white><amount></white></gray>'
+  balance: '<prefix><gray>Bakiyeniz: <white><amount></white></gray>'
   balance-other: '<prefix><gray><player> bakiyesi: <white><amount></white></gray>'
-  pay-sent: '<prefix><green><amount> gönderdin.</green> <gray>(<player> alır: <white><received></white>, vergi: <white><tax></white>)</gray>'
-  pay-received: '<prefix><green><player> sana <amount> gönderdi.</green>'
+  pay-sent: '<prefix><green><amount> gönderdiniz.</green> <gray>(<player> alır: <white><received></white>, vergi: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> size <amount> gönderdi.</green>
   pay-insufficient: '<prefix><red>Yetersiz bakiye. Gerekli: <white><amount></white>, mevcut: <white><balance></white></red>'
-  pay-self: '<prefix><red>Kendine para gönderemezsin.</red>'
+  pay-self: <prefix><red>Kendinize ödeme yapamazsınız.</red>
   pay-min: '<prefix><red>Minimum transfer tutarı: <white><min></white></red>'
-  pay-failed: '<prefix><red>Transfer tamamlanamadı.</red>'
-  baltop-header: '<prefix><gray>En zengin oyuncular:</gray>'
-  baltop-line: '<dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>'
-  baltop-empty: '<prefix><yellow>Henüz kayıtlı hesap yok.</yellow>'
-  admin-give: '<prefix><green><player> hesabına <amount> eklendi.</green> <gray>(<balance>)</gray>'
-  admin-take: '<prefix><green><player> hesabından <amount> alındı.</green> <gray>(<balance>)</gray>'
-  admin-set: '<prefix><green><player> bakiyesi <amount> olarak ayarlandı.</green>'
-  admin-reset: '<prefix><green><player> bakiyesi sıfırlandı.</green>'
-  admin-failed: '<prefix><red>İşlem uygulanamadı. <player> bakiyesi: <white><balance></white></red>'
+  pay-failed: <prefix><red>Transfer tamamlanamadı.</red>
+  baltop-header: <prefix><gray>En zengin oyuncular:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Henüz kayıtlı hesap yok.</yellow>
+  admin-give: <prefix><green><player> oyuncusuna <amount> eklendi.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green><player> oyuncusundan <amount> alındı.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green><player> bakiyesi <amount> olarak ayarlandı.</green>
+  admin-reset: <prefix><green><player> bakiyesi sıfırlandı.</green>
+  admin-failed: '<prefix><red>İşlem başarısız. <player> bakiyesi: <white><balance></white></red>'

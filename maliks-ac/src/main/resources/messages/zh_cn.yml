@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: <prefix><gray>用法：<white>/ac <status|violations|reset|alerts|reload></white></gray>
+  status:
+    header: <prefix><gray>反作弊报告：</gray>
+    state: <dark_gray> • <gray>检查项：</gray> <white><state></white> <dark_gray>（<worlds> 个已禁用世界）</dark_gray>
+    tps: <dark_gray> • <gray>TPS：</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>自动处罚：</gray> <white><state></white> <dark_gray>（<level> 次标记后 <type>）</dark_gray>
+    total: <dark_gray> • <gray>自启动以来的违规：</gray> <white><total></white>
+    levels: <dark_gray> • <gray>你的等级：</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray><white><player></white> 的近期违规：</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>（等级 <level>，<time>）</dark_gray>
+    empty: <prefix><yellow><white><player></white> 没有违规记录。</yellow>
+    unknown: <prefix><red>未找到玩家：<white><name></white></red>
+  reset:
+    done: <prefix><green>已清除 <white><player></white> 的所有违规等级。</green>
+  alerts:
+    enabled: <prefix><green>工作人员提醒已启用。</green>
+    disabled: <prefix><yellow>工作人员提醒已禁用。</yellow>
+    players-only: <prefix><red>只有玩家可以切换自己的提醒。</red>
+  alert: <prefix><red><player></red> <gray>未通过</gray> <white><check></white> <dark_gray>（<detail>，等级 <level>）</dark_gray>
+  punished:
+    auto: <prefix><red>因 <check> 触发自动处罚。</red>
+  enabled: 已启用
+  disabled: 已禁用

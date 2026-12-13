@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Saldo Anda: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Saldo <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Anda mengirim <amount>.</green> <gray>(<player> menerima: <white><received></white>, pajak: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> mengirim Anda <amount>.</green>
+  pay-insufficient: '<prefix><red>Dana tidak cukup. Dibutuhkan: <white><amount></white>, tersedia: <white><balance></white></red>'
+  pay-self: <prefix><red>Anda tidak dapat membayar diri sendiri.</red>
+  pay-min: '<prefix><red>Jumlah transfer minimum: <white><min></white></red>'
+  pay-failed: <prefix><red>Transfer tidak dapat diselesaikan.</red>
+  baltop-header: <prefix><gray>Pemain terkaya:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Belum ada akun yang terdaftar.</yellow>
+  admin-give: <prefix><green>Menambahkan <amount> ke <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Mengambil <amount> dari <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Saldo <player> diatur ke <amount>.</green>
+  admin-reset: <prefix><green>Saldo <player> direset.</green>
+  admin-failed: '<prefix><red>Operasi gagal. Saldo <player>: <white><balance></white></red>'

@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Употреба: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Доклад за анти-чит:</gray>
+    state: <dark_gray> • <gray>Проверки:</gray> <white><state></white> <dark_gray>(<worlds> изключени светове)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Автоматично наказание:</gray> <white><state></white> <dark_gray>(<type> след <level> сигнала)</dark_gray>
+    total: <dark_gray> • <gray>Нарушения от стартирането:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Вашите нива:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Последни нарушения на <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(ниво <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Няма записани нарушения за <white><player></white>.</yellow>
+    unknown: '<prefix><red>Играчът не е намерен: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Всички нива на нарушения на <white><player></white> са изчистени.</green>
+  alerts:
+    enabled: <prefix><green>Известията за екипа са включени.</green>
+    disabled: <prefix><yellow>Известията за екипа са изключени.</yellow>
+    players-only: <prefix><red>Само играчи могат да превключват собствените си известия.</red>
+  alert: <prefix><red><player></red> <gray>се провали</gray> <white><check></white> <dark_gray>(<detail>, ниво <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Автоматично наказание за <check>.</red>
+  enabled: включено
+  disabled: изключено

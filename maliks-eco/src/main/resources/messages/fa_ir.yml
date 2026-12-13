@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>موجودی شما: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>موجودی <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>شما <amount> فرستادید.</green> <gray>(<player> دریافت می‌کند: <white><received></white>، مالیات: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> مبلغ <amount> به شما فرستاد.</green>
+  pay-insufficient: '<prefix><red>موجودی ناکافی. مورد نیاز: <white><amount></white>، موجود: <white><balance></white></red>'
+  pay-self: <prefix><red>نمی‌توانید به خودتان پرداخت کنید.</red>
+  pay-min: '<prefix><red>حداقل مبلغ انتقال: <white><min></white></red>'
+  pay-failed: <prefix><red>انتقال کامل نشد.</red>
+  baltop-header: <prefix><gray>ثروتمندترین بازیکنان:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>هنوز هیچ حسابی ثبت نشده است.</yellow>
+  admin-give: <prefix><green><amount> به <player> اضافه شد.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green><amount> از <player> کسر شد.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>موجودی <player> روی <amount> تنظیم شد.</green>
+  admin-reset: <prefix><green>موجودی <player> بازنشانی شد.</green>
+  admin-failed: '<prefix><red>عملیات ناموفق بود. موجودی <player>: <white><balance></white></red>'

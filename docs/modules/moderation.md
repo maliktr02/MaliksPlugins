@@ -20,7 +20,8 @@ running without storage.
 - `PunishmentService` API plus `PunishmentAppliedEvent` / `PunishmentRevokedEvent`, so an
   anti-cheat or a web panel can punish players without bypassing caches or events.
 - Schema migration for SQLite, MySQL/MariaDB and PostgreSQL.
-- Bundled English and Turkish messages, English by default.
+- Bundled messages in all 31 locales, English (`en_us`) by default; players see their own client
+  language when `messages.player-locale` is enabled.
 
 ## Installation
 

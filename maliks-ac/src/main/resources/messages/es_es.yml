@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Uso: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Informe antitrampas:</gray>
+    state: <dark_gray> • <gray>Comprobaciones:</gray> <white><state></white> <dark_gray>(<worlds> mundos desactivados)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Castigo automático:</gray> <white><state></white> <dark_gray>(<type> tras <level> marcas)</dark_gray>
+    total: <dark_gray> • <gray>Infracciones desde el inicio:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Tus niveles:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Infracciones recientes de <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(nivel <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>No hay infracciones registradas para <white><player></white>.</yellow>
+    unknown: '<prefix><red>Jugador no encontrado: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Se borraron todos los niveles de infracción de <white><player></white>.</green>
+  alerts:
+    enabled: <prefix><green>Avisos para el personal activados.</green>
+    disabled: <prefix><yellow>Avisos para el personal desactivados.</yellow>
+    players-only: <prefix><red>Solo los jugadores pueden cambiar sus propios avisos.</red>
+  alert: <prefix><red><player></red> <gray>falló</gray> <white><check></white> <dark_gray>(<detail>, nivel <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Castigo automático por <check>.</red>
+  enabled: activado
+  disabled: desactivado

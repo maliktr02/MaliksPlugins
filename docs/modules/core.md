@@ -44,7 +44,8 @@ storage:
   sqlite-file: data.db
 
 messages:
-  locale: en   # en | tr
+  locale: en_us
+  player-locale: true
 
 debug: false
 ```
@@ -54,7 +55,8 @@ debug: false
 | `storage.type` | `sqlite`, `mysql` or `postgres`. `mariadb` is accepted and uses the MySQL driver. |
 | `storage.pool-size` | HikariCP connection pool size. Keep it small; a plugin rarely needs more than 10. |
 | `storage.sqlite-file` | SQLite file name, relative to the plugin data folder. |
-| `messages.locale` | `en` (default) or `tr`. Modules ship their own `messages/<locale>.yml`. |
+| `messages.locale` | Default locale for the console and for players without a bundled translation. Defaults to `en_us`; the suite ships 31 locales. |
+| `messages.player-locale` | `true` shows each player messages in their own client language. `false` uses `messages.locale` for everybody. |
 | `debug` | Verbose logging. |
 
 > Changing `storage.type` requires a server restart. `/maliks reload` only reloads configuration
@@ -162,10 +164,19 @@ api.messages().register(this); // loads messages/<locale>.yml from the jar
 
 api.messages().send(sender, "eco.balance", Placeholder.of("amount", "1,250.00"));
 Component line = api.messages().get("eco.balance", Placeholder.of("amount", "1,250.00"));
+
+Component turkish = api.messages().get("tr_tr", "eco.balance", Placeholder.of("amount", "1,250.00"));
+String resolved = api.messages().resolveLocale(sender);
 ```
 
 Messages are MiniMessage components. The `prefix` key is shared by every module. Prefix your own
 keys with the module name (`eco.`, `mod.`, `ac.`) so two modules can never collide on one key.
+
+`send(sender, ...)` and `get(sender, ...)` resolve the sender's locale: a player's client locale when
+`messages.player-locale` is enabled, otherwise the configured default. Use `get(locale, ...)` when you
+need a specific language, for example to render a value that a staff member will read. A key that is
+missing in the selected locale falls back to its language alias, then the default locale, then
+`en_us`.
 
 `register(Plugin)` merges the jar defaults with an optional override file in the plugin data
 folder, so server owners can edit text without rebuilding the jar. Calling `reload()` re-reads every
@@ -222,6 +233,7 @@ half-initialised core.
 | --- | --- |
 | A module logs "MaliksCore not found" | The module was installed without Core, or Core failed to enable. Check the log above the message. |
 | `doctor` reports storage as unhealthy | Wrong credentials, unreachable host, or a firewall. Verify the `storage` block first. |
-| Turkish characters render incorrectly | Save `config.yml` and message files as UTF-8 (no BOM). |
+| Non-Latin characters render incorrectly | Save `config.yml` and message files as UTF-8 (no BOM). Bundled locale files are shipped as UTF-8. |
+| A player sees the default language | The client locale has no bundled translation, or `messages.player-locale` is `false`. Check `resolveLocale` and the locale list above. |
 | MySQL reports `Unknown database` | Create the database first; the plugin creates tables, not databases. |
 | Migrations keep re-running | The `maliks_schema_migrations` table was dropped or the database was switched. Restore a backup before restarting. |

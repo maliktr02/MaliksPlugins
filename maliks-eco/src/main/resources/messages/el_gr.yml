@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Το υπόλοιπό σου: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Υπόλοιπο του <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Έστειλες <amount>.</green> <gray>(<player> λαμβάνει: <white><received></white>, φόρος: <white><tax></white>)</gray>'
+  pay-received: <prefix><green>Ο <player> σου έστειλε <amount>.</green>
+  pay-insufficient: '<prefix><red>Ανεπαρκή κεφάλαια. Απαιτείται: <white><amount></white>, διαθέσιμο: <white><balance></white></red>'
+  pay-self: <prefix><red>Δεν μπορείς να πληρώσεις τον εαυτό σου.</red>
+  pay-min: '<prefix><red>Ελάχιστο ποσό μεταφοράς: <white><min></white></red>'
+  pay-failed: <prefix><red>Η μεταφορά δεν ολοκληρώθηκε.</red>
+  baltop-header: <prefix><gray>Πλουσιότεροι παίκτες:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Δεν υπάρχουν ακόμη καταχωρημένοι λογαριασμοί.</yellow>
+  admin-give: <prefix><green>Προστέθηκαν <amount> στον <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Αφαιρέθηκαν <amount> από τον <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Το υπόλοιπο του <player> ορίστηκε σε <amount>.</green>
+  admin-reset: <prefix><green>Το υπόλοιπο του <player> επαναφέρθηκε.</green>
+  admin-failed: '<prefix><red>Η ενέργεια απέτυχε. Υπόλοιπο του <player>: <white><balance></white></red>'

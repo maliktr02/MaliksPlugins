@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Гравця не знайдено: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Використання: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Використання: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Використання: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Використання: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Використання: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Використання: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Використання: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Використання: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Використання: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Використання: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Використання: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Невірна тривалість: <white><input></white></red> <gray>Спробуйте <white>1d12h</white>, <white>30m</white> або <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> забанено за <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> забанив <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Вас забанено на цьому сервері.</red>\n<gray>Причина: <white><reason></white></gray>\n<gray>Спливає: <white><duration></white></gray>\n<gray>ID бану: <white><id></white></gray>"
+    kick: <red>Вас забанено на цьому сервері.</red>
+  mute:
+    applied: <prefix><green><white><player></white> заглушено за <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> заглушив <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Вас заглушено:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Вас заглушено.</red> <gray>Залишилось: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Бан <white><player></white> знято.</green>
+    not-banned: <prefix><yellow><player> не забанений.</yellow>
+  unmute:
+    done: <prefix><green>Заглушення <white><player></white> знято.</green>
+    not-muted: <prefix><yellow><player> не заглушений.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> вигнано:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> вигнав <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Вас вигнано з сервера.</red>\n<gray>Причина: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> попереджено:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> попередив <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Ви отримали попередження:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Попередження <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green>У <player> немає попереджень.</green>
+  history:
+    header: <prefix><gray>Історія <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green>У <player> немає записаних покарань.</green>
+  filter:
+    blocked-word: <prefix><red>Це повідомлення містить заборонене слово.</red>
+    blocked-link: <prefix><red>Посилання в чаті заборонені.</red>
+    caps: <prefix><red>Будь ласка, не пишіть усе великими літерами.</red>
+    spam: <prefix><red>Повільніше, ви надсилаєте повідомлення надто швидко.</red>
+    auto-mute-reason: 'Автоматичне заглушення: спам у чаті'
+  active: активний
+  expired: минув
+  revoked: відкликано
+  permanent: назавжди

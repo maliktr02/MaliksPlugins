@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Uso: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Relatório antifraude:</gray>
+    state: <dark_gray> • <gray>Verificações:</gray> <white><state></white> <dark_gray>(<worlds> mundos desativados)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Punição automática:</gray> <white><state></white> <dark_gray>(<type> após <level> sinalizações)</dark_gray>
+    total: <dark_gray> • <gray>Infrações desde o início:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Seus níveis:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Infrações recentes de <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(nível <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Nenhuma infração registrada para <white><player></white>.</yellow>
+    unknown: '<prefix><red>Jogador não encontrado: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Todos os níveis de infração de <white><player></white> foram limpos.</green>
+  alerts:
+    enabled: <prefix><green>Alertas da equipe ativados.</green>
+    disabled: <prefix><yellow>Alertas da equipe desativados.</yellow>
+    players-only: <prefix><red>Apenas jogadores podem alternar os próprios alertas.</red>
+  alert: <prefix><red><player></red> <gray>falhou</gray> <white><check></white> <dark_gray>(<detail>, nível <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Punição automática por <check>.</red>
+  enabled: ativado
+  disabled: desativado

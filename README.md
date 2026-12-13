@@ -67,6 +67,19 @@ startup and are recorded in the `maliks_schema_migrations` table, so they never 
 | Java | 21 on 1.21.x servers, 25+ on 26.x servers |
 | Database | SQLite (bundled), MySQL 8+, MariaDB 10.6+, PostgreSQL 14+ |
 
+## Localization
+
+Every module ships the same 31 locales: `en_us` (default), `tr_tr`, `es_es`, `de_de`, `pt_br`,
+`ru_ru`, `fr_fr`, `pl_pl`, `zh_cn`, `it_it`, `nl_nl`, `uk_ua`, `ko_kr`, `ja_jp`, `id_id`, `vi_vn`,
+`cs_cz`, `hu_hu`, `sv_se`, `da_dk`, `no_no`, `fi_fi`, `ro_ro`, `el_gr`, `ar_sa`, `fa_ir`, `th_th`,
+`hi_in`, `bg_bg`, `hr_hr` and `he_il`.
+
+With `messages.player-locale: true` (the default) each player sees messages in their own client
+language. Language-only tags such as `pt`, `zh` or `nb` resolve to the shipped regional variant, and
+anything unknown falls back to `messages.locale`. Server owners can override any file in
+`plugins/<Module>/messages/<locale>.yml`; missing keys fall back to the default locale and then to
+`en_us`, so a partial translation never shows a broken message.
+
 ## Building
 
 Requirements: **JDK 21+**. The Gradle wrapper is committed, so no local Gradle installation is

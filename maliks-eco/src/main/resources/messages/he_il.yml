@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>היתרה שלך: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>היתרה של <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>שלחת <amount>.</green> <gray>(<player> מקבל: <white><received></white>, מס: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> שלח לך <amount>.</green>
+  pay-insufficient: '<prefix><red>אין מספיק כספים. נדרש: <white><amount></white>, זמין: <white><balance></white></red>'
+  pay-self: <prefix><red>אינך יכול לשלם לעצמך.</red>
+  pay-min: '<prefix><red>סכום העברה מינימלי: <white><min></white></red>'
+  pay-failed: <prefix><red>לא ניתן היה להשלים את ההעברה.</red>
+  baltop-header: <prefix><gray>השחקנים העשירים ביותר:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>עדיין אין חשבונות רשומים.</yellow>
+  admin-give: <prefix><green>נוסף <amount> ל-<player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>הוסר <amount> מ-<player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>היתרה של <player> הוגדרה ל-<amount>.</green>
+  admin-reset: <prefix><green>היתרה של <player> אופסה.</green>
+  admin-failed: '<prefix><red>הפעולה נכשלה. היתרה של <player>: <white><balance></white></red>'

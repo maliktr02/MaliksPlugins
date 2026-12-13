@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Dein Guthaben: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Guthaben von <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Du hast <amount> gesendet.</green> <gray>(<player> erhält: <white><received></white>, Steuer: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> hat dir <amount> gesendet.</green>
+  pay-insufficient: '<prefix><red>Unzureichendes Guthaben. Benötigt: <white><amount></white>, verfügbar: <white><balance></white></red>'
+  pay-self: <prefix><red>Du kannst dir nicht selbst Geld senden.</red>
+  pay-min: '<prefix><red>Mindestbetrag für Überweisungen: <white><min></white></red>'
+  pay-failed: <prefix><red>Die Überweisung konnte nicht abgeschlossen werden.</red>
+  baltop-header: <prefix><gray>Reichste Spieler:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Es sind noch keine Konten registriert.</yellow>
+  admin-give: <prefix><green><amount> zu <player> hinzugefügt.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green><amount> von <player> abgezogen.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Guthaben von <player> auf <amount> gesetzt.</green>
+  admin-reset: <prefix><green>Guthaben von <player> zurückgesetzt.</green>
+  admin-failed: '<prefix><red>Vorgang fehlgeschlagen. Guthaben von <player>: <white><balance></white></red>'

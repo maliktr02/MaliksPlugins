@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Gebruik: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Prestatierapport:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(piek <peak> over <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Entiteitslimieten:</gray> <white><state></white> <dark_gray>(<blocked> spawns geblokkeerd)</dark_gray>
+    hoppers: <dark_gray> • <gray>Trechterbeperking:</gray> <white><state></white> <dark_gray>(<throttled> vertraagd, <tracked> gevolgd)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entiteiten in <white><chunks></white> chunks
+    total: <dark_gray> • <gray>Totaal:</gray> <white><entities></white> entiteiten in <white><chunks></white> chunks
+  chunks:
+    header: <prefix><gray>Chunks met de meeste entiteiten (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entiteiten
+    empty: <prefix><yellow>Er zijn geen entiteiten geladen in <world>.</yellow>
+    all-worlds: alle werelden
+  unknown-world: '<prefix><red>Wereld niet gevonden: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Entiteitstellingen zijn niet beschikbaar op Folia; inspectie per chunk vereist Paper.</yellow>
+  enabled: aan
+  disabled: uit

@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Spilleren blev ikke fundet: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Brug: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Brug: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Brug: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Brug: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Brug: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Brug: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Brug: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Brug: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Brug: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Brug: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Brug: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Ugyldig varighed: <white><input></white></red> <gray>Prøv <white>1d12h</white>, <white>30m</white> eller <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> blev bannet for <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> bannede <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Du er banned fra denne server.</red>\n<gray>Årsag: <white><reason></white></gray>\n<gray>Udløber: <white><duration></white></gray>\n<gray>Ban-ID: <white><id></white></gray>"
+    kick: <red>Du er blevet banned fra denne server.</red>
+  mute:
+    applied: <prefix><green><white><player></white> blev muted for <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> mutede <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Du er blevet muted:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Du er muted.</red> <gray>Resterende: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green><white><player></white>s ban er blevet ophævet.</green>
+    not-banned: <prefix><yellow><player> er ikke banned.</yellow>
+  unmute:
+    done: <prefix><green><white><player></white>s mute er blevet ophævet.</green>
+    not-muted: <prefix><yellow><player> er ikke muted.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> blev kicket:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> kickede <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Du er blevet kicket fra serveren.</red>\n<gray>Årsag: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> blev advaret:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> advarede <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Du har modtaget en advarsel:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Advarsler for <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> har ingen advarsler.</green>
+  history:
+    header: <prefix><gray>Historik for <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> har ingen registrerede straffe.</green>
+  filter:
+    blocked-word: <prefix><red>Den besked indeholder et blokeret ord.</red>
+    blocked-link: <prefix><red>Links er ikke tilladt i chatten.</red>
+    caps: <prefix><red>Skriv ikke alt i store bogstaver.</red>
+    spam: <prefix><red>Rolig, du sender beskeder for hurtigt.</red>
+    auto-mute-reason: 'Automatisk mute: chatspam'
+  active: aktiv
+  expired: udløbet
+  revoked: tilbagekaldt
+  permanent: permanent

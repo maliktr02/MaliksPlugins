@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Играчът не е намерен: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Употреба: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Употреба: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Употреба: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Употреба: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Употреба: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Употреба: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Употреба: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Употреба: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Употреба: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Употреба: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Употреба: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Невалидна продължителност: <white><input></white></red> <gray>Опитайте <white>1d12h</white>, <white>30m</white> или <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> беше забранен за <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> забрани <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Вие сте забранен на този сървър.</red>\n<gray>Причина: <white><reason></white></gray>\n<gray>Изтича: <white><duration></white></gray>\n<gray>ID на забрана: <white><id></white></gray>"
+    kick: <red>Бяхте забранени на този сървър.</red>
+  mute:
+    applied: <prefix><green><white><player></white> беше заглушен за <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> заглуши <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Бяхте заглушени:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Заглушени сте.</red> <gray>Остава: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Забраната на <white><player></white> беше вдигната.</green>
+    not-banned: <prefix><yellow><player> не е забранен.</yellow>
+  unmute:
+    done: <prefix><green>Заглушаването на <white><player></white> беше вдигнато.</green>
+    not-muted: <prefix><yellow><player> не е заглушен.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> беше изгонен:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> изгони <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Бяхте изгонени от сървъра.</red>\n<gray>Причина: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> получи предупреждение:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> предупреди <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Получихте предупреждение:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Предупреждения на <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> няма предупреждения.</green>
+  history:
+    header: <prefix><gray>История на <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> няма записани наказания.</green>
+  filter:
+    blocked-word: <prefix><red>Това съобщение съдържа блокирана дума.</red>
+    blocked-link: <prefix><red>Връзките не са разрешени в чата.</red>
+    caps: <prefix><red>Моля, не пишете всичко с главни букви.</red>
+    spam: <prefix><red>По-бавно, изпращате съобщения твърде бързо.</red>
+    auto-mute-reason: 'Автоматично заглушаване: спам в чата'
+  active: активно
+  expired: изтекло
+  revoked: отменено
+  permanent: постоянно

@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>उपयोग: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>एंटी-चीट रिपोर्ट:</gray>
+    state: <dark_gray> • <gray>जाँच:</gray> <white><state></white> <dark_gray>(<worlds> अक्षम दुनियाएँ)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>स्वचालित दंड:</gray> <white><state></white> <dark_gray>(<level> फ़्लैग के बाद <type>)</dark_gray>
+    total: <dark_gray> • <gray>शुरुआत से उल्लंघन:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>आपके स्तर:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray><white><player></white> के हालिया उल्लंघन:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(स्तर <level>, <time>)</dark_gray>
+    empty: <prefix><yellow><white><player></white> के लिए कोई उल्लंघन दर्ज नहीं है।</yellow>
+    unknown: '<prefix><red>खिलाड़ी नहीं मिला: <white><name></white></red>'
+  reset:
+    done: <prefix><green><white><player></white> के सभी उल्लंघन स्तर साफ़ किए गए।</green>
+  alerts:
+    enabled: <prefix><green>स्टाफ़ अलर्ट सक्षम किए गए।</green>
+    disabled: <prefix><yellow>स्टाफ़ अलर्ट अक्षम किए गए।</yellow>
+    players-only: <prefix><red>केवल खिलाड़ी ही अपने अलर्ट बदल सकते हैं।</red>
+  alert: <prefix><red><player></red> <gray>विफल रहा</gray> <white><check></white> <dark_gray>(<detail>, स्तर <level>)</dark_gray>
+  punished:
+    auto: <prefix><red><check> के लिए स्वचालित दंड।</red>
+  enabled: चालू
+  disabled: बंद

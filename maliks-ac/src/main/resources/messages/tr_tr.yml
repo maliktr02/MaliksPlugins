@@ -2,25 +2,25 @@ ac:
   usage:
     main: '<prefix><gray>Kullanım: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
   status:
-    header: '<prefix><gray>Anti-cheat raporu:</gray>'
-    state: '<dark_gray> • <gray>Kontroller:</gray> <white><state></white> <dark_gray>(<worlds> devre dışı dünya)</dark_gray>'
-    tps: '<dark_gray> • <gray>TPS:</gray> <white><tps></white>'
-    auto: '<dark_gray> • <gray>Otomatik ceza:</gray> <white><state></white> <dark_gray>(<level> işaretten sonra <type>)</dark_gray>'
-    total: '<dark_gray> • <gray>Başlangıçtan beri ihlal:</gray> <white><total></white>'
-    levels: '<dark_gray> • <gray>Seviyeleriniz:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>'
+    header: <prefix><gray>Anti-cheat raporu:</gray>
+    state: <dark_gray> • <gray>Kontroller:</gray> <white><state></white> <dark_gray>(<worlds> devre dışı dünya)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Otomatik ceza:</gray> <white><state></white> <dark_gray>(<level> işaretten sonra <type>)</dark_gray>
+    total: <dark_gray> • <gray>Başlangıçtan beri ihlal:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Seviyeleriniz:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
   violations:
-    header: '<prefix><gray><white><player></white> için son ihlaller:</gray>'
-    line: '<dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(seviye <level>, <time>)</dark_gray>'
-    empty: '<prefix><yellow><white><player></white> için kayıtlı ihlal yok.</yellow>'
+    header: <prefix><gray><white><player></white> için son ihlaller:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(seviye <level>, <time>)</dark_gray>
+    empty: <prefix><yellow><white><player></white> için kayıtlı ihlal yok.</yellow>
     unknown: '<prefix><red>Oyuncu bulunamadı: <white><name></white></red>'
   reset:
-    done: '<prefix><green><white><player></white> için tüm ihlal seviyeleri temizlendi.</green>'
+    done: <prefix><green><white><player></white> oyuncusunun tüm ihlal seviyeleri temizlendi.</green>
   alerts:
-    enabled: '<prefix><green>Personel uyarıları açıldı.</green>'
-    disabled: '<prefix><yellow>Personel uyarıları kapatıldı.</yellow>'
-    players-only: '<prefix><red>Uyarılarını yalnızca oyuncular değiştirebilir.</red>'
-  alert: '<prefix><red><player></red> <gray>başarısız oldu</gray> <white><check></white> <dark_gray>(<detail>, seviye <level>)</dark_gray>'
+    enabled: <prefix><green>Yetkili uyarıları açıldı.</green>
+    disabled: <prefix><yellow>Yetkili uyarıları kapatıldı.</yellow>
+    players-only: <prefix><red>Yalnızca oyuncular kendi uyarılarını değiştirebilir.</red>
+  alert: <prefix><red><player></red> <gray>başarısız oldu</gray> <white><check></white> <dark_gray>(<detail>, seviye <level>)</dark_gray>
   punished:
-    auto: '<prefix><red><check> için otomatik ceza uygulandı.</red>'
-  enabled: 'açık'
-  disabled: 'kapalı'
+    auto: <prefix><red><check> için otomatik ceza uygulandı.</red>
+  enabled: açık
+  disabled: kapalı

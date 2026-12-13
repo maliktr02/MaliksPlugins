@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Nie znaleziono gracza: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Użycie: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Użycie: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Użycie: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Użycie: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Użycie: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Użycie: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Użycie: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Użycie: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Użycie: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Użycie: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Użycie: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Nieprawidłowy czas: <white><input></white></red> <gray>Spróbuj <white>1d12h</white>, <white>30m</white> lub <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green>Zbanowano <white><player></white> za <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> zbanował <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Jesteś zbanowany na tym serwerze.</red>\n<gray>Powód: <white><reason></white></gray>\n<gray>Wygasa: <white><duration></white></gray>\n<gray>ID bana: <white><id></white></gray>"
+    kick: <red>Zostałeś zbanowany na tym serwerze.</red>
+  mute:
+    applied: <prefix><green>Wyciszono <white><player></white> za <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> wyciszył <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Zostałeś wyciszony:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Jesteś wyciszony.</red> <gray>Pozostało: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Odbanowano <white><player></white>.</green>
+    not-banned: <prefix><yellow><player> nie jest zbanowany.</yellow>
+  unmute:
+    done: <prefix><green>Cofnięto wyciszenie <white><player></white>.</green>
+    not-muted: <prefix><yellow><player> nie jest wyciszony.</yellow>
+  kick:
+    applied: <prefix><green>Wyrzucono <white><player></white>:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> wyrzucił <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Zostałeś wyrzucony z serwera.</red>\n<gray>Powód: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green>Ostrzeżono <white><player></white>:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> ostrzegł <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Otrzymałeś ostrzeżenie:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Ostrzeżenia gracza <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> nie ma ostrzeżeń.</green>
+  history:
+    header: <prefix><gray>Historia gracza <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> nie ma zapisanych kar.</green>
+  filter:
+    blocked-word: <prefix><red>Ta wiadomość zawiera zablokowane słowo.</red>
+    blocked-link: <prefix><red>Linki nie są dozwolone na czacie.</red>
+    caps: <prefix><red>Nie pisz całymi wielkimi literami.</red>
+    spam: <prefix><red>Zwolnij, wysyłasz wiadomości zbyt szybko.</red>
+    auto-mute-reason: 'Automatyczne wyciszenie: spam na czacie'
+  active: aktywne
+  expired: wygasło
+  revoked: cofnięte
+  permanent: na stałe

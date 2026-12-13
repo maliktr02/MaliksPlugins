@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Igrač nije pronađen: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Upotreba: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Upotreba: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Upotreba: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Upotreba: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Upotreba: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Upotreba: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Upotreba: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Upotreba: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Upotreba: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Upotreba: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Upotreba: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Neispravno trajanje: <white><input></white></red> <gray>Pokušaj <white>1d12h</white>, <white>30m</white> ili <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> je banan zbog <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> je bananao <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Banani ste s ovog poslužitelja.</red>\n<gray>Razlog: <white><reason></white></gray>\n<gray>Istječe: <white><duration></white></gray>\n<gray>ID bana: <white><id></white></gray>"
+    kick: <red>Banani ste s ovog poslužitelja.</red>
+  mute:
+    applied: <prefix><green><white><player></white> je utišan zbog <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> je utišao <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Utišani ste:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Utišani ste.</red> <gray>Preostalo: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Ban za <white><player></white> je ukinut.</green>
+    not-banned: <prefix><yellow><player> nije banan.</yellow>
+  unmute:
+    done: <prefix><green>Utišavanje za <white><player></white> je ukinuto.</green>
+    not-muted: <prefix><yellow><player> nije utišan.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> je izbačen:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> je izbacio <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Izbačeni ste s poslužitelja.</red>\n<gray>Razlog: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> je upozoren:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> je upozorio <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Primili ste upozorenje:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Upozorenja za <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> nema upozorenja.</green>
+  history:
+    header: <prefix><gray>Povijest za <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> nema zabilježenih kazni.</green>
+  filter:
+    blocked-word: <prefix><red>Ta poruka sadrži blokiranu riječ.</red>
+    blocked-link: <prefix><red>Veze nisu dopuštene u chatu.</red>
+    caps: <prefix><red>Nemoj pisati sve velikim slovima.</red>
+    spam: <prefix><red>Uspori, šalješ poruke prebrzo.</red>
+    auto-mute-reason: 'Automatsko utišavanje: spam u chatu'
+  active: aktivno
+  expired: isteklo
+  revoked: opozvano
+  permanent: trajno

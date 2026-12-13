@@ -11,6 +11,18 @@ notes which module changed.
 
 ### Added
 
+**Suite-wide**
+
+- 31 bundled locales for every module: `en_us` (default), `tr_tr`, `es_es`, `de_de`, `pt_br`,
+  `ru_ru`, `fr_fr`, `pl_pl`, `zh_cn`, `it_it`, `nl_nl`, `uk_ua`, `ko_kr`, `ja_jp`, `id_id`,
+  `vi_vn`, `cs_cz`, `hu_hu`, `sv_se`, `da_dk`, `no_no`, `fi_fi`, `ro_ro`, `el_gr`, `ar_sa`,
+  `fa_ir`, `th_th`, `hi_in`, `bg_bg`, `hr_hr` and `he_il`.
+- Per-player locales: with the new `messages.player-locale` option players see messages in their
+  own client language, while the console keeps the server default.
+- Locale fallback chain (selected locale → language alias → default locale → `en_us`), normalisation
+  of tags such as `pt-BR`, `zh_hans_cn` and `nb`, and a test that keeps every locale in key and
+  MiniMessage-tag parity.
+
 **MaliksModeration**
 
 - Permanent and temporary bans, mutes and warnings, recorded kicks, and revocation by player name
@@ -23,7 +35,7 @@ notes which module changed.
 - `PunishmentService` API with `PunishmentAppliedEvent` and `PunishmentRevokedEvent`, used by the
   anti-cheat bridge.
 - `mod_punishments` migration for SQLite, MySQL/MariaDB and PostgreSQL.
-- English and Turkish message files; docs in `docs/modules/moderation.md`.
+- Bundled message files in all 31 locales; docs in `docs/modules/moderation.md`.
 
 **MaliksOpt**
 
@@ -34,7 +46,7 @@ notes which module changed.
 - Hopper throttle based on `InventoryMoveItemEvent`, covering both push and pull direction and
   tracking hopper minecarts by UUID.
 - `/opt status`, `/opt chunks [world]` and `/opt reload`, plus the `OptService` API.
-- English and Turkish message files; docs in `docs/modules/opt.md`.
+- Bundled message files in all 31 locales; docs in `docs/modules/opt.md`.
 
 **MaliksAC**
 
@@ -46,7 +58,7 @@ notes which module changed.
   and a reason template, plus optional setbacks.
 - `/ac status`, `/ac violations`, `/ac reset`, `/ac alerts` and `/ac reload`, plus the `AcService`
   API.
-- English and Turkish message files; docs in `docs/modules/ac.md`.
+- Bundled message files in all 31 locales; docs in `docs/modules/ac.md`.
 
 ## [1.0.0] - 2026-12-13
 

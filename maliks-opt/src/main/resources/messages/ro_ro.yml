@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Utilizare: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Raport de performanță:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(vârf <peak> în <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Limite de entități:</gray> <white><state></white> <dark_gray>(<blocked> spawn-uri blocate)</dark_gray>
+    hoppers: <dark_gray> • <gray>Limitarea pâlniilor:</gray> <white><state></white> <dark_gray>(<throttled> întârziate, <tracked> urmărite)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entități în <white><chunks></white> chunk-uri
+    total: <dark_gray> • <gray>Total:</gray> <white><entities></white> entități în <white><chunks></white> chunk-uri
+  chunks:
+    header: <prefix><gray>Chunk-urile cu cele mai multe entități (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entități
+    empty: <prefix><yellow>Nu există entități încărcate în <world>.</yellow>
+    all-worlds: toate lumile
+  unknown-world: '<prefix><red>Lumea nu a fost găsită: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Numărul de entități nu este disponibil pe Folia; inspectarea pe chunk necesită Paper.</yellow>
+  enabled: activat
+  disabled: dezactivat

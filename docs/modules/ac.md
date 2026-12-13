@@ -22,7 +22,8 @@ is unavailable.
 - Optional auto-punish through `PunishmentService`: `ban`, `mute`, `warn` or `kick`, with a duration
   and a reason template; the violation level restarts after a punishment.
 - `AcService` API for other modules.
-- English and Turkish messages, English by default.
+- Bundled messages in all 31 locales, English (`en_us`) by default; players see their own client
+  language when `messages.player-locale` is enabled.
 
 ## Installation
 

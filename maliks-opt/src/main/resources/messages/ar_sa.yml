@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>الاستخدام: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>تقرير الأداء:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1د / 5د / 15د)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(الذروة <peak> خلال <window>)</dark_gray>
+    limits: <dark_gray> • <gray>حدود الكيانات:</gray> <white><state></white> <dark_gray>(تم حجب <blocked> عملية ظهور)</dark_gray>
+    hoppers: <dark_gray> • <gray>تقييد القمع:</gray> <white><state></white> <dark_gray>(<throttled> مؤجلة، <tracked> متتبعة)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> كيان في <white><chunks></white> مقطع
+    total: <dark_gray> • <gray>الإجمالي:</gray> <white><entities></white> كيان في <white><chunks></white> مقطع
+  chunks:
+    header: <prefix><gray>المقاطع التي تحتوي على أكثر الكيانات (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> كيان
+    empty: <prefix><yellow>لا توجد كيانات محمّلة في <world>.</yellow>
+    all-worlds: كل العوالم
+  unknown-world: '<prefix><red>العالم غير موجود: <white><name></white></red>'
+  folia-entities: <prefix><yellow>أعداد الكيانات غير متاحة على Folia؛ الفحص حسب المقطع يتطلب Paper.</yellow>
+  enabled: مفعّل
+  disabled: معطّل

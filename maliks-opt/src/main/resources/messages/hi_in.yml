@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>उपयोग: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>प्रदर्शन रिपोर्ट:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1मि / 5मि / 15मि)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(<window> में शिखर <peak>)</dark_gray>
+    limits: <dark_gray> • <gray>इकाई सीमाएँ:</gray> <white><state></white> <dark_gray>(<blocked> स्पॉन अवरुद्ध)</dark_gray>
+    hoppers: <dark_gray> • <gray>हॉपर थ्रॉटल:</gray> <white><state></white> <dark_gray>(<throttled> विलंबित, <tracked> ट्रैक किए गए)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><chunks></white> चंक में <white><entities></white> इकाइयाँ
+    total: <dark_gray> • <gray>कुल:</gray> <white><chunks></white> चंक में <white><entities></white> इकाइयाँ
+  chunks:
+    header: <prefix><gray>सबसे अधिक इकाइयों वाले चंक (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> इकाइयाँ
+    empty: <prefix><yellow><world> में कोई इकाई लोड नहीं है।</yellow>
+    all-worlds: सभी दुनियाएँ
+  unknown-world: '<prefix><red>दुनिया नहीं मिली: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Folia पर इकाई गणना उपलब्ध नहीं है; प्रति-चंक जाँच के लिए Paper आवश्यक है।</yellow>
+  enabled: चालू
+  disabled: बंद

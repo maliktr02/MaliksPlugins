@@ -58,7 +58,12 @@ consistent, reviewable and safe to ship.
 - [ ] `./gradlew build` is green
 - [ ] `./gradlew spotlessApply` was run
 - [ ] New commands and permissions are documented in `docs/`
-- [ ] New message keys exist in both `messages/tr.yml` and `messages/en.yml`
+- [ ] New message keys exist in `messages/en_us.yml` and in every one of the 30 other bundled
+      locales (`tr_tr`, `es_es`, `de_de`, `pt_br`, `ru_ru`, `fr_fr`, `pl_pl`, `zh_cn`, `it_it`,
+      `nl_nl`, `uk_ua`, `ko_kr`, `ja_jp`, `id_id`, `vi_vn`, `cs_cz`, `hu_hu`, `sv_se`, `da_dk`,
+      `no_no`, `fi_fi`, `ro_ro`, `el_gr`, `ar_sa`, `fa_ir`, `th_th`, `hi_in`, `bg_bg`, `hr_hr`,
+      `he_il`). Keep the MiniMessage tags identical between the English text and each translation;
+      `MessageServiceTest` fails the build otherwise.
 - [ ] `CHANGELOG.md` is updated
 - [ ] Breaking changes or migration notes are called out in the PR description
 - [ ] No secrets, tokens or server credentials are committed

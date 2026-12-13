@@ -57,6 +57,7 @@ public final class BanCommand implements CommandExecutor, TabCompleter {
 			}
 			reasonFrom = 2;
 		}
+		Duration banDuration = duration;
 
 		Optional<CommandSupport.Target> resolved = CommandSupport.resolveTarget(args[0]);
 		if (resolved.isEmpty()) {
@@ -65,25 +66,26 @@ public final class BanCommand implements CommandExecutor, TabCompleter {
 		}
 		CommandSupport.Target target = resolved.get();
 		String reason = CommandSupport.reason(args, reasonFrom, plugin.settings());
-		String durationText = plugin.durationText(duration);
 		PunishmentRequest request = new PunishmentRequest(PunishmentType.BAN, target.uuid(), target.name(),
 				CommandSupport.actorUuid(sender), CommandSupport.actorName(sender), reason, duration);
 
 		plugin.service().apply(request).thenAccept(punishment -> plugin.scheduler().runSync(() -> {
 			plugin.messages().send(sender, "moderation.ban.applied", Placeholder.of("player", target.name()),
-					Placeholder.of("reason", reason), Placeholder.of("duration", durationText),
+					Placeholder.of("reason", reason),
+					Placeholder.of("duration", plugin.durationText(sender, banDuration)),
 					Placeholder.of("id", punishment.id()));
 			plugin.notifyStaff("moderation.ban.notify", Placeholder.of("actor", CommandSupport.actorName(sender)),
 					Placeholder.of("player", target.name()), Placeholder.of("reason", reason),
-					Placeholder.of("duration", durationText));
+					Placeholder.of("duration", plugin.durationText(banDuration)));
 
 			if (!plugin.settings().kickOnBan()) {
 				return;
 			}
 			Player online = Bukkit.getPlayer(target.uuid());
 			if (online != null) {
-				online.kick(plugin.messages().get("moderation.ban.denied", Placeholder.of("reason", reason),
-						Placeholder.of("duration", durationText), Placeholder.of("id", punishment.id())));
+				online.kick(plugin.messages().get(online, "moderation.ban.denied", Placeholder.of("reason", reason),
+						Placeholder.of("duration", plugin.durationText(online, banDuration)),
+						Placeholder.of("id", punishment.id())));
 			}
 		}));
 		return true;

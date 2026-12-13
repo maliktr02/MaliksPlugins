@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>วิธีใช้: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>รายงานประสิทธิภาพ:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1 นาที / 5 นาที / 15 นาที)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(สูงสุด <peak> ใน <window>)</dark_gray>
+    limits: <dark_gray> • <gray>ขีดจำกัดเอนทิตี:</gray> <white><state></white> <dark_gray>(บล็อกการเกิด <blocked> ครั้ง)</dark_gray>
+    hoppers: <dark_gray> • <gray>การจำกัดฮอปเปอร์:</gray> <white><state></white> <dark_gray>(หน่วง <throttled>, ติดตาม <tracked>)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> เอนทิตีใน <white><chunks></white> ชังก์
+    total: <dark_gray> • <gray>รวม:</gray> <white><entities></white> เอนทิตีใน <white><chunks></white> ชังก์
+  chunks:
+    header: <prefix><gray>ชังก์ที่มีเอนทิตีมากที่สุด (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> เอนทิตี
+    empty: <prefix><yellow>ไม่มีเอนทิตีที่โหลดใน <world></yellow>
+    all-worlds: ทุกโลก
+  unknown-world: '<prefix><red>ไม่พบโลก: <white><name></white></red>'
+  folia-entities: <prefix><yellow>ไม่สามารถนับเอนทิตีบน Folia ได้ การตรวจสอบรายชังก์ต้องใช้ Paper</yellow>
+  enabled: เปิด
+  disabled: ปิด

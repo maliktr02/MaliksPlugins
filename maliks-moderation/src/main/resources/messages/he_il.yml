@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>השחקן לא נמצא: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>שימוש: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>שימוש: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>שימוש: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>שימוש: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>שימוש: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>שימוש: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>שימוש: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>שימוש: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>שימוש: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>שימוש: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>שימוש: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>משך לא חוקי: <white><input></white></red> <gray>נסה <white>1d12h</white>, <white>30m</white> או <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> נחסם בגלל <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> חסם את <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>אתה חסום מהשרת הזה.</red>\n<gray>סיבה: <white><reason></white></gray>\n<gray>פג תוקף: <white><duration></white></gray>\n<gray>מזהה חסימה: <white><id></white></gray>"
+    kick: <red>נחסמת מהשרת הזה.</red>
+  mute:
+    applied: <prefix><green><white><player></white> הושתק בגלל <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> השתיק את <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>הושתקת:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>אתה מושתק.</red> <gray>נותר: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>החסימה של <white><player></white> הוסרה.</green>
+    not-banned: <prefix><yellow><player> אינו חסום.</yellow>
+  unmute:
+    done: <prefix><green>ההשתקה של <white><player></white> הוסרה.</green>
+    not-muted: <prefix><yellow><player> אינו מושתק.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> גורש:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> גירש את <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>גורשת מהשרת.</red>\n<gray>סיבה: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> קיבל אזהרה:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> הזהיר את <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>קיבלת אזהרה:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>אזהרות של <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green>ל-<player> אין אזהרות.</green>
+  history:
+    header: <prefix><gray>היסטוריה של <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green>ל-<player> אין עונשים רשומים.</green>
+  filter:
+    blocked-word: <prefix><red>ההודעה מכילה מילה חסומה.</red>
+    blocked-link: <prefix><red>קישורים אינם מותרים בצ'אט.</red>
+    caps: <prefix><red>נא לא לכתוב הכל באותיות גדולות.</red>
+    spam: <prefix><red>לאט יותר, אתה שולח הודעות מהר מדי.</red>
+    auto-mute-reason: 'השתקה אוטומטית: ספאם בצ''אט'
+  active: פעיל
+  expired: פג תוקף
+  revoked: בוטל
+  permanent: קבוע

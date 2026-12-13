@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Использование: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Отчёт анти-чита:</gray>
+    state: <dark_gray> • <gray>Проверки:</gray> <white><state></white> <dark_gray>(<worlds> отключённых миров)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Автонаказание:</gray> <white><state></white> <dark_gray>(<type> после <level> флагов)</dark_gray>
+    total: <dark_gray> • <gray>Нарушений с запуска:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Ваши уровни:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Последние нарушения <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(уровень <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Для <white><player></white> нарушения не записаны.</yellow>
+    unknown: '<prefix><red>Игрок не найден: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Все уровни нарушений <white><player></white> сброшены.</green>
+  alerts:
+    enabled: <prefix><green>Оповещения персонала включены.</green>
+    disabled: <prefix><yellow>Оповещения персонала выключены.</yellow>
+    players-only: <prefix><red>Только игроки могут переключать свои оповещения.</red>
+  alert: <prefix><red><player></red> <gray>провалил</gray> <white><check></white> <dark_gray>(<detail>, уровень <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Автонаказание за <check>.</red>
+  enabled: включено
+  disabled: выключено

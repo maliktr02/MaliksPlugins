@@ -53,13 +53,14 @@ public final class HistoryCommand implements CommandExecutor, TabCompleter {
 					Placeholder.of("count", history.size()));
 			for (Punishment punishment : history) {
 				String duration = punishment.expiresAt() == null
-						? plugin.durationText(null)
+						? plugin.durationText(sender, null)
 						: DurationParser.format(Duration.ofMillis(punishment.expiresAt() - punishment.createdAt()));
 				plugin.messages().send(sender, "moderation.history.line", Placeholder.of("id", punishment.id()),
 						Placeholder.of("type", punishment.type().name().toLowerCase(Locale.ROOT)),
 						Placeholder.of("date", TimeFormat.date(punishment.createdAt())),
 						Placeholder.of("reason", punishment.reason()), Placeholder.of("actor", punishment.actorName()),
-						Placeholder.of("duration", duration), Placeholder.of("status", plugin.statusText(punishment)));
+						Placeholder.of("duration", duration),
+						Placeholder.of("status", plugin.statusText(sender, punishment)));
 			}
 		}));
 		return true;

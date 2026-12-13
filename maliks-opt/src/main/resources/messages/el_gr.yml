@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Χρήση: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Αναφορά απόδοσης:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1λ / 5λ / 15λ)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(κορυφή <peak> σε <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Όρια οντοτήτων:</gray> <white><state></white> <dark_gray>(<blocked> spawns μπλοκαρίστηκαν)</dark_gray>
+    hoppers: <dark_gray> • <gray>Περιορισμός χοανών:</gray> <white><state></white> <dark_gray>(<throttled> καθυστέρησαν, <tracked> παρακολουθούνται)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> οντότητες σε <white><chunks></white> chunks
+    total: <dark_gray> • <gray>Σύνολο:</gray> <white><entities></white> οντότητες σε <white><chunks></white> chunks
+  chunks:
+    header: <prefix><gray>Chunks με τις περισσότερες οντότητες (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> οντότητες
+    empty: <prefix><yellow>Δεν υπάρχουν φορτωμένες οντότητες στο <world>.</yellow>
+    all-worlds: όλοι οι κόσμοι
+  unknown-world: '<prefix><red>Ο κόσμος δεν βρέθηκε: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Οι μετρήσεις οντοτήτων δεν είναι διαθέσιμες στο Folia· η επιθεώρηση ανά chunk απαιτεί Paper.</yellow>
+  enabled: ενεργό
+  disabled: ανενεργό

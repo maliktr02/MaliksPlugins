@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>사용법: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>안티치트 보고서:</gray>
+    state: <dark_gray> • <gray>검사:</gray> <white><state></white> <dark_gray>(비활성화된 월드 <worlds>개)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>자동 처벌:</gray> <white><state></white> <dark_gray>(<level>회 표시 후 <type>)</dark_gray>
+    total: <dark_gray> • <gray>시작 이후 위반:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>내 레벨:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray><white><player></white>의 최근 위반:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(레벨 <level>, <time>)</dark_gray>
+    empty: <prefix><yellow><white><player></white>에 대한 위반 기록이 없습니다.</yellow>
+    unknown: '<prefix><red>플레이어를 찾을 수 없습니다: <white><name></white></red>'
+  reset:
+    done: <prefix><green><white><player></white>의 모든 위반 레벨을 초기화했습니다.</green>
+  alerts:
+    enabled: <prefix><green>스태프 알림이 활성화되었습니다.</green>
+    disabled: <prefix><yellow>스태프 알림이 비활성화되었습니다.</yellow>
+    players-only: <prefix><red>플레이어만 자신의 알림을 전환할 수 있습니다.</red>
+  alert: <prefix><red><player></red> <gray>실패</gray> <white><check></white> <dark_gray>(<detail>, 레벨 <level>)</dark_gray>
+  punished:
+    auto: <prefix><red><check> 자동 처벌.</red>
+  enabled: 켜짐
+  disabled: 꺼짐

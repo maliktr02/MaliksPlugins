@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>שימוש: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>דוח אנטי-צ'יט:</gray>
+    state: <dark_gray> • <gray>בדיקות:</gray> <white><state></white> <dark_gray>(<worlds> עולמות מושבתים)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>ענישה אוטומטית:</gray> <white><state></white> <dark_gray>(<type> לאחר <level> סימונים)</dark_gray>
+    total: <dark_gray> • <gray>הפרות מאז ההפעלה:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>הרמות שלך:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>ההפרות האחרונות של <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(רמה <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>לא נרשמו הפרות עבור <white><player></white>.</yellow>
+    unknown: '<prefix><red>השחקן לא נמצא: <white><name></white></red>'
+  reset:
+    done: <prefix><green>כל רמות ההפרה של <white><player></white> נמחקו.</green>
+  alerts:
+    enabled: <prefix><green>התראות לצוות הופעלו.</green>
+    disabled: <prefix><yellow>התראות לצוות הושבתו.</yellow>
+    players-only: <prefix><red>רק שחקנים יכולים להפעיל או לכבות את ההתראות של עצמם.</red>
+  alert: <prefix><red><player></red> <gray>נכשל</gray> <white><check></white> <dark_gray>(<detail>, רמה <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>ענישה אוטומטית בגלל <check>.</red>
+  enabled: מופעל
+  disabled: מושבת

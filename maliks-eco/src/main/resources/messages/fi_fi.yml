@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Saldosi: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Pelaajan <player> saldo: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Lähetit <amount>.</green> <gray>(<player> saa: <white><received></white>, vero: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> lähetti sinulle <amount>.</green>
+  pay-insufficient: '<prefix><red>Riittämättömät varat. Tarvitaan: <white><amount></white>, käytettävissä: <white><balance></white></red>'
+  pay-self: <prefix><red>Et voi maksaa itsellesi.</red>
+  pay-min: '<prefix><red>Siirron vähimmäismäärä: <white><min></white></red>'
+  pay-failed: <prefix><red>Siirtoa ei voitu suorittaa.</red>
+  baltop-header: <prefix><gray>Rikkaimmat pelaajat:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Tilejä ei ole vielä rekisteröity.</yellow>
+  admin-give: <prefix><green>Lisättiin <amount> pelaajalle <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Vähennettiin <amount> pelaajalta <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Pelaajan <player> saldo asetettu arvoon <amount>.</green>
+  admin-reset: <prefix><green>Pelaajan <player> saldo nollattu.</green>
+  admin-failed: '<prefix><red>Toiminto epäonnistui. Pelaajan <player> saldo: <white><balance></white></red>'

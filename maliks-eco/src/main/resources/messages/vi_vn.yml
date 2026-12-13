@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Số dư của bạn: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>Số dư của <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Bạn đã gửi <amount>.</green> <gray>(<player> nhận: <white><received></white>, thuế: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> đã gửi cho bạn <amount>.</green>
+  pay-insufficient: '<prefix><red>Không đủ tiền. Cần: <white><amount></white>, có: <white><balance></white></red>'
+  pay-self: <prefix><red>Bạn không thể tự trả tiền cho mình.</red>
+  pay-min: '<prefix><red>Số tiền chuyển tối thiểu: <white><min></white></red>'
+  pay-failed: <prefix><red>Không thể hoàn tất giao dịch chuyển tiền.</red>
+  baltop-header: <prefix><gray>Người chơi giàu nhất:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Chưa có tài khoản nào được đăng ký.</yellow>
+  admin-give: <prefix><green>Đã thêm <amount> cho <player>.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>Đã lấy <amount> từ <player>.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>Đã đặt số dư của <player> thành <amount>.</green>
+  admin-reset: <prefix><green>Đã đặt lại số dư của <player>.</green>
+  admin-failed: '<prefix><red>Thao tác thất bại. Số dư của <player>: <white><balance></white></red>'

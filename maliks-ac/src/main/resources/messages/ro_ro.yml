@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Utilizare: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: <prefix><gray>Raport anti-cheat:</gray>
+    state: <dark_gray> • <gray>Verificări:</gray> <white><state></white> <dark_gray>(<worlds> lumi dezactivate)</dark_gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white>
+    auto: <dark_gray> • <gray>Sancțiune automată:</gray> <white><state></white> <dark_gray>(<type> după <level> semnalări)</dark_gray>
+    total: <dark_gray> • <gray>Încălcări de la pornire:</gray> <white><total></white>
+    levels: <dark_gray> • <gray>Nivelurile tale:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>
+  violations:
+    header: <prefix><gray>Încălcări recente ale lui <white><player></white>:</gray>
+    line: <dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(nivel <level>, <time>)</dark_gray>
+    empty: <prefix><yellow>Nu există încălcări înregistrate pentru <white><player></white>.</yellow>
+    unknown: '<prefix><red>Jucătorul nu a fost găsit: <white><name></white></red>'
+  reset:
+    done: <prefix><green>Toate nivelurile de încălcare ale lui <white><player></white> au fost șterse.</green>
+  alerts:
+    enabled: <prefix><green>Alerte pentru staff activate.</green>
+    disabled: <prefix><yellow>Alerte pentru staff dezactivate.</yellow>
+    players-only: <prefix><red>Doar jucătorii își pot comuta propriile alerte.</red>
+  alert: <prefix><red><player></red> <gray>a eșuat</gray> <white><check></white> <dark_gray>(<detail>, nivel <level>)</dark_gray>
+  punished:
+    auto: <prefix><red>Sancțiune automată pentru <check>.</red>
+  enabled: activat
+  disabled: dezactivat

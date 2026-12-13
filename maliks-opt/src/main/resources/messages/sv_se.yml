@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Användning: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>Prestandarapport:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1m / 5m / 15m)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(topp <peak> under <window>)</dark_gray>
+    limits: <dark_gray> • <gray>Entitetsgränser:</gray> <white><state></white> <dark_gray>(<blocked> spawns blockerade)</dark_gray>
+    hoppers: <dark_gray> • <gray>Trattbegränsning:</gray> <white><state></white> <dark_gray>(<throttled> fördröjda, <tracked> spårade)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> entiteter i <white><chunks></white> chunks
+    total: <dark_gray> • <gray>Totalt:</gray> <white><entities></white> entiteter i <white><chunks></white> chunks
+  chunks:
+    header: <prefix><gray>Chunks med flest entiteter (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> entiteter
+    empty: <prefix><yellow>Inga entiteter är laddade i <world>.</yellow>
+    all-worlds: alla världar
+  unknown-world: '<prefix><red>Världen hittades inte: <white><name></white></red>'
+  folia-entities: <prefix><yellow>Entitetsantal är inte tillgängliga på Folia; inspektion per chunk kräver Paper.</yellow>
+  enabled: på
+  disabled: av

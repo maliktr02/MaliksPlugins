@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Speler niet gevonden: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Gebruik: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Gebruik: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Gebruik: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Gebruik: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Gebruik: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Gebruik: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Gebruik: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Gebruik: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Gebruik: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Gebruik: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Gebruik: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Ongeldige duur: <white><input></white></red> <gray>Probeer <white>1d12h</white>, <white>30m</white> of <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> is verbannen voor <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> heeft <white><player></white> verbannen</red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Je bent verbannen van deze server.</red>\n<gray>Reden: <white><reason></white></gray>\n<gray>Verloopt: <white><duration></white></gray>\n<gray>Ban-ID: <white><id></white></gray>"
+    kick: <red>Je bent verbannen van deze server.</red>
+  mute:
+    applied: <prefix><green><white><player></white> is gedempt voor <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> heeft <white><player></white> gedempt</yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Je bent gedempt:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Je bent gedempt.</red> <gray>Resterend: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>De verbanning van <white><player></white> is opgeheven.</green>
+    not-banned: <prefix><yellow><player> is niet verbannen.</yellow>
+  unmute:
+    done: <prefix><green>De demping van <white><player></white> is opgeheven.</green>
+    not-muted: <prefix><yellow><player> is niet gedempt.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> is gekickt:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> heeft <white><player></white> gekickt</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Je bent van de server gekickt.</red>\n<gray>Reden: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white> is gewaarschuwd:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> heeft <white><player></white> gewaarschuwd</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Je hebt een waarschuwing ontvangen:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Waarschuwingen van <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player> heeft geen waarschuwingen.</green>
+  history:
+    header: <prefix><gray>Geschiedenis van <white><player></white> <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player> heeft geen geregistreerde straffen.</green>
+  filter:
+    blocked-word: <prefix><red>Dat bericht bevat een geblokkeerd woord.</red>
+    blocked-link: <prefix><red>Links zijn niet toegestaan in de chat.</red>
+    caps: <prefix><red>Schrijf niet alles in hoofdletters.</red>
+    spam: <prefix><red>Rustiger, je stuurt berichten te snel.</red>
+    auto-mute-reason: 'Automatische demping: chatspam'
+  active: actief
+  expired: verlopen
+  revoked: ingetrokken
+  permanent: permanent

@@ -70,10 +70,10 @@ public final class OptCommand implements TabExecutor {
 				Placeholder.of("peak", OptFormat.mspt(monitor.peakMspt())),
 				Placeholder.of("window", plugin.monitorWindowSeconds() + "s"));
 		plugin.messages().send(sender, "opt.status.limits",
-				Placeholder.of("state", state(plugin.settings().entityLimits().enabled())),
+				Placeholder.of("state", state(sender, plugin.settings().entityLimits().enabled())),
 				Placeholder.of("blocked", OptFormat.count(plugin.blockedSpawns())));
 		plugin.messages().send(sender, "opt.status.hoppers",
-				Placeholder.of("state", state(plugin.settings().hopperThrottle().enabled())),
+				Placeholder.of("state", state(sender, plugin.settings().hopperThrottle().enabled())),
 				Placeholder.of("throttled", OptFormat.count(plugin.throttledHopperTransfers())),
 				Placeholder.of("tracked", OptFormat.count(plugin.trackedHoppers())));
 		if (plugin.isFolia()) {
@@ -119,11 +119,11 @@ public final class OptCommand implements TabExecutor {
 			}
 		}
 		if (top.isEmpty()) {
-			plugin.messages().send(sender, "opt.chunks.empty", Placeholder.of("world", worldLabel(world)));
+			plugin.messages().send(sender, "opt.chunks.empty", Placeholder.of("world", worldLabel(sender, world)));
 			return;
 		}
 		top.sort(Comparator.comparingInt(ChunkCount::count).reversed());
-		plugin.messages().send(sender, "opt.chunks.header", Placeholder.of("world", worldLabel(world)));
+		plugin.messages().send(sender, "opt.chunks.header", Placeholder.of("world", worldLabel(sender, world)));
 		int shown = 0;
 		for (ChunkCount entry : top) {
 			if (shown++ >= CHUNK_LIMIT) {
@@ -135,12 +135,12 @@ public final class OptCommand implements TabExecutor {
 		}
 	}
 
-	private String state(boolean enabled) {
-		return plugin.messages().raw(enabled ? "opt.enabled" : "opt.disabled");
+	private String state(CommandSender sender, boolean enabled) {
+		return plugin.messages().raw(sender, enabled ? "opt.enabled" : "opt.disabled");
 	}
 
-	private String worldLabel(World world) {
-		return world == null ? plugin.messages().raw("opt.chunks.all-worlds") : world.getName();
+	private String worldLabel(CommandSender sender, World world) {
+		return world == null ? plugin.messages().raw(sender, "opt.chunks.all-worlds") : world.getName();
 	}
 
 	@Override

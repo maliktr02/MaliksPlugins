@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>Egyenleged: <white><amount></white></gray>'
+  balance-other: '<prefix><gray><player> egyenlege: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>Elküldtél <amount> összeget.</green> <gray>(<player> kap: <white><received></white>, adó: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> küldött neked <amount> összeget.</green>
+  pay-insufficient: '<prefix><red>Nincs elegendő fedezet. Szükséges: <white><amount></white>, elérhető: <white><balance></white></red>'
+  pay-self: <prefix><red>Nem fizethetsz magadnak.</red>
+  pay-min: '<prefix><red>Minimális átutalási összeg: <white><min></white></red>'
+  pay-failed: <prefix><red>Az átutalást nem sikerült végrehajtani.</red>
+  baltop-header: <prefix><gray>Leggazdagabb játékosok:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>Még nincsenek regisztrált fiókok.</yellow>
+  admin-give: <prefix><green><amount> hozzáadva <player> játékoshoz.</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green><amount> levonva <player> játékostól.</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green><player> egyenlege <amount> értékre állítva.</green>
+  admin-reset: <prefix><green><player> egyenlege visszaállítva.</green>
+  admin-failed: '<prefix><red>A művelet sikertelen. <player> egyenlege: <white><balance></white></red>'

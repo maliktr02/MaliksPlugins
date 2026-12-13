@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>Pelaajaa ei löytynyt: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>Käyttö: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>Käyttö: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>Käyttö: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>Käyttö: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>Käyttö: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>Käyttö: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>Käyttö: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>Käyttö: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>Käyttö: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>Käyttö: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>Käyttö: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>Virheellinen kesto: <white><input></white></red> <gray>Kokeile <white>1d12h</white>, <white>30m</white> tai <white>2w</white>.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white> on estetty syystä <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor> esti pelaajan <white><player></white></red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>Sinut on estetty tältä palvelimelta.</red>\n<gray>Syy: <white><reason></white></gray>\n<gray>Päättyy: <white><duration></white></gray>\n<gray>Eston ID: <white><id></white></gray>"
+    kick: <red>Sinut on estetty tältä palvelimelta.</red>
+  mute:
+    applied: <prefix><green><white><player></white> on mykistetty syystä <white><reason></white>.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor> mykisti pelaajan <white><player></white></yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Sinut on mykistetty:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>Sinut on mykistetty.</red> <gray>Jäljellä: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green>Pelaajan <white><player></white> esto on poistettu.</green>
+    not-banned: <prefix><yellow><player> ei ole estetty.</yellow>
+  unmute:
+    done: <prefix><green>Pelaajan <white><player></white> mykistys on poistettu.</green>
+    not-muted: <prefix><yellow><player> ei ole mykistetty.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white> potkaistiin:</green> <white><reason></white>
+    notify: <prefix><yellow><actor> potkaisi pelaajan <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>Sinut potkaistiin palvelimelta.</red>\n<gray>Syy: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green>Pelaajaa <white><player></white> varoitettiin:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor> varoitti pelaajaa <white><player></white></yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>Sait varoituksen:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray>Pelaajan <white><player></white> varoitukset <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green>Pelaajalla <player> ei ole varoituksia.</green>
+  history:
+    header: <prefix><gray>Pelaajan <white><player></white> historia <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green>Pelaajalla <player> ei ole kirjattuja rangaistuksia.</green>
+  filter:
+    blocked-word: <prefix><red>Viesti sisältää estetyn sanan.</red>
+    blocked-link: <prefix><red>Linkit eivät ole sallittuja chatissa.</red>
+    caps: <prefix><red>Älä kirjoita kaikkea isoilla kirjaimilla.</red>
+    spam: <prefix><red>Rauhoitu, lähetät viestejä liian nopeasti.</red>
+    auto-mute-reason: 'Automaattinen mykistys: chat-spämmi'
+  active: käytössä
+  expired: vanhentunut
+  revoked: peruttu
+  permanent: pysyvä

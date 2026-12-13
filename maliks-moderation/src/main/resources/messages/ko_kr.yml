@@ -1,0 +1,57 @@
+moderation:
+  target-unknown: '<prefix><red>플레이어를 찾을 수 없습니다: <white><name></white></red>'
+  usage:
+    ban: '<prefix><gray>사용법: <white>/ban <player> [reason]</white></gray>'
+    tempban: '<prefix><gray>사용법: <white>/tempban <player> <duration> [reason]</white></gray>'
+    unban: '<prefix><gray>사용법: <white>/unban <player|id></white></gray>'
+    mute: '<prefix><gray>사용법: <white>/mute <player> [reason]</white></gray>'
+    tempmute: '<prefix><gray>사용법: <white>/tempmute <player> <duration> [reason]</white></gray>'
+    unmute: '<prefix><gray>사용법: <white>/unmute <player|id></white></gray>'
+    kick: '<prefix><gray>사용법: <white>/kick <player> [reason]</white></gray>'
+    warn: '<prefix><gray>사용법: <white>/warn <player> [reason]</white></gray>'
+    warnings: '<prefix><gray>사용법: <white>/warnings <player> [limit]</white></gray>'
+    history: '<prefix><gray>사용법: <white>/history <player> [limit]</white></gray>'
+    mod: '<prefix><gray>사용법: <white>/mod reload</white></gray>'
+  invalid-duration: '<prefix><red>잘못된 기간: <white><input></white></red> <gray><white>1d12h</white>, <white>30m</white> 또는 <white>2w</white>를 사용해 보세요.</gray>'
+  ban:
+    applied: <prefix><green><white><player></white>을(를) <white><reason></white> 사유로 차단했습니다.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><red><actor>이(가) <white><player></white>을(를) 차단했습니다</red> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    denied: "<prefix><red>이 서버에서 차단되었습니다.</red>\n<gray>사유: <white><reason></white></gray>\n<gray>만료: <white><duration></white></gray>\n<gray>차단 ID: <white><id></white></gray>"
+    kick: <red>이 서버에서 차단되었습니다.</red>
+  mute:
+    applied: <prefix><green><white><player></white>을(를) <white><reason></white> 사유로 음소거했습니다.</green> <gray>(<duration>, ID <id>)</gray>
+    notify: <prefix><yellow><actor>이(가) <white><player></white>을(를) 음소거했습니다</yellow> <gray>(<duration>)</gray> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>음소거되었습니다:</yellow> <white><reason></white> <gray>(<duration>)</gray>
+    denied: '<prefix><red>음소거 상태입니다.</red> <gray>남은 시간: <white><remaining></white></gray>'
+  unban:
+    done: <prefix><green><white><player></white>의 차단을 해제했습니다.</green>
+    not-banned: <prefix><yellow><player>은(는) 차단되지 않았습니다.</yellow>
+  unmute:
+    done: <prefix><green><white><player></white>의 음소거를 해제했습니다.</green>
+    not-muted: <prefix><yellow><player>은(는) 음소거되지 않았습니다.</yellow>
+  kick:
+    applied: <prefix><green><white><player></white>을(를) 추방했습니다:</green> <white><reason></white>
+    notify: <prefix><yellow><actor>이(가) <white><player></white>을(를) 추방했습니다</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    reason: "<prefix><red>서버에서 추방되었습니다.</red>\n<gray>사유: <white><reason></white></gray>"
+  warn:
+    applied: <prefix><green><white><player></white>에게 경고했습니다:</green> <white><reason></white> <gray>(ID <id>)</gray>
+    notify: <prefix><yellow><actor>이(가) <white><player></white>에게 경고했습니다</yellow> <dark_gray>-</dark_gray> <white><reason></white>
+    received: <prefix><yellow>경고를 받았습니다:</yellow> <white><reason></white>
+  warnings:
+    header: <prefix><gray><white><player></white>의 경고 <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <gray><date></gray> <white><reason></white> <dark_gray>(<status>)</dark_gray>
+    empty: <prefix><green><player>에게 경고가 없습니다.</green>
+  history:
+    header: <prefix><gray><white><player></white>의 기록 <dark_gray>(<count>)</dark_gray></gray>
+    line: <dark_gray>#<id></dark_gray> <white><type></white> <gray><date></gray> <white><reason></white> <dark_gray>(<actor>, <duration>, <status>)</dark_gray>
+    empty: <prefix><green><player>에게 기록된 처벌이 없습니다.</green>
+  filter:
+    blocked-word: <prefix><red>해당 메시지에 차단된 단어가 포함되어 있습니다.</red>
+    blocked-link: <prefix><red>채팅에서 링크는 허용되지 않습니다.</red>
+    caps: <prefix><red>모두 대문자로 쓰지 마세요.</red>
+    spam: <prefix><red>천천히 하세요, 메시지를 너무 빨리 보내고 있습니다.</red>
+    auto-mute-reason: '자동 음소거: 채팅 도배'
+  active: 활성
+  expired: 만료됨
+  revoked: 취소됨
+  permanent: 영구

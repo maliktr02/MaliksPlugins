@@ -1,0 +1,17 @@
+eco:
+  balance: '<prefix><gray>ยอดเงินของคุณ: <white><amount></white></gray>'
+  balance-other: '<prefix><gray>ยอดเงินของ <player>: <white><amount></white></gray>'
+  pay-sent: '<prefix><green>คุณส่ง <amount></green> <gray>(<player> ได้รับ: <white><received></white>, ภาษี: <white><tax></white>)</gray>'
+  pay-received: <prefix><green><player> ส่ง <amount> ให้คุณ</green>
+  pay-insufficient: '<prefix><red>เงินไม่เพียงพอ ต้องใช้: <white><amount></white>, มีอยู่: <white><balance></white></red>'
+  pay-self: <prefix><red>คุณไม่สามารถจ่ายให้ตัวเองได้</red>
+  pay-min: '<prefix><red>จำนวนโอนขั้นต่ำ: <white><min></white></red>'
+  pay-failed: <prefix><red>ไม่สามารถทำรายการโอนได้</red>
+  baltop-header: <prefix><gray>ผู้เล่นที่รวยที่สุด:</gray>
+  baltop-line: <dark_gray><rank>.</dark_gray> <white><player></white> <dark_gray>-</dark_gray> <green><amount></green>
+  baltop-empty: <prefix><yellow>ยังไม่มีบัญชีที่ลงทะเบียน</yellow>
+  admin-give: <prefix><green>เพิ่ม <amount> ให้ <player> แล้ว</green> <gray>(<balance>)</gray>
+  admin-take: <prefix><green>หัก <amount> จาก <player> แล้ว</green> <gray>(<balance>)</gray>
+  admin-set: <prefix><green>ตั้งยอดเงินของ <player> เป็น <amount> แล้ว</green>
+  admin-reset: <prefix><green>รีเซ็ตยอดเงินของ <player> แล้ว</green>
+  admin-failed: '<prefix><red>การดำเนินการล้มเหลว ยอดเงินของ <player>: <white><balance></white></red>'

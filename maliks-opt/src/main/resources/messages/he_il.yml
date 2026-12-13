@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>שימוש: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: <prefix><gray>דוח ביצועים:</gray>
+    tps: <dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1ד / 5ד / 15ד)</dark_gray>
+    mspt: <dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(שיא <peak> במשך <window>)</dark_gray>
+    limits: <dark_gray> • <gray>מגבלות ישויות:</gray> <white><state></white> <dark_gray>(<blocked> הופעות נחסמו)</dark_gray>
+    hoppers: <dark_gray> • <gray>הגבלת משפכים:</gray> <white><state></white> <dark_gray>(<throttled> מעוכבים, <tracked> במעקב)</dark_gray>
+    world: <dark_gray> • <white><world></white> <gray>-</gray> <white><entities></white> ישויות ב-<white><chunks></white> צ'אנקים
+    total: <dark_gray> • <gray>סה"כ:</gray> <white><entities></white> ישויות ב-<white><chunks></white> צ'אנקים
+  chunks:
+    header: <prefix><gray>צ'אנקים עם הכי הרבה ישויות (<world>):</gray>
+    line: <dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> ישויות
+    empty: <prefix><yellow>אין ישויות טעונות ב-<world>.</yellow>
+    all-worlds: כל העולמות
+  unknown-world: '<prefix><red>העולם לא נמצא: <white><name></white></red>'
+  folia-entities: <prefix><yellow>ספירת ישויות אינה זמינה ב-Folia; בדיקה לפי צ'אנק דורשת Paper.</yellow>
+  enabled: מופעל
+  disabled: מושבת
