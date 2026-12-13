@@ -4,8 +4,8 @@
 
 .DESCRIPTION
     Boots a real Paper server in a temporary directory, loads the MaliksCore,
-    MaliksEco and MaliksModeration jars, runs a few commands over RCON and
-    checks the console log for errors.
+    MaliksEco, MaliksModeration and MaliksOpt jars, runs a few commands over
+    RCON and checks the console log for errors.
 
 .EXAMPLE
     ./scripts/smoke-test.ps1
@@ -17,6 +17,7 @@ param(
     [string]$CoreJar = (Join-Path $PSScriptRoot '..\maliks-core\plugin\build\libs\MaliksCore-1.1.0-SNAPSHOT.jar'),
     [string]$EcoJar = (Join-Path $PSScriptRoot '..\maliks-eco\build\libs\MaliksEco-1.1.0-SNAPSHOT.jar'),
     [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.1.0-SNAPSHOT.jar'),
+    [string]$OptJar = (Join-Path $PSScriptRoot '..\maliks-opt\build\libs\MaliksOpt-1.1.0-SNAPSHOT.jar'),
     [int]$RconPort = 25575,
     [string]$RconPassword = 'maliks-smoke',
     [int]$StartupTimeoutSeconds = 300
@@ -94,6 +95,9 @@ if (-not (Test-Path $EcoJar)) {
 if (-not (Test-Path $ModerationJar)) {
     throw "MaliksModeration jar not found: $ModerationJar (run ./gradlew build first)"
 }
+if (-not (Test-Path $OptJar)) {
+    throw "MaliksOpt jar not found: $OptJar (run ./gradlew build first)"
+}
 
 try {
     Write-Step "Preparing the test directory: $workDir"
@@ -120,6 +124,7 @@ try {
     Copy-Item $CoreJar (Join-Path $workDir 'plugins\MaliksCore.jar') -Force
     Copy-Item $EcoJar (Join-Path $workDir 'plugins\MaliksEco.jar') -Force
     Copy-Item $ModerationJar (Join-Path $workDir 'plugins\MaliksModeration.jar') -Force
+    Copy-Item $OptJar (Join-Path $workDir 'plugins\MaliksOpt.jar') -Force
 
     Set-Content -Path (Join-Path $workDir 'eula.txt') -Value 'eula=true' -Encoding ASCII
     @"
@@ -176,7 +181,9 @@ broadcast-rcon-to-ops=false
         'eco',
         'baltop',
         'eco give 00000000-0000-0000-0000-000000000000 10',
-        'mod'
+        'mod',
+        'opt',
+        'opt status'
     )
 
     $rconOutput = @()
@@ -208,7 +215,7 @@ Write-Step 'Checking the log'
 $log = Get-Content $logFile -Raw
 $problems = @()
 
-foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksModeration')) {
+foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksModeration', 'MaliksOpt')) {
     if ($log -notmatch "$plugin .* enabled") {
         $problems += "$plugin was not enabled."
     }
@@ -233,6 +240,12 @@ if ($joined -notmatch 'MaliksEco') {
 if ($joined -notmatch 'MaliksModeration') {
     $problems += 'RCON: /maliks modules did not list MaliksModeration.'
 }
+if ($joined -notmatch 'MaliksOpt') {
+    $problems += 'RCON: /maliks modules did not list MaliksOpt.'
+}
+if ($joined -notmatch '/opt <status\|chunks\|reload>') {
+    $problems += 'RCON: /opt did not print its usage.'
+}
 if ($joined -notmatch 'sqlite') {
     $problems += 'RCON: /maliks doctor did not report sqlite.'
 }
@@ -251,4 +264,4 @@ if ($problems.Count -gt 0) {
 }
 
 Write-Host ''
-Write-Host 'Smoke test passed: MaliksCore, MaliksEco and MaliksModeration loaded cleanly.' -ForegroundColor Green
+Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksModeration and MaliksOpt loaded cleanly.' -ForegroundColor Green

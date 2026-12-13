@@ -11,7 +11,7 @@ notes which module changed.
 
 ### Added
 
-**MaliksModeration** (in progress)
+**MaliksModeration**
 
 - Permanent and temporary bans, mutes and warnings, recorded kicks, and revocation by player name
   or punishment id.
@@ -25,9 +25,19 @@ notes which module changed.
 - `mod_punishments` migration for SQLite, MySQL/MariaDB and PostgreSQL.
 - English and Turkish message files; docs in `docs/modules/moderation.md`.
 
+**MaliksOpt**
+
+- Per-chunk caps for monsters, animals, water creatures, ambient creatures, dropped items and a
+  combined total, enforced on `CreatureSpawnEvent` and `ItemSpawnEvent`.
+- Optional culling task that trims oversized chunks while protecting players, villagers, tamed
+  animals, named entities, armour stands and passengers.
+- Hopper throttle based on `InventoryMoveItemEvent`, covering both push and pull direction and
+  tracking hopper minecarts by UUID.
+- `/opt status`, `/opt chunks [world]` and `/opt reload`, plus the `OptService` API.
+- English and Turkish message files; docs in `docs/modules/opt.md`.
+
 ### Planned
 
-- MaliksOpt: entity and chunk limits, hopper throttling, TPS/MSPT diagnostics.
 - MaliksAC: packet-level movement and combat checks with setbacks.
 
 ## [1.0.0] - 2026-12-13

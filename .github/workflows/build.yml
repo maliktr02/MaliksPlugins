@@ -47,6 +47,7 @@ jobs:
             maliks-core/plugin/build/libs/MaliksCore-*.jar
             maliks-eco/build/libs/MaliksEco-*.jar
             maliks-moderation/build/libs/MaliksModeration-*.jar
+            maliks-opt/build/libs/MaliksOpt-*.jar
             !**/*-plain.jar
             !**/*-sources.jar
           if-no-files-found: error

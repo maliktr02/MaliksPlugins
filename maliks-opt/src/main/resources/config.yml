@@ -1,0 +1,42 @@
+# MaliksOpt configuration
+
+config-version: 1
+
+entity-limits:
+  enabled: true
+
+  # Caps are per chunk. Set a value to 0 or -1 to disable that cap.
+  monsters: 32
+  animals: 24
+  water: 16
+  ambient: 8
+  items: 200
+  # Combined cap over every tracked group above.
+  total: 256
+
+  # Let plugin-driven spawns (SpawnReason.CUSTOM) bypass the caps, so mob
+  # plugins, holograms and quest systems keep working.
+  ignore-custom-spawns: true
+
+  # Worlds where the limits do not apply (lower-case names).
+  disabled-worlds: []
+
+  cull:
+    # Periodically remove entities that are above the caps. Disabled by
+    # default: spawn limits alone are enough for most servers.
+    enabled: false
+    interval-seconds: 60
+    # Upper bound on removals per pass, keeping a single tick short.
+    max-removals-per-cycle: 100
+
+hopper-throttle:
+  enabled: true
+  # Minimum ticks between two transfers through the same hopper.
+  # Vanilla is 8 ticks; raise it to slow hoppers down.
+  interval-ticks: 8
+
+monitor:
+  # How often TPS and MSPT are sampled (20 ticks = 1 second).
+  sample-interval-ticks: 20
+  # Samples kept for the average and peak shown by /opt status.
+  window-samples: 15

@@ -1,0 +1,20 @@
+opt:
+  usage:
+    main: '<prefix><gray>Kullanım: <white>/opt <status|chunks|reload></white></gray>'
+  status:
+    header: '<prefix><gray>Performans raporu:</gray>'
+    tps: '<dark_gray> • <gray>TPS:</gray> <white><tps></white> <dark_gray>(1d / 5d / 15d)</dark_gray>'
+    mspt: '<dark_gray> • <gray>MSPT:</gray> <white><mspt></white> <dark_gray>(<window> boyunca en yüksek <peak>)</dark_gray>'
+    limits: '<dark_gray> • <gray>Varlık limitleri:</gray> <white><state></white> <dark_gray>(<blocked> doğum engellendi)</dark_gray>'
+    hoppers: '<dark_gray> • <gray>Hopper sınırlaması:</gray> <white><state></white> <dark_gray>(<throttled> geciktirildi, <tracked> izleniyor)</dark_gray>'
+    world: '<dark_gray> • <white><world></white> <gray>-</gray> <white><chunks></white> chunk içinde <white><entities></white> varlık'
+    total: '<dark_gray> • <gray>Toplam:</gray> <white><chunks></white> chunk içinde <white><entities></white> varlık'
+  chunks:
+    header: '<prefix><gray>En çok varlık içeren chunk''lar (<world>):</gray>'
+    line: '<dark_gray> • <white><world></white> <gray><x>, <z>:</gray> <white><count></white> varlık'
+    empty: '<prefix><yellow><world> dünyasında yüklü varlık yok.</yellow>'
+    all-worlds: 'tüm dünyalar'
+  unknown-world: '<prefix><red>Dünya bulunamadı: <white><name></white></red>'
+  folia-entities: '<prefix><yellow>Folia üzerinde varlık sayıları kullanılamaz; chunk incelemesi Paper gerektirir.</yellow>'
+  enabled: 'açık'
+  disabled: 'kapalı'

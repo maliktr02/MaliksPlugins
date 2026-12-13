@@ -1,0 +1,23 @@
+name: MaliksOpt
+version: '@version@'
+main: dev.maliks.opt.MaliksOptPlugin
+api-version: '1.21'
+description: Entity limits, hopper throttling and performance diagnostics for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  opt:
+    description: Performance status, chunk inspection and reload.
+    usage: /opt <status|chunks|reload>
+    aliases: [performance]
+
+permissions:
+  maliks.opt.status:
+    description: View performance and chunk diagnostics.
+    default: op
+  maliks.opt.admin:
+    description: Reload the module configuration.
+    default: op

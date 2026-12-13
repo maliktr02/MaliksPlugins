@@ -46,6 +46,7 @@ jobs:
           cp maliks-core/plugin/build/libs/MaliksCore-*.jar dist/
           cp maliks-eco/build/libs/MaliksEco-*.jar dist/
           cp maliks-moderation/build/libs/MaliksModeration-*.jar dist/
+          cp maliks-opt/build/libs/MaliksOpt-*.jar dist/
           rm -f dist/*-plain.jar dist/*-sources.jar
           cd dist
           zip -r MaliksPlugins-${{ steps.version.outputs.value }}.zip ./*.jar
@@ -60,4 +61,5 @@ jobs:
             dist/MaliksCore-*.jar
             dist/MaliksEco-*.jar
             dist/MaliksModeration-*.jar
+            dist/MaliksOpt-*.jar
             dist/MaliksPlugins-${{ steps.version.outputs.value }}.zip
