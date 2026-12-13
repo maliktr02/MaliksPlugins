@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>شما اجازه استفاده از این دستور را ندارید.</red>
+  player-only: <prefix><red>این دستور فقط برای بازیکنان است.</red>
+  unknown-player: '<prefix><red>بازیکن پیدا نشد: <white><name></white></red>'
+  invalid-number: '<prefix><red>عدد نامعتبر: <white><input></white></red>'
+  reloaded: <prefix><green>تنظیمات و پیام‌ها دوباره بارگذاری شد.</green>
+  usage: '<prefix><gray>استفاده: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>نسخه اکوسیستم: <white><version></white></gray>'
+  state-enabled: <green>فعال</green>
+  state-disabled: <red>غیرفعال</red>
+  modules-empty: <prefix><yellow>هیچ ماژول Maliks بارگذاری نشده است.</yellow>
+  modules-header: <prefix><gray>ماژول‌های Maliks بارگذاری‌شده:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>گزارش عیب‌یابی:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>سالم</green>
+  doctor-unhealthy: <red>معیوب</red>
+  doctor-yes: بله
+  doctor-no: خیر
+  doctor-label-server: سرور
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: ذخیره‌سازی
+  doctor-label-tps: TPS
+  doctor-label-players: بازیکنان
+  doctor-label-memory: حافظه
+  doctor-label-modules: ماژول‌ها

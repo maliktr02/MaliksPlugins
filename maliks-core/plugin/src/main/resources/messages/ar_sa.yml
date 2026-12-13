@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>ليس لديك إذن لاستخدام هذا الأمر.</red>
+  player-only: <prefix><red>هذا الأمر متاح للاعبين فقط.</red>
+  unknown-player: '<prefix><red>لم يتم العثور على اللاعب: <white><name></white></red>'
+  invalid-number: '<prefix><red>رقم غير صالح: <white><input></white></red>'
+  reloaded: <prefix><green>تم إعادة تحميل الإعدادات والرسائل.</green>
+  usage: '<prefix><gray>الاستخدام: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>إصدار النظام: <white><version></white></gray>'
+  state-enabled: <green>مفعّل</green>
+  state-disabled: <red>معطّل</red>
+  modules-empty: <prefix><yellow>لا توجد وحدات Maliks محمّلة.</yellow>
+  modules-header: <prefix><gray>وحدات Maliks المحمّلة:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>تقرير التشخيص:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>سليم</green>
+  doctor-unhealthy: <red>غير سليم</red>
+  doctor-yes: نعم
+  doctor-no: لا
+  doctor-label-server: الخادم
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: التخزين
+  doctor-label-tps: TPS
+  doctor-label-players: اللاعبون
+  doctor-label-memory: الذاكرة
+  doctor-label-modules: الوحدات

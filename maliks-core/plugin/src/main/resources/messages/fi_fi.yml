@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Sinulla ei ole oikeutta käyttää tätä komentoa.</red>
+  player-only: <prefix><red>Tätä komentoa voivat käyttää vain pelaajat.</red>
+  unknown-player: '<prefix><red>Pelaajaa ei löytynyt: <white><name></white></red>'
+  invalid-number: '<prefix><red>Virheellinen luku: <white><input></white></red>'
+  reloaded: <prefix><green>Asetukset ja viestit ladattiin uudelleen.</green>
+  usage: '<prefix><gray>Käyttö: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Ekosysteemin versio: <white><version></white></gray>'
+  state-enabled: <green>käytössä</green>
+  state-disabled: <red>pois käytöstä</red>
+  modules-empty: <prefix><yellow>Maliks-moduuleja ei ole ladattu.</yellow>
+  modules-header: <prefix><gray>Ladatut Maliks-moduulit:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Diagnostiikkaraportti:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>kunnossa</green>
+  doctor-unhealthy: <red>viasta</red>
+  doctor-yes: kyllä
+  doctor-no: ei
+  doctor-label-server: Palvelin
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Tallennus
+  doctor-label-tps: TPS
+  doctor-label-players: Pelaajat
+  doctor-label-memory: Muisti
+  doctor-label-modules: Moduulit

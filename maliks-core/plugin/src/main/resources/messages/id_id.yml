@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Anda tidak memiliki izin untuk menggunakan perintah ini.</red>
+  player-only: <prefix><red>Perintah ini hanya dapat digunakan oleh pemain.</red>
+  unknown-player: '<prefix><red>Pemain tidak ditemukan: <white><name></white></red>'
+  invalid-number: '<prefix><red>Angka tidak valid: <white><input></white></red>'
+  reloaded: <prefix><green>Konfigurasi dan pesan dimuat ulang.</green>
+  usage: '<prefix><gray>Penggunaan: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Versi ekosistem: <white><version></white></gray>'
+  state-enabled: <green>aktif</green>
+  state-disabled: <red>nonaktif</red>
+  modules-empty: <prefix><yellow>Tidak ada modul Maliks yang dimuat.</yellow>
+  modules-header: <prefix><gray>Modul Maliks yang dimuat:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Laporan diagnostik:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>sehat</green>
+  doctor-unhealthy: <red>tidak sehat</red>
+  doctor-yes: ya
+  doctor-no: tidak
+  doctor-label-server: Server
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Penyimpanan
+  doctor-label-tps: TPS
+  doctor-label-players: Pemain
+  doctor-label-memory: Memori
+  doctor-label-modules: Modul

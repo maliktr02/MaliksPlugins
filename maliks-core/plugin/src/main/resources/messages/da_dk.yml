@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Du har ikke tilladelse til at bruge denne kommando.</red>
+  player-only: <prefix><red>Denne kommando kan kun bruges af spillere.</red>
+  unknown-player: '<prefix><red>Spilleren blev ikke fundet: <white><name></white></red>'
+  invalid-number: '<prefix><red>Ugyldigt tal: <white><input></white></red>'
+  reloaded: <prefix><green>Konfiguration og beskeder er genindlæst.</green>
+  usage: '<prefix><gray>Brug: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Økosystemversion: <white><version></white></gray>'
+  state-enabled: <green>aktiveret</green>
+  state-disabled: <red>deaktiveret</red>
+  modules-empty: <prefix><yellow>Der er ikke indlæst nogen Maliks-moduler.</yellow>
+  modules-header: <prefix><gray>Indlæste Maliks-moduler:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Diagnoserapport:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>sund</green>
+  doctor-unhealthy: <red>fejlbehæftet</red>
+  doctor-yes: ja
+  doctor-no: nej
+  doctor-label-server: Server
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Lager
+  doctor-label-tps: TPS
+  doctor-label-players: Spillere
+  doctor-label-memory: Hukommelse
+  doctor-label-modules: Moduler

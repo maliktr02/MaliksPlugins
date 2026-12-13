@@ -16,8 +16,15 @@ storage:
   sqlite-file: data.db
 
 messages:
-  # Loads messages/<locale>.yml. Both tr and en are bundled.
-  locale: en
+  # Default locale, used for the console and for players whose client locale
+  # has no bundled translation. Every bundled locale lives in messages/<locale>.yml:
+  # en_us, tr_tr, es_es, de_de, pt_br, ru_ru, fr_fr, pl_pl, zh_cn, it_it, nl_nl,
+  # uk_ua, ko_kr, ja_jp, id_id, vi_vn, cs_cz, hu_hu, sv_se, da_dk, no_no, fi_fi,
+  # ro_ro, el_gr, ar_sa, fa_ir, th_th, hi_in, bg_bg, hr_hr, he_il
+  locale: en_us
+  # Show each player messages in their own client language. Set this to false to
+  # use the default locale for everybody.
+  player-locale: true
 
 # Verbose log output.
 debug: false

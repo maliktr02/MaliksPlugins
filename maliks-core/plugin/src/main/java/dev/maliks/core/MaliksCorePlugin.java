@@ -51,7 +51,7 @@ public final class MaliksCorePlugin extends JavaPlugin {
 		this.eventExecutor = Executors.newCachedThreadPool(new NamedThreadFactory("Maliks-Events"));
 		this.events = new SimpleEventBus(eventExecutor, getLogger());
 		this.scheduler = new PaperScheduler(this);
-		this.messages = new MessageService(settings.locale());
+		this.messages = new MessageService(settings.locale(), settings.playerLocale());
 		this.messages.register(this);
 
 		DatabaseSettings databaseSettings = settings.storage().toDatabaseSettings(getDataFolder().toPath());
@@ -103,6 +103,9 @@ public final class MaliksCorePlugin extends JavaPlugin {
 		String previousStorage = settings.storage().typeName();
 		reloadConfig();
 		this.settings = CoreSettings.load(getConfig());
+		if (messages.configure(settings.locale(), settings.playerLocale())) {
+			getLogger().info(() -> "The default message locale is now " + messages.defaultLocale() + ".");
+		}
 		this.messages.reload();
 		if (!previousStorage.equalsIgnoreCase(settings.storage().typeName())) {
 			getLogger().warning("The storage type changed; restart the server for it to take effect.");

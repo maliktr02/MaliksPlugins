@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Je hebt geen toestemming om dit commando te gebruiken.</red>
+  player-only: <prefix><red>Dit commando kan alleen door spelers worden gebruikt.</red>
+  unknown-player: '<prefix><red>Speler niet gevonden: <white><name></white></red>'
+  invalid-number: '<prefix><red>Ongeldig getal: <white><input></white></red>'
+  reloaded: <prefix><green>Configuratie en berichten opnieuw geladen.</green>
+  usage: '<prefix><gray>Gebruik: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Ecosysteemversie: <white><version></white></gray>'
+  state-enabled: <green>ingeschakeld</green>
+  state-disabled: <red>uitgeschakeld</red>
+  modules-empty: <prefix><yellow>Er zijn geen Maliks-modules geladen.</yellow>
+  modules-header: <prefix><gray>Geladen Maliks-modules:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Diagnoserapport:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>gezond</green>
+  doctor-unhealthy: <red>ongezond</red>
+  doctor-yes: ja
+  doctor-no: nee
+  doctor-label-server: Server
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Opslag
+  doctor-label-tps: TPS
+  doctor-label-players: Spelers
+  doctor-label-memory: Geheugen
+  doctor-label-modules: Modules

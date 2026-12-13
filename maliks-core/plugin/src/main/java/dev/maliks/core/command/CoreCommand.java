@@ -70,33 +70,34 @@ public final class CoreCommand implements CommandExecutor, TabCompleter {
 		plugin.messages().send(sender, "core.modules-header");
 		for (Plugin module : modules) {
 			String stateKey = module.isEnabled() ? "core.state-enabled" : "core.state-disabled";
-			sender.sendMessage(plugin.messages().get("core.module-line", Placeholder.of("name", module.getName()),
-					Placeholder.of("version", module.getPluginMeta().getVersion()),
-					Placeholder.of("state", stripTags(plugin.messages().raw(stateKey)))));
+			sender.sendMessage(
+					plugin.messages().get(sender, "core.module-line", Placeholder.of("name", module.getName()),
+							Placeholder.of("version", module.getPluginMeta().getVersion()),
+							Placeholder.of("state", stripTags(plugin.messages().raw(sender, stateKey)))));
 		}
 	}
 
 	private void doctor(CommandSender sender) {
 		plugin.messages().send(sender, "core.doctor-header");
 		List<String[]> rows = new ArrayList<>();
-		rows.add(
-				new String[]{label("core.doctor-label-server"), Bukkit.getName() + " " + Bukkit.getMinecraftVersion()});
-		rows.add(new String[]{label("core.doctor-label-java"), System.getProperty("java.version")});
-		rows.add(new String[]{label("core.doctor-label-folia"),
-				stripTags(plugin.messages().raw(plugin.scheduler().isFolia() ? "core.doctor-yes" : "core.doctor-no"))});
-		rows.add(new String[]{label("core.doctor-label-storage"),
+		rows.add(new String[]{label(sender, "core.doctor-label-server"),
+				Bukkit.getName() + " " + Bukkit.getMinecraftVersion()});
+		rows.add(new String[]{label(sender, "core.doctor-label-java"), System.getProperty("java.version")});
+		rows.add(new String[]{label(sender, "core.doctor-label-folia"), stripTags(
+				plugin.messages().raw(sender, plugin.scheduler().isFolia() ? "core.doctor-yes" : "core.doctor-no"))});
+		rows.add(new String[]{label(sender, "core.doctor-label-storage"),
 				plugin.storage().dialect() + " ("
-						+ stripTags(plugin.messages()
-								.raw(plugin.storage().isHealthy() ? "core.doctor-healthy" : "core.doctor-unhealthy"))
+						+ stripTags(plugin.messages().raw(sender,
+								plugin.storage().isHealthy() ? "core.doctor-healthy" : "core.doctor-unhealthy"))
 						+ ")"});
-		rows.add(new String[]{label("core.doctor-label-tps"), formatTps()});
-		rows.add(new String[]{label("core.doctor-label-players"),
+		rows.add(new String[]{label(sender, "core.doctor-label-tps"), formatTps()});
+		rows.add(new String[]{label(sender, "core.doctor-label-players"),
 				Bukkit.getOnlinePlayers().size() + "/" + Bukkit.getMaxPlayers()});
-		rows.add(new String[]{label("core.doctor-label-memory"), memoryUsage()});
-		rows.add(new String[]{label("core.doctor-label-modules"), String.valueOf(maliksModules().size())});
+		rows.add(new String[]{label(sender, "core.doctor-label-memory"), memoryUsage()});
+		rows.add(new String[]{label(sender, "core.doctor-label-modules"), String.valueOf(maliksModules().size())});
 
 		for (String[] row : rows) {
-			sender.sendMessage(plugin.messages().get("core.doctor-line", Placeholder.of("key", row[0]),
+			sender.sendMessage(plugin.messages().get(sender, "core.doctor-line", Placeholder.of("key", row[0]),
 					Placeholder.of("value", row[1])));
 		}
 	}
@@ -106,8 +107,8 @@ public final class CoreCommand implements CommandExecutor, TabCompleter {
 		plugin.messages().send(sender, "general.reloaded");
 	}
 
-	private String label(String key) {
-		return stripTags(plugin.messages().raw(key));
+	private String label(CommandSender sender, String key) {
+		return stripTags(plugin.messages().raw(sender, key));
 	}
 
 	private List<Plugin> maliksModules() {

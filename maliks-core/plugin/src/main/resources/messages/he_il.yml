@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>אין לך הרשאה להשתמש בפקודה זו.</red>
+  player-only: <prefix><red>פקודה זו זמינה לשחקנים בלבד.</red>
+  unknown-player: '<prefix><red>השחקן לא נמצא: <white><name></white></red>'
+  invalid-number: '<prefix><red>מספר לא חוקי: <white><input></white></red>'
+  reloaded: <prefix><green>התצורה וההודעות נטענו מחדש.</green>
+  usage: '<prefix><gray>שימוש: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>גרסת המערכת: <white><version></white></gray>'
+  state-enabled: <green>מופעל</green>
+  state-disabled: <red>מושבת</red>
+  modules-empty: <prefix><yellow>לא נטענו מודולים של Maliks.</yellow>
+  modules-header: <prefix><gray>מודולי Maliks שנטענו:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>דוח אבחון:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>תקין</green>
+  doctor-unhealthy: <red>לא תקין</red>
+  doctor-yes: כן
+  doctor-no: לא
+  doctor-label-server: שרת
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: אחסון
+  doctor-label-tps: TPS
+  doctor-label-players: שחקנים
+  doctor-label-memory: זיכרון
+  doctor-label-modules: מודולים

@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Nu ai permisiunea să folosești această comandă.</red>
+  player-only: <prefix><red>Această comandă poate fi folosită doar de jucători.</red>
+  unknown-player: '<prefix><red>Jucătorul nu a fost găsit: <white><name></white></red>'
+  invalid-number: '<prefix><red>Număr invalid: <white><input></white></red>'
+  reloaded: <prefix><green>Configurația și mesajele au fost reîncărcate.</green>
+  usage: '<prefix><gray>Utilizare: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Versiunea ecosistemului: <white><version></white></gray>'
+  state-enabled: <green>activat</green>
+  state-disabled: <red>dezactivat</red>
+  modules-empty: <prefix><yellow>Nu sunt încărcate module Maliks.</yellow>
+  modules-header: <prefix><gray>Module Maliks încărcate:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Raport de diagnosticare:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>sănătos</green>
+  doctor-unhealthy: <red>defect</red>
+  doctor-yes: da
+  doctor-no: nu
+  doctor-label-server: Server
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Stocare
+  doctor-label-tps: TPS
+  doctor-label-players: Jucători
+  doctor-label-memory: Memorie
+  doctor-label-modules: Module

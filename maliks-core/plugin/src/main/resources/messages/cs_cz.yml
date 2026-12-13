@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Nemáte oprávnění k použití tohoto příkazu.</red>
+  player-only: <prefix><red>Tento příkaz mohou používat pouze hráči.</red>
+  unknown-player: '<prefix><red>Hráč nenalezen: <white><name></white></red>'
+  invalid-number: '<prefix><red>Neplatné číslo: <white><input></white></red>'
+  reloaded: <prefix><green>Konfigurace a zprávy byly znovu načteny.</green>
+  usage: '<prefix><gray>Použití: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Verze ekosystému: <white><version></white></gray>'
+  state-enabled: <green>zapnuto</green>
+  state-disabled: <red>vypnuto</red>
+  modules-empty: <prefix><yellow>Nejsou načteny žádné moduly Maliks.</yellow>
+  modules-header: <prefix><gray>Načtené moduly Maliks:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Diagnostický přehled:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>v pořádku</green>
+  doctor-unhealthy: <red>v chybě</red>
+  doctor-yes: ano
+  doctor-no: ne
+  doctor-label-server: Server
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Úložiště
+  doctor-label-tps: TPS
+  doctor-label-players: Hráči
+  doctor-label-memory: Paměť
+  doctor-label-modules: Moduly

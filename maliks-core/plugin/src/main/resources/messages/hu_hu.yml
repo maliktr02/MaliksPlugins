@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Nincs jogosultságod ehhez a parancshoz.</red>
+  player-only: <prefix><red>Ezt a parancsot csak játékosok használhatják.</red>
+  unknown-player: '<prefix><red>A játékos nem található: <white><name></white></red>'
+  invalid-number: '<prefix><red>Érvénytelen szám: <white><input></white></red>'
+  reloaded: <prefix><green>A konfiguráció és az üzenetek újratöltve.</green>
+  usage: '<prefix><gray>Használat: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Ökoszisztéma verziója: <white><version></white></gray>'
+  state-enabled: <green>bekapcsolva</green>
+  state-disabled: <red>kikapcsolva</red>
+  modules-empty: <prefix><yellow>Nincs betöltött Maliks modul.</yellow>
+  modules-header: <prefix><gray>Betöltött Maliks modulok:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Diagnosztikai jelentés:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>egészséges</green>
+  doctor-unhealthy: <red>hibás</red>
+  doctor-yes: igen
+  doctor-no: nem
+  doctor-label-server: Szerver
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Tárhely
+  doctor-label-tps: TPS
+  doctor-label-players: Játékosok
+  doctor-label-memory: Memória
+  doctor-label-modules: Modulok

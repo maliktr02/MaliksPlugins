@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Bạn không có quyền sử dụng lệnh này.</red>
+  player-only: <prefix><red>Lệnh này chỉ dành cho người chơi.</red>
+  unknown-player: '<prefix><red>Không tìm thấy người chơi: <white><name></white></red>'
+  invalid-number: '<prefix><red>Số không hợp lệ: <white><input></white></red>'
+  reloaded: <prefix><green>Đã tải lại cấu hình và tin nhắn.</green>
+  usage: '<prefix><gray>Cách dùng: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Phiên bản hệ sinh thái: <white><version></white></gray>'
+  state-enabled: <green>đã bật</green>
+  state-disabled: <red>đã tắt</red>
+  modules-empty: <prefix><yellow>Không có mô-đun Maliks nào được tải.</yellow>
+  modules-header: <prefix><gray>Các mô-đun Maliks đã tải:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Báo cáo chẩn đoán:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>khỏe mạnh</green>
+  doctor-unhealthy: <red>có lỗi</red>
+  doctor-yes: có
+  doctor-no: không
+  doctor-label-server: Máy chủ
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Lưu trữ
+  doctor-label-tps: TPS
+  doctor-label-players: Người chơi
+  doctor-label-memory: Bộ nhớ
+  doctor-label-modules: Mô-đun

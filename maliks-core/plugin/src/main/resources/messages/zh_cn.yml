@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>你没有权限使用此命令。</red>
+  player-only: <prefix><red>此命令只能由玩家使用。</red>
+  unknown-player: <prefix><red>未找到玩家：<white><name></white></red>
+  invalid-number: <prefix><red>无效的数字：<white><input></white></red>
+  reloaded: <prefix><green>配置和消息已重新加载。</green>
+  usage: <prefix><gray>用法：<white><usage></white></gray>
+core:
+  version: <prefix><gray>生态版本：<white><version></white></gray>
+  state-enabled: <green>已启用</green>
+  state-disabled: <red>已禁用</red>
+  modules-empty: <prefix><yellow>未加载任何 Maliks 模块。</yellow>
+  modules-header: <prefix><gray>已加载的 Maliks 模块：</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>诊断报告：</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>正常</green>
+  doctor-unhealthy: <red>异常</red>
+  doctor-yes: 是
+  doctor-no: 否
+  doctor-label-server: 服务器
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: 存储
+  doctor-label-tps: TPS
+  doctor-label-players: 玩家
+  doctor-label-memory: 内存
+  doctor-label-modules: 模块

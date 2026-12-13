@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Nemate dopuštenje za korištenje ove naredbe.</red>
+  player-only: <prefix><red>Ovu naredbu mogu koristiti samo igrači.</red>
+  unknown-player: '<prefix><red>Igrač nije pronađen: <white><name></white></red>'
+  invalid-number: '<prefix><red>Neispravan broj: <white><input></white></red>'
+  reloaded: <prefix><green>Konfiguracija i poruke ponovno su učitane.</green>
+  usage: '<prefix><gray>Upotreba: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Verzija ekosustava: <white><version></white></gray>'
+  state-enabled: <green>omogućeno</green>
+  state-disabled: <red>onemogućeno</red>
+  modules-empty: <prefix><yellow>Nema učitanih Maliks modula.</yellow>
+  modules-header: <prefix><gray>Učitani Maliks moduli:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Dijagnostičko izvješće:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>ispravno</green>
+  doctor-unhealthy: <red>neispravno</red>
+  doctor-yes: da
+  doctor-no: ne
+  doctor-label-server: Poslužitelj
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Pohrana
+  doctor-label-tps: TPS
+  doctor-label-players: Igrači
+  doctor-label-memory: Memorija
+  doctor-label-modules: Moduli

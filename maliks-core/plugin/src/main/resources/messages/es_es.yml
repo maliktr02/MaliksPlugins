@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>No tienes permiso para usar este comando.</red>
+  player-only: <prefix><red>Este comando solo pueden usarlo los jugadores.</red>
+  unknown-player: '<prefix><red>Jugador no encontrado: <white><name></white></red>'
+  invalid-number: '<prefix><red>Número no válido: <white><input></white></red>'
+  reloaded: <prefix><green>Configuración y mensajes recargados.</green>
+  usage: '<prefix><gray>Uso: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Versión del ecosistema: <white><version></white></gray>'
+  state-enabled: <green>activado</green>
+  state-disabled: <red>desactivado</red>
+  modules-empty: <prefix><yellow>No hay módulos de Maliks cargados.</yellow>
+  modules-header: <prefix><gray>Módulos de Maliks cargados:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Informe de diagnóstico:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>saludable</green>
+  doctor-unhealthy: <red>no saludable</red>
+  doctor-yes: sí
+  doctor-no: 'no'
+  doctor-label-server: Servidor
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Almacenamiento
+  doctor-label-tps: TPS
+  doctor-label-players: Jugadores
+  doctor-label-memory: Memoria
+  doctor-label-modules: Módulos

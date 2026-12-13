@@ -10,11 +10,13 @@ import org.bukkit.configuration.file.FileConfiguration;
  * @param storage
  *            database settings
  * @param locale
- *            message locale
+ *            default message locale, e.g. {@code en_us}
+ * @param playerLocale
+ *            use each player's client locale
  * @param debug
  *            verbose logging
  */
-public record CoreSettings(StorageConfig storage, String locale, boolean debug) {
+public record CoreSettings(StorageConfig storage, String locale, boolean playerLocale, boolean debug) {
 
 	public static CoreSettings load(FileConfiguration config) {
 		StorageConfig storage = new StorageConfig(config.getString("storage.type", "sqlite"),
@@ -22,7 +24,8 @@ public record CoreSettings(StorageConfig storage, String locale, boolean debug) 
 				config.getString("storage.database", "maliks"), config.getString("storage.username", "root"),
 				config.getString("storage.password", ""), Math.max(1, config.getInt("storage.pool-size", 10)),
 				config.getString("storage.sqlite-file", "data.db"));
-		return new CoreSettings(storage, config.getString("messages.locale", "en"), config.getBoolean("debug", false));
+		return new CoreSettings(storage, config.getString("messages.locale", "en_us"),
+				config.getBoolean("messages.player-locale", true), config.getBoolean("debug", false));
 	}
 
 	public record StorageConfig(String typeName, String host, int port, String database, String username,

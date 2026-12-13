@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>このコマンドを使用する権限がありません。</red>
+  player-only: <prefix><red>このコマンドはプレイヤーのみ使用できます。</red>
+  unknown-player: '<prefix><red>プレイヤーが見つかりません: <white><name></white></red>'
+  invalid-number: '<prefix><red>無効な数値: <white><input></white></red>'
+  reloaded: <prefix><green>設定とメッセージを再読み込みしました。</green>
+  usage: '<prefix><gray>使い方: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>エコシステムのバージョン: <white><version></white></gray>'
+  state-enabled: <green>有効</green>
+  state-disabled: <red>無効</red>
+  modules-empty: <prefix><yellow>読み込まれた Maliks モジュールはありません。</yellow>
+  modules-header: <prefix><gray>読み込まれた Maliks モジュール:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>診断レポート:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>正常</green>
+  doctor-unhealthy: <red>異常</red>
+  doctor-yes: はい
+  doctor-no: いいえ
+  doctor-label-server: サーバー
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: ストレージ
+  doctor-label-tps: TPS
+  doctor-label-players: プレイヤー
+  doctor-label-memory: メモリ
+  doctor-label-modules: モジュール

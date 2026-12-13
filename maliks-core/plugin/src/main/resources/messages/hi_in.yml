@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>आपके पास इस कमांड का उपयोग करने की अनुमति नहीं है।</red>
+  player-only: <prefix><red>यह कमांड केवल खिलाड़ी ही उपयोग कर सकते हैं।</red>
+  unknown-player: '<prefix><red>खिलाड़ी नहीं मिला: <white><name></white></red>'
+  invalid-number: '<prefix><red>अमान्य संख्या: <white><input></white></red>'
+  reloaded: <prefix><green>कॉन्फ़िगरेशन और संदेश फिर से लोड हो गए।</green>
+  usage: '<prefix><gray>उपयोग: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>इकोसिस्टम संस्करण: <white><version></white></gray>'
+  state-enabled: <green>सक्षम</green>
+  state-disabled: <red>अक्षम</red>
+  modules-empty: <prefix><yellow>कोई Maliks मॉड्यूल लोड नहीं है।</yellow>
+  modules-header: <prefix><gray>लोड किए गए Maliks मॉड्यूल:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>निदान रिपोर्ट:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>स्वस्थ</green>
+  doctor-unhealthy: <red>अस्वस्थ</red>
+  doctor-yes: हाँ
+  doctor-no: नहीं
+  doctor-label-server: सर्वर
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: स्टोरेज
+  doctor-label-tps: TPS
+  doctor-label-players: खिलाड़ी
+  doctor-label-memory: मेमरी
+  doctor-label-modules: मॉड्यूल

@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>이 명령어를 사용할 권한이 없습니다.</red>
+  player-only: <prefix><red>이 명령어는 플레이어만 사용할 수 있습니다.</red>
+  unknown-player: '<prefix><red>플레이어를 찾을 수 없습니다: <white><name></white></red>'
+  invalid-number: '<prefix><red>잘못된 숫자: <white><input></white></red>'
+  reloaded: <prefix><green>설정과 메시지를 다시 불러왔습니다.</green>
+  usage: '<prefix><gray>사용법: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>에코시스템 버전: <white><version></white></gray>'
+  state-enabled: <green>활성화</green>
+  state-disabled: <red>비활성화</red>
+  modules-empty: <prefix><yellow>불러온 Maliks 모듈이 없습니다.</yellow>
+  modules-header: <prefix><gray>불러온 Maliks 모듈:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>진단 보고서:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>정상</green>
+  doctor-unhealthy: <red>비정상</red>
+  doctor-yes: 예
+  doctor-no: 아니요
+  doctor-label-server: 서버
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: 저장소
+  doctor-label-tps: TPS
+  doctor-label-players: 플레이어
+  doctor-label-memory: 메모리
+  doctor-label-modules: 모듈

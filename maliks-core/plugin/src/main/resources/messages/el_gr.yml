@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Δεν έχετε άδεια να χρησιμοποιήσετε αυτή την εντολή.</red>
+  player-only: <prefix><red>Αυτή η εντολή μπορεί να χρησιμοποιηθεί μόνο από παίκτες.</red>
+  unknown-player: '<prefix><red>Ο παίκτης δεν βρέθηκε: <white><name></white></red>'
+  invalid-number: '<prefix><red>Μη έγκυρος αριθμός: <white><input></white></red>'
+  reloaded: <prefix><green>Η διαμόρφωση και τα μηνύματα φορτώθηκαν ξανά.</green>
+  usage: '<prefix><gray>Χρήση: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Έκδοση οικοσυστήματος: <white><version></white></gray>'
+  state-enabled: <green>ενεργό</green>
+  state-disabled: <red>ανενεργό</red>
+  modules-empty: <prefix><yellow>Δεν έχουν φορτωθεί μονάδες Maliks.</yellow>
+  modules-header: <prefix><gray>Φορτωμένες μονάδες Maliks:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Αναφορά διαγνωστικών:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>υγιές</green>
+  doctor-unhealthy: <red>προβληματικό</red>
+  doctor-yes: ναι
+  doctor-no: όχι
+  doctor-label-server: Διακομιστής
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Αποθήκευση
+  doctor-label-tps: TPS
+  doctor-label-players: Παίκτες
+  doctor-label-memory: Μνήμη
+  doctor-label-modules: Μονάδες

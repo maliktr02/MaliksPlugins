@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Du har inte behörighet att använda det här kommandot.</red>
+  player-only: <prefix><red>Det här kommandot kan bara användas av spelare.</red>
+  unknown-player: '<prefix><red>Spelaren hittades inte: <white><name></white></red>'
+  invalid-number: '<prefix><red>Ogiltigt nummer: <white><input></white></red>'
+  reloaded: <prefix><green>Konfiguration och meddelanden har laddats om.</green>
+  usage: '<prefix><gray>Användning: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Ekosystemversion: <white><version></white></gray>'
+  state-enabled: <green>aktiverad</green>
+  state-disabled: <red>inaktiverad</red>
+  modules-empty: <prefix><yellow>Inga Maliks-moduler är laddade.</yellow>
+  modules-header: <prefix><gray>Laddade Maliks-moduler:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Diagnostikrapport:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>frisk</green>
+  doctor-unhealthy: <red>felaktig</red>
+  doctor-yes: ja
+  doctor-no: nej
+  doctor-label-server: Server
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Lagring
+  doctor-label-tps: TPS
+  doctor-label-players: Spelare
+  doctor-label-memory: Minne
+  doctor-label-modules: Moduler

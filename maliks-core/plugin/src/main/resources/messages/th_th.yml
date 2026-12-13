@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>คุณไม่มีสิทธิ์ใช้คำสั่งนี้</red>
+  player-only: <prefix><red>คำสั่งนี้ใช้ได้เฉพาะผู้เล่นเท่านั้น</red>
+  unknown-player: '<prefix><red>ไม่พบผู้เล่น: <white><name></white></red>'
+  invalid-number: '<prefix><red>ตัวเลขไม่ถูกต้อง: <white><input></white></red>'
+  reloaded: <prefix><green>โหลดการตั้งค่าและข้อความใหม่แล้ว</green>
+  usage: '<prefix><gray>วิธีใช้: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>เวอร์ชันระบบ: <white><version></white></gray>'
+  state-enabled: <green>เปิดใช้งาน</green>
+  state-disabled: <red>ปิดใช้งาน</red>
+  modules-empty: <prefix><yellow>ไม่มีมอดูล Maliks ที่โหลดอยู่</yellow>
+  modules-header: <prefix><gray>มอดูล Maliks ที่โหลด:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>รายงานการวินิจฉัย:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>ปกติ</green>
+  doctor-unhealthy: <red>ผิดปกติ</red>
+  doctor-yes: ใช่
+  doctor-no: ไม่ใช่
+  doctor-label-server: เซิร์ฟเวอร์
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: ที่จัดเก็บ
+  doctor-label-tps: TPS
+  doctor-label-players: ผู้เล่น
+  doctor-label-memory: หน่วยความจำ
+  doctor-label-modules: มอดูล

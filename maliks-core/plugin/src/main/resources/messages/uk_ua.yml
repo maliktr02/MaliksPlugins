@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>У вас немає дозволу на використання цієї команди.</red>
+  player-only: <prefix><red>Ця команда доступна лише гравцям.</red>
+  unknown-player: '<prefix><red>Гравця не знайдено: <white><name></white></red>'
+  invalid-number: '<prefix><red>Невірне число: <white><input></white></red>'
+  reloaded: <prefix><green>Конфігурацію та повідомлення перезавантажено.</green>
+  usage: '<prefix><gray>Використання: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Версія екосистеми: <white><version></white></gray>'
+  state-enabled: <green>увімкнено</green>
+  state-disabled: <red>вимкнено</red>
+  modules-empty: <prefix><yellow>Модулі Maliks не завантажено.</yellow>
+  modules-header: <prefix><gray>Завантажені модулі Maliks:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Звіт діагностики:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>справно</green>
+  doctor-unhealthy: <red>несправно</red>
+  doctor-yes: так
+  doctor-no: ні
+  doctor-label-server: Сервер
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Сховище
+  doctor-label-tps: TPS
+  doctor-label-players: Гравці
+  doctor-label-memory: Пам'ять
+  doctor-label-modules: Модулі

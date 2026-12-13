@@ -1,0 +1,29 @@
+prefix: '<gradient:#5b8cff:#8f6bff><bold>Maliks</bold></gradient> <dark_gray>»</dark_gray> '
+general:
+  no-permission: <prefix><red>Bu komutu kullanma izniniz yok.</red>
+  player-only: <prefix><red>Bu komut yalnızca oyuncular tarafından kullanılabilir.</red>
+  unknown-player: '<prefix><red>Oyuncu bulunamadı: <white><name></white></red>'
+  invalid-number: '<prefix><red>Geçersiz sayı: <white><input></white></red>'
+  reloaded: <prefix><green>Yapılandırma ve mesajlar yeniden yüklendi.</green>
+  usage: '<prefix><gray>Kullanım: <white><usage></white></gray>'
+core:
+  version: '<prefix><gray>Ekosistem sürümü: <white><version></white></gray>'
+  state-enabled: <green>açık</green>
+  state-disabled: <red>kapalı</red>
+  modules-empty: <prefix><yellow>Yüklü Maliks modülü yok.</yellow>
+  modules-header: <prefix><gray>Yüklü Maliks modülleri:</gray>
+  module-line: <dark_gray> • <white><name></white> <gray>v<version></gray> <green><state></green>
+  doctor-header: <prefix><gray>Teşhis raporu:</gray>
+  doctor-line: <dark_gray> • <gray><key>:</gray> <white><value></white>
+  doctor-healthy: <green>sağlıklı</green>
+  doctor-unhealthy: <red>sağlıksız</red>
+  doctor-yes: evet
+  doctor-no: hayır
+  doctor-label-server: Sunucu
+  doctor-label-java: Java
+  doctor-label-folia: Folia
+  doctor-label-storage: Depolama
+  doctor-label-tps: TPS
+  doctor-label-players: Oyuncular
+  doctor-label-memory: Bellek
+  doctor-label-modules: Modüller
