@@ -15,7 +15,7 @@ notes which module changed.
 - MaliksOpt: entity and chunk limits, hopper throttling, TPS/MSPT diagnostics.
 - MaliksAC: packet-level movement and combat checks with setbacks.
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-13
 
 ### Added
 
@@ -48,13 +48,16 @@ notes which module changed.
 
 **Build and tooling**
 
-- Gradle 9.8.2 wrapper, Kotlin DSL `build-logic` composite build with `maliks.java` and
+- Gradle 9.9.3 wrapper, Kotlin DSL `build-logic` composite build with `maliks.java` and
   `maliks.paper-plugin` convention plugins, and a shared version catalog.
 - Spotless formatting enforced as part of `check`.
 - `shadowJar` relocation of HikariCP and Caffeine, plus a `verifyShadedJar` task that fails the
   build if duplicate entries would break Paper's plugin remapper.
 - Unit tests for economy math, concurrent withdrawals, idempotency, migration idempotency and JDBC
   storage transactions.
+- Current dependency set: HikariCP 7.1.0, Caffeine 3.3.1, PostgreSQL 42.7.15, SQLite 3.55.0.0,
+  JUnit 6.1.3 and AssertJ 3.27.7. MariaDB Connector/J stays on the 3.5 line until the 4.x TLS
+  defaults can be adopted safely.
 
 **CI and repository hygiene**
 
