@@ -54,6 +54,9 @@ public final class MovementListener implements Listener {
 
 		Location from = event.getFrom();
 		Location to = event.getTo();
+		if (to == null) {
+			return;
+		}
 		double dx = to.getX() - from.getX();
 		double dz = to.getZ() - from.getZ();
 		double distance = Math.sqrt(dx * dx + dz * dz);
