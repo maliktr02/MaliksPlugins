@@ -27,6 +27,13 @@ updates:
       - dependency-name: 'io.papermc.paper:paper-api'
         update-types:
           - 'version-update:semver-major'
+      # Connector/J 4.x flips `sslMode` to verify-full, so every server that
+      # does not terminate TLS in front of MariaDB/MySQL would stop connecting
+      # after a silent upgrade. Adopt it only together with an explicit
+      # sslMode setting and a MySQL integration test.
+      - dependency-name: 'org.mariadb.jdbc:mariadb-java-client'
+        update-types:
+          - 'version-update:semver-major'
     labels:
       - dependencies
 
