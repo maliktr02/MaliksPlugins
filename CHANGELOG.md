@@ -7,7 +7,7 @@ All notable changes to this project are documented here. The format follows
 Because every module shares one version number, a release entry describes the suite as a whole and
 notes which module changed.
 
-## [Unreleased]
+## [1.1.0] - 2026-12-13
 
 ### Added
 
