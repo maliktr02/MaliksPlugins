@@ -20,8 +20,8 @@ notes which module changed.
   expressions, domain-aware link blocking, capital-letter and spam checks, and optional auto-mute.
 - `/ban`, `/tempban`, `/unban`, `/mute`, `/tempmute`, `/unmute`, `/kick`, `/warn`, `/warnings`,
   `/history` and `/mod reload`.
-- `PunishmentService` API with `PunishmentAppliedEvent` and `PunishmentRevokedEvent`, intended for
-  the future anti-cheat bridge.
+- `PunishmentService` API with `PunishmentAppliedEvent` and `PunishmentRevokedEvent`, used by the
+  anti-cheat bridge.
 - `mod_punishments` migration for SQLite, MySQL/MariaDB and PostgreSQL.
 - English and Turkish message files; docs in `docs/modules/moderation.md`.
 
@@ -36,9 +36,17 @@ notes which module changed.
 - `/opt status`, `/opt chunks [world]` and `/opt reload`, plus the `OptService` API.
 - English and Turkish message files; docs in `docs/modules/opt.md`.
 
-### Planned
+**MaliksAC**
 
-- MaliksAC: packet-level movement and combat checks with setbacks.
+- Reach, attack-rate, killaura and speed checks built on the Bukkit event bus, with ping-tolerant
+  reach and a consecutive-move threshold that ignores knockback.
+- Per-check violation levels with configurable decay, staff alerts that each player can toggle, and
+  a bounded history for `/ac violations`.
+- Optional auto-punish through `PunishmentService` (`ban`, `mute`, `warn`, `kick`) with a duration
+  and a reason template, plus optional setbacks.
+- `/ac status`, `/ac violations`, `/ac reset`, `/ac alerts` and `/ac reload`, plus the `AcService`
+  API.
+- English and Turkish message files; docs in `docs/modules/ac.md`.
 
 ## [1.0.0] - 2026-12-13
 

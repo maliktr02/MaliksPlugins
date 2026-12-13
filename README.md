@@ -21,9 +21,9 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | --- | --- | --- |
 | [MaliksCore](docs/modules/core.md) | Storage, schema migrations, messages, event bus, scheduler, service registry, `/maliks` command | ✅ v1.0 |
 | [MaliksEco](docs/modules/eco.md) | Auditable player economy with Vault and PlaceholderAPI integration | ✅ v1.0 |
-| MaliksModeration | Punishments, chat filter, player history, anti-cheat bridge | 🚧 v1.1 |
+| [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | 🚧 v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | 🚧 v1.1 |
-| MaliksAC | Packet-level anti-cheat | 🚧 Planned |
+| [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | 🚧 v1.1 |
 
 To run a module you only need **MaliksCore** plus that module's jar. Modules never depend on each
 other at compile time; optional integrations are discovered at runtime through the
@@ -50,8 +50,8 @@ other at compile time; optional integrations are discovered at runtime through t
 ## Quick start
 
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
-2. Add the modules you want, for example `MaliksEco.jar`, `MaliksModeration.jar` and
-   `MaliksOpt.jar`.
+2. Add the modules you want, for example `MaliksEco.jar`, `MaliksModeration.jar`,
+   `MaliksOpt.jar` and `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 
@@ -83,6 +83,7 @@ maliks-core/plugin/build/libs/MaliksCore-<version>.jar
 maliks-eco/build/libs/MaliksEco-<version>.jar
 maliks-moderation/build/libs/MaliksModeration-<version>.jar
 maliks-opt/build/libs/MaliksOpt-<version>.jar
+maliks-ac/build/libs/MaliksAC-<version>.jar
 ```
 
 Useful tasks:
@@ -111,6 +112,7 @@ maliks-core/
 maliks-eco/    Economy module (commands, Vault bridge, placeholders)
 maliks-moderation/  Punishments, chat filter, history commands
 maliks-opt/    Entity caps, hopper throttle, diagnostics command
+maliks-ac/     Reach, attack-rate, killaura and speed checks
 build-logic/   Gradle convention plugins shared by every module
 docs/          Per-module documentation
 scripts/       Developer tooling (smoke test)
