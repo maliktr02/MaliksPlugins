@@ -1,0 +1,65 @@
+# MaliksAC configuration
+#
+# MaliksAC is a lightweight event-based anti-cheat. It is not a replacement for
+# a packet-level solution: it never sees the raw client stream, so it favours a
+# low false-positive rate over catching every cheat. Start with the defaults,
+# read /ac violations for a while, and only then tighten the thresholds.
+
+config-version: 1
+
+checks:
+  enabled: true
+  # Worlds where no check runs (lower-case names).
+  disabled-worlds: []
+
+  reach:
+    enabled: true
+    # Allowed distance from the attacker's eyes to the target box.
+    # Vanilla survival reach is about 3.0 blocks.
+    max-reach: 3.1
+    # Extra blocks granted per millisecond of ping, and the upper bound.
+    ping-tolerance-per-ms: 0.002
+    max-ping-tolerance: 0.6
+    # Cancel the hit instead of only flagging it.
+    cancel: false
+
+  attack-rate:
+    enabled: true
+    # Attacks allowed inside the window, including the one being checked.
+    max-cps: 18
+    window-ms: 1000
+    cancel: false
+
+  killaura:
+    enabled: true
+    # Distinct targets allowed inside the window. Hitting one mob repeatedly is
+    # normal; rotating between many entities in a few hundred milliseconds is not.
+    max-targets: 4
+    window-ms: 400
+    cancel: false
+
+  speed:
+    enabled: true
+    # Horizontal blocks per move event. Vanilla sprint-jump peaks below 0.8.
+    max-blocks-per-tick: 0.9
+    # Consecutive overspeed moves before a flag, so a single knockback is ignored.
+    min-consecutive-moves: 10
+    # Teleport the player back to the last position instead of only flagging.
+    setback: false
+
+violations:
+  # Idle seconds after which a player's level for one check restarts at zero.
+  decay-seconds: 60
+
+  auto-punish:
+    # Requires MaliksModeration. When it is missing, the flag is logged and no
+    # punishment is applied.
+    enabled: false
+    # Level that triggers the punishment. The level restarts afterwards.
+    after: 5
+    # BAN, MUTE, WARN or KICK.
+    type: BAN
+    # Duration in minutes; 0 means permanent.
+    duration-minutes: 10080
+    # {check} and {level} are replaced before the reason is stored.
+    reason: 'MaliksAC: {check}'

@@ -1,0 +1,29 @@
+name: MaliksAC
+version: '@version@'
+main: dev.maliks.ac.MaliksAcPlugin
+api-version: '1.21'
+description: Movement and combat checks with optional automatic punishments.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  ac:
+    description: Anti-cheat status, violations, alerts and reload.
+    usage: /ac <status|violations|reset|alerts|reload>
+    aliases: [maliksac]
+
+permissions:
+  maliks.ac.command:
+    description: View the anti-cheat status and player violations.
+    default: op
+  maliks.ac.admin:
+    description: Reset violation levels and reload the configuration.
+    default: op
+  maliks.ac.notify:
+    description: Receive staff alerts when a check flags a player.
+    default: op
+  maliks.ac.bypass:
+    description: Skip every MaliksAC check.
+    default: op

@@ -1,0 +1,26 @@
+ac:
+  usage:
+    main: '<prefix><gray>Usage: <white>/ac <status|violations|reset|alerts|reload></white></gray>'
+  status:
+    header: '<prefix><gray>Anti-cheat report:</gray>'
+    state: '<dark_gray> • <gray>Checks:</gray> <white><state></white> <dark_gray>(<worlds> disabled worlds)</dark_gray>'
+    tps: '<dark_gray> • <gray>TPS:</gray> <white><tps></white>'
+    auto: '<dark_gray> • <gray>Auto-punish:</gray> <white><state></white> <dark_gray>(<type> after <level> flags)</dark_gray>'
+    total: '<dark_gray> • <gray>Violations since startup:</gray> <white><total></white>'
+    levels: '<dark_gray> • <gray>Your levels:</gray> <white>speed <speed>, reach <reach>, attack-rate <attack-rate>, killaura <killaura></white>'
+  violations:
+    header: '<prefix><gray>Recent violations of <white><player></white>:</gray>'
+    line: '<dark_gray> • <white><check></white> <gray><detail></gray> <dark_gray>(level <level>, <time>)</dark_gray>'
+    empty: '<prefix><yellow>No violations recorded for <white><player></white>.</yellow>'
+    unknown: '<prefix><red>Player not found: <white><name></white></red>'
+  reset:
+    done: '<prefix><green>Cleared every violation level of <white><player></white>.</green>'
+  alerts:
+    enabled: '<prefix><green>Staff alerts enabled.</green>'
+    disabled: '<prefix><yellow>Staff alerts disabled.</yellow>'
+    players-only: '<prefix><red>Only players can toggle their own alerts.</red>'
+  alert: '<prefix><red><player></red> <gray>failed</gray> <white><check></white> <dark_gray>(<detail>, level <level>)</dark_gray>'
+  punished:
+    auto: '<prefix><red>Automatic punishment for <check>.</red>'
+  enabled: 'on'
+  disabled: 'off'
