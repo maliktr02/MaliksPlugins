@@ -8,6 +8,7 @@ on:
       - 'maliks-eco/**'
       - 'maliks-moderation/**'
       - 'maliks-opt/**'
+      - 'maliks-ac/**'
       - 'build-logic/**'
       - 'gradle/**'
       - '.github/workflows/integration.yml'
@@ -74,11 +75,13 @@ jobs:
           eco_jar=$(find maliks-eco/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           moderation_jar=$(find maliks-moderation/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           opt_jar=$(find maliks-opt/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
-          test -n "$core_jar" && test -n "$eco_jar" && test -n "$moderation_jar" && test -n "$opt_jar"
+          ac_jar=$(find maliks-ac/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
+          test -n "$core_jar" && test -n "$eco_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
           cp "$core_jar" smoke/plugins/MaliksCore.jar
           cp "$eco_jar" smoke/plugins/MaliksEco.jar
           cp "$moderation_jar" smoke/plugins/MaliksModeration.jar
           cp "$opt_jar" smoke/plugins/MaliksOpt.jar
+          cp "$ac_jar" smoke/plugins/MaliksAC.jar
           ls -l smoke/plugins
 
       - name: Start the server
@@ -125,14 +128,18 @@ jobs:
           docker exec "$CONTAINER" rcon-cli mod | tee out-mod.txt
           docker exec "$CONTAINER" rcon-cli opt | tee out-opt.txt
           docker exec "$CONTAINER" rcon-cli opt status | tee out-opt-status.txt
+          docker exec "$CONTAINER" rcon-cli ac | tee out-ac.txt
+          docker exec "$CONTAINER" rcon-cli ac status | tee out-ac-status.txt
 
           grep -q 'MaliksEco' out-modules.txt
           grep -q 'MaliksModeration' out-modules.txt
           grep -q 'MaliksOpt' out-modules.txt
+          grep -q 'MaliksAC' out-modules.txt
           grep -q 'sqlite' out-doctor.txt
           grep -qi 'Usage' out-eco.txt
           grep -qi 'Usage' out-mod.txt
           grep -qi 'Usage' out-opt.txt
+          grep -qi 'Usage' out-ac.txt
 
       - name: Scan the log for errors
         run: |
@@ -142,6 +149,7 @@ jobs:
           grep -q 'MaliksEco .*enabled' server.log
           grep -q 'MaliksModeration .*enabled' server.log
           grep -q 'MaliksOpt .*enabled' server.log
+          grep -q 'MaliksAC .*enabled' server.log
           if grep -qE 'Could not load|Error occurred while enabling|SEVERE' server.log; then
             echo "Errors found in the server log:"
             grep -nE 'Could not load|Error occurred while enabling|SEVERE' server.log
