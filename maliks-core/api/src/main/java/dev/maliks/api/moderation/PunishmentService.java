@@ -1,4 +1,4 @@
-package dev.maliks.moderation.api;
+package dev.maliks.api.moderation;
 
 import java.util.List;
 import java.util.Optional;

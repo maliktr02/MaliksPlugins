@@ -2,7 +2,7 @@ package dev.maliks.moderation.listener;
 
 import dev.maliks.api.Placeholder;
 import dev.maliks.moderation.MaliksModerationPlugin;
-import dev.maliks.moderation.api.Punishment;
+import dev.maliks.api.moderation.Punishment;
 import dev.maliks.moderation.util.DurationParser;
 import java.time.Duration;
 import java.util.Optional;

@@ -2,8 +2,8 @@ package dev.maliks.moderation.command;
 
 import dev.maliks.api.Placeholder;
 import dev.maliks.moderation.MaliksModerationPlugin;
-import dev.maliks.moderation.api.PunishmentRequest;
-import dev.maliks.moderation.api.PunishmentType;
+import dev.maliks.api.moderation.PunishmentRequest;
+import dev.maliks.api.moderation.PunishmentType;
 import java.util.List;
 import java.util.Optional;
 import org.bukkit.Bukkit;

@@ -1,4 +1,4 @@
-package dev.maliks.moderation.api;
+package dev.maliks.api.moderation;
 
 /**
  * Kind of punishment MaliksModeration can store.

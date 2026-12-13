@@ -2,8 +2,8 @@ package dev.maliks.moderation.listener;
 
 import dev.maliks.api.Placeholder;
 import dev.maliks.moderation.MaliksModerationPlugin;
-import dev.maliks.moderation.api.PunishmentRequest;
-import dev.maliks.moderation.api.PunishmentType;
+import dev.maliks.api.moderation.PunishmentRequest;
+import dev.maliks.api.moderation.PunishmentType;
 import dev.maliks.moderation.command.CommandSupport;
 import dev.maliks.moderation.filter.ChatFilter;
 import dev.maliks.moderation.util.DurationParser;

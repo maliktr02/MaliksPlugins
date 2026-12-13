@@ -150,9 +150,9 @@ is expressed by using `/ban` or `/mute` instead of the temporary variant.
 
 ## Developer API
 
-Compile against the `maliks-moderation` artifact, or mirror the small interface if you prefer to
-stay decoupled (the events alone live in `maliks-core:api`). At runtime, resolve the service from
-the registry:
+Compile against the `maliks-core:api` artifact. The contracts live in `dev.maliks.api.moderation`, so a
+module can use them without depending on the MaliksModeration jar. At runtime, resolve the service
+from the registry:
 
 ```java
 PunishmentService moderation = api.services().find(PunishmentService.class).orElse(null);
