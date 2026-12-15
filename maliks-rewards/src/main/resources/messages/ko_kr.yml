@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>일일 보상이 비활성화되어 있습니다.</red>
+    claimed: '<prefix><green>일일 보상을 받았습니다!</green> <gray>연속: <white><streak></white></gray>'
+    already: <prefix><yellow>오늘의 보상은 이미 받았습니다. 내일 다시 오세요!</yellow>
+    streak: '<prefix><gray>로그인 연속 일수: <white><streak></white>일</gray>'
+  quest:
+    claimed: '<prefix><green>퀘스트 보상 수령: <white><quest></white>!</green>'
+    already: <prefix><yellow>이미 이 퀘스트 보상을 받았습니다.</yellow>
+    incomplete: '<prefix><red>퀘스트가 아직 완료되지 않았습니다: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>알 수 없는 퀘스트: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>보상 수령: <white><reward></white>!</green>'
+    already: <prefix><yellow>이미 이 보상을 받았습니다.</yellow>
+    locked: <prefix><red>이 보상의 조건을 충족하지 않습니다.</red>
+    unknown: '<prefix><red>알 수 없는 보상: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>코드 사용 완료: <white><code></white>!</green>'
+    unknown: '<prefix><red>알 수 없는 코드: <white><code></white></red>'
+    already: <prefix><yellow>이미 이 코드를 사용했습니다.</yellow>
+    exhausted: <prefix><red>이 코드는 사용 한도에 도달했습니다.</red>
+    expired: <prefix><red>이 코드는 만료되었습니다.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>보상</bold></gradient>
+    daily-name: <gold>일일 보상</gold>
+    quest-name: '<aqua>퀘스트: <quest></aqua>'
+    reward-name: '<light_purple>보상: <reward></light_purple>'
+    lore-progress: '<gray>진행도: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>클릭하여 받기</green>
+    lore-claimed: <dark_gray>이미 수령</dark_gray>
+    lore-locked: <red>조건 미충족</red>
+    lore-streak: '<gray>연속: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green><white><player></white>의 보상 데이터를 초기화했습니다.</green>

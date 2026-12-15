@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Recompensele zilnice sunt dezactivate.</red>
+    claimed: '<prefix><green>Recompensă zilnică revendicată!</green> <gray>Serie: <white><streak></white></gray>'
+    already: <prefix><yellow>Ai revendicat deja recompensa de azi. Revino mâine!</yellow>
+    streak: '<prefix><gray>Seria ta de autentificări: <white><streak></white> zi(le)</gray>'
+  quest:
+    claimed: '<prefix><green>Misiune revendicată: <white><quest></white>!</green>'
+    already: <prefix><yellow>Ai revendicat deja această misiune.</yellow>
+    incomplete: '<prefix><red>Misiunea nu este încă finalizată: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Misiune necunoscută: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Recompensă revendicată: <white><reward></white>!</green>'
+    already: <prefix><yellow>Ai revendicat deja această recompensă.</yellow>
+    locked: <prefix><red>Nu îndeplinești cerințele acestei recompense.</red>
+    unknown: '<prefix><red>Recompensă necunoscută: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Cod folosit: <white><code></white>!</green>'
+    unknown: '<prefix><red>Cod necunoscut: <white><code></white></red>'
+    already: <prefix><yellow>Ai folosit deja acest cod.</yellow>
+    exhausted: <prefix><red>Acest cod a atins limita de utilizări.</red>
+    expired: <prefix><red>Acest cod a expirat.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Recompense</bold></gradient>
+    daily-name: <gold>Recompensă zilnică</gold>
+    quest-name: '<aqua>Misiune: <quest></aqua>'
+    reward-name: '<light_purple>Recompensă: <reward></light_purple>'
+    lore-progress: '<gray>Progres: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Click pentru a revendica</green>
+    lore-claimed: <dark_gray>Deja revendicat</dark_gray>
+    lore-locked: <red>Cerințe neîndeplinite</red>
+    lore-streak: '<gray>Serie: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Datele de recompense au fost resetate pentru <white><player></white>.</green>

@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>デイリー報酬は無効になっています。</red>
+    claimed: '<prefix><green>デイリー報酬を受け取りました！</green> <gray>連続: <white><streak></white></gray>'
+    already: <prefix><yellow>今日の報酬はすでに受け取りました。明日また来てください！</yellow>
+    streak: '<prefix><gray>ログイン連続日数: <white><streak></white> 日</gray>'
+  quest:
+    claimed: '<prefix><green>クエスト報酬を受け取りました: <white><quest></white>！</green>'
+    already: <prefix><yellow>このクエスト報酬はすでに受け取りました。</yellow>
+    incomplete: '<prefix><red>クエストはまだ完了していません: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>不明なクエスト: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>報酬を受け取りました: <white><reward></white>！</green>'
+    already: <prefix><yellow>この報酬はすでに受け取りました。</yellow>
+    locked: <prefix><red>この報酬の条件を満たしていません。</red>
+    unknown: '<prefix><red>不明な報酬: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>コードを使用しました: <white><code></white>！</green>'
+    unknown: '<prefix><red>不明なコード: <white><code></white></red>'
+    already: <prefix><yellow>このコードはすでに使用しました。</yellow>
+    exhausted: <prefix><red>このコードは使用上限に達しました。</red>
+    expired: <prefix><red>このコードは期限切れです。</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>報酬</bold></gradient>
+    daily-name: <gold>デイリー報酬</gold>
+    quest-name: '<aqua>クエスト: <quest></aqua>'
+    reward-name: '<light_purple>報酬: <reward></light_purple>'
+    lore-progress: '<gray>進捗: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>クリックして受け取る</green>
+    lore-claimed: <dark_gray>受け取り済み</dark_gray>
+    lore-locked: <red>条件未達成</red>
+    lore-streak: '<gray>連続: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green><white><player></white> の報酬データをリセットしました。</green>

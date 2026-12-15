@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Дневните награди са изключени.</red>
+    claimed: '<prefix><green>Дневната награда е получена!</green> <gray>Серия: <white><streak></white></gray>'
+    already: <prefix><yellow>Вече получи днешната награда. Върни се утре!</yellow>
+    streak: '<prefix><gray>Вашата серия от входове: <white><streak></white> ден(дни)</gray>'
+  quest:
+    claimed: '<prefix><green>Задачата е получена: <white><quest></white>!</green>'
+    already: <prefix><yellow>Вече получи тази задача.</yellow>
+    incomplete: '<prefix><red>Задачата още не е завършена: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Неизвестна задача: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Наградата е получена: <white><reward></white>!</green>'
+    already: <prefix><yellow>Вече получи тази награда.</yellow>
+    locked: <prefix><red>Не отговаряте на изискванията за тази награда.</red>
+    unknown: '<prefix><red>Неизвестна награда: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Кодът е активиран: <white><code></white>!</green>'
+    unknown: '<prefix><red>Неизвестен код: <white><code></white></red>'
+    already: <prefix><yellow>Вече активирахте този код.</yellow>
+    exhausted: <prefix><red>Този код достигна лимита си на употреба.</red>
+    expired: <prefix><red>Този код е изтекъл.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Награди</bold></gradient>
+    daily-name: <gold>Дневна награда</gold>
+    quest-name: '<aqua>Задача: <quest></aqua>'
+    reward-name: '<light_purple>Награда: <reward></light_purple>'
+    lore-progress: '<gray>Напредък: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Кликнете за получаване</green>
+    lore-claimed: <dark_gray>Вече получена</dark_gray>
+    lore-locked: <red>Изискванията не са изпълнени</red>
+    lore-streak: '<gray>Серия: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Данните за награди на <white><player></white> бяха нулирани.</green>

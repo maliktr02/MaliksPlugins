@@ -1,0 +1,91 @@
+# MaliksRewards configuration
+
+config-version: 1
+
+# Time zone used to calculate daily, weekly and monthly periods.
+time-zone: UTC
+
+# Run the join logic (daily claim and join-triggered condition rewards) after a
+# player joins.
+auto-claim-on-join: true
+# Delay in ticks before the join logic runs, so the player is fully loaded.
+join-delay-ticks: 20
+
+daily:
+  enabled: true
+  # Hour of the day (0-23) at which a new daily period starts.
+  reset-hour: 0
+  # Permission required to claim the daily reward. Empty means everyone.
+  permission: ''
+  # Base grant on every daily claim. Supported keys:
+  #   money    - amount paid through Vault (requires an economy provider)
+  #   commands - console commands; <player>, <uuid>, <streak>, <period> are replaced
+  #   messages - MiniMessage lines sent to the player
+  money: 100
+  commands: []
+  messages:
+    - '<green>Daily reward claimed! Streak: <white><streak></white></green>'
+  # Extra grants for reaching a streak. Every tier at or below the current
+  # streak is added to the base grant.
+  streak-tiers:
+    - streak: 3
+      money: 50
+    - streak: 7
+      money: 150
+      commands: []
+
+# Condition-based rewards. Each key is a reward id.
+# trigger: join (granted on join when conditions match) or manual (/rewards claim <id>)
+# period: once | daily | weekly | monthly
+# conditions: list of { type, value } with type permission, playtime-minutes or balance-min
+conditional:
+  veteran:
+    trigger: manual
+    period: once
+    permission: ''
+    conditions:
+      - type: playtime-minutes
+        value: 60
+    money: 500
+    commands: []
+    messages:
+      - '<green>Veteran reward claimed!</green>'
+
+# Quest-style objectives. Each key is a quest id.
+# objective: break.<material>, kill.<entity>, vote, or any custom key fed through
+#            the RewardsService API
+# period: once | daily | weekly | monthly
+quests:
+  # Claim quests automatically as soon as the target is reached.
+  auto-claim: false
+  entries:
+    stone-miner:
+      objective: break.stone
+      target: 64
+      period: daily
+      permission: ''
+      money: 100
+      commands: []
+      messages:
+        - '<green>Quest complete: <white>Stone Miner</white>!</green>'
+    zombie-hunter:
+      objective: kill.zombie
+      target: 10
+      period: daily
+      permission: ''
+      money: 150
+      commands: []
+      messages: []
+
+# Redeem codes. Keys are upper-cased automatically.
+# max-uses: 0 means unlimited.
+# expires: ISO-8601 instant such as '2026-12-31T23:59:59Z', empty means never.
+codes:
+  WELCOME:
+    max-uses: 100
+    expires: ''
+    permission: ''
+    money: 250
+    commands: []
+    messages:
+      - '<green>Welcome! Your code was redeemed.</green>'

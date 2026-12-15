@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Οι ημερήσιες ανταμοιβές είναι απενεργοποιημένες.</red>
+    claimed: '<prefix><green>Ημερήσια ανταμοιβή παραλήφθηκε!</green> <gray>Σερί: <white><streak></white></gray>'
+    already: <prefix><yellow>Έχεις ήδη παραλάβει τη σημερινή ανταμοιβή. Έλα ξανά αύριο!</yellow>
+    streak: '<prefix><gray>Το σερί σύνδεσής σου: <white><streak></white> ημέρα/-ες</gray>'
+  quest:
+    claimed: '<prefix><green>Αποστολή παραλήφθηκε: <white><quest></white>!</green>'
+    already: <prefix><yellow>Έχεις ήδη παραλάβει αυτή την αποστολή.</yellow>
+    incomplete: '<prefix><red>Η αποστολή δεν έχει ολοκληρωθεί ακόμα: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Άγνωστη αποστολή: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Ανταμοιβή παραλήφθηκε: <white><reward></white>!</green>'
+    already: <prefix><yellow>Έχεις ήδη παραλάβει αυτή την ανταμοιβή.</yellow>
+    locked: <prefix><red>Δεν πληροίς τις προϋποθέσεις αυτής της ανταμοιβής.</red>
+    unknown: '<prefix><red>Άγνωστη ανταμοιβή: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Ο κωδικός εξαργυρώθηκε: <white><code></white>!</green>'
+    unknown: '<prefix><red>Άγνωστος κωδικός: <white><code></white></red>'
+    already: <prefix><yellow>Έχεις ήδη εξαργυρώσει αυτόν τον κωδικό.</yellow>
+    exhausted: <prefix><red>Αυτός ο κωδικός έφτασε το όριο χρήσης.</red>
+    expired: <prefix><red>Αυτός ο κωδικός έληξε.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Ανταμοιβές</bold></gradient>
+    daily-name: <gold>Ημερήσια ανταμοιβή</gold>
+    quest-name: '<aqua>Αποστολή: <quest></aqua>'
+    reward-name: '<light_purple>Ανταμοιβή: <reward></light_purple>'
+    lore-progress: '<gray>Πρόοδος: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Κάνε κλικ για παραλαβή</green>
+    lore-claimed: <dark_gray>Ήδη παραλήφθηκε</dark_gray>
+    lore-locked: <red>Οι προϋποθέσεις δεν πληρούνται</red>
+    lore-streak: '<gray>Σερί: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Τα δεδομένα ανταμοιβών επαναφέρθηκαν για <white><player></white>.</green>

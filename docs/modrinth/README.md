@@ -9,6 +9,7 @@ text is versioned with the code instead of living in a browser tab.
 | --- | --- |
 | `maliks-core.md` | Project page for MaliksCore |
 | `maliks-eco.md` | Project page for MaliksEco |
+| `maliks-rewards.md` | Project page for MaliksRewards |
 | `maliks-moderation.md` | Project page for MaliksModeration |
 | `maliks-opt.md` | Project page for MaliksOpt |
 | `maliks-ac.md` | Project page for MaliksAC |
@@ -26,8 +27,8 @@ project settings and for `scripts/publish-modrinth.ps1`.
   does not run on Spigot.
 - **Game versions** are `1.21.8` through `1.21.11`. Modrinth has no 26.x tag yet; the jars still run
   there. Add the tag once Modrinth lists it.
-- **Dependencies**: every module requires MaliksCore. MaliksAC additionally has MaliksModeration as
-  an optional dependency.
+- **Dependencies**: every module requires MaliksCore. MaliksRewards additionally has MaliksEco as
+  an optional dependency, and MaliksAC has MaliksModeration as an optional dependency.
 - **Version numbers** match the suite version and the tag (`v1.2.0` → `1.2.0` on every project).
 
 ## Per-release steps

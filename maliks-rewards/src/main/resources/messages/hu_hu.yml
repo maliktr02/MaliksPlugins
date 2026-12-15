@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>A napi jutalmak ki vannak kapcsolva.</red>
+    claimed: '<prefix><green>Napi jutalom átvéve!</green> <gray>Sorozat: <white><streak></white></gray>'
+    already: <prefix><yellow>A mai jutalmat már átvetted. Gyere vissza holnap!</yellow>
+    streak: '<prefix><gray>Bejelentkezési sorozatod: <white><streak></white> nap</gray>'
+  quest:
+    claimed: '<prefix><green>Küldetés átvéve: <white><quest></white>!</green>'
+    already: <prefix><yellow>Ezt a küldetést már átvetted.</yellow>
+    incomplete: '<prefix><red>A küldetés még nincs kész: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Ismeretlen küldetés: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Jutalom átvéve: <white><reward></white>!</green>'
+    already: <prefix><yellow>Ezt a jutalmat már átvetted.</yellow>
+    locked: <prefix><red>Nem felelsz meg a jutalom feltételeinek.</red>
+    unknown: '<prefix><red>Ismeretlen jutalom: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Kód beváltva: <white><code></white>!</green>'
+    unknown: '<prefix><red>Ismeretlen kód: <white><code></white></red>'
+    already: <prefix><yellow>Ezt a kódot már beváltottad.</yellow>
+    exhausted: <prefix><red>Ez a kód elérte a felhasználási korlátot.</red>
+    expired: <prefix><red>Ez a kód lejárt.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Jutalmak</bold></gradient>
+    daily-name: <gold>Napi jutalom</gold>
+    quest-name: '<aqua>Küldetés: <quest></aqua>'
+    reward-name: '<light_purple>Jutalom: <reward></light_purple>'
+    lore-progress: '<gray>Haladás: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Kattints az átvételhez</green>
+    lore-claimed: <dark_gray>Már átvéve</dark_gray>
+    lore-locked: <red>Feltételek nem teljesültek</red>
+    lore-streak: '<gray>Sorozat: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green><white><player></white> jutalomadatai visszaállítva.</green>

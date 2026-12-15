@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Les récompenses quotidiennes sont désactivées.</red>
+    claimed: '<prefix><green>Récompense quotidienne réclamée !</green> <gray>Série : <white><streak></white></gray>'
+    already: <prefix><yellow>Vous avez déjà réclamé la récompense du jour. Revenez demain !</yellow>
+    streak: '<prefix><gray>Votre série de connexion : <white><streak></white> jour(s)</gray>'
+  quest:
+    claimed: '<prefix><green>Quête réclamée : <white><quest></white> !</green>'
+    already: <prefix><yellow>Vous avez déjà réclamé cette quête.</yellow>
+    incomplete: '<prefix><red>Quête pas encore terminée : <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Quête inconnue : <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Récompense réclamée : <white><reward></white> !</green>'
+    already: <prefix><yellow>Vous avez déjà réclamé cette récompense.</yellow>
+    locked: <prefix><red>Vous ne remplissez pas les conditions de cette récompense.</red>
+    unknown: '<prefix><red>Récompense inconnue : <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Code utilisé : <white><code></white> !</green>'
+    unknown: '<prefix><red>Code inconnu : <white><code></white></red>'
+    already: <prefix><yellow>Vous avez déjà utilisé ce code.</yellow>
+    exhausted: <prefix><red>Ce code a atteint sa limite d'utilisation.</red>
+    expired: <prefix><red>Ce code a expiré.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Récompenses</bold></gradient>
+    daily-name: <gold>Récompense quotidienne</gold>
+    quest-name: '<aqua>Quête : <quest></aqua>'
+    reward-name: '<light_purple>Récompense : <reward></light_purple>'
+    lore-progress: '<gray>Progression : <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Cliquez pour réclamer</green>
+    lore-claimed: <dark_gray>Déjà réclamée</dark_gray>
+    lore-locked: <red>Conditions non remplies</red>
+    lore-streak: '<gray>Série : <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Données de récompenses réinitialisées pour <white><player></white>.</green>

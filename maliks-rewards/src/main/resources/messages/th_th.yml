@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>รางวัลรายวันถูกปิดใช้งาน</red>
+    claimed: '<prefix><green>รับรางวัลรายวันแล้ว!</green> <gray>ต่อเนื่อง: <white><streak></white></gray>'
+    already: <prefix><yellow>คุณรับรางวัลวันนี้ไปแล้ว กลับมาพรุ่งนี้!</yellow>
+    streak: '<prefix><gray>จำนวนวันเข้าสู่ระบบต่อเนื่อง: <white><streak></white> วัน</gray>'
+  quest:
+    claimed: '<prefix><green>รับภารกิจแล้ว: <white><quest></white>!</green>'
+    already: <prefix><yellow>คุณรับภารกิจนี้ไปแล้ว</yellow>
+    incomplete: '<prefix><red>ภารกิจยังไม่เสร็จสมบูรณ์: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>ไม่พบภารกิจ: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>รับรางวัลแล้ว: <white><reward></white>!</green>'
+    already: <prefix><yellow>คุณรับรางวัลนี้ไปแล้ว</yellow>
+    locked: <prefix><red>คุณไม่ตรงตามเงื่อนไขของรางวัลนี้</red>
+    unknown: '<prefix><red>ไม่พบรางวัล: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>ใช้โค้ดแล้ว: <white><code></white>!</green>'
+    unknown: '<prefix><red>ไม่พบโค้ด: <white><code></white></red>'
+    already: <prefix><yellow>คุณใช้โค้ดนี้ไปแล้ว</yellow>
+    exhausted: <prefix><red>โค้ดนี้ถึงขีดจำกัดการใช้งานแล้ว</red>
+    expired: <prefix><red>โค้ดนี้หมดอายุแล้ว</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>รางวัล</bold></gradient>
+    daily-name: <gold>รางวัลรายวัน</gold>
+    quest-name: '<aqua>ภารกิจ: <quest></aqua>'
+    reward-name: '<light_purple>รางวัล: <reward></light_purple>'
+    lore-progress: '<gray>ความคืบหน้า: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>คลิกเพื่อรับ</green>
+    lore-claimed: <dark_gray>รับแล้ว</dark_gray>
+    lore-locked: <red>ยังไม่ตรงตามเงื่อนไข</red>
+    lore-streak: '<gray>ต่อเนื่อง: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>รีเซ็ตข้อมูลรางวัลสำหรับ <white><player></white> แล้ว</green>

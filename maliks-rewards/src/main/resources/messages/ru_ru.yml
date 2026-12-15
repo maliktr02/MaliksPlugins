@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Ежедневные награды отключены.</red>
+    claimed: '<prefix><green>Ежедневная награда получена!</green> <gray>Серия: <white><streak></white></gray>'
+    already: <prefix><yellow>Вы уже получили сегодняшнюю награду. Возвращайтесь завтра!</yellow>
+    streak: '<prefix><gray>Ваша серия входов: <white><streak></white> дн.</gray>'
+  quest:
+    claimed: '<prefix><green>Задание выполнено: <white><quest></white>!</green>'
+    already: <prefix><yellow>Вы уже получили награду за это задание.</yellow>
+    incomplete: '<prefix><red>Задание ещё не выполнено: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Неизвестное задание: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Награда получена: <white><reward></white>!</green>'
+    already: <prefix><yellow>Вы уже получили эту награду.</yellow>
+    locked: <prefix><red>Вы не соответствуете требованиям этой награды.</red>
+    unknown: '<prefix><red>Неизвестная награда: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Код активирован: <white><code></white>!</green>'
+    unknown: '<prefix><red>Неизвестный код: <white><code></white></red>'
+    already: <prefix><yellow>Вы уже активировали этот код.</yellow>
+    exhausted: <prefix><red>Этот код достиг лимита использования.</red>
+    expired: <prefix><red>Срок действия этого кода истёк.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Награды</bold></gradient>
+    daily-name: <gold>Ежедневная награда</gold>
+    quest-name: '<aqua>Задание: <quest></aqua>'
+    reward-name: '<light_purple>Награда: <reward></light_purple>'
+    lore-progress: '<gray>Прогресс: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Нажмите, чтобы получить</green>
+    lore-claimed: <dark_gray>Уже получено</dark_gray>
+    lore-locked: <red>Требования не выполнены</red>
+    lore-streak: '<gray>Серия: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Данные наград для <white><player></white> сброшены.</green>

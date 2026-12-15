@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Päivittäiset palkinnot ovat poissa käytöstä.</red>
+    claimed: '<prefix><green>Päivittäinen palkinto lunastettu!</green> <gray>Putki: <white><streak></white></gray>'
+    already: <prefix><yellow>Olet jo lunastanut tämän päivän palkinnon. Tule takaisin huomenna!</yellow>
+    streak: '<prefix><gray>Kirjautumisputkesi: <white><streak></white> päivä(ä)</gray>'
+  quest:
+    claimed: '<prefix><green>Tehtävä lunastettu: <white><quest></white>!</green>'
+    already: <prefix><yellow>Olet jo lunastanut tämän tehtävän.</yellow>
+    incomplete: '<prefix><red>Tehtävä ei ole vielä valmis: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Tuntematon tehtävä: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Palkinto lunastettu: <white><reward></white>!</green>'
+    already: <prefix><yellow>Olet jo lunastanut tämän palkinnon.</yellow>
+    locked: <prefix><red>Et täytä tämän palkinnon ehtoja.</red>
+    unknown: '<prefix><red>Tuntematon palkinto: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Koodi käytetty: <white><code></white>!</green>'
+    unknown: '<prefix><red>Tuntematon koodi: <white><code></white></red>'
+    already: <prefix><yellow>Olet jo käyttänyt tämän koodin.</yellow>
+    exhausted: <prefix><red>Tämä koodi on saavuttanut käyttörajan.</red>
+    expired: <prefix><red>Tämä koodi on vanhentunut.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Palkinnot</bold></gradient>
+    daily-name: <gold>Päivittäinen palkinto</gold>
+    quest-name: '<aqua>Tehtävä: <quest></aqua>'
+    reward-name: '<light_purple>Palkinto: <reward></light_purple>'
+    lore-progress: '<gray>Edistyminen: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Napsauta lunastaaksesi</green>
+    lore-claimed: <dark_gray>Jo lunastettu</dark_gray>
+    lore-locked: <red>Ehdot eivät täyty</red>
+    lore-streak: '<gray>Putki: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Palkintotiedot nollattu pelaajalle <white><player></white>.</green>

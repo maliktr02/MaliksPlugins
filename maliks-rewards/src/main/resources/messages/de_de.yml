@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Tägliche Belohnungen sind deaktiviert.</red>
+    claimed: '<prefix><green>Tägliche Belohnung abgeholt!</green> <gray>Serie: <white><streak></white></gray>'
+    already: <prefix><yellow>Du hast die heutige Belohnung bereits abgeholt. Komm morgen wieder!</yellow>
+    streak: '<prefix><gray>Deine Login-Serie: <white><streak></white> Tag(e)</gray>'
+  quest:
+    claimed: '<prefix><green>Quest abgeholt: <white><quest></white>!</green>'
+    already: <prefix><yellow>Du hast diese Quest bereits abgeholt.</yellow>
+    incomplete: '<prefix><red>Quest noch nicht abgeschlossen: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Unbekannte Quest: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Belohnung abgeholt: <white><reward></white>!</green>'
+    already: <prefix><yellow>Du hast diese Belohnung bereits abgeholt.</yellow>
+    locked: <prefix><red>Du erfüllst die Voraussetzungen für diese Belohnung nicht.</red>
+    unknown: '<prefix><red>Unbekannte Belohnung: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Code eingelöst: <white><code></white>!</green>'
+    unknown: '<prefix><red>Unbekannter Code: <white><code></white></red>'
+    already: <prefix><yellow>Du hast diesen Code bereits eingelöst.</yellow>
+    exhausted: <prefix><red>Dieser Code hat sein Nutzungslimit erreicht.</red>
+    expired: <prefix><red>Dieser Code ist abgelaufen.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Belohnungen</bold></gradient>
+    daily-name: <gold>Tägliche Belohnung</gold>
+    quest-name: '<aqua>Quest: <quest></aqua>'
+    reward-name: '<light_purple>Belohnung: <reward></light_purple>'
+    lore-progress: '<gray>Fortschritt: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Zum Abholen klicken</green>
+    lore-claimed: <dark_gray>Bereits abgeholt</dark_gray>
+    lore-locked: <red>Voraussetzungen nicht erfüllt</red>
+    lore-streak: '<gray>Serie: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Belohnungsdaten für <white><player></white> zurückgesetzt.</green>

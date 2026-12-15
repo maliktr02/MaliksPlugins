@@ -17,6 +17,15 @@
       "dependencies": [{ "slug": "maliks-core", "type": "required" }]
     },
     {
+      "module": "MaliksRewards",
+      "slug": "maliks-rewards",
+      "jar": "maliks-rewards/build/libs/MaliksRewards-{version}.jar",
+      "dependencies": [
+        { "slug": "maliks-core", "type": "required" },
+        { "slug": "maliks-eco", "type": "optional" }
+      ]
+    },
+    {
       "module": "MaliksModeration",
       "slug": "maliks-moderation",
       "jar": "maliks-moderation/build/libs/MaliksModeration-{version}.jar",

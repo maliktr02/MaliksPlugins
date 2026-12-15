@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>المكافآت اليومية معطلة.</red>
+    claimed: '<prefix><green>تم استلام المكافأة اليومية!</green> <gray>السلسلة: <white><streak></white></gray>'
+    already: <prefix><yellow>لقد استلمت مكافأة اليوم بالفعل. عد غداً!</yellow>
+    streak: '<prefix><gray>سلسلة تسجيل دخولك: <white><streak></white> يوم</gray>'
+  quest:
+    claimed: '<prefix><green>تم استلام المهمة: <white><quest></white>!</green>'
+    already: <prefix><yellow>لقد استلمت هذه المهمة بالفعل.</yellow>
+    incomplete: '<prefix><red>المهمة لم تكتمل بعد: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>مهمة غير معروفة: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>تم استلام المكافأة: <white><reward></white>!</green>'
+    already: <prefix><yellow>لقد استلمت هذه المكافأة بالفعل.</yellow>
+    locked: <prefix><red>لا تستوفي متطلبات هذه المكافأة.</red>
+    unknown: '<prefix><red>مكافأة غير معروفة: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>تم استخدام الرمز: <white><code></white>!</green>'
+    unknown: '<prefix><red>رمز غير معروف: <white><code></white></red>'
+    already: <prefix><yellow>لقد استخدمت هذا الرمز بالفعل.</yellow>
+    exhausted: <prefix><red>وصل هذا الرمز إلى حد الاستخدام.</red>
+    expired: <prefix><red>انتهت صلاحية هذا الرمز.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>المكافآت</bold></gradient>
+    daily-name: <gold>المكافأة اليومية</gold>
+    quest-name: '<aqua>مهمة: <quest></aqua>'
+    reward-name: '<light_purple>مكافأة: <reward></light_purple>'
+    lore-progress: '<gray>التقدم: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>انقر للاستلام</green>
+    lore-claimed: <dark_gray>تم الاستلام</dark_gray>
+    lore-locked: <red>المتطلبات غير مستوفاة</red>
+    lore-streak: '<gray>السلسلة: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>تمت إعادة تعيين بيانات المكافآت لـ <white><player></white>.</green>

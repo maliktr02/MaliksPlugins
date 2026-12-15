@@ -4,8 +4,8 @@
 
 .DESCRIPTION
     Boots a real Paper server in a temporary directory, loads the MaliksCore,
-    MaliksEco, MaliksModeration, MaliksOpt and MaliksAC jars, runs a few commands over
-    RCON and checks the console log for errors.
+    MaliksEco, MaliksRewards, MaliksModeration, MaliksOpt and MaliksAC jars, runs a
+    few commands over RCON and checks the console log for errors.
 
 .EXAMPLE
     ./scripts/smoke-test.ps1
@@ -16,6 +16,7 @@ param(
     [int]$Build = 132,
     [string]$CoreJar = (Join-Path $PSScriptRoot '..\maliks-core\plugin\build\libs\MaliksCore-1.1.0-SNAPSHOT.jar'),
     [string]$EcoJar = (Join-Path $PSScriptRoot '..\maliks-eco\build\libs\MaliksEco-1.1.0-SNAPSHOT.jar'),
+    [string]$RewardsJar = (Join-Path $PSScriptRoot '..\maliks-rewards\build\libs\MaliksRewards-1.1.0-SNAPSHOT.jar'),
     [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.1.0-SNAPSHOT.jar'),
     [string]$OptJar = (Join-Path $PSScriptRoot '..\maliks-opt\build\libs\MaliksOpt-1.1.0-SNAPSHOT.jar'),
     [string]$AcJar = (Join-Path $PSScriptRoot '..\maliks-ac\build\libs\MaliksAC-1.1.0-SNAPSHOT.jar'),
@@ -93,6 +94,9 @@ if (-not (Test-Path $CoreJar)) {
 if (-not (Test-Path $EcoJar)) {
     throw "MaliksEco jar not found: $EcoJar (run ./gradlew build first)"
 }
+if (-not (Test-Path $RewardsJar)) {
+    throw "MaliksRewards jar not found: $RewardsJar (run ./gradlew build first)"
+}
 if (-not (Test-Path $ModerationJar)) {
     throw "MaliksModeration jar not found: $ModerationJar (run ./gradlew build first)"
 }
@@ -127,6 +131,7 @@ try {
 
     Copy-Item $CoreJar (Join-Path $workDir 'plugins\MaliksCore.jar') -Force
     Copy-Item $EcoJar (Join-Path $workDir 'plugins\MaliksEco.jar') -Force
+    Copy-Item $RewardsJar (Join-Path $workDir 'plugins\MaliksRewards.jar') -Force
     Copy-Item $ModerationJar (Join-Path $workDir 'plugins\MaliksModeration.jar') -Force
     Copy-Item $OptJar (Join-Path $workDir 'plugins\MaliksOpt.jar') -Force
     Copy-Item $AcJar (Join-Path $workDir 'plugins\MaliksAC.jar') -Force
@@ -186,6 +191,8 @@ broadcast-rcon-to-ops=false
         'eco',
         'baltop',
         'eco give 00000000-0000-0000-0000-000000000000 10',
+        'rewards',
+        'redeem',
         'mod',
         'opt',
         'opt status',
@@ -222,7 +229,7 @@ Write-Step 'Checking the log'
 $log = Get-Content $logFile -Raw
 $problems = @()
 
-foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
+foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
     if ($log -notmatch "$plugin .* enabled") {
         $problems += "$plugin was not enabled."
     }
@@ -236,6 +243,9 @@ if ($log -match 'Could not load') {
 if ($log -notmatch "Applied .*schema migrations for module 'eco'") {
     $problems += "The 'eco' schema migration was not applied."
 }
+if ($log -notmatch "Applied .*schema migrations for module 'rewards'") {
+    $problems += "The 'rewards' schema migration was not applied."
+}
 if ($log -notmatch "Applied .*schema migrations for module 'moderation'") {
     $problems += "The 'moderation' schema migration was not applied."
 }
@@ -243,6 +253,9 @@ if ($log -notmatch "Applied .*schema migrations for module 'moderation'") {
 $joined = $rconOutput -join "`n"
 if ($joined -notmatch 'MaliksEco') {
     $problems += 'RCON: /maliks modules did not list MaliksEco.'
+}
+if ($joined -notmatch 'MaliksRewards') {
+    $problems += 'RCON: /maliks modules did not list MaliksRewards.'
 }
 if ($joined -notmatch 'MaliksModeration') {
     $problems += 'RCON: /maliks modules did not list MaliksModeration.'
@@ -277,4 +290,4 @@ if ($problems.Count -gt 0) {
 }
 
 Write-Host ''
-Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green
+Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green

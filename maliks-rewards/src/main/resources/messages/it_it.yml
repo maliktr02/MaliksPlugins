@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Le ricompense giornaliere sono disattivate.</red>
+    claimed: '<prefix><green>Ricompensa giornaliera riscattata!</green> <gray>Serie: <white><streak></white></gray>'
+    already: <prefix><yellow>Hai già riscattato la ricompensa di oggi. Torna domani!</yellow>
+    streak: '<prefix><gray>La tua serie di accessi: <white><streak></white> giorno/i</gray>'
+  quest:
+    claimed: '<prefix><green>Missione riscattata: <white><quest></white>!</green>'
+    already: <prefix><yellow>Hai già riscattato questa missione.</yellow>
+    incomplete: '<prefix><red>Missione non ancora completata: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Missione sconosciuta: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Ricompensa riscattata: <white><reward></white>!</green>'
+    already: <prefix><yellow>Hai già riscattato questa ricompensa.</yellow>
+    locked: <prefix><red>Non soddisfi i requisiti di questa ricompensa.</red>
+    unknown: '<prefix><red>Ricompensa sconosciuta: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Codice riscattato: <white><code></white>!</green>'
+    unknown: '<prefix><red>Codice sconosciuto: <white><code></white></red>'
+    already: <prefix><yellow>Hai già riscattato questo codice.</yellow>
+    exhausted: <prefix><red>Questo codice ha raggiunto il limite di utilizzi.</red>
+    expired: <prefix><red>Questo codice è scaduto.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Ricompense</bold></gradient>
+    daily-name: <gold>Ricompensa giornaliera</gold>
+    quest-name: '<aqua>Missione: <quest></aqua>'
+    reward-name: '<light_purple>Ricompensa: <reward></light_purple>'
+    lore-progress: '<gray>Progresso: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Clicca per riscattare</green>
+    lore-claimed: <dark_gray>Già riscattata</dark_gray>
+    lore-locked: <red>Requisiti non soddisfatti</red>
+    lore-streak: '<gray>Serie: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Dati ricompense azzerati per <white><player></white>.</green>

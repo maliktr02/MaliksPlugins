@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Las recompensas diarias están desactivadas.</red>
+    claimed: '<prefix><green>¡Recompensa diaria reclamada!</green> <gray>Racha: <white><streak></white></gray>'
+    already: <prefix><yellow>Ya reclamaste la recompensa de hoy. ¡Vuelve mañana!</yellow>
+    streak: '<prefix><gray>Tu racha de inicio de sesión: <white><streak></white> día(s)</gray>'
+  quest:
+    claimed: '<prefix><green>Misión reclamada: <white><quest></white>!</green>'
+    already: <prefix><yellow>Ya reclamaste esta misión.</yellow>
+    incomplete: '<prefix><red>Misión aún no completada: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Misión desconocida: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Recompensa reclamada: <white><reward></white>!</green>'
+    already: <prefix><yellow>Ya reclamaste esta recompensa.</yellow>
+    locked: <prefix><red>No cumples los requisitos de esta recompensa.</red>
+    unknown: '<prefix><red>Recompensa desconocida: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>¡Código canjeado: <white><code></white>!</green>'
+    unknown: '<prefix><red>Código desconocido: <white><code></white></red>'
+    already: <prefix><yellow>Ya canjeaste este código.</yellow>
+    exhausted: <prefix><red>Este código alcanzó su límite de usos.</red>
+    expired: <prefix><red>Este código ha caducado.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Recompensas</bold></gradient>
+    daily-name: <gold>Recompensa diaria</gold>
+    quest-name: '<aqua>Misión: <quest></aqua>'
+    reward-name: '<light_purple>Recompensa: <reward></light_purple>'
+    lore-progress: '<gray>Progreso: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Haz clic para reclamar</green>
+    lore-claimed: <dark_gray>Ya reclamada</dark_gray>
+    lore-locked: <red>Requisitos no cumplidos</red>
+    lore-streak: '<gray>Racha: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Datos de recompensas reiniciados para <white><player></white>.</green>

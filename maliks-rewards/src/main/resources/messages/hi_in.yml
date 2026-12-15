@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>दैनिक पुरस्कार अक्षम हैं।</red>
+    claimed: '<prefix><green>दैनिक पुरस्कार प्राप्त हुआ!</green> <gray>लगातार: <white><streak></white></gray>'
+    already: <prefix><yellow>आप आज का पुरस्कार पहले ही ले चुके हैं। कल फिर आएं!</yellow>
+    streak: '<prefix><gray>आपकी लॉगिन श्रृंखला: <white><streak></white> दिन</gray>'
+  quest:
+    claimed: '<prefix><green>क्वेस्ट प्राप्त हुई: <white><quest></white>!</green>'
+    already: <prefix><yellow>आप यह क्वेस्ट पहले ही ले चुके हैं।</yellow>
+    incomplete: '<prefix><red>क्वेस्ट अभी पूरी नहीं हुई: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>अज्ञात क्वेस्ट: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>पुरस्कार प्राप्त हुआ: <white><reward></white>!</green>'
+    already: <prefix><yellow>आप यह पुरस्कार पहले ही ले चुके हैं।</yellow>
+    locked: <prefix><red>आप इस पुरस्कार की शर्तें पूरी नहीं करते।</red>
+    unknown: '<prefix><red>अज्ञात पुरस्कार: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>कोड रिडीम हुआ: <white><code></white>!</green>'
+    unknown: '<prefix><red>अज्ञात कोड: <white><code></white></red>'
+    already: <prefix><yellow>आप यह कोड पहले ही रिडीम कर चुके हैं।</yellow>
+    exhausted: <prefix><red>यह कोड अपनी उपयोग सीमा तक पहुँच गया है।</red>
+    expired: <prefix><red>यह कोड समाप्त हो गया है।</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>पुरस्कार</bold></gradient>
+    daily-name: <gold>दैनिक पुरस्कार</gold>
+    quest-name: '<aqua>क्वेस्ट: <quest></aqua>'
+    reward-name: '<light_purple>पुरस्कार: <reward></light_purple>'
+    lore-progress: '<gray>प्रगति: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>प्राप्त करने के लिए क्लिक करें</green>
+    lore-claimed: <dark_gray>पहले ही प्राप्त</dark_gray>
+    lore-locked: <red>शर्तें पूरी नहीं</red>
+    lore-streak: '<gray>श्रृंखला: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green><white><player></white> का पुरस्कार डेटा रीसेट हो गया।</green>

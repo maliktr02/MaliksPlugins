@@ -21,6 +21,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | --- | --- | --- |
 | [MaliksCore](docs/modules/core.md) | Storage, schema migrations, messages, event bus, scheduler, service registry, `/maliks` command | ✅ v1.0 |
 | [MaliksEco](docs/modules/eco.md) | Auditable player economy with Vault and PlaceholderAPI integration | ✅ v1.0 |
+| [MaliksRewards](docs/modules/rewards.md) | Daily streaks, condition rewards, quest objectives and `/redeem` codes | 🚧 next |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | 🚧 v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | 🚧 v1.1 |
 | [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | 🚧 v1.1 |
@@ -50,8 +51,8 @@ other at compile time; optional integrations are discovered at runtime through t
 ## Quick start
 
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
-2. Add the modules you want, for example `MaliksEco.jar`, `MaliksModeration.jar`,
-   `MaliksOpt.jar` and `MaliksAC.jar`.
+2. Add the modules you want, for example `MaliksEco.jar`, `MaliksRewards.jar`,
+   `MaliksModeration.jar`, `MaliksOpt.jar` and `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 
@@ -94,6 +95,7 @@ Artifacts:
 ```
 maliks-core/plugin/build/libs/MaliksCore-<version>.jar
 maliks-eco/build/libs/MaliksEco-<version>.jar
+maliks-rewards/build/libs/MaliksRewards-<version>.jar
 maliks-moderation/build/libs/MaliksModeration-<version>.jar
 maliks-opt/build/libs/MaliksOpt-<version>.jar
 maliks-ac/build/libs/MaliksAC-<version>.jar
@@ -123,6 +125,7 @@ maliks-core/
 ├── common/    JDBC storage, migration runner, event bus (unit tested, Paper-free)
 └── plugin/    Paper bootstrap, /maliks command, message service, scheduler
 maliks-eco/    Economy module (commands, Vault bridge, placeholders)
+maliks-rewards/  Daily streaks, condition rewards, quests, redeem codes
 maliks-moderation/  Punishments, chat filter, history commands
 maliks-opt/    Entity caps, hopper throttle, diagnostics command
 maliks-ac/     Reach, attack-rate, killaura and speed checks

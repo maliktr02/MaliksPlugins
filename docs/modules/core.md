@@ -211,11 +211,25 @@ The registry is the only supported way for modules to integrate. Never reference
 classes directly: it creates a hard dependency, breaks standalone installs and makes load order
 matter.
 
+### Shared services
+
+MaliksCore registers three reusable services that optional modules consume through the registry:
+
+| Service | Contract | Purpose |
+| --- | --- | --- |
+| Claims | `dev.maliks.api.claim.ClaimService` | Idempotent claim ledger keyed by `(player, reward key, period key)`. `claim` inserts a row once and reports `CLAIMED` or `ALREADY_CLAIMED`; `isClaimed`, `history`, `revoke` and `revokeAll` support menus, audits and resets. |
+| Menus | `dev.maliks.api.menu.MenuService` | Chest menus built with a fluent `Menu` builder (items, filler, click actions), with drag/click protection, per-player back history and quit cleanup. |
+| Objectives | `dev.maliks.api.objective.ObjectiveTracker` | Period-scoped progress counters. The first module to register an implementation owns it; MaliksRewards ships a JDBC fallback used when no other module (such as a future MaliksStats) provides one. |
+
+The claim ledger lives in the `core_claims` table, created by the `core` migration
+(`db/<dialect>/V1__claims.sql`). A module only needs to register its own migration and then call
+`ClaimService`; it never touches the ledger table directly.
+
 ## Architecture
 
 ```
 maliks-core/
-├── api/      Paper-free contracts (MaliksAPI, MaliksStorage, events, messages)
+├── api/      Paper-free contracts (MaliksAPI, MaliksStorage, events, messages, claim, menu, objective)
 ├── common/   JDBC storage, migration runner, event bus (unit tested, no Paper)
 └── plugin/   Paper bootstrap, /maliks command, message service, scheduler
 ```

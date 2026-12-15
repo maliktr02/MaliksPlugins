@@ -7,6 +7,40 @@ All notable changes to this project are documented here. The format follows
 Because every module shares one version number, a release entry describes the suite as a whole and
 notes which module changed.
 
+## [Unreleased]
+
+### Added
+
+**MaliksCore**
+
+- Claim service (`ClaimService`, `JdbcClaimService`) with a primary-key ledger table
+  (`core_claims`) so a reward can be granted at most once per `(player, reward key, period key)`
+  even across servers or concurrent requests. Supports claim, check, history, single revoke and
+  revoke-all, and detects unique violations on SQLite, MySQL and PostgreSQL.
+- Menu service (`MenuService`, `PaperMenuService`) with a fluent `Menu` builder, fill item, click
+  and drag cancellation, per-player back history and quit cleanup.
+- `ObjectiveTracker` API contract for quest-style progress counters.
+
+**MaliksRewards**
+
+- Daily login rewards with streaks, a configurable reset hour and time zone, and streak tiers that
+  stack on top of the base grant.
+- Condition-based rewards triggered on join or manually, gated by permission, playtime or minimum
+  balance, with `once`, `daily`, `weekly` and `monthly` periods.
+- Quest-style objectives (`break.<material>`, `kill.<entity>`, `craft.<material>`, `vote` and custom
+  keys fed through the API) with optional auto-claim; progress uses the Core `ObjectiveTracker` and
+  falls back to a bundled JDBC tracker when no other module provides one.
+- `/redeem <code>` redeem codes with per-player single use, global usage limits, expiry and optional
+  permission.
+- `/rewards` chest menu, `/rewards daily`, `/rewards streak`, `/rewards claim <id>`,
+  `/rewards reload` and `/rewards reset <player>`, plus the `RewardsService` API.
+- Money grants paid through Vault when a provider is available, console commands, MiniMessage
+  lines, optional NuVotifier vote hook and a PlaceholderAPI expansion (`%maliks_rewards_streak%`,
+  `%maliks_rewards_daily_claimed%`, `%maliks_rewards_daily_available%`).
+- Rewards schema migration (`rewards_streaks`, `rewards_objectives`, `rewards_code_uses`) for
+  SQLite, MySQL/MariaDB and PostgreSQL.
+- Bundled message files in all 31 locales; docs in `docs/modules/rewards.md`.
+
 ## [1.1.0] - 2026-12-13
 
 ### Added

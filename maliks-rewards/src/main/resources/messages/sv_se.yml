@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Dagliga belöningar är inaktiverade.</red>
+    claimed: '<prefix><green>Daglig belöning hämtad!</green> <gray>Serie: <white><streak></white></gray>'
+    already: <prefix><yellow>Du har redan hämtat dagens belöning. Kom tillbaka imorgon!</yellow>
+    streak: '<prefix><gray>Din inloggningsserie: <white><streak></white> dag(ar)</gray>'
+  quest:
+    claimed: '<prefix><green>Uppdrag hämtat: <white><quest></white>!</green>'
+    already: <prefix><yellow>Du har redan hämtat detta uppdrag.</yellow>
+    incomplete: '<prefix><red>Uppdraget är inte klart än: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Okänt uppdrag: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Belöning hämtad: <white><reward></white>!</green>'
+    already: <prefix><yellow>Du har redan hämtat denna belöning.</yellow>
+    locked: <prefix><red>Du uppfyller inte kraven för denna belöning.</red>
+    unknown: '<prefix><red>Okänd belöning: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Kod inlöst: <white><code></white>!</green>'
+    unknown: '<prefix><red>Okänd kod: <white><code></white></red>'
+    already: <prefix><yellow>Du har redan löst in denna kod.</yellow>
+    exhausted: <prefix><red>Denna kod har nått sin användningsgräns.</red>
+    expired: <prefix><red>Denna kod har gått ut.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Belöningar</bold></gradient>
+    daily-name: <gold>Daglig belöning</gold>
+    quest-name: '<aqua>Uppdrag: <quest></aqua>'
+    reward-name: '<light_purple>Belöning: <reward></light_purple>'
+    lore-progress: '<gray>Framsteg: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Klicka för att hämta</green>
+    lore-claimed: <dark_gray>Redan hämtad</dark_gray>
+    lore-locked: <red>Krav ej uppfyllda</red>
+    lore-streak: '<gray>Serie: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Belöningsdata återställda för <white><player></white>.</green>

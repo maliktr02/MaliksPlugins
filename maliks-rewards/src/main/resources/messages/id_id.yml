@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Hadiah harian dinonaktifkan.</red>
+    claimed: '<prefix><green>Hadiah harian diklaim!</green> <gray>Rangkaian: <white><streak></white></gray>'
+    already: <prefix><yellow>Kamu sudah mengklaim hadiah hari ini. Kembali besok!</yellow>
+    streak: '<prefix><gray>Rangkaian login kamu: <white><streak></white> hari</gray>'
+  quest:
+    claimed: '<prefix><green>Misi diklaim: <white><quest></white>!</green>'
+    already: <prefix><yellow>Kamu sudah mengklaim misi ini.</yellow>
+    incomplete: '<prefix><red>Misi belum selesai: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Misi tidak dikenal: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Hadiah diklaim: <white><reward></white>!</green>'
+    already: <prefix><yellow>Kamu sudah mengklaim hadiah ini.</yellow>
+    locked: <prefix><red>Kamu tidak memenuhi syarat untuk hadiah ini.</red>
+    unknown: '<prefix><red>Hadiah tidak dikenal: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Kode ditukarkan: <white><code></white>!</green>'
+    unknown: '<prefix><red>Kode tidak dikenal: <white><code></white></red>'
+    already: <prefix><yellow>Kamu sudah menukarkan kode ini.</yellow>
+    exhausted: <prefix><red>Kode ini telah mencapai batas penggunaan.</red>
+    expired: <prefix><red>Kode ini telah kedaluwarsa.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Hadiah</bold></gradient>
+    daily-name: <gold>Hadiah harian</gold>
+    quest-name: '<aqua>Misi: <quest></aqua>'
+    reward-name: '<light_purple>Hadiah: <reward></light_purple>'
+    lore-progress: '<gray>Kemajuan: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Klik untuk mengklaim</green>
+    lore-claimed: <dark_gray>Sudah diklaim</dark_gray>
+    lore-locked: <red>Syarat tidak terpenuhi</red>
+    lore-streak: '<gray>Rangkaian: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Data hadiah direset untuk <white><player></white>.</green>

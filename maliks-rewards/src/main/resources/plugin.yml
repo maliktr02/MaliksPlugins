@@ -1,0 +1,36 @@
+name: MaliksRewards
+version: '@version@'
+main: dev.maliks.rewards.MaliksRewardsPlugin
+api-version: '1.21'
+description: Daily streaks, condition rewards, quests and redeem codes for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [MaliksEco, Vault, NuVotifier, PlaceholderAPI]
+folia-supported: true
+
+commands:
+  rewards:
+    description: Opens the rewards menu or manages rewards.
+    usage: /rewards [menu|daily|streak|claim <id>|reload|reset <player>]
+    aliases: [rw, daily]
+  redeem:
+    description: Redeems a reward code.
+    usage: /redeem <code>
+
+permissions:
+  maliks.rewards.menu:
+    description: Open the rewards menu.
+    default: true
+  maliks.rewards.daily:
+    description: Claim daily login rewards.
+    default: true
+  maliks.rewards.quests:
+    description: Claim quest rewards.
+    default: true
+  maliks.rewards.redeem:
+    description: Redeem codes.
+    default: true
+  maliks.rewards.admin:
+    description: Reload the configuration and reset player reward data.
+    default: op

@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>پاداش‌های روزانه غیرفعال هستند.</red>
+    claimed: '<prefix><green>پاداش روزانه دریافت شد!</green> <gray>زنجیره: <white><streak></white></gray>'
+    already: <prefix><yellow>شما امروز پاداش را دریافت کرده‌اید. فردا برگردید!</yellow>
+    streak: '<prefix><gray>زنجیره ورود شما: <white><streak></white> روز</gray>'
+  quest:
+    claimed: '<prefix><green>مأموریت دریافت شد: <white><quest></white>!</green>'
+    already: <prefix><yellow>شما این مأموریت را قبلاً دریافت کرده‌اید.</yellow>
+    incomplete: '<prefix><red>مأموریت هنوز کامل نشده: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>مأموریت ناشناخته: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>پاداش دریافت شد: <white><reward></white>!</green>'
+    already: <prefix><yellow>شما این پاداش را قبلاً دریافت کرده‌اید.</yellow>
+    locked: <prefix><red>شما شرایط این پاداش را ندارید.</red>
+    unknown: '<prefix><red>پاداش ناشناخته: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>کد استفاده شد: <white><code></white>!</green>'
+    unknown: '<prefix><red>کد ناشناخته: <white><code></white></red>'
+    already: <prefix><yellow>شما این کد را قبلاً استفاده کرده‌اید.</yellow>
+    exhausted: <prefix><red>این کد به حد مجاز استفاده رسیده است.</red>
+    expired: <prefix><red>این کد منقضی شده است.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>پاداش‌ها</bold></gradient>
+    daily-name: <gold>پاداش روزانه</gold>
+    quest-name: '<aqua>مأموریت: <quest></aqua>'
+    reward-name: '<light_purple>پاداش: <reward></light_purple>'
+    lore-progress: '<gray>پیشرفت: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>برای دریافت کلیک کنید</green>
+    lore-claimed: <dark_gray>قبلاً دریافت شده</dark_gray>
+    lore-locked: <red>شرایط برآورده نشده</red>
+    lore-streak: '<gray>زنجیره: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>داده‌های پاداش برای <white><player></white> بازنشانی شد.</green>

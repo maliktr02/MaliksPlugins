@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>פרסים יומיים מושבתים.</red>
+    claimed: '<prefix><green>הפרס היומי נאסף!</green> <gray>רצף: <white><streak></white></gray>'
+    already: <prefix><yellow>כבר אספת את הפרס של היום. חזור מחר!</yellow>
+    streak: '<prefix><gray>רצף ההתחברות שלך: <white><streak></white> ימים</gray>'
+  quest:
+    claimed: '<prefix><green>המשימה נאספה: <white><quest></white>!</green>'
+    already: <prefix><yellow>כבר אספת את המשימה הזו.</yellow>
+    incomplete: '<prefix><red>המשימה עדיין לא הושלמה: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>משימה לא ידועה: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>הפרס נאסף: <white><reward></white>!</green>'
+    already: <prefix><yellow>כבר אספת את הפרס הזה.</yellow>
+    locked: <prefix><red>אינך עומד בדרישות הפרס הזה.</red>
+    unknown: '<prefix><red>פרס לא ידוע: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>הקוד מומש: <white><code></white>!</green>'
+    unknown: '<prefix><red>קוד לא ידוע: <white><code></white></red>'
+    already: <prefix><yellow>כבר מימשת את הקוד הזה.</yellow>
+    exhausted: <prefix><red>הקוד הזה הגיע למגבלת השימוש.</red>
+    expired: <prefix><red>הקוד הזה פג תוקף.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>פרסים</bold></gradient>
+    daily-name: <gold>פרס יומי</gold>
+    quest-name: '<aqua>משימה: <quest></aqua>'
+    reward-name: '<light_purple>פרס: <reward></light_purple>'
+    lore-progress: '<gray>התקדמות: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>לחץ כדי לאסוף</green>
+    lore-claimed: <dark_gray>כבר נאסף</dark_gray>
+    lore-locked: <red>הדרישות לא מולאו</red>
+    lore-streak: '<gray>רצף: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>נתוני הפרסים אופסו עבור <white><player></white>.</green>

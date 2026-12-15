@@ -1,0 +1,34 @@
+rewards:
+  daily:
+    disabled: <prefix><red>Daglige belønninger er deaktivert.</red>
+    claimed: '<prefix><green>Daglig belønning hentet!</green> <gray>Serie: <white><streak></white></gray>'
+    already: <prefix><yellow>Du har allerede hentet dagens belønning. Kom tilbake i morgen!</yellow>
+    streak: '<prefix><gray>Din innloggingsserie: <white><streak></white> dag(er)</gray>'
+  quest:
+    claimed: '<prefix><green>Oppdrag hentet: <white><quest></white>!</green>'
+    already: <prefix><yellow>Du har allerede hentet dette oppdraget.</yellow>
+    incomplete: '<prefix><red>Oppdraget er ikke fullført ennå: <white><progress></white>/<white><target></white></red>'
+    unknown: '<prefix><red>Ukjent oppdrag: <white><quest></white></red>'
+  conditional:
+    claimed: '<prefix><green>Belønning hentet: <white><reward></white>!</green>'
+    already: <prefix><yellow>Du har allerede hentet denne belønningen.</yellow>
+    locked: <prefix><red>Du oppfyller ikke kravene for denne belønningen.</red>
+    unknown: '<prefix><red>Ukjent belønning: <white><reward></white></red>'
+  code:
+    redeemed: '<prefix><green>Kode løst inn: <white><code></white>!</green>'
+    unknown: '<prefix><red>Ukjent kode: <white><code></white></red>'
+    already: <prefix><yellow>Du har allerede løst inn denne koden.</yellow>
+    exhausted: <prefix><red>Denne koden har nådd bruksgrensen.</red>
+    expired: <prefix><red>Denne koden er utløpt.</red>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Belønninger</bold></gradient>
+    daily-name: <gold>Daglig belønning</gold>
+    quest-name: '<aqua>Oppdrag: <quest></aqua>'
+    reward-name: '<light_purple>Belønning: <reward></light_purple>'
+    lore-progress: '<gray>Fremgang: <white><progress></white>/<white><target></white></gray>'
+    lore-ready: <green>Klikk for å hente</green>
+    lore-claimed: <dark_gray>Allerede hentet</dark_gray>
+    lore-locked: <red>Krav ikke oppfylt</red>
+    lore-streak: '<gray>Serie: <white><streak></white></gray>'
+  admin:
+    reset: <prefix><green>Belønningsdata tilbakestilt for <white><player></white>.</green>
