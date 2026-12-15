@@ -141,7 +141,9 @@ tests fast and the design honest. `plugin` only wires Paper specifics.
 - Build logic: `build-logic`, one convention plugin pair used by every module.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for coding rules, commit conventions and the pull request
-checklist, and [SECURITY.md](SECURITY.md) for responsible disclosure.
+checklist, and [SECURITY.md](SECURITY.md) for responsible disclosure. Planned modules and the
+release policy live in [docs/roadmap.md](docs/roadmap.md); the Modrinth copy for each module lives in
+[docs/modrinth](docs/modrinth).
 
 ## Versioning
 

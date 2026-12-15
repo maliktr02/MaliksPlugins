@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "comment": "Modrinth project map. Used by scripts/publish-modrinth.ps1. {version} is replaced at run time.",
+  "gameVersions": ["1.21.8", "1.21.9", "1.21.10", "1.21.11"],
+  "loaders": ["paper", "purpur", "folia"],
+  "projects": [
+    {
+      "module": "MaliksCore",
+      "slug": "maliks-core",
+      "jar": "maliks-core/plugin/build/libs/MaliksCore-{version}.jar",
+      "dependencies": []
+    },
+    {
+      "module": "MaliksEco",
+      "slug": "maliks-eco",
+      "jar": "maliks-eco/build/libs/MaliksEco-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
+      "module": "MaliksModeration",
+      "slug": "maliks-moderation",
+      "jar": "maliks-moderation/build/libs/MaliksModeration-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
+      "module": "MaliksOpt",
+      "slug": "maliks-opt",
+      "jar": "maliks-opt/build/libs/MaliksOpt-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
+      "module": "MaliksAC",
+      "slug": "maliks-ac",
+      "jar": "maliks-ac/build/libs/MaliksAC-{version}.jar",
+      "dependencies": [
+        { "slug": "maliks-core", "type": "required" },
+        { "slug": "maliks-moderation", "type": "optional" }
+      ]
+    }
+  ]
+}
