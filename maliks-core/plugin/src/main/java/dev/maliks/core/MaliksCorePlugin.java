@@ -2,12 +2,17 @@ package dev.maliks.core;
 
 import com.zaxxer.hikari.HikariDataSource;
 import dev.maliks.api.MaliksAPI;
+import dev.maliks.api.Migration;
+import dev.maliks.api.claim.ClaimService;
+import dev.maliks.api.menu.MenuService;
 import dev.maliks.core.command.CoreCommand;
+import dev.maliks.core.common.claim.JdbcClaimService;
 import dev.maliks.core.common.event.SimpleEventBus;
 import dev.maliks.core.common.storage.DatabaseFactory;
 import dev.maliks.core.common.storage.DatabaseSettings;
 import dev.maliks.core.common.storage.JdbcStorage;
 import dev.maliks.core.config.CoreSettings;
+import dev.maliks.core.menu.PaperMenuService;
 import dev.maliks.core.message.MessageService;
 import dev.maliks.core.scheduler.PaperScheduler;
 import dev.maliks.core.service.ServiceRegistryImpl;
@@ -15,6 +20,7 @@ import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicInteger;
@@ -40,6 +46,8 @@ public final class MaliksCorePlugin extends JavaPlugin {
 	private PaperScheduler scheduler;
 	private ServiceRegistryImpl services;
 	private MessageService messages;
+	private PaperMenuService menuService;
+	private ClaimService claimService;
 	private CoreApi api;
 
 	@Override
@@ -67,6 +75,29 @@ public final class MaliksCorePlugin extends JavaPlugin {
 
 		this.storage = new JdbcStorage(dataSource, databaseSettings.dialect(),
 				Math.max(2, databaseSettings.poolSize()));
+		try {
+			storage.applyMigrations("core", getClassLoader(),
+					List.of(new Migration(1, "db/" + storage.dialect() + "/V1__claims.sql")));
+		} catch (RuntimeException exception) {
+			getLogger().log(Level.SEVERE, "Could not prepare the core claim schema", exception);
+			if (storage != null) {
+				storage.close();
+			}
+			if (dataSource != null) {
+				dataSource.close();
+			}
+			if (eventExecutor != null) {
+				eventExecutor.shutdown();
+			}
+			getServer().getPluginManager().disablePlugin(this);
+			return;
+		}
+		this.claimService = new JdbcClaimService(storage);
+		this.menuService = new PaperMenuService(this, scheduler);
+		services.register(ClaimService.class, claimService);
+		services.register(MenuService.class, menuService);
+		getServer().getPluginManager().registerEvents(menuService, this);
+
 		this.api = new CoreApi(getPluginMeta().getVersion(), services, events, scheduler, messages, storage);
 
 		getServer().getServicesManager().register(MaliksAPI.class, api, this, ServicePriority.Normal);
@@ -85,6 +116,10 @@ public final class MaliksCorePlugin extends JavaPlugin {
 	@Override
 	public void onDisable() {
 		getServer().getServicesManager().unregisterAll(this);
+		if (services != null) {
+			services.unregister(ClaimService.class);
+			services.unregister(MenuService.class);
+		}
 		if (storage != null) {
 			storage.close();
 		}
@@ -126,6 +161,14 @@ public final class MaliksCorePlugin extends JavaPlugin {
 
 	public PaperScheduler scheduler() {
 		return scheduler;
+	}
+
+	public ClaimService claims() {
+		return claimService;
+	}
+
+	public PaperMenuService menus() {
+		return menuService;
 	}
 
 	private void prepareSqliteDirectory(DatabaseSettings databaseSettings) {
