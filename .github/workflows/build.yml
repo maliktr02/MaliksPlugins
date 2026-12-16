@@ -48,6 +48,7 @@ jobs:
             maliks-eco/build/libs/MaliksEco-*.jar
             maliks-rewards/build/libs/MaliksRewards-*.jar
             maliks-perms/build/libs/MaliksPerms-*.jar
+            maliks-teleport/build/libs/MaliksTeleport-*.jar
             maliks-moderation/build/libs/MaliksModeration-*.jar
             maliks-opt/build/libs/MaliksOpt-*.jar
             maliks-ac/build/libs/MaliksAC-*.jar
