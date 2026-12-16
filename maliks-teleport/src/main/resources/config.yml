@@ -1,0 +1,64 @@
+# MaliksTeleport configuration
+
+config-version: 1
+
+homes:
+  # Homes a player may have without extra permissions.
+  default-limit: 3
+  # maliks.teleport.homes.<n> raises the limit to n; values up to this ceiling are checked.
+  permission-ceiling: 100
+  # Name used by /sethome and /home when no name is given.
+  default-name: home
+  # Maximum home name length. Allowed characters: a-z, 0-9, _ and -.
+  max-name-length: 16
+
+warps:
+  # Maximum warp name length. Allowed characters: a-z, 0-9, _ and -.
+  max-name-length: 32
+  # When true, /warps only shows warps the player is allowed to use.
+  filter-by-permission: true
+
+teleport:
+  # Delay before a teleport completes. Players moving or taking damage cancel it.
+  warmup-seconds: 3
+  # Delay before the same player may teleport again. 0 disables the cooldown.
+  cooldown-seconds: 5
+  cancel-on-move: true
+  cancel-on-damage: true
+  # Distance in blocks a player may move during warmup before it cancels.
+  move-tolerance: 0.5
+
+tpa:
+  enabled: true
+  # Seconds before an unanswered request expires.
+  request-timeout-seconds: 60
+  # Maximum pending requests one player may have sent at the same time.
+  max-outgoing: 3
+
+spawn:
+  enabled: true
+
+rtp:
+  enabled: true
+  center-x: 0.0
+  center-z: 0.0
+  min-radius: 100
+  max-radius: 5000
+  # How many random locations are tried before giving up.
+  attempts: 32
+  # Worlds where /rtp is disabled (lower-case names).
+  disabled-worlds: []
+  # Blocks that make a candidate location unsafe.
+  unsafe-blocks:
+    - LAVA
+    - WATER
+    - FIRE
+    - SOUL_FIRE
+    - CAMPFIRE
+    - SOUL_CAMPFIRE
+    - MAGMA_BLOCK
+    - CACTUS
+    - SWEET_BERRY_BUSH
+    - POWDER_SNOW
+    - WITHER_ROSE
+    - NETHER_PORTAL

@@ -1,0 +1,116 @@
+name: MaliksTeleport
+version: '@version@'
+main: dev.maliks.teleport.MaliksTeleportPlugin
+api-version: '1.21'
+description: Homes, warps, teleport requests, spawn and safe random teleport for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  sethome:
+    description: Saves a home at your current location.
+    usage: /sethome [name]
+  home:
+    description: Teleports to one of your homes.
+    usage: /home [name]
+  delhome:
+    description: Deletes one of your homes.
+    usage: /delhome <name>
+  homes:
+    description: Opens the homes menu.
+    usage: /homes
+  warp:
+    description: Teleports to a warp or opens the warp menu.
+    usage: /warp [name]
+  setwarp:
+    description: Creates or updates a warp at your location.
+    usage: /setwarp <name> [permission]
+    permission: maliks.teleport.setwarp
+  delwarp:
+    description: Deletes a warp.
+    usage: /delwarp <name>
+    permission: maliks.teleport.delwarp
+  warps:
+    description: Opens the warp menu.
+    usage: /warps
+  tpa:
+    description: Requests to teleport to another player.
+    usage: /tpa <player>
+  tpahere:
+    description: Requests another player to teleport to you.
+    usage: /tpahere <player>
+  tpaccept:
+    description: Accepts a pending teleport request.
+    usage: /tpaccept [player]
+  tpdeny:
+    description: Denies a pending teleport request.
+    usage: /tpdeny [player]
+  spawn:
+    description: Teleports to the spawn.
+    usage: /spawn
+  setspawn:
+    description: Sets the spawn of the current world.
+    usage: /setspawn
+    permission: maliks.teleport.setspawn
+  rtp:
+    description: Teleports to a random safe location.
+    usage: /rtp
+  tpadmin:
+    description: MaliksTeleport administration command.
+    usage: /tpadmin reload
+    permission: maliks.teleport.admin
+
+permissions:
+  maliks.teleport.home:
+    description: Teleport to your homes.
+    default: true
+  maliks.teleport.sethome:
+    description: Save and update homes.
+    default: true
+  maliks.teleport.delhome:
+    description: Delete your homes.
+    default: true
+  maliks.teleport.homes:
+    description: Open the homes menu.
+    default: true
+  maliks.teleport.homes.unlimited:
+    description: Bypass the home limit.
+    default: op
+  maliks.teleport.warp:
+    description: Use warps.
+    default: true
+  maliks.teleport.setwarp:
+    description: Create and update warps.
+    default: op
+  maliks.teleport.delwarp:
+    description: Delete warps.
+    default: op
+  maliks.teleport.tpa:
+    description: Send teleport-to requests.
+    default: true
+  maliks.teleport.tpahere:
+    description: Send teleport-here requests.
+    default: true
+  maliks.teleport.tpaccept:
+    description: Accept teleport requests.
+    default: true
+  maliks.teleport.tpdeny:
+    description: Deny teleport requests.
+    default: true
+  maliks.teleport.spawn:
+    description: Teleport to spawn.
+    default: true
+  maliks.teleport.setspawn:
+    description: Set the current world spawn.
+    default: op
+  maliks.teleport.rtp:
+    description: Teleport to a random safe location.
+    default: true
+  maliks.teleport.bypass:
+    description: Bypass teleport warmup and cooldown.
+    default: op
+  maliks.teleport.admin:
+    description: Access to /tpadmin.
+    default: op
