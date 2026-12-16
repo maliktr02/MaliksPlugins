@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Πήρες το κιτ <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Το κιτ <white><kit></white> είναι σε αναμονή για <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Έχεις ήδη πάρει το κιτ <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Άγνωστο κιτ: <white><kit></white></red>'
+  no-permission: <prefix><red>Δεν έχεις άδεια να χρησιμοποιήσεις το κιτ <white><kit></white>.</red>
+  list-header: '<prefix><gray>Διαθέσιμα κιτ: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Δεν έχουν ρυθμιστεί κιτ.</yellow>
+  status-ready: έτοιμο
+  status-cooldown: <time>
+  status-claimed: ήδη ληφθέν
+  status-locked: κλειδωμένο
+  failed: <prefix><red>Δεν ήταν δυνατή η λήψη του κιτ. Δοκίμασε ξανά.</red>
+  admin:
+    reset: <prefix><green>Οι αναμονές κιτ επαναφέρθηκαν για <white><player></white>.</green>
+    reset-kit: <prefix><green>Το κιτ <white><kit></white> επαναφέρθηκε για <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Κιτ</bold></gradient>
+    status-ready: <green>Κάνε κλικ για λήψη</green>
+    status-cooldown: '<red>Αναμονή: <white><time></white></red>'
+    status-claimed: <dark_gray>Ήδη ληφθέν</dark_gray>
+    status-locked: <red>Δεν έχεις άδεια για αυτό το κιτ</red>
+    one-time: <gold>Κιτ μίας χρήσης</gold>
+    cooldown: '<gray>Αναμονή: <white><time></white></gray>'
+    preview-header: <gray>Περιεχόμενα:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

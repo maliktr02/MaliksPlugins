@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Du har hämtat kitet <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Kitet <white><kit></white> har <white><time></white> nedkylning kvar.</yellow>
+  already-claimed: <prefix><yellow>Du har redan hämtat kitet <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Okänt kit: <white><kit></white></red>'
+  no-permission: <prefix><red>Du har inte behörighet att använda kitet <white><kit></white>.</red>
+  list-header: '<prefix><gray>Tillgängliga kit: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Inga kit är konfigurerade.</yellow>
+  status-ready: redo
+  status-cooldown: <time>
+  status-claimed: redan hämtat
+  status-locked: låst
+  failed: <prefix><red>Kunde inte hämta kitet. Försök igen.</red>
+  admin:
+    reset: <prefix><green>Kit-nedkylningar återställda för <white><player></white>.</green>
+    reset-kit: <prefix><green>Kitet <white><kit></white> återställt för <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kit</bold></gradient>
+    status-ready: <green>Klicka för att hämta</green>
+    status-cooldown: '<red>Nedkylning: <white><time></white></red>'
+    status-claimed: <dark_gray>Redan hämtat</dark_gray>
+    status-locked: <red>Du har inte behörighet för detta kit</red>
+    one-time: <gold>Engångskit</gold>
+    cooldown: '<gray>Nedkylning: <white><time></white></gray>'
+    preview-header: <gray>Innehåll:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

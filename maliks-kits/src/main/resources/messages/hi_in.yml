@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>आपने <white><kit></white> किट प्राप्त कर लिया है।</green>
+  on-cooldown: <prefix><yellow><white><kit></white> किट <white><time></white> के लिए कूलडाउन में है।</yellow>
+  already-claimed: <prefix><yellow>आप <white><kit></white> किट पहले ही प्राप्त कर चुके हैं।</yellow>
+  unknown: '<prefix><red>अज्ञात किट: <white><kit></white></red>'
+  no-permission: <prefix><red>आपको <white><kit></white> किट का उपयोग करने की अनुमति नहीं है।</red>
+  list-header: '<prefix><gray>उपलब्ध किट: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>कोई किट कॉन्फ़िगर नहीं है।</yellow>
+  status-ready: तैयार
+  status-cooldown: <time>
+  status-claimed: पहले ही प्राप्त
+  status-locked: लॉक
+  failed: <prefix><red>किट प्राप्त नहीं हो सका। फिर से प्रयास करें।</red>
+  admin:
+    reset: <prefix><green><white><player></white> के लिए किट कूलडाउन रीसेट कर दिए गए।</green>
+    reset-kit: <prefix><green><white><player></white> के लिए <white><kit></white> किट रीसेट कर दिया गया।</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>किट</bold></gradient>
+    status-ready: <green>प्राप्त करने के लिए क्लिक करें</green>
+    status-cooldown: '<red>कूलडाउन: <white><time></white></red>'
+    status-claimed: <dark_gray>पहले ही प्राप्त</dark_gray>
+    status-locked: <red>आपको इस किट की अनुमति नहीं है</red>
+    one-time: <gold>एक बार का किट</gold>
+    cooldown: '<gray>कूलडाउन: <white><time></white></gray>'
+    preview-header: <gray>सामग्री:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

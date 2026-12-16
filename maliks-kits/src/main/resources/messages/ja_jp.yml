@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>キット <white><kit></white> を受け取りました。</green>
+  on-cooldown: <prefix><yellow>キット <white><kit></white> はあと <white><time></white> クールダウン中です。</yellow>
+  already-claimed: <prefix><yellow>キット <white><kit></white> はすでに受け取り済みです。</yellow>
+  unknown: '<prefix><red>不明なキット: <white><kit></white></red>'
+  no-permission: <prefix><red>キット <white><kit></white> を使用する権限がありません。</red>
+  list-header: '<prefix><gray>利用可能なキット: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>設定されているキットはありません。</yellow>
+  status-ready: 準備完了
+  status-cooldown: <time>
+  status-claimed: 受取済み
+  status-locked: ロック済み
+  failed: <prefix><red>キットを受け取れませんでした。もう一度お試しください。</red>
+  admin:
+    reset: <prefix><green><white><player></white> のキットクールダウンをリセットしました。</green>
+    reset-kit: <prefix><green><white><player></white> のキット <white><kit></white> をリセットしました。</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>キット</bold></gradient>
+    status-ready: <green>クリックで受け取る</green>
+    status-cooldown: '<red>クールダウン: <white><time></white></red>'
+    status-claimed: <dark_gray>受取済み</dark_gray>
+    status-locked: <red>このキットの権限がありません</red>
+    one-time: <gold>一回限りのキット</gold>
+    cooldown: '<gray>クールダウン: <white><time></white></gray>'
+    preview-header: <gray>内容:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

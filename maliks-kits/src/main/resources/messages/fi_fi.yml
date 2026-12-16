@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Lunastit paketin <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Paketilla <white><kit></white> on <white><time></white> jäähtymisaikaa jäljellä.</yellow>
+  already-claimed: <prefix><yellow>Olet jo lunastanut paketin <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Tuntematon paketti: <white><kit></white></red>'
+  no-permission: <prefix><red>Sinulla ei ole oikeutta käyttää pakettia <white><kit></white>.</red>
+  list-header: '<prefix><gray>Saatavilla olevat paketit: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Paketteja ei ole määritetty.</yellow>
+  status-ready: valmis
+  status-cooldown: <time>
+  status-claimed: jo lunastettu
+  status-locked: lukittu
+  failed: <prefix><red>Paketin lunastaminen epäonnistui. Yritä uudelleen.</red>
+  admin:
+    reset: <prefix><green>Pakettien jäähtymisajat nollattu pelaajalle <white><player></white>.</green>
+    reset-kit: <prefix><green>Paketti <white><kit></white> nollattu pelaajalle <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Paketit</bold></gradient>
+    status-ready: <green>Lunasta klikkaamalla</green>
+    status-cooldown: '<red>Jäähtymisaika: <white><time></white></red>'
+    status-claimed: <dark_gray>Jo lunastettu</dark_gray>
+    status-locked: <red>Sinulla ei ole oikeutta tähän pakettiin</red>
+    one-time: <gold>Kertakäyttöinen paketti</gold>
+    cooldown: '<gray>Jäähtymisaika: <white><time></white></gray>'
+    preview-header: <gray>Sisältö:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

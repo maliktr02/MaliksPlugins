@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Du hast das Kit <white><kit></white> erhalten.</green>
+  on-cooldown: <prefix><yellow>Das Kit <white><kit></white> hat noch <white><time></white> Abklingzeit.</yellow>
+  already-claimed: <prefix><yellow>Du hast das Kit <white><kit></white> bereits erhalten.</yellow>
+  unknown: '<prefix><red>Unbekanntes Kit: <white><kit></white></red>'
+  no-permission: <prefix><red>Du hast keine Berechtigung für das Kit <white><kit></white>.</red>
+  list-header: '<prefix><gray>Verfügbare Kits: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Es sind keine Kits konfiguriert.</yellow>
+  status-ready: bereit
+  status-cooldown: <time>
+  status-claimed: bereits erhalten
+  status-locked: gesperrt
+  failed: <prefix><red>Das Kit konnte nicht beansprucht werden. Versuche es erneut.</red>
+  admin:
+    reset: <prefix><green>Kit-Abklingzeiten für <white><player></white> zurückgesetzt.</green>
+    reset-kit: <prefix><green>Kit <white><kit></white> für <white><player></white> zurückgesetzt.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kits</bold></gradient>
+    status-ready: <green>Zum Beanspruchen klicken</green>
+    status-cooldown: '<red>Abklingzeit: <white><time></white></red>'
+    status-claimed: <dark_gray>Bereits erhalten</dark_gray>
+    status-locked: <red>Du hast keine Berechtigung für dieses Kit</red>
+    one-time: <gold>Einmaliges Kit</gold>
+    cooldown: '<gray>Abklingzeit: <white><time></white></gray>'
+    preview-header: <gray>Inhalt:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

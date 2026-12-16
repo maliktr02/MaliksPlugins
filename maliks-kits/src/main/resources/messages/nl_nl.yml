@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Je hebt de kit <white><kit></white> geclaimd.</green>
+  on-cooldown: <prefix><yellow>De kit <white><kit></white> heeft nog <white><time></white> cooldown.</yellow>
+  already-claimed: <prefix><yellow>Je hebt de kit <white><kit></white> al geclaimd.</yellow>
+  unknown: '<prefix><red>Onbekende kit: <white><kit></white></red>'
+  no-permission: <prefix><red>Je hebt geen toestemming om de kit <white><kit></white> te gebruiken.</red>
+  list-header: '<prefix><gray>Beschikbare kits: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Er zijn geen kits ingesteld.</yellow>
+  status-ready: klaar
+  status-cooldown: <time>
+  status-claimed: al geclaimd
+  status-locked: vergrendeld
+  failed: <prefix><red>Kon de kit niet claimen. Probeer het opnieuw.</red>
+  admin:
+    reset: <prefix><green>Kit-cooldowns gereset voor <white><player></white>.</green>
+    reset-kit: <prefix><green>Kit <white><kit></white> gereset voor <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kits</bold></gradient>
+    status-ready: <green>Klik om te claimen</green>
+    status-cooldown: '<red>Cooldown: <white><time></white></red>'
+    status-claimed: <dark_gray>Al geclaimd</dark_gray>
+    status-locked: <red>Je hebt geen toestemming voor deze kit</red>
+    one-time: <gold>Eenmalige kit</gold>
+    cooldown: '<gray>Cooldown: <white><time></white></gray>'
+    preview-header: <gray>Inhoud:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

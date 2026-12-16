@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Bạn đã nhận bộ <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Bộ <white><kit></white> đang hồi trong <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Bạn đã nhận bộ <white><kit></white> rồi.</yellow>
+  unknown: '<prefix><red>Bộ không xác định: <white><kit></white></red>'
+  no-permission: <prefix><red>Bạn không có quyền sử dụng bộ <white><kit></white>.</red>
+  list-header: '<prefix><gray>Các bộ khả dụng: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Chưa cấu hình bộ nào.</yellow>
+  status-ready: sẵn sàng
+  status-cooldown: <time>
+  status-claimed: đã nhận
+  status-locked: đã khóa
+  failed: <prefix><red>Không thể nhận bộ. Hãy thử lại.</red>
+  admin:
+    reset: <prefix><green>Đã đặt lại hồi chiêu bộ cho <white><player></white>.</green>
+    reset-kit: <prefix><green>Đã đặt lại bộ <white><kit></white> cho <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Bộ</bold></gradient>
+    status-ready: <green>Nhấn để nhận</green>
+    status-cooldown: '<red>Hồi chiêu: <white><time></white></red>'
+    status-claimed: <dark_gray>Đã nhận</dark_gray>
+    status-locked: <red>Bạn không có quyền dùng bộ này</red>
+    one-time: <gold>Bộ dùng một lần</gold>
+    cooldown: '<gray>Hồi chiêu: <white><time></white></gray>'
+    preview-header: <gray>Nội dung:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

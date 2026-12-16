@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Kamu telah mengambil kit <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Kit <white><kit></white> sedang dalam jeda selama <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Kamu sudah mengambil kit <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Kit tidak dikenal: <white><kit></white></red>'
+  no-permission: <prefix><red>Kamu tidak memiliki izin untuk menggunakan kit <white><kit></white>.</red>
+  list-header: '<prefix><gray>Kit tersedia: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Tidak ada kit yang dikonfigurasi.</yellow>
+  status-ready: siap
+  status-cooldown: <time>
+  status-claimed: sudah diambil
+  status-locked: terkunci
+  failed: <prefix><red>Gagal mengambil kit. Coba lagi.</red>
+  admin:
+    reset: <prefix><green>Jeda kit direset untuk <white><player></white>.</green>
+    reset-kit: <prefix><green>Kit <white><kit></white> direset untuk <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kit</bold></gradient>
+    status-ready: <green>Klik untuk mengambil</green>
+    status-cooldown: '<red>Jeda: <white><time></white></red>'
+    status-claimed: <dark_gray>Sudah diambil</dark_gray>
+    status-locked: <red>Kamu tidak memiliki izin untuk kit ini</red>
+    one-time: <gold>Kit sekali pakai</gold>
+    cooldown: '<gray>Jeda: <white><time></white></gray>'
+    preview-header: <gray>Isi:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

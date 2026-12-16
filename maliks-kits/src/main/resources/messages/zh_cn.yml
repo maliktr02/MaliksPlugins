@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>你已领取 <white><kit></white> 礼包。</green>
+  on-cooldown: <prefix><yellow><white><kit></white> 礼包冷却中，剩余 <white><time></white>。</yellow>
+  already-claimed: <prefix><yellow>你已经领取过 <white><kit></white> 礼包。</yellow>
+  unknown: <prefix><red>未知礼包：<white><kit></white></red>
+  no-permission: <prefix><red>你没有权限使用 <white><kit></white> 礼包。</red>
+  list-header: <prefix><gray>可用礼包：<white><kits></white></gray>
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>未配置任何礼包。</yellow>
+  status-ready: 可用
+  status-cooldown: <time>
+  status-claimed: 已领取
+  status-locked: 已锁定
+  failed: <prefix><red>无法领取礼包，请重试。</red>
+  admin:
+    reset: <prefix><green>已重置 <white><player></white> 的礼包冷却。</green>
+    reset-kit: <prefix><green>已为 <white><player></white> 重置礼包 <white><kit></white>。</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>礼包</bold></gradient>
+    status-ready: <green>点击领取</green>
+    status-cooldown: <red>冷却：<white><time></white></red>
+    status-claimed: <dark_gray>已领取</dark_gray>
+    status-locked: <red>你没有权限使用此礼包</red>
+    one-time: <gold>一次性礼包</gold>
+    cooldown: <gray>冷却：<white><time></white></gray>
+    preview-header: <gray>内容：</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Du har hentet kittet <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Kittet <white><kit></white> har <white><time></white> nedkøling tilbage.</yellow>
+  already-claimed: <prefix><yellow>Du har allerede hentet kittet <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Ukendt kit: <white><kit></white></red>'
+  no-permission: <prefix><red>Du har ikke tilladelse til at bruge kittet <white><kit></white>.</red>
+  list-header: '<prefix><gray>Tilgængelige kits: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Ingen kits er konfigureret.</yellow>
+  status-ready: klar
+  status-cooldown: <time>
+  status-claimed: allerede hentet
+  status-locked: låst
+  failed: <prefix><red>Kunne ikke hente kittet. Prøv igen.</red>
+  admin:
+    reset: <prefix><green>Kit-nedkølinger nulstillet for <white><player></white>.</green>
+    reset-kit: <prefix><green>Kittet <white><kit></white> nulstillet for <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kits</bold></gradient>
+    status-ready: <green>Klik for at hente</green>
+    status-cooldown: '<red>Nedkøling: <white><time></white></red>'
+    status-claimed: <dark_gray>Allerede hentet</dark_gray>
+    status-locked: <red>Du har ikke tilladelse til dette kit</red>
+    one-time: <gold>Engangskit</gold>
+    cooldown: '<gray>Nedkøling: <white><time></white></gray>'
+    preview-header: <gray>Indhold:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

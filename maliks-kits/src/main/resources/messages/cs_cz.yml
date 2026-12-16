@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Získal jsi balíček <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Balíček <white><kit></white> má ještě <white><time></white> časovače.</yellow>
+  already-claimed: <prefix><yellow>Balíček <white><kit></white> jsi už získal.</yellow>
+  unknown: '<prefix><red>Neznámý balíček: <white><kit></white></red>'
+  no-permission: <prefix><red>Nemáš oprávnění použít balíček <white><kit></white>.</red>
+  list-header: '<prefix><gray>Dostupné balíčky: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Nejsou nakonfigurované žádné balíčky.</yellow>
+  status-ready: připraveno
+  status-cooldown: <time>
+  status-claimed: už získáno
+  status-locked: zamčeno
+  failed: <prefix><red>Balíček se nepodařilo získat. Zkus to znovu.</red>
+  admin:
+    reset: <prefix><green>Časovače balíčků resetovány pro <white><player></white>.</green>
+    reset-kit: <prefix><green>Balíček <white><kit></white> resetován pro <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Balíčky</bold></gradient>
+    status-ready: <green>Kliknutím získej</green>
+    status-cooldown: '<red>Časovač: <white><time></white></red>'
+    status-claimed: <dark_gray>Už získáno</dark_gray>
+    status-locked: <red>Nemáš oprávnění k tomuto balíčku</red>
+    one-time: <gold>Jednorázový balíček</gold>
+    cooldown: '<gray>Časovač: <white><time></white></gray>'
+    preview-header: <gray>Obsah:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

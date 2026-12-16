@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green><white><kit></white> kitini aldınız.</green>
+  on-cooldown: <prefix><yellow><white><kit></white> kiti <white><time></white> boyunca bekleme süresinde.</yellow>
+  already-claimed: <prefix><yellow><white><kit></white> kitini zaten aldınız.</yellow>
+  unknown: '<prefix><red>Bilinmeyen kit: <white><kit></white></red>'
+  no-permission: <prefix><red><white><kit></white> kitini kullanma izniniz yok.</red>
+  list-header: '<prefix><gray>Mevcut kitler: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Yapılandırılmış kit yok.</yellow>
+  status-ready: hazır
+  status-cooldown: <time>
+  status-claimed: zaten alındı
+  status-locked: kilitli
+  failed: <prefix><red>Kit alınamadı. Tekrar deneyin.</red>
+  admin:
+    reset: <prefix><green><white><player></white> için kit bekleme süreleri sıfırlandı.</green>
+    reset-kit: <prefix><green><white><player></white> için <white><kit></white> kiti sıfırlandı.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kitler</bold></gradient>
+    status-ready: <green>Almak için tıklayın</green>
+    status-cooldown: '<red>Bekleme süresi: <white><time></white></red>'
+    status-claimed: <dark_gray>Zaten alındı</dark_gray>
+    status-locked: <red>Bu kit için izniniz yok</red>
+    one-time: <gold>Tek seferlik kit</gold>
+    cooldown: '<gray>Bekleme süresi: <white><time></white></gray>'
+    preview-header: <gray>İçerik:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

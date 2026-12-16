@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Odebrałeś zestaw <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Zestaw <white><kit></white> ma jeszcze <white><time></white> odnowienia.</yellow>
+  already-claimed: <prefix><yellow>Odebrałeś już zestaw <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Nieznany zestaw: <white><kit></white></red>'
+  no-permission: <prefix><red>Nie masz uprawnień do używania zestawu <white><kit></white>.</red>
+  list-header: '<prefix><gray>Dostępne zestawy: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Brak skonfigurowanych zestawów.</yellow>
+  status-ready: gotowe
+  status-cooldown: <time>
+  status-claimed: już odebrano
+  status-locked: zablokowane
+  failed: <prefix><red>Nie udało się odebrać zestawu. Spróbuj ponownie.</red>
+  admin:
+    reset: <prefix><green>Zresetowano odnowienia zestawów dla <white><player></white>.</green>
+    reset-kit: <prefix><green>Zresetowano zestaw <white><kit></white> dla <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Zestawy</bold></gradient>
+    status-ready: <green>Kliknij, aby odebrać</green>
+    status-cooldown: '<red>Odnowienie: <white><time></white></red>'
+    status-claimed: <dark_gray>Już odebrano</dark_gray>
+    status-locked: <red>Nie masz uprawnień do tego zestawu</red>
+    one-time: <gold>Zestaw jednorazowy</gold>
+    cooldown: '<gray>Odnowienie: <white><time></white></gray>'
+    preview-header: <gray>Zawartość:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

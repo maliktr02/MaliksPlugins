@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>لقد حصلت على الحزمة <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>الحزمة <white><kit></white> في فترة انتظار لمدة <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>لقد حصلت على الحزمة <white><kit></white> بالفعل.</yellow>
+  unknown: '<prefix><red>حزمة غير معروفة: <white><kit></white></red>'
+  no-permission: <prefix><red>ليس لديك إذن لاستخدام الحزمة <white><kit></white>.</red>
+  list-header: '<prefix><gray>الحزم المتاحة: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>لا توجد حزم مهيأة.</yellow>
+  status-ready: جاهز
+  status-cooldown: <time>
+  status-claimed: تم الحصول عليها
+  status-locked: مقفل
+  failed: <prefix><red>تعذر الحصول على الحزمة. حاول مرة أخرى.</red>
+  admin:
+    reset: <prefix><green>تمت إعادة تعيين فترات انتظار الحزم لـ <white><player></white>.</green>
+    reset-kit: <prefix><green>تمت إعادة تعيين الحزمة <white><kit></white> لـ <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>الحزم</bold></gradient>
+    status-ready: <green>انقر للحصول عليها</green>
+    status-cooldown: '<red>الانتظار: <white><time></white></red>'
+    status-claimed: <dark_gray>تم الحصول عليها</dark_gray>
+    status-locked: <red>ليس لديك إذن لهذه الحزمة</red>
+    one-time: <gold>حزمة لمرة واحدة</gold>
+    cooldown: '<gray>الانتظار: <white><time></white></gray>'
+    preview-header: <gray>المحتويات:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Du har hentet settet <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Settet <white><kit></white> har <white><time></white> nedkjøling igjen.</yellow>
+  already-claimed: <prefix><yellow>Du har allerede hentet settet <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Ukjent sett: <white><kit></white></red>'
+  no-permission: <prefix><red>Du har ikke tillatelse til å bruke settet <white><kit></white>.</red>
+  list-header: '<prefix><gray>Tilgjengelige sett: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Ingen sett er konfigurert.</yellow>
+  status-ready: klar
+  status-cooldown: <time>
+  status-claimed: allerede hentet
+  status-locked: låst
+  failed: <prefix><red>Kunne ikke hente settet. Prøv igjen.</red>
+  admin:
+    reset: <prefix><green>Sett-nedkjølinger tilbakestilt for <white><player></white>.</green>
+    reset-kit: <prefix><green>Settet <white><kit></white> tilbakestilt for <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Sett</bold></gradient>
+    status-ready: <green>Klikk for å hente</green>
+    status-cooldown: '<red>Nedkjøling: <white><time></white></red>'
+    status-claimed: <dark_gray>Allerede hentet</dark_gray>
+    status-locked: <red>Du har ikke tillatelse til dette settet</red>
+    one-time: <gold>Engangssett</gold>
+    cooldown: '<gray>Nedkjøling: <white><time></white></gray>'
+    preview-header: <gray>Innhold:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

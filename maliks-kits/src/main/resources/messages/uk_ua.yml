@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Ви отримали набір <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Набір <white><kit></white> перезаряджається ще <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Ви вже отримали набір <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Невідомий набір: <white><kit></white></red>'
+  no-permission: <prefix><red>У вас немає прав на використання набору <white><kit></white>.</red>
+  list-header: '<prefix><gray>Доступні набори: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Набори не налаштовані.</yellow>
+  status-ready: готово
+  status-cooldown: <time>
+  status-claimed: вже отримано
+  status-locked: заблоковано
+  failed: <prefix><red>Не вдалося отримати набір. Спробуйте ще раз.</red>
+  admin:
+    reset: <prefix><green>Перезарядку наборів скинуто для <white><player></white>.</green>
+    reset-kit: <prefix><green>Набір <white><kit></white> скинуто для <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Набори</bold></gradient>
+    status-ready: <green>Натисніть, щоб отримати</green>
+    status-cooldown: '<red>Перезарядка: <white><time></white></red>'
+    status-claimed: <dark_gray>Вже отримано</dark_gray>
+    status-locked: <red>У вас немає прав на цей набір</red>
+    one-time: <gold>Одноразовий набір</gold>
+    cooldown: '<gray>Перезарядка: <white><time></white></gray>'
+    preview-header: <gray>Вміст:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

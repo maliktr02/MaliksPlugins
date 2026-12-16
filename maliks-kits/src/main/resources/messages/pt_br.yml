@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Você resgatou o kit <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>O kit <white><kit></white> está em recarga por <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Você já resgatou o kit <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Kit desconhecido: <white><kit></white></red>'
+  no-permission: <prefix><red>Você não tem permissão para usar o kit <white><kit></white>.</red>
+  list-header: '<prefix><gray>Kits disponíveis: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Nenhum kit configurado.</yellow>
+  status-ready: pronto
+  status-cooldown: <time>
+  status-claimed: já resgatado
+  status-locked: bloqueado
+  failed: <prefix><red>Não foi possível resgatar o kit. Tente novamente.</red>
+  admin:
+    reset: <prefix><green>Recargas de kit redefinidas para <white><player></white>.</green>
+    reset-kit: <prefix><green>Kit <white><kit></white> redefinido para <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kits</bold></gradient>
+    status-ready: <green>Clique para resgatar</green>
+    status-cooldown: '<red>Recarga: <white><time></white></red>'
+    status-claimed: <dark_gray>Já resgatado</dark_gray>
+    status-locked: <red>Você não tem permissão para este kit</red>
+    one-time: <gold>Kit de uso único</gold>
+    cooldown: '<gray>Recarga: <white><time></white></gray>'
+    preview-header: <gray>Conteúdo:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

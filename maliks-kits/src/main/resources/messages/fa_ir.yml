@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>شما کیت <white><kit></white> را دریافت کردید.</green>
+  on-cooldown: <prefix><yellow>کیت <white><kit></white> برای <white><time></white> در حال آماده‌سازی است.</yellow>
+  already-claimed: <prefix><yellow>شما قبلاً کیت <white><kit></white> را دریافت کرده‌اید.</yellow>
+  unknown: '<prefix><red>کیت ناشناخته: <white><kit></white></red>'
+  no-permission: <prefix><red>شما اجازه استفاده از کیت <white><kit></white> را ندارید.</red>
+  list-header: '<prefix><gray>کیت‌های موجود: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>هیچ کیتی پیکربندی نشده است.</yellow>
+  status-ready: آماده
+  status-cooldown: <time>
+  status-claimed: قبلاً دریافت شده
+  status-locked: قفل شده
+  failed: <prefix><red>دریافت کیت ممکن نشد. دوباره تلاش کنید.</red>
+  admin:
+    reset: <prefix><green>زمان انتظار کیت‌ها برای <white><player></white> بازنشانی شد.</green>
+    reset-kit: <prefix><green>کیت <white><kit></white> برای <white><player></white> بازنشانی شد.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>کیت‌ها</bold></gradient>
+    status-ready: <green>برای دریافت کلیک کنید</green>
+    status-cooldown: '<red>زمان انتظار: <white><time></white></red>'
+    status-claimed: <dark_gray>قبلاً دریافت شده</dark_gray>
+    status-locked: <red>شما اجازه این کیت را ندارید</red>
+    one-time: <gold>کیت یک‌بار مصرف</gold>
+    cooldown: '<gray>زمان انتظار: <white><time></white></gray>'
+    preview-header: <gray>محتویات:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green><white><kit></white> 키트를 받았습니다.</green>
+  on-cooldown: <prefix><yellow><white><kit></white> 키트는 <white><time></white> 후에 다시 사용할 수 있습니다.</yellow>
+  already-claimed: <prefix><yellow>이미 <white><kit></white> 키트를 받았습니다.</yellow>
+  unknown: '<prefix><red>알 수 없는 키트: <white><kit></white></red>'
+  no-permission: <prefix><red><white><kit></white> 키트를 사용할 권한이 없습니다.</red>
+  list-header: '<prefix><gray>사용 가능한 키트: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>설정된 키트가 없습니다.</yellow>
+  status-ready: 준비됨
+  status-cooldown: <time>
+  status-claimed: 이미 받음
+  status-locked: 잠김
+  failed: <prefix><red>키트를 받지 못했습니다. 다시 시도하세요.</red>
+  admin:
+    reset: <prefix><green><white><player></white>의 키트 재사용 대기시간을 초기화했습니다.</green>
+    reset-kit: <prefix><green><white><player></white>의 <white><kit></white> 키트를 초기화했습니다.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>키트</bold></gradient>
+    status-ready: <green>클릭하여 받기</green>
+    status-cooldown: '<red>재사용 대기시간: <white><time></white></red>'
+    status-claimed: <dark_gray>이미 받음</dark_gray>
+    status-locked: <red>이 키트에 대한 권한이 없습니다</red>
+    one-time: <gold>1회용 키트</gold>
+    cooldown: '<gray>재사용 대기시간: <white><time></white></gray>'
+    preview-header: <gray>내용물:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

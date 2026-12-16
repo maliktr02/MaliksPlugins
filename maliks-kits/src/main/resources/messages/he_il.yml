@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>קיבלת את הערכה <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>הערכה <white><kit></white> בהמתנה למשך <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>כבר קיבלת את הערכה <white><kit></white>.</yellow>
+  unknown: '<prefix><red>ערכה לא ידועה: <white><kit></white></red>'
+  no-permission: <prefix><red>אין לך הרשאה להשתמש בערכה <white><kit></white>.</red>
+  list-header: '<prefix><gray>ערכות זמינות: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>לא הוגדרו ערכות.</yellow>
+  status-ready: מוכן
+  status-cooldown: <time>
+  status-claimed: כבר התקבל
+  status-locked: נעול
+  failed: <prefix><red>לא ניתן לקבל את הערכה. נסה שוב.</red>
+  admin:
+    reset: <prefix><green>זמני ההמתנה של הערכות אופסו עבור <white><player></white>.</green>
+    reset-kit: <prefix><green>הערכה <white><kit></white> אופסה עבור <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>ערכות</bold></gradient>
+    status-ready: <green>לחץ כדי לקבל</green>
+    status-cooldown: '<red>המתנה: <white><time></white></red>'
+    status-claimed: <dark_gray>כבר התקבל</dark_gray>
+    status-locked: <red>אין לך הרשאה לערכה הזו</red>
+    one-time: <gold>ערכה חד-פעמית</gold>
+    cooldown: '<gray>המתנה: <white><time></white></gray>'
+    preview-header: <gray>תוכן:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

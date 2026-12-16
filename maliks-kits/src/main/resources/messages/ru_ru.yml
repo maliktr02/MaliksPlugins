@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Вы получили набор <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Набор <white><kit></white> перезаряжается ещё <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Вы уже получили набор <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Неизвестный набор: <white><kit></white></red>'
+  no-permission: <prefix><red>У вас нет прав на использование набора <white><kit></white>.</red>
+  list-header: '<prefix><gray>Доступные наборы: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Наборы не настроены.</yellow>
+  status-ready: готово
+  status-cooldown: <time>
+  status-claimed: уже получено
+  status-locked: заблокировано
+  failed: <prefix><red>Не удалось получить набор. Попробуйте снова.</red>
+  admin:
+    reset: <prefix><green>Перезарядка наборов сброшена для <white><player></white>.</green>
+    reset-kit: <prefix><green>Набор <white><kit></white> сброшен для <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Наборы</bold></gradient>
+    status-ready: <green>Нажмите, чтобы получить</green>
+    status-cooldown: '<red>Перезарядка: <white><time></white></red>'
+    status-claimed: <dark_gray>Уже получено</dark_gray>
+    status-locked: <red>У вас нет прав на этот набор</red>
+    one-time: <gold>Одноразовый набор</gold>
+    cooldown: '<gray>Перезарядка: <white><time></white></gray>'
+    preview-header: <gray>Содержимое:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

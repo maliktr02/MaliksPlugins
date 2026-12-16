@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Has reclamado el kit <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>El kit <white><kit></white> está en espera durante <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Ya has reclamado el kit <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Kit desconocido: <white><kit></white></red>'
+  no-permission: <prefix><red>No tienes permiso para usar el kit <white><kit></white>.</red>
+  list-header: '<prefix><gray>Kits disponibles: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>No hay kits configurados.</yellow>
+  status-ready: listo
+  status-cooldown: <time>
+  status-claimed: ya reclamado
+  status-locked: bloqueado
+  failed: <prefix><red>No se pudo reclamar el kit. Inténtalo de nuevo.</red>
+  admin:
+    reset: <prefix><green>Se reiniciaron las esperas de kits para <white><player></white>.</green>
+    reset-kit: <prefix><green>Se reinició el kit <white><kit></white> para <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kits</bold></gradient>
+    status-ready: <green>Haz clic para reclamar</green>
+    status-cooldown: '<red>Espera: <white><time></white></red>'
+    status-claimed: <dark_gray>Ya reclamado</dark_gray>
+    status-locked: <red>No tienes permiso para este kit</red>
+    one-time: <gold>Kit de un solo uso</gold>
+    cooldown: '<gray>Espera: <white><time></white></gray>'
+    preview-header: <gray>Contenido:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

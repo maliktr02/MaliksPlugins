@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Vous avez réclamé le kit <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Le kit <white><kit></white> est en recharge pendant <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Vous avez déjà réclamé le kit <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Kit inconnu : <white><kit></white></red>'
+  no-permission: <prefix><red>Vous n'avez pas la permission d'utiliser le kit <white><kit></white>.</red>
+  list-header: '<prefix><gray>Kits disponibles : <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Aucun kit n'est configuré.</yellow>
+  status-ready: prêt
+  status-cooldown: <time>
+  status-claimed: déjà réclamé
+  status-locked: verrouillé
+  failed: <prefix><red>Impossible de réclamer le kit. Réessayez.</red>
+  admin:
+    reset: <prefix><green>Recharges des kits réinitialisées pour <white><player></white>.</green>
+    reset-kit: <prefix><green>Kit <white><kit></white> réinitialisé pour <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kits</bold></gradient>
+    status-ready: <green>Cliquez pour réclamer</green>
+    status-cooldown: '<red>Recharge : <white><time></white></red>'
+    status-claimed: <dark_gray>Déjà réclamé</dark_gray>
+    status-locked: <red>Vous n'avez pas la permission pour ce kit</red>
+    one-time: <gold>Kit à usage unique</gold>
+    cooldown: '<gray>Recharge : <white><time></white></gray>'
+    preview-header: <gray>Contenu :</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

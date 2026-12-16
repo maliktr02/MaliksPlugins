@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Megszerezted a(z) <white><kit></white> csomagot.</green>
+  on-cooldown: <prefix><yellow>A(z) <white><kit></white> csomag <white><time></white> múlva használható újra.</yellow>
+  already-claimed: <prefix><yellow>Már megszerezted a(z) <white><kit></white> csomagot.</yellow>
+  unknown: '<prefix><red>Ismeretlen csomag: <white><kit></white></red>'
+  no-permission: <prefix><red>Nincs jogosultságod a(z) <white><kit></white> csomag használatához.</red>
+  list-header: '<prefix><gray>Elérhető csomagok: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Nincs beállított csomag.</yellow>
+  status-ready: kész
+  status-cooldown: <time>
+  status-claimed: már megszerezve
+  status-locked: zárolva
+  failed: <prefix><red>Nem sikerült megszerezni a csomagot. Próbáld újra.</red>
+  admin:
+    reset: '<prefix><green>Csomagok visszatöltési ideje visszaállítva: <white><player></white>.</green>'
+    reset-kit: '<prefix><green>A(z) <white><kit></white> csomag visszaállítva: <white><player></white>.</green>'
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Csomagok</bold></gradient>
+    status-ready: <green>Kattints a megszerzéshez</green>
+    status-cooldown: '<red>Visszatöltés: <white><time></white></red>'
+    status-claimed: <dark_gray>Már megszerezve</dark_gray>
+    status-locked: <red>Nincs jogosultságod ehhez a csomaghoz</red>
+    one-time: <gold>Egyszeri csomag</gold>
+    cooldown: '<gray>Visszatöltés: <white><time></white></gray>'
+    preview-header: <gray>Tartalom:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Hai riscattato il kit <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Il kit <white><kit></white> è in attesa per <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Hai già riscattato il kit <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Kit sconosciuto: <white><kit></white></red>'
+  no-permission: <prefix><red>Non hai il permesso di usare il kit <white><kit></white>.</red>
+  list-header: '<prefix><gray>Kit disponibili: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Nessun kit configurato.</yellow>
+  status-ready: pronto
+  status-cooldown: <time>
+  status-claimed: già riscattato
+  status-locked: bloccato
+  failed: <prefix><red>Impossibile riscattare il kit. Riprova.</red>
+  admin:
+    reset: <prefix><green>Attese dei kit reimpostate per <white><player></white>.</green>
+    reset-kit: <prefix><green>Kit <white><kit></white> reimpostato per <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kits</bold></gradient>
+    status-ready: <green>Clicca per riscattare</green>
+    status-cooldown: '<red>Attesa: <white><time></white></red>'
+    status-claimed: <dark_gray>Già riscattato</dark_gray>
+    status-locked: <red>Non hai il permesso per questo kit</red>
+    one-time: <gold>Kit monouso</gold>
+    cooldown: '<gray>Attesa: <white><time></white></gray>'
+    preview-header: <gray>Contenuto:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

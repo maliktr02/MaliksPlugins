@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Ai revendicat kitul <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Kitul <white><kit></white> este în reîncărcare timp de <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Ai revendicat deja kitul <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Kit necunoscut: <white><kit></white></red>'
+  no-permission: <prefix><red>Nu ai permisiunea de a folosi kitul <white><kit></white>.</red>
+  list-header: '<prefix><gray>Kituri disponibile: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Nu sunt configurate kituri.</yellow>
+  status-ready: disponibil
+  status-cooldown: <time>
+  status-claimed: deja revendicat
+  status-locked: blocat
+  failed: <prefix><red>Kitul nu a putut fi revendicat. Încearcă din nou.</red>
+  admin:
+    reset: <prefix><green>Timpii de reîncărcare ai kiturilor au fost resetați pentru <white><player></white>.</green>
+    reset-kit: <prefix><green>Kitul <white><kit></white> a fost resetat pentru <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kituri</bold></gradient>
+    status-ready: <green>Apasă pentru a revendica</green>
+    status-cooldown: '<red>Reîncărcare: <white><time></white></red>'
+    status-claimed: <dark_gray>Deja revendicat</dark_gray>
+    status-locked: <red>Nu ai permisiunea pentru acest kit</red>
+    one-time: <gold>Kit unic</gold>
+    cooldown: '<gray>Reîncărcare: <white><time></white></gray>'
+    preview-header: <gray>Conținut:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

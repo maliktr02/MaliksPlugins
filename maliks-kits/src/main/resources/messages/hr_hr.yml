@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Preuzeo/la si komplet <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Komplet <white><kit></white> je na čekanju još <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Već si preuzeo/la komplet <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Nepoznat komplet: <white><kit></white></red>'
+  no-permission: <prefix><red>Nemaš dopuštenje za korištenje kompleta <white><kit></white>.</red>
+  list-header: '<prefix><gray>Dostupni kompleti: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Nema konfiguriranih kompleta.</yellow>
+  status-ready: spremno
+  status-cooldown: <time>
+  status-claimed: već preuzeto
+  status-locked: zaključano
+  failed: <prefix><red>Komplet nije moguće preuzeti. Pokušaj ponovno.</red>
+  admin:
+    reset: <prefix><green>Vrijeme čekanja kompleta poništeno je za <white><player></white>.</green>
+    reset-kit: <prefix><green>Komplet <white><kit></white> poništen je za <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Kompleti</bold></gradient>
+    status-ready: <green>Klikni za preuzimanje</green>
+    status-cooldown: '<red>Čekanje: <white><time></white></red>'
+    status-claimed: <dark_gray>Već preuzeto</dark_gray>
+    status-locked: <red>Nemaš dopuštenje za ovaj komplet</red>
+    one-time: <gold>Komplet za jednokratnu upotrebu</gold>
+    cooldown: '<gray>Čekanje: <white><time></white></gray>'
+    preview-header: <gray>Sadržaj:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

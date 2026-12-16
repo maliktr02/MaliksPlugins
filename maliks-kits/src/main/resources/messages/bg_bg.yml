@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>Получихте комплекта <white><kit></white>.</green>
+  on-cooldown: <prefix><yellow>Комплектът <white><kit></white> е на изчакване още <white><time></white>.</yellow>
+  already-claimed: <prefix><yellow>Вече получихте комплекта <white><kit></white>.</yellow>
+  unknown: '<prefix><red>Неизвестен комплект: <white><kit></white></red>'
+  no-permission: <prefix><red>Нямате разрешение да използвате комплекта <white><kit></white>.</red>
+  list-header: '<prefix><gray>Налични комплекти: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>Няма конфигурирани комплекти.</yellow>
+  status-ready: готово
+  status-cooldown: <time>
+  status-claimed: вече получено
+  status-locked: заключено
+  failed: <prefix><red>Комплектът не можа да бъде получен. Опитайте отново.</red>
+  admin:
+    reset: <prefix><green>Изчакванията на комплектите са нулирани за <white><player></white>.</green>
+    reset-kit: <prefix><green>Комплектът <white><kit></white> е нулиран за <white><player></white>.</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>Комплекти</bold></gradient>
+    status-ready: <green>Кликнете за получаване</green>
+    status-cooldown: '<red>Изчакване: <white><time></white></red>'
+    status-claimed: <dark_gray>Вече получено</dark_gray>
+    status-locked: <red>Нямате разрешение за този комплект</red>
+    one-time: <gold>Комплект за еднократна употреба</gold>
+    cooldown: '<gray>Изчакване: <white><time></white></gray>'
+    preview-header: <gray>Съдържание:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>

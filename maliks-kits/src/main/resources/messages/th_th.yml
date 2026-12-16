@@ -1,0 +1,27 @@
+kits:
+  claimed: <prefix><green>คุณได้รับชุด <white><kit></white> แล้ว</green>
+  on-cooldown: <prefix><yellow>ชุด <white><kit></white> กำลังคูลดาวน์อีก <white><time></white></yellow>
+  already-claimed: <prefix><yellow>คุณได้รับชุด <white><kit></white> ไปแล้ว</yellow>
+  unknown: '<prefix><red>ไม่รูจักชุด: <white><kit></white></red>'
+  no-permission: <prefix><red>คุณไม่มีสิทธิ์ใช้ชุด <white><kit></white></red>
+  list-header: '<prefix><gray>ชุดที่ใช้ได้: <white><kits></white></gray>'
+  list-entry: <prefix><gray>- <white><kit></white> <dark_gray>(<status>)</dark_gray></gray>
+  list-empty: <prefix><yellow>ยังไม่ได้ตั้งค่าชุดใดๆ</yellow>
+  status-ready: พร้อม
+  status-cooldown: <time>
+  status-claimed: รับแล้ว
+  status-locked: ล็อกอยู่
+  failed: <prefix><red>ไม่สามารถรับชุดได้ ลองใหม่อีกครั้ง</red>
+  admin:
+    reset: <prefix><green>รีเซ็ตเวลาคูลดาวน์ชุดสำหรับ <white><player></white> แล้ว</green>
+    reset-kit: <prefix><green>รีเซ็ตชุด <white><kit></white> สำหรับ <white><player></white> แล้ว</green>
+  menu:
+    title: <gradient:#5b8cff:#8f6bff><bold>ชุด</bold></gradient>
+    status-ready: <green>คลิกเพื่อรับ</green>
+    status-cooldown: '<red>คูลดาวน์: <white><time></white></red>'
+    status-claimed: <dark_gray>รับแล้ว</dark_gray>
+    status-locked: <red>คุณไม่มีสิทธิ์สำหรับชุดนี้</red>
+    one-time: <gold>ชุดใช้ครั้งเดียว</gold>
+    cooldown: '<gray>คูลดาวน์: <white><time></white></gray>'
+    preview-header: <gray>เนื้อหา:</gray>
+    preview-item: <dark_gray>• <white><amount>x</white> <gray><item></gray></dark_gray>
