@@ -19,3 +19,83 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+MaliksPlugins licensing notes
+==============================
+
+This file is the license for the MaliksPlugins repository and for every
+MaliksPlugins module distributed from it (MaliksCore, MaliksEco,
+MaliksRewards, MaliksPerms, MaliksModeration, MaliksOpt, MaliksAC and any
+future module released under the MaliksPlugins name).
+
+1. Scope
+
+The MIT License above applies to:
+
+- all source code, build logic, Gradle scripts, workflows and helper scripts;
+- all documentation, configuration files and bundled message translations;
+- every shaded JAR and release archive built from this repository, except
+  for third-party components identified in section 3.
+
+You may use, modify, redistribute and sell MaliksPlugins and derivative
+modules, including in commercial server networks, provided you keep the
+copyright notice and this permission notice in all copies or substantial
+portions of the software.
+
+2. Contributions
+
+By submitting a pull request, patch or other contribution to this repository
+you agree that your contribution is licensed under the same MIT License
+(inbound = outbound). No separate copyright assignment or contributor
+license agreement is required. Existing third-party code keeps its original
+license and must be clearly marked when contributed.
+
+3. Third-party components
+
+The MaliksCore shaded JAR includes the following unmodified libraries so the
+suite can run on a standard Paper server without extra downloads. They remain
+under their own licenses; nothing in this file changes those licenses.
+
+| Component | Version | License | Project |
+| --- | --- | --- | --- |
+| HikariCP (`com.zaxxer:HikariCP`) | 7.1.0 | Apache License 2.0 | https://github.com/brettwooldridge/HikariCP |
+| Caffeine (`com.github.ben-manes.caffeine:caffeine`) | 3.3.1 | Apache License 2.0 | https://github.com/ben-manes/caffeine |
+| MariaDB Connector/J (`org.mariadb.jdbc:mariadb-java-client`) | 3.5.11 | LGPL-2.1-or-later | https://github.com/mariadb-corporation/mariadb-connector-j |
+| PostgreSQL JDBC Driver (`org.postgresql:postgresql`) | 42.7.15 | BSD 2-Clause | https://jdbc.postgresql.org/ |
+
+HikariCP and Caffeine are relocated inside `MaliksCore.jar` to
+`dev.maliks.core.libs.*`. Available license texts:
+- Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+- LGPL-2.1: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+- BSD 2-Clause: https://jdbc.postgresql.org/about/license.html
+
+The SQLite JDBC driver used for the default SQLite storage is supplied by
+Paper at runtime and is not bundled in any MaliksPlugins JAR.
+
+Paper API, Bukkit API, VaultAPI and PlaceholderAPI are used as compile-time
+APIs and optional runtime integrations only. They are not shaded into
+MaliksPlugins JARs and are distributed separately under their own licenses.
+MaliksPerms also interacts with LuckPerms at runtime through reflection for
+the optional import command; LuckPerms is not bundled, linked at compile time
+or required.
+
+4. Distribution and attribution
+
+- Modified copies and forks must keep this file (or an equivalent notice
+  containing the MIT text and copyright line) and must not imply that the
+  original authors endorse the fork.
+- Release artifacts published on Modrinth, GitHub Releases or other platforms
+  must use the MIT license and preserve this notice.
+- "MaliksPlugins", "MaliksCore" and the Maliks module names identify this
+  project; you may refer to them when describing compatible modules or
+  forks, but the names are not trademarks of any third party.
+- Paper, Purpur, Folia, LuckPerms, Vault, PlaceholderAPI and other product
+  names are the property of their respective owners.
+
+5. No warranty
+
+The MIT warranty disclaimer in the license text above applies to the whole
+suite. Third-party components are provided under their own terms and without
+additional warranty from the MaliksPlugins contributors.
