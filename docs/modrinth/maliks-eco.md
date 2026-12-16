@@ -14,37 +14,52 @@ dependencies:
 
 ---
 
-A player economy that survives crashes, restarts and two players clicking `pay` at the same moment.
-Built for servers that care where the money went.
+**A player economy that survives crashes, restarts and two players clicking `pay` at the same
+moment.** Built for servers that care where the money went — every balance change is exact,
+transactional and recorded.
 
-## What it does
+## Why MaliksEco?
 
-- **Exact math** — balances are `BigDecimal`, never `double`. No drift, no `0.30000000000000004`.
-- **Atomic updates** — every balance change is a single SQL transaction with row locking, so two
+- **No money duplication.** Atomic SQL updates with row locking plus idempotency keys make
+  concurrent transfers safe.
+- **No rounding drift.** Balances use `BigDecimal` at scale 2, never `double`.
+- **Every coin is traceable.** `eco_transactions` records actor, target, amount, reason and time
+  for every give, take, set, reset and transfer.
+- **Drops into existing setups.** Registers itself as the Vault economy provider at highest
+  priority when Vault is installed.
+
+## Features
+
+- **Exact math** — balances are `BigDecimal`, never `double`.
+- **Atomic updates** — every balance change is one SQL transaction with row locking, so two
   withdrawals from the same account cannot both succeed.
-- **Idempotent transfers** — `/pay` is backed by the `eco_transfers` table. A retry after a timeout
-  can never pay twice.
-- **Full audit trail** — every give, take, set, reset and transfer lands in `eco_transactions` with
-  actor, target, amount and timestamp.
-- **Leaderboard** — `/baltop` reads an indexed query, not a memory snapshot.
-- **Vault and PlaceholderAPI** — a Vault economy provider registered at the highest priority, plus
+- **Idempotent transfers** — `/pay` is backed by the `eco_transfers` table; a retry after a timeout
+  cannot pay twice.
+- **Full audit trail** — every give, take, set, reset and transfer lands in `eco_transactions`.
+- **Leaderboard** — `/baltop` runs an indexed query, not a memory snapshot.
+- **Vault and PlaceholderAPI** — Vault provider registered at highest priority, plus
   `%maliks_balance%`, `%maliks_balance_raw%` and `%maliks_currency%`.
-- **No database on the main thread** — all storage work is asynchronous.
+- **Configurable economy** — currency name, starting balance, maximum balance, minimum transfer,
+  transfer tax and leaderboard size.
 
 ## Requirements
 
 | Component | Requirement |
 | --- | --- |
 | Server | Paper 1.21.8 → 26.x, Purpur, Folia |
-| Java | 21 |
-| Required | MaliksCore |
-| Optional | Vault, PlaceholderAPI |
+| Java | 21 on 1.21.x, 25+ on 26.x |
+| Required | MaliksCore (same suite version) |
+| Optional | Vault (economy provider for other plugins), PlaceholderAPI (placeholders) |
 
 ## Installation
 
-1. Install MaliksCore.
+1. Install [MaliksPlugins MaliksCore](https://modrinth.com/plugin/maliks-core).
 2. Drop `MaliksEco.jar` into `plugins/`.
-3. Restart and run `/balance` to see the starting balance.
+3. Optionally install Vault if other plugins need an economy provider; MaliksEco registers itself
+   automatically.
+4. Restart and run `/balance` to see the starting balance.
+
+Balances live in the shared core database; the eco schema is created automatically on first start.
 
 ## Commands
 
@@ -53,7 +68,9 @@ Built for servers that care where the money went.
 | `/balance [player]` | Show a balance (aliases `/bal`, `/money`) |
 | `/pay <player> <amount>` | Send money to another player |
 | `/baltop` | The richest players |
-| `/eco give\|take\|set\|reset <player> <amount>` | Administration |
+| `/eco give\|take\|set\|reset <player> <amount>` | Administration (console or `maliks.eco.admin`) |
+
+`<player>` accepts online players; administration commands can also target cached offline players.
 
 ## Permissions
 
@@ -66,6 +83,8 @@ Built for servers that care where the money went.
 | `maliks.eco.admin` | op | `/eco` administration |
 
 ## Configuration
+
+`plugins/MaliksEco/config.yml`:
 
 ```yaml
 config-version: 1
@@ -89,15 +108,44 @@ economy:
   baltop-size: 10
 ```
 
+| Key | Description |
+| --- | --- |
+| `currency.key` | Database key for the currency. Pick one before launch — renaming it hides existing balances. |
+| `currency.name` / `name-plural` | Display name used in messages and `%maliks_currency%`. |
+| `economy.starting-balance` | String amount given on first join. |
+| `economy.max-balance` | Maximum an account may hold. |
+| `economy.min-transfer` | Smallest `/pay` amount. |
+| `economy.transfer-tax` | Percent of each transfer removed; the receiver gets the net amount. |
+| `economy.baltop-size` | Rows shown by `/baltop`. |
+
+Amounts are YAML **strings** so exact decimal values survive the round trip.
+
+## Placeholders
+
+When PlaceholderAPI is installed, MaliksEco registers the `maliks` expansion:
+
+| Placeholder | Description |
+| --- | --- |
+| `%maliks_balance%` | Formatted balance (currency symbol/name and thousands separators). |
+| `%maliks_balance_raw%` | Plain numeric balance with two decimals (alias `%maliks_balance_number%`). |
+| `%maliks_currency%` | Currency display name. |
+
 ## Notes
 
-- Amounts are strings in the config so the exact value survives the YAML round trip.
-- The currency `key` is what the database stores. Renaming it after players have balances makes
-  those balances invisible, so pick one before launch.
+- MaliksEco is a complete economy on its own; it does not require another economy plugin. If you
+  run another Vault economy provider alongside it, the highest-priority provider wins — avoid
+  running two economies that both store balances.
+- If you use MaliksRewards money rewards, MaliksEco is the recommended Vault provider.
+- If Vault is missing, MaliksEco still works for its own commands and placeholders; it simply does
+  not expose a Vault provider to other plugins.
+- All data is stored in the shared MaliksCore database (`eco_accounts`, `eco_transfers`,
+  `eco_transactions`).
 
-## Localization
+## Compatibility and notes
 
-All 31 suite locales, English by default, per-player locales supported.
+- Server versions: Paper 1.21.8 → 26.x, Purpur, Folia. Java 21 on 1.21.x, Java 25+ on 26.x.
+- Keep MaliksEco on the same suite version as MaliksCore.
+- Back up your database before upgrading.
 
 ## Links
 
@@ -106,4 +154,4 @@ All 31 suite locales, English by default, per-player locales supported.
 
 ## License
 
-MIT.
+MIT — see the repository `LICENSE` file for scope and third-party notices.

@@ -155,7 +155,7 @@ configuration keys, placeholders and APIs.
 | --- | --- |
 | Server | Paper 1.21.8 → 26.3 (Purpur and Folia supported) |
 | Java | 21 on 1.21.x servers, 25+ on 26.x servers |
-| Database | SQLite (bundled), MySQL 8+, MariaDB 10.6+, PostgreSQL 14+ |
+| Database | SQLite (zero configuration, driver provided by Paper), MySQL 8+, MariaDB 10.6+, PostgreSQL 14+ |
 | Optional | Vault, PlaceholderAPI, NuVotifier (Rewards vote objective), LuckPerms (Perms import source) |
 
 ## Localization
