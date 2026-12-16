@@ -38,6 +38,12 @@
       "dependencies": [{ "slug": "maliks-core", "type": "required" }]
     },
     {
+      "module": "MaliksKits",
+      "slug": "maliks-kits",
+      "jar": "maliks-kits/build/libs/MaliksKits-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
       "module": "MaliksModeration",
       "slug": "maliks-moderation",
       "jar": "maliks-moderation/build/libs/MaliksModeration-{version}.jar",

@@ -4,7 +4,7 @@
 
 .DESCRIPTION
     Boots a real Paper server in a temporary directory, loads the MaliksCore,
-    MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksModeration, MaliksOpt and MaliksAC jars, runs a
+    MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksModeration, MaliksOpt and MaliksAC jars, runs a
     few commands over RCON and checks the console log for errors.
 
 .EXAMPLE
@@ -19,6 +19,7 @@ param(
     [string]$RewardsJar = (Join-Path $PSScriptRoot '..\maliks-rewards\build\libs\MaliksRewards-1.1.0-SNAPSHOT.jar'),
     [string]$PermsJar = (Join-Path $PSScriptRoot '..\maliks-perms\build\libs\MaliksPerms-1.1.0-SNAPSHOT.jar'),
     [string]$TeleportJar = (Join-Path $PSScriptRoot '..\maliks-teleport\build\libs\MaliksTeleport-1.1.0-SNAPSHOT.jar'),
+    [string]$KitsJar = (Join-Path $PSScriptRoot '..\maliks-kits\build\libs\MaliksKits-1.1.0-SNAPSHOT.jar'),
     [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.1.0-SNAPSHOT.jar'),
     [string]$OptJar = (Join-Path $PSScriptRoot '..\maliks-opt\build\libs\MaliksOpt-1.1.0-SNAPSHOT.jar'),
     [string]$AcJar = (Join-Path $PSScriptRoot '..\maliks-ac\build\libs\MaliksAC-1.1.0-SNAPSHOT.jar'),
@@ -105,6 +106,9 @@ if (-not (Test-Path $PermsJar)) {
 if (-not (Test-Path $TeleportJar)) {
     throw "MaliksTeleport jar not found: $TeleportJar (run ./gradlew build first)"
 }
+if (-not (Test-Path $KitsJar)) {
+    throw "MaliksKits jar not found: $KitsJar (run ./gradlew build first)"
+}
 if (-not (Test-Path $ModerationJar)) {
     throw "MaliksModeration jar not found: $ModerationJar (run ./gradlew build first)"
 }
@@ -142,6 +146,7 @@ try {
     Copy-Item $RewardsJar (Join-Path $workDir 'plugins\MaliksRewards.jar') -Force
     Copy-Item $PermsJar (Join-Path $workDir 'plugins\MaliksPerms.jar') -Force
     Copy-Item $TeleportJar (Join-Path $workDir 'plugins\MaliksTeleport.jar') -Force
+    Copy-Item $KitsJar (Join-Path $workDir 'plugins\MaliksKits.jar') -Force
     Copy-Item $ModerationJar (Join-Path $workDir 'plugins\MaliksModeration.jar') -Force
     Copy-Item $OptJar (Join-Path $workDir 'plugins\MaliksOpt.jar') -Force
     Copy-Item $AcJar (Join-Path $workDir 'plugins\MaliksAC.jar') -Force
@@ -205,6 +210,7 @@ broadcast-rcon-to-ops=false
         'redeem',
         'perms',
         'tpadmin',
+        'kitadmin',
         'mod',
         'opt',
         'opt status',
@@ -241,7 +247,7 @@ Write-Step 'Checking the log'
 $log = Get-Content $logFile -Raw
 $problems = @()
 
-foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
+foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksKits', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
     if ($log -notmatch "$plugin .* enabled") {
         $problems += "$plugin was not enabled."
     }
@@ -264,6 +270,9 @@ if ($log -notmatch "Applied .*schema migrations for module 'perms'") {
 if ($log -notmatch "Applied .*schema migrations for module 'teleport'") {
     $problems += "The 'teleport' schema migration was not applied."
 }
+if ($log -notmatch "Applied .*schema migrations for module 'kits'") {
+    $problems += "The 'kits' schema migration was not applied."
+}
 if ($log -notmatch "Applied .*schema migrations for module 'moderation'") {
     $problems += "The 'moderation' schema migration was not applied."
 }
@@ -281,6 +290,9 @@ if ($joined -notmatch 'MaliksPerms') {
 if ($joined -notmatch 'MaliksTeleport') {
     $problems += 'RCON: /maliks modules did not list MaliksTeleport.'
 }
+if ($joined -notmatch 'MaliksKits') {
+    $problems += 'RCON: /maliks modules did not list MaliksKits.'
+}
 if ($joined -notmatch 'MaliksModeration') {
     $problems += 'RCON: /maliks modules did not list MaliksModeration.'
 }
@@ -295,6 +307,9 @@ if ($joined -notmatch '/perms <user\|group\|track\|list\|import\|reload>') {
 }
 if ($joined -notmatch '/tpadmin reload') {
     $problems += 'RCON: /tpadmin did not print its usage.'
+}
+if ($joined -notmatch '/kitadmin <reload\|reset <player> \[kit\]>') {
+    $problems += 'RCON: /kitadmin did not print its usage.'
 }
 if ($joined -notmatch '/opt <status\|chunks\|reload>') {
     $problems += 'RCON: /opt did not print its usage.'
@@ -320,4 +335,4 @@ if ($problems.Count -gt 0) {
 }
 
 Write-Host ''
-Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green
+Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green
