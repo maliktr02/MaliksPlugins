@@ -41,6 +41,24 @@ notes which module changed.
   SQLite, MySQL/MariaDB and PostgreSQL.
 - Bundled message files in all 31 locales; docs in `docs/modules/rewards.md`.
 
+**MaliksTeleport**
+
+- Homes with `/sethome [name]`, `/home [name]`, `/delhome <name>` and a `/homes` chest menu,
+  with per-player limits (`homes.default-limit`), numeric tiers `maliks.teleport.homes.<n>`,
+  `maliks.teleport.homes.unlimited` and update-safe saves that do not count against the limit.
+- Warps with `/warp [name]`, `/setwarp <name> [permission]`, `/delwarp <name>` and a `/warps`
+  menu with optional per-warp permissions and permission filtering.
+- Teleport requests `/tpa <player>`, `/tpahere <player>`, `/tpaccept [player]` and
+  `/tpdeny [player]`, kept in memory with expiry and an outgoing request limit.
+- Per-world spawns with `/spawn` and `/setspawn`, falling back to the primary world's spawn,
+  plus `/rtp` safe random teleport with world-border, unsafe-block and passable-space checks.
+- Configurable warmup, cooldown, move tolerance and damage cancellation for every teleport,
+  skipped by `maliks.teleport.bypass`, and `/tpadmin reload`.
+- `TeleportService` API with `Home`, `Warp` and `SpawnPoint` records.
+- Teleport schema migration (`teleport_homes`, `teleport_warps`, `teleport_spawns`) for SQLite,
+  MySQL/MariaDB and PostgreSQL.
+- Bundled message files in all 31 locales; docs in `docs/modules/teleport.md`.
+
 **MaliksCore (permissions API)**
 
 - `PermsService` read-only API contract in `dev.maliks.api.perms`, with `PermissionContext`,

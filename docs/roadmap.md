@@ -42,7 +42,7 @@ Status: living document. Update it when a decision changes, not when a commit la
 | MaliksAC | shipped | Event-based reach, attack rate, killaura, speed |
 | MaliksRewards | in development (1.2.0 wave, unreleased) | Daily streaks, condition rewards, quests, codes |
 | MaliksPerms | in development (1.3.0 wave, unreleased) | Standalone groups, inheritance, tracks, contexts, Vault provider, LuckPerms import |
-| MaliksTeleport | planned 1.4.0 | Homes, warps, tpa, spawn, rtp |
+| MaliksTeleport | in development (1.4.0 wave, unreleased) | Homes, warps, tpa, spawn, rtp |
 | MaliksKits | planned 1.4.0 | Cooldowns, permission tiers, preview menu |
 | MaliksStats | planned 1.5.0 | Counters, leaderboards, placeholders |
 | MaliksChat | planned 1.5.0 | Format, channels, mentions; filtering stays in Moderation |

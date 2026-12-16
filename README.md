@@ -23,6 +23,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | [MaliksEco](docs/modules/eco.md) | Auditable player economy with Vault and PlaceholderAPI integration | ✅ v1.0 |
 | [MaliksRewards](docs/modules/rewards.md) | Daily streaks, condition rewards, quest objectives, `/redeem` codes and rewards menu | 🚧 1.2.0 wave |
 | [MaliksPerms](docs/modules/perms.md) | Standalone permissions: groups, inheritance, contexts, tracks, Vault, PlaceholderAPI, LuckPerms import | 🚧 1.3.0 wave |
+| [MaliksTeleport](docs/modules/teleport.md) | Homes, warps, TPA, spawn, safe random teleport with warmups, cooldowns and chest menus | 🚧 1.4.0 wave |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
 | [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | ✅ v1.1 |
@@ -70,6 +71,17 @@ other at compile time; optional integrations are discovered at runtime through t
 - `/perms import luckperms` reads groups, users, nodes and inheritance from LuckPerms using
   reflection; MaliksPerms has no compile dependency on LuckPerms and is not built on top of it.
 
+### MaliksTeleport — teleports that stay in sync
+
+- Homes with per-player limits, permission tiers and unlimited bypass, plus a `/homes` chest menu.
+- Warps with optional per-warp permissions and a filtered `/warps` menu.
+- `/tpa`, `/tpahere`, `/tpaccept` and `/tpdeny` with expiry and an outgoing request limit.
+- Per-world spawns with primary-world fallback and safe random teleport via `/rtp`.
+- Warmup, cooldown, move tolerance and damage cancellation, all configurable, with
+  `maliks.teleport.bypass` for staff.
+- Homes, warps and spawns live in Core's shared database so multiple servers see the same
+  locations; `TeleportService` exposes them through the service registry.
+
 ### MaliksModeration — clear rules, recorded actions
 
 - Permanent and temporary bans, mutes and warnings, recorded kicks, revocation by name or id and
@@ -111,6 +123,8 @@ other at compile time; optional integrations are discovered at runtime through t
   idempotent across reconnects, double clicks and multiple servers.
 - **Permissions without lock-in.** MaliksPerms is its own engine with Bukkit, Vault and
   PlaceholderAPI bridges, and it can import an existing LuckPerms setup in one command.
+- **Teleports that stay in sync.** MaliksTeleport stores homes, warps and spawns in the shared
+  database, so players keep their `/home` and `/warp` across servers.
 - **Tested beyond unit tests.** CI boots real Paper servers, loads the jars and drives them over
   RCON on every release.
 - **Speaks your players' language.** All 31 locales ship in every module; players see messages in
@@ -120,7 +134,7 @@ other at compile time; optional integrations are discovered at runtime through t
 
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
 2. Add the modules you want: `MaliksEco.jar`, `MaliksRewards.jar`, `MaliksPerms.jar`,
-   `MaliksModeration.jar`, `MaliksOpt.jar` and/or `MaliksAC.jar`.
+   `MaliksTeleport.jar`, `MaliksModeration.jar`, `MaliksOpt.jar` and/or `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 5. Run `/maliks modules` to see which modules loaded and registered their services.
@@ -142,6 +156,7 @@ managed through `/perms`.
 | `/balance`, `/pay`, `/baltop`, `/eco ...` | Eco | Player economy and administration |
 | `/rewards ...`, `/redeem <code>` | Rewards | Daily rewards, quests, condition rewards, codes and a chest menu |
 | `/perms ...` | Perms | Users, groups, tracks, import and reload (alias `/mlksperms`) |
+| `/sethome`, `/home`, `/homes`, `/warp`, `/warps`, `/tpa`, `/spawn`, `/rtp` | Teleport | Homes, warps, teleport requests, spawn and safe random teleport |
 | `/ban`, `/mute`, `/warn`, `/history`, `/mod ...` | Moderation | Punishments and chat moderation |
 | `/opt status`, `/opt chunks`, `/opt reload` | Opt | Lag diagnostics and entity caps |
 | `/ac status`, `/ac violations`, `/ac alerts`, `/ac reload` | AC | Anti-cheat checks and staff alerts |
@@ -188,6 +203,7 @@ maliks-core/plugin/build/libs/MaliksCore-<version>.jar
 maliks-eco/build/libs/MaliksEco-<version>.jar
 maliks-rewards/build/libs/MaliksRewards-<version>.jar
 maliks-perms/build/libs/MaliksPerms-<version>.jar
+maliks-teleport/build/libs/MaliksTeleport-<version>.jar
 maliks-moderation/build/libs/MaliksModeration-<version>.jar
 maliks-opt/build/libs/MaliksOpt-<version>.jar
 maliks-ac/build/libs/MaliksAC-<version>.jar
@@ -219,6 +235,7 @@ maliks-core/
 maliks-eco/         Economy module (commands, Vault bridge, placeholders)
 maliks-rewards/     Daily streaks, condition rewards, quests, redeem codes, rewards menu
 maliks-perms/       Standalone permissions engine, Bukkit/Vault/PAPI bridges, LuckPerms import
+maliks-teleport/    Homes, warps, TPA, spawn, safe random teleport, chest menus
 maliks-moderation/  Punishments, chat filter, history commands
 maliks-opt/         Entity caps, hopper throttle, diagnostics command
 maliks-ac/          Reach, attack-rate, killaura and speed checks
