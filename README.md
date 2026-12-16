@@ -24,6 +24,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | [MaliksRewards](docs/modules/rewards.md) | Daily streaks, condition rewards, quest objectives, `/redeem` codes and rewards menu | 🚧 1.2.0 wave |
 | [MaliksPerms](docs/modules/perms.md) | Standalone permissions: groups, inheritance, contexts, tracks, Vault, PlaceholderAPI, LuckPerms import | 🚧 1.3.0 wave |
 | [MaliksTeleport](docs/modules/teleport.md) | Homes, warps, TPA, spawn, safe random teleport with warmups, cooldowns and chest menus | 🚧 1.4.0 wave |
+| [MaliksKits](docs/modules/kits.md) | Configurable kits with shared cooldowns, permission tiers, one-time rewards and a preview menu | 🚧 1.4.0 wave |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
 | [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | ✅ v1.1 |
@@ -82,6 +83,19 @@ other at compile time; optional integrations are discovered at runtime through t
 - Homes, warps and spawns live in Core's shared database so multiple servers see the same
   locations; `TeleportService` exposes them through the service registry.
 
+### MaliksKits — kits without double claims
+
+- Kits defined under `kits.<id>` with MiniMessage names, menu icons, items (including names, lore
+  and enchantments), console commands and claim messages.
+- Repeating cooldowns stored in Core's shared database and updated transactionally, so double
+  clicks and multiple servers enforce the same timer.
+- Permission tiers under `cooldowns.tiers` mapped to `maliks.kits.cooldown.<suffix>`, plus
+  `maliks.kits.cooldown.bypass` for staff.
+- One-time kits recorded in Core's claim ledger, with `/kitadmin reset <player> [kit]` to revoke
+  them.
+- `/kit [name]` listing and claims, a clickable `/kits` preview menu built on Core's
+  `MenuService`, and the `KitService` API.
+
 ### MaliksModeration — clear rules, recorded actions
 
 - Permanent and temporary bans, mutes and warnings, recorded kicks, revocation by name or id and
@@ -125,6 +139,8 @@ other at compile time; optional integrations are discovered at runtime through t
   PlaceholderAPI bridges, and it can import an existing LuckPerms setup in one command.
 - **Teleports that stay in sync.** MaliksTeleport stores homes, warps and spawns in the shared
   database, so players keep their `/home` and `/warp` across servers.
+- **Kits with shared cooldowns.** MaliksKits records kit timers in the same database, so a player
+  cannot claim on one server and immediately claim again on another.
 - **Tested beyond unit tests.** CI boots real Paper servers, loads the jars and drives them over
   RCON on every release.
 - **Speaks your players' language.** All 31 locales ship in every module; players see messages in
@@ -134,7 +150,8 @@ other at compile time; optional integrations are discovered at runtime through t
 
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
 2. Add the modules you want: `MaliksEco.jar`, `MaliksRewards.jar`, `MaliksPerms.jar`,
-   `MaliksTeleport.jar`, `MaliksModeration.jar`, `MaliksOpt.jar` and/or `MaliksAC.jar`.
+   `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksModeration.jar`, `MaliksOpt.jar` and/or
+   `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 5. Run `/maliks modules` to see which modules loaded and registered their services.
@@ -157,6 +174,7 @@ managed through `/perms`.
 | `/rewards ...`, `/redeem <code>` | Rewards | Daily rewards, quests, condition rewards, codes and a chest menu |
 | `/perms ...` | Perms | Users, groups, tracks, import and reload (alias `/mlksperms`) |
 | `/sethome`, `/home`, `/homes`, `/warp`, `/warps`, `/tpa`, `/spawn`, `/rtp` | Teleport | Homes, warps, teleport requests, spawn and safe random teleport |
+| `/kit`, `/kits`, `/kitadmin` | Kits | Claim kits, preview the kit menu and manage cooldowns |
 | `/ban`, `/mute`, `/warn`, `/history`, `/mod ...` | Moderation | Punishments and chat moderation |
 | `/opt status`, `/opt chunks`, `/opt reload` | Opt | Lag diagnostics and entity caps |
 | `/ac status`, `/ac violations`, `/ac alerts`, `/ac reload` | AC | Anti-cheat checks and staff alerts |
@@ -204,6 +222,7 @@ maliks-eco/build/libs/MaliksEco-<version>.jar
 maliks-rewards/build/libs/MaliksRewards-<version>.jar
 maliks-perms/build/libs/MaliksPerms-<version>.jar
 maliks-teleport/build/libs/MaliksTeleport-<version>.jar
+maliks-kits/build/libs/MaliksKits-<version>.jar
 maliks-moderation/build/libs/MaliksModeration-<version>.jar
 maliks-opt/build/libs/MaliksOpt-<version>.jar
 maliks-ac/build/libs/MaliksAC-<version>.jar
@@ -236,6 +255,7 @@ maliks-eco/         Economy module (commands, Vault bridge, placeholders)
 maliks-rewards/     Daily streaks, condition rewards, quests, redeem codes, rewards menu
 maliks-perms/       Standalone permissions engine, Bukkit/Vault/PAPI bridges, LuckPerms import
 maliks-teleport/    Homes, warps, TPA, spawn, safe random teleport, chest menus
+maliks-kits/        Kits, cooldown tiers, one-time claims, preview menu
 maliks-moderation/  Punishments, chat filter, history commands
 maliks-opt/         Entity caps, hopper throttle, diagnostics command
 maliks-ac/          Reach, attack-rate, killaura and speed checks

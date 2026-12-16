@@ -59,6 +59,21 @@ notes which module changed.
   MySQL/MariaDB and PostgreSQL.
 - Bundled message files in all 31 locales; docs in `docs/modules/teleport.md`.
 
+**MaliksKits**
+
+- Configurable kits under `kits.<id>` with MiniMessage display names and icons, items with names,
+  lore and enchantments, console commands (`<player>`, `<uuid>`, `<kit>`) and claim messages.
+- Repeating kit cooldowns stored in the shared database (`kit_cooldowns`), checked and updated in
+  one transaction, with per-kit `cooldown-seconds`, `default-cooldown-seconds`, tier multipliers
+  under `cooldowns.tiers` mapped to `maliks.kits.cooldown.<suffix>` and
+  `maliks.kits.cooldown.bypass`.
+- One-time kits recorded in Core's claim ledger, with `/kitadmin reset <player> [kit]` to clear
+  cooldowns and revoke one-time claims.
+- `/kit [name]` claims and status listing, `/kits` clickable preview menu built on Core's
+  `MenuService`, `/kitadmin reload`, and the `KitService` API.
+- Kits schema migration (`kit_cooldowns`) for SQLite, MySQL/MariaDB and PostgreSQL.
+- Bundled message files in all 31 locales; docs in `docs/modules/kits.md`.
+
 **MaliksCore (permissions API)**
 
 - `PermsService` read-only API contract in `dev.maliks.api.perms`, with `PermissionContext`,
