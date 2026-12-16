@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>جهان <white><world></white> بارگذاری نشده است.</red>
+  cooldown: <prefix><yellow>لطفاً <white><seconds></white> ثانیه قبل از تلپورت بعدی صبر کنید.</yellow>
+  failed: <prefix><red>تلپورت ناموفق بود. دوباره تلاش کنید.</red>
+  warmup-started: <prefix><gray>تلپورت در <white><seconds></white> ثانیه. حرکت نکنید.</gray>
+  warmup-cancelled: <prefix><red>تلپورت لغو شد.</red>
+  warmup-busy: <prefix><yellow>شما از قبل یک تلپورت در حال انجام دارید.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>جهان: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>مکان: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>برای تلپورت کلیک کنید</green>
+  home:
+    set: <prefix><green>خانه <white><name></white> ثبت شد.</green>
+    deleted: <prefix><green>خانه <white><name></white> حذف شد.</green>
+    missing: <prefix><yellow>خانه <white><name></white> وجود ندارد.</yellow>
+    limit: <prefix><red>به محدودیت <white><limit></white> خانه رسیدید.</red> <gray>یکی را با <white>/delhome <name></white> حذف کنید.</gray>
+    none: <prefix><yellow>هنوز خانه‌ای ندارید. از <white>/sethome [name]</white> استفاده کنید.</yellow>
+    invalid-name: <prefix><red>نام خانه نامعتبر است. از 1-<white><max></white> حرف، عدد، زیرخط یا خط تیره استفاده کنید.</red>
+    teleported: <prefix><green>به خانه <white><name></white> تلپورت شدید.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>خانه‌های شما</bold></gradient>
+  warp:
+    set: <prefix><green>وارپ <white><name></white> ثبت شد.</green>
+    deleted: <prefix><green>وارپ <white><name></white> حذف شد.</green>
+    missing: <prefix><yellow>وارپ <white><name></white> وجود ندارد.</yellow>
+    invalid-name: <prefix><red>نام وارپ نامعتبر است. از 1-<white><max></white> حرف، عدد، زیرخط یا خط تیره استفاده کنید.</red>
+    denied: <prefix><red>شما مجوز استفاده از وارپ <white><name></white> را ندارید.</red>
+    none: <prefix><yellow>هیچ وارپی موجود نیست.</yellow>
+    teleported: <prefix><green>به وارپ <white><name></white> تلپورت شدید.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>وارپ‌ها</bold></gradient>
+  tpa:
+    sent: <prefix><green>درخواست تلپورت به <white><player></white> ارسال شد.</green>
+    sent-here: <prefix><green>از <white><player></white> خواستید به شما تلپورت کند.</green>
+    received: <prefix><gold><player></gold> <gray>می‌خواهد به شما تلپورت کند.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>از شما می‌خواهد به او تلپورت کنید.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>نمی‌توانید به خودتان درخواست تلپورت بفرستید.</red>
+    busy: <prefix><yellow>شما از قبل یک درخواست در انتظار به <white><player></white> دارید.</yellow>
+    too-many: <prefix><yellow>درخواست‌های ارسالی شما بیش از حد است (<white><max></white>).</yellow>
+    disabled: <prefix><red>درخواست‌های تلپورت غیرفعال هستند.</red>
+    none: <prefix><yellow>درخواست تلپورت در انتظاری ندارید.</yellow>
+    unknown: <prefix><yellow>هیچ درخواست در انتظاری از <white><player></white> نیست.</yellow>
+    accepted: <prefix><green><player> درخواست تلپورت شما را پذیرفت.</green>
+    accepted-target: <prefix><green>درخواست تلپورت <white><player></white> را پذیرفتید.</green>
+    denied: <prefix><red><player> درخواست تلپورت شما را رد کرد.</red>
+    denied-target: <prefix><yellow>درخواست تلپورت <white><player></white> را رد کردید.</yellow>
+    offline: <prefix><yellow><player> دیگر آنلاین نیست.</yellow>
+    teleported: <prefix><green>به <white><player></white> تلپورت شدید.</green>
+  spawn:
+    set: <prefix><green>اسپاون برای جهان <white><world></world> تنظیم شد.</green>
+    missing: <prefix><red>هیچ اسپاونی تنظیم نشده است.</red>
+    disabled: <prefix><red>تلپورت به اسپاون غیرفعال است.</red>
+    teleported: <prefix><green>به اسپاون تلپورت شدید.</green>
+  rtp:
+    disabled: <prefix><red>تلپورت تصادفی در اینجا غیرفعال است.</red>
+    failed: <prefix><red>مکان امنی پیدا نشد. دوباره تلاش کنید.</red>
+    teleported: <prefix><green>به مکانی تصادفی تلپورت شدید.</green>

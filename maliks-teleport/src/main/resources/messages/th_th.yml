@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>โลก <white><world></white> ยังไม่ถูกโหลด</red>
+  cooldown: <prefix><yellow>กรุณารอ <white><seconds></white> วินาทีก่อนวาร์ปอีกครั้ง</yellow>
+  failed: <prefix><red>การวาร์ปล้มเหลว โปรดลองอีกครั้ง</red>
+  warmup-started: <prefix><gray>จะวาร์ปใน <white><seconds></white> วินาที อย่าขยับ</gray>
+  warmup-cancelled: <prefix><red>ยกเลิกการวาร์ปแล้ว</red>
+  warmup-busy: <prefix><yellow>คุณมีการวาร์ปที่กำลังดำเนินการอยู่แล้ว</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>โลก: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>ตำแหน่ง: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>คลิกเพื่อวาร์ป</green>
+  home:
+    set: <prefix><green>ตั้งบ้าน <white><name></white> แล้ว</green>
+    deleted: <prefix><green>ลบบ้าน <white><name></white> แล้ว</green>
+    missing: <prefix><yellow>ไม่พบบ้าน <white><name></white></yellow>
+    limit: <prefix><red>คุณถึงขีดจำกัดบ้านที่ <white><limit></white> แล้ว</red> <gray>ลบหนึ่งหลังด้วย <white>/delhome <name></white></gray>
+    none: <prefix><yellow>คุณยังไม่มีบ้าน ใช้ <white>/sethome [name]</white></yellow>
+    invalid-name: <prefix><red>ชื่อบ้านไม่ถูกต้อง ใช้ 1-<white><max></white> ตัวอักษร ตัวเลข ขีดล่าง หรือขีดกลาง</red>
+    teleported: <prefix><green>วาร์ปไปยังบ้าน <white><name></white> แล้ว</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>บ้านของคุณ</bold></gradient>
+  warp:
+    set: <prefix><green>ตั้งวาร์ป <white><name></white> แล้ว</green>
+    deleted: <prefix><green>ลบวาร์ป <white><name></white> แล้ว</green>
+    missing: <prefix><yellow>ไม่พบวาร์ป <white><name></white></yellow>
+    invalid-name: <prefix><red>ชื่อวาร์ปไม่ถูกต้อง ใช้ 1-<white><max></white> ตัวอักษร ตัวเลข ขีดล่าง หรือขีดกลาง</red>
+    denied: <prefix><red>คุณไม่มีสิทธิ์ใช้วาร์ป <white><name></white></red>
+    none: <prefix><yellow>ไม่มีวาร์ปที่ใช้ได้</yellow>
+    teleported: <prefix><green>วาร์ปไปยัง <white><name></white> แล้ว</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>วาร์ป</bold></gradient>
+  tpa:
+    sent: <prefix><green>ส่งคำขอวาร์ปไปยัง <white><player></white> แล้ว</green>
+    sent-here: <prefix><green>ขอให้ <white><player></white> วาร์ปมาหาคุณแล้ว</green>
+    received: <prefix><gold><player></gold> <gray>ต้องการวาร์ปมาหาคุณ</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>ขอให้คุณวาร์ปไปหาเขา</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>คุณไม่สามารถส่งคำขอวาร์ปให้ตัวเองได้</red>
+    busy: <prefix><yellow>คุณมีคำขอที่รออยู่ถึง <white><player></white> แล้ว</yellow>
+    too-many: <prefix><yellow>คุณส่งคำขอมากเกินไป (<white><max></white>)</yellow>
+    disabled: <prefix><red>คำขอวาร์ปถูกปิดใช้งาน</red>
+    none: <prefix><yellow>คุณไม่มีคำขอวาร์ปที่รออยู่</yellow>
+    unknown: <prefix><yellow>ไม่มีคำขอที่รอจาก <white><player></white></yellow>
+    accepted: <prefix><green><player> ยอมรับคำขอวาร์ปของคุณแล้ว</green>
+    accepted-target: <prefix><green>ยอมรับคำขอวาร์ปจาก <white><player></white> แล้ว</green>
+    denied: <prefix><red><player> ปฏิเสธคำขอวาร์ปของคุณ</red>
+    denied-target: <prefix><yellow>ปฏิเสธคำขอวาร์ปจาก <white><player></white> แล้ว</yellow>
+    offline: <prefix><yellow><player> ออฟไลน์แล้ว</yellow>
+    teleported: <prefix><green>วาร์ปไปยัง <white><player></white> แล้ว</green>
+  spawn:
+    set: <prefix><green>ตั้งจุดเกิดสำหรับโลก <white><world></white> แล้ว</green>
+    missing: <prefix><red>ยังไม่ได้ตั้งจุดเกิด</red>
+    disabled: <prefix><red>การวาร์ปไปจุดเกิดถูกปิดใช้งาน</red>
+    teleported: <prefix><green>วาร์ปไปยังจุดเกิดแล้ว</green>
+  rtp:
+    disabled: <prefix><red>การวาร์ปสุ่มถูกปิดใช้งานที่นี่</red>
+    failed: <prefix><red>ไม่พบตำแหน่งที่ปลอดภัย โปรดลองอีกครั้ง</red>
+    teleported: <prefix><green>วาร์ปไปยังตำแหน่งสุ่มแล้ว</green>

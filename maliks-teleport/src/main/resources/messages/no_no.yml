@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Verdenen <white><world></white> er ikke lastet.</red>
+  cooldown: <prefix><yellow>Vent <white><seconds></white> sekund(er) før du teleporterer igjen.</yellow>
+  failed: <prefix><red>Teleportering mislyktes. Prøv igjen.</red>
+  warmup-started: <prefix><gray>Teleporterer om <white><seconds></white> sekund(er). Ikke flytt deg.</gray>
+  warmup-cancelled: <prefix><red>Teleportering avbrutt.</red>
+  warmup-busy: <prefix><yellow>Du har allerede en teleportering på gang.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Verden: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Posisjon: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Klikk for å teleportere</green>
+  home:
+    set: <prefix><green>Hjem <white><name></white> lagret.</green>
+    deleted: <prefix><green>Hjem <white><name></white> slettet.</green>
+    missing: <prefix><yellow>Hjemmet <white><name></white> finnes ikke.</yellow>
+    limit: <prefix><red>Du har nådd grensen på <white><limit></white> hjem.</red> <gray>Slett ett med <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Du har ingen hjem ennå. Bruk <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Ugyldig hjemmenavn. Bruk 1-<white><max></white> bokstaver, tall, understrek eller bindestrek.</red>
+    teleported: <prefix><green>Teleportert til hjemmet <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Dine hjem</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> lagret.</green>
+    deleted: <prefix><green>Warp <white><name></white> slettet.</green>
+    missing: <prefix><yellow>Warpen <white><name></white> finnes ikke.</yellow>
+    invalid-name: <prefix><red>Ugyldig warpnavn. Bruk 1-<white><max></white> bokstaver, tall, understrek eller bindestrek.</red>
+    denied: <prefix><red>Du har ikke tillatelse til å bruke warpen <white><name></white>.</red>
+    none: <prefix><yellow>Ingen warps er tilgjengelige.</yellow>
+    teleported: <prefix><green>Teleportert til warpen <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warps</bold></gradient>
+  tpa:
+    sent: <prefix><green>Teleportforespørsel sendt til <white><player></white>.</green>
+    sent-here: <prefix><green>Ba <white><player></white> om å teleportere til deg.</green>
+    received: <prefix><gold><player></gold> <gray>vil teleportere til deg.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>ber deg teleportere til dem.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Du kan ikke sende en teleportforespørsel til deg selv.</red>
+    busy: <prefix><yellow>Du har allerede en ventende forespørsel til <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Du har for mange sendte forespørsler (<white><max></white>).</yellow>
+    disabled: <prefix><red>Teleportforespørsler er deaktivert.</red>
+    none: <prefix><yellow>Du har ingen ventende teleportforespørsler.</yellow>
+    unknown: <prefix><yellow>Ingen ventende forespørsel fra <white><player></white>.</yellow>
+    accepted: <prefix><green><player> godtok teleportforespørselen din.</green>
+    accepted-target: <prefix><green>Godtok <white><player></white>s teleportforespørsel.</green>
+    denied: <prefix><red><player> avslo teleportforespørselen din.</red>
+    denied-target: <prefix><yellow>Avslo <white><player></white>s teleportforespørsel.</yellow>
+    offline: <prefix><yellow><player> er ikke lenger online.</yellow>
+    teleported: <prefix><green>Teleportert til <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Spawn lagret for verdenen <white><world></white>.</green>
+    missing: <prefix><red>Ingen spawn er lagret.</red>
+    disabled: <prefix><red>Spawn-teleportering er deaktivert.</red>
+    teleported: <prefix><green>Teleportert til spawn.</green>
+  rtp:
+    disabled: <prefix><red>Tilfeldig teleportering er deaktivert her.</red>
+    failed: <prefix><red>Kunne ikke finne en trygg plass. Prøv igjen.</red>
+    teleported: <prefix><green>Teleportert til en tilfeldig plass.</green>

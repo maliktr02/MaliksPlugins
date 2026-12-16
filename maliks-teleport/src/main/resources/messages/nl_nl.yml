@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>De wereld <white><world></white> is niet geladen.</red>
+  cooldown: <prefix><yellow>Wacht <white><seconds></white> seconde(n) voordat je opnieuw teleporteert.</yellow>
+  failed: <prefix><red>Teleportatie mislukt. Probeer het opnieuw.</red>
+  warmup-started: <prefix><gray>Teleportatie over <white><seconds></white> seconde(n). Beweeg niet.</gray>
+  warmup-cancelled: <prefix><red>Teleportatie geannuleerd.</red>
+  warmup-busy: <prefix><yellow>Je hebt al een lopende teleportatie.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Wereld: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Locatie: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Klik om te teleporteren</green>
+  home:
+    set: <prefix><green>Home <white><name></white> ingesteld.</green>
+    deleted: <prefix><green>Home <white><name></white> verwijderd.</green>
+    missing: <prefix><yellow>Home <white><name></white> bestaat niet.</yellow>
+    limit: <prefix><red>Je hebt je limiet van <white><limit></white> homes bereikt.</red> <gray>Verwijder er een met <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Je hebt nog geen homes. Gebruik <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Ongeldige home-naam. Gebruik 1-<white><max></white> letters, cijfers, underscores of streepjes.</red>
+    teleported: <prefix><green>Geteleporteerd naar home <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Jouw homes</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> ingesteld.</green>
+    deleted: <prefix><green>Warp <white><name></white> verwijderd.</green>
+    missing: <prefix><yellow>Warp <white><name></white> bestaat niet.</yellow>
+    invalid-name: <prefix><red>Ongeldige warp-naam. Gebruik 1-<white><max></white> letters, cijfers, underscores of streepjes.</red>
+    denied: <prefix><red>Je hebt geen toestemming om de warp <white><name></white> te gebruiken.</red>
+    none: <prefix><yellow>Er zijn geen warps beschikbaar.</yellow>
+    teleported: <prefix><green>Geteleporteerd naar warp <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warps</bold></gradient>
+  tpa:
+    sent: <prefix><green>Teleportatieverzoek verstuurd naar <white><player></white>.</green>
+    sent-here: <prefix><green>Gevraagd aan <white><player></white> om naar je te teleporteren.</green>
+    received: <prefix><gold><player></gold> <gray>wil naar je toe teleporteren.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>vraagt je om naar hen toe te teleporteren.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Je kunt geen teleportatieverzoek naar jezelf sturen.</red>
+    busy: <prefix><yellow>Je hebt al een openstaand verzoek aan <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Je hebt te veel verzonden verzoeken (<white><max></white>).</yellow>
+    disabled: <prefix><red>Teleportatieverzoeken zijn uitgeschakeld.</red>
+    none: <prefix><yellow>Je hebt geen openstaande teleportatieverzoeken.</yellow>
+    unknown: <prefix><yellow>Geen openstaand verzoek van <white><player></white>.</yellow>
+    accepted: <prefix><green><player> heeft je teleportatieverzoek geaccepteerd.</green>
+    accepted-target: <prefix><green>Teleportatieverzoek van <white><player></white> geaccepteerd.</green>
+    denied: <prefix><red><player> heeft je teleportatieverzoek afgewezen.</red>
+    denied-target: <prefix><yellow>Teleportatieverzoek van <white><player></white> afgewezen.</yellow>
+    offline: <prefix><yellow><player> is niet meer online.</yellow>
+    teleported: <prefix><green>Geteleporteerd naar <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Spawn ingesteld voor wereld <white><world></white>.</green>
+    missing: <prefix><red>Er is geen spawn ingesteld.</red>
+    disabled: <prefix><red>Spawn-teleportatie is uitgeschakeld.</red>
+    teleported: <prefix><green>Geteleporteerd naar de spawn.</green>
+  rtp:
+    disabled: <prefix><red>Willekeurige teleportatie is hier uitgeschakeld.</red>
+    failed: <prefix><red>Geen veilige locatie gevonden. Probeer het opnieuw.</red>
+    teleported: <prefix><green>Geteleporteerd naar een willekeurige locatie.</green>

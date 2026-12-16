@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Lumea <white><world></white> nu este încărcată.</red>
+  cooldown: <prefix><yellow>Așteaptă <white><seconds></white> secundă(e) înainte de a te teleporta din nou.</yellow>
+  failed: <prefix><red>Teleportarea a eșuat. Încearcă din nou.</red>
+  warmup-started: <prefix><gray>Teleportare în <white><seconds></white> secundă(e). Nu te mișca.</gray>
+  warmup-cancelled: <prefix><red>Teleportare anulată.</red>
+  warmup-busy: <prefix><yellow>Ai deja o teleportare în curs.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Lume: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Locație: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Click pentru a te teleporta</green>
+  home:
+    set: <prefix><green>Casa <white><name></white> setată.</green>
+    deleted: <prefix><green>Casa <white><name></white> ștearsă.</green>
+    missing: <prefix><yellow>Casa <white><name></white> nu există.</yellow>
+    limit: <prefix><red>Ai atins limita de <white><limit></white> case.</red> <gray>Șterge una cu <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Nu ai încă nicio casă. Folosește <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Nume de casă invalid. Folosește 1-<white><max></white> litere, cifre, underscore sau cratime.</red>
+    teleported: <prefix><green>Teleportat la casa <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Casele tale</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> setat.</green>
+    deleted: <prefix><green>Warp <white><name></white> șters.</green>
+    missing: <prefix><yellow>Warpul <white><name></white> nu există.</yellow>
+    invalid-name: <prefix><red>Nume de warp invalid. Folosește 1-<white><max></white> litere, cifre, underscore sau cratime.</red>
+    denied: <prefix><red>Nu ai permisiunea de a folosi warpul <white><name></white>.</red>
+    none: <prefix><yellow>Nu există warpuri disponibile.</yellow>
+    teleported: <prefix><green>Teleportat la warpul <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warpuri</bold></gradient>
+  tpa:
+    sent: <prefix><green>Cerere de teleportare trimisă către <white><player></white>.</green>
+    sent-here: <prefix><green>Ai cerut lui <white><player></white> să se teleporteze la tine.</green>
+    received: <prefix><gold><player></gold> <gray>vrea să se teleporteze la tine.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>te roagă să te teleportezi la el.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Nu poți trimite o cerere de teleportare către tine.</red>
+    busy: <prefix><yellow>Ai deja o cerere în așteptare către <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Ai prea multe cereri trimise (<white><max></white>).</yellow>
+    disabled: <prefix><red>Cererile de teleportare sunt dezactivate.</red>
+    none: <prefix><yellow>Nu ai cereri de teleportare în așteptare.</yellow>
+    unknown: <prefix><yellow>Nicio cerere în așteptare de la <white><player></white>.</yellow>
+    accepted: <prefix><green><player> a acceptat cererea ta de teleportare.</green>
+    accepted-target: <prefix><green>Ai acceptat cererea de teleportare a lui <white><player></white>.</green>
+    denied: <prefix><red><player> a refuzat cererea ta de teleportare.</red>
+    denied-target: <prefix><yellow>Ai refuzat cererea de teleportare a lui <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> nu mai este online.</yellow>
+    teleported: <prefix><green>Teleportat la <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Spawn setat pentru lumea <white><world></white>.</green>
+    missing: <prefix><red>Nu a fost setat niciun spawn.</red>
+    disabled: <prefix><red>Teleportarea la spawn este dezactivată.</red>
+    teleported: <prefix><green>Teleportat la spawn.</green>
+  rtp:
+    disabled: <prefix><red>Teleportarea aleatorie este dezactivată aici.</red>
+    failed: <prefix><red>Nu s-a găsit o locație sigură. Încearcă din nou.</red>
+    teleported: <prefix><green>Teleportat la o locație aleatorie.</green>

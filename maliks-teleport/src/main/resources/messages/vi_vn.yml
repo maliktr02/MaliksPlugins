@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Thế giới <white><world></white> chưa được tải.</red>
+  cooldown: <prefix><yellow>Vui lòng đợi <white><seconds></white> giây trước khi dịch chuyển lại.</yellow>
+  failed: <prefix><red>Dịch chuyển thất bại. Hãy thử lại.</red>
+  warmup-started: <prefix><gray>Dịch chuyển sau <white><seconds></white> giây. Đừng di chuyển.</gray>
+  warmup-cancelled: <prefix><red>Đã hủy dịch chuyển.</red>
+  warmup-busy: <prefix><yellow>Bạn đã có một lần dịch chuyển đang diễn ra.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Thế giới: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Vị trí: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Nhấn để dịch chuyển</green>
+  home:
+    set: <prefix><green>Đã đặt nhà <white><name></white>.</green>
+    deleted: <prefix><green>Đã xóa nhà <white><name></white>.</green>
+    missing: <prefix><yellow>Nhà <white><name></white> không tồn tại.</yellow>
+    limit: <prefix><red>Bạn đã đạt giới hạn <white><limit></white> nhà.</red> <gray>Xóa một nhà bằng <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Bạn chưa có nhà nào. Dùng <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Tên nhà không hợp lệ. Dùng 1-<white><max></white> chữ cái, số, gạch dưới hoặc gạch ngang.</red>
+    teleported: <prefix><green>Đã dịch chuyển đến nhà <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Nhà của bạn</bold></gradient>
+  warp:
+    set: <prefix><green>Đã đặt warp <white><name></white>.</green>
+    deleted: <prefix><green>Đã xóa warp <white><name></white>.</green>
+    missing: <prefix><yellow>Warp <white><name></white> không tồn tại.</yellow>
+    invalid-name: <prefix><red>Tên warp không hợp lệ. Dùng 1-<white><max></white> chữ cái, số, gạch dưới hoặc gạch ngang.</red>
+    denied: <prefix><red>Bạn không có quyền dùng warp <white><name></white>.</red>
+    none: <prefix><yellow>Không có warp nào.</yellow>
+    teleported: <prefix><green>Đã dịch chuyển đến warp <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warp</bold></gradient>
+  tpa:
+    sent: <prefix><green>Đã gửi yêu cầu dịch chuyển đến <white><player></white>.</green>
+    sent-here: <prefix><green>Đã nhờ <white><player></white> dịch chuyển đến chỗ bạn.</green>
+    received: <prefix><gold><player></gold> <gray>muốn dịch chuyển đến chỗ bạn.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>nhờ bạn dịch chuyển đến chỗ họ.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Bạn không thể gửi yêu cầu dịch chuyển cho chính mình.</red>
+    busy: <prefix><yellow>Bạn đã có yêu cầu đang chờ đến <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Bạn gửi quá nhiều yêu cầu (<white><max></white>).</yellow>
+    disabled: <prefix><red>Yêu cầu dịch chuyển đã bị tắt.</red>
+    none: <prefix><yellow>Bạn không có yêu cầu dịch chuyển nào đang chờ.</yellow>
+    unknown: <prefix><yellow>Không có yêu cầu đang chờ từ <white><player></white>.</yellow>
+    accepted: <prefix><green><player> đã chấp nhận yêu cầu dịch chuyển của bạn.</green>
+    accepted-target: <prefix><green>Đã chấp nhận yêu cầu dịch chuyển từ <white><player></white>.</green>
+    denied: <prefix><red><player> đã từ chối yêu cầu dịch chuyển của bạn.</red>
+    denied-target: <prefix><yellow>Đã từ chối yêu cầu dịch chuyển từ <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> không còn trực tuyến.</yellow>
+    teleported: <prefix><green>Đã dịch chuyển đến <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Đã đặt spawn cho thế giới <white><world></white>.</green>
+    missing: <prefix><red>Chưa có spawn nào được đặt.</red>
+    disabled: <prefix><red>Dịch chuyển đến spawn đã bị tắt.</red>
+    teleported: <prefix><green>Đã dịch chuyển đến spawn.</green>
+  rtp:
+    disabled: <prefix><red>Dịch chuyển ngẫu nhiên đã bị tắt ở đây.</red>
+    failed: <prefix><red>Không tìm được vị trí an toàn. Hãy thử lại.</red>
+    teleported: <prefix><green>Đã dịch chuyển đến vị trí ngẫu nhiên.</green>

@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>העולם <white><world></white> אינו נטען.</red>
+  cooldown: <prefix><yellow>המתן <white><seconds></white> שניות לפני טלפורט נוסף.</yellow>
+  failed: <prefix><red>הטלפורט נכשל. נסה שוב.</red>
+  warmup-started: <prefix><gray>טלפורט בעוד <white><seconds></white> שניות. אל תזוז.</gray>
+  warmup-cancelled: <prefix><red>הטלפורט בוטל.</red>
+  warmup-busy: <prefix><yellow>כבר יש לך טלפורט בתהליך.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>עולם: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>מיקום: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>לחץ לטלפורט</green>
+  home:
+    set: <prefix><green>הבית <white><name></white> נקבע.</green>
+    deleted: <prefix><green>הבית <white><name></white> נמחק.</green>
+    missing: <prefix><yellow>הבית <white><name></white> אינו קיים.</yellow>
+    limit: <prefix><red>הגעת למגבלת <white><limit></white> הבתים.</red> <gray>מחק אחד עם <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>אין לך בתים עדיין. השתמש ב-<white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>שם בית לא תקין. השתמש ב-1-<white><max></white> אותיות, ספרות, קו תחתון או מקף.</red>
+    teleported: <prefix><green>טלפורטת לבית <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>הבתים שלך</bold></gradient>
+  warp:
+    set: <prefix><green>הוורף <white><name></white> נקבע.</green>
+    deleted: <prefix><green>הוורף <white><name></white> נמחק.</green>
+    missing: <prefix><yellow>הוורף <white><name></white> אינו קיים.</yellow>
+    invalid-name: <prefix><red>שם וורף לא תקין. השתמש ב-1-<white><max></white> אותיות, ספרות, קו תחתון או מקף.</red>
+    denied: <prefix><red>אין לך הרשאה להשתמש בוורף <white><name></white>.</red>
+    none: <prefix><yellow>אין וורפים זמינים.</yellow>
+    teleported: <prefix><green>טלפורטת לוורף <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>וורפים</bold></gradient>
+  tpa:
+    sent: <prefix><green>בקשת טלפורט נשלחה אל <white><player></white>.</green>
+    sent-here: <prefix><green>ביקשת מ-<white><player></white> לעבור אליך.</green>
+    received: <prefix><gold><player></gold> <gray>רוצה לעבור אליך.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>מבקש ממך לעבור אליהם.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>אינך יכול לשלוח בקשת טלפורט לעצמך.</red>
+    busy: <prefix><yellow>כבר יש לך בקשה ממתינה אל <white><player></white>.</yellow>
+    too-many: <prefix><yellow>שלחת יותר מדי בקשות (<white><max></white>).</yellow>
+    disabled: <prefix><red>בקשות טלפורט מושבתות.</red>
+    none: <prefix><yellow>אין לך בקשות טלפורט ממתינות.</yellow>
+    unknown: <prefix><yellow>אין בקשה ממתינה מ-<white><player></white>.</yellow>
+    accepted: <prefix><green><player> אישר את בקשת הטלפורט שלך.</green>
+    accepted-target: <prefix><green>אישרת את בקשת הטלפורט של <white><player></white>.</green>
+    denied: <prefix><red><player> דחה את בקשת הטלפורט שלך.</red>
+    denied-target: <prefix><yellow>דחית את בקשת הטלפורט של <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> אינו מחובר יותר.</yellow>
+    teleported: <prefix><green>טלפורטת אל <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>הספון נקבע לעולם <white><world></white>.</green>
+    missing: <prefix><red>לא נקבע ספון.</red>
+    disabled: <prefix><red>טלפורט לספון מושבת.</red>
+    teleported: <prefix><green>טלפורטת לספון.</green>
+  rtp:
+    disabled: <prefix><red>טלפורט אקראי מושבת כאן.</red>
+    failed: <prefix><red>לא נמצא מיקום בטוח. נסה שוב.</red>
+    teleported: <prefix><green>טלפורטת למיקום אקראי.</green>

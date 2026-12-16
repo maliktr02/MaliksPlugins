@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Ο κόσμος <white><world></white> δεν έχει φορτωθεί.</red>
+  cooldown: <prefix><yellow>Περίμενε <white><seconds></white> δευτερόλεπτο(α) πριν τηλεμεταφερθείς ξανά.</yellow>
+  failed: <prefix><red>Η τηλεμεταφορά απέτυχε. Δοκίμασε ξανά.</red>
+  warmup-started: <prefix><gray>Τηλεμεταφορά σε <white><seconds></white> δευτερόλεπτο(α). Μην κινηθείς.</gray>
+  warmup-cancelled: <prefix><red>Η τηλεμεταφορά ακυρώθηκε.</red>
+  warmup-busy: <prefix><yellow>Έχεις ήδη μια τηλεμεταφορά σε εξέλιξη.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Κόσμος: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Τοποθεσία: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Κάνε κλικ για τηλεμεταφορά</green>
+  home:
+    set: <prefix><green>Το σπίτι <white><name></white> ορίστηκε.</green>
+    deleted: <prefix><green>Το σπίτι <white><name></white> διαγράφηκε.</green>
+    missing: <prefix><yellow>Το σπίτι <white><name></white> δεν υπάρχει.</yellow>
+    limit: <prefix><red>Έφτασες το όριο των <white><limit></white> σπιτιών.</red> <gray>Διάγραψε ένα με <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Δεν έχεις σπίτια ακόμα. Χρησιμοποίησε <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Μη έγκυρο όνομα σπιτιού. Χρησιμοποίησε 1-<white><max></white> γράμματα, αριθμούς, κάτω παύλες ή παύλες.</red>
+    teleported: <prefix><green>Τηλεμεταφέρθηκες στο σπίτι <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Τα σπίτια σου</bold></gradient>
+  warp:
+    set: <prefix><green>Το warp <white><name></white> ορίστηκε.</green>
+    deleted: <prefix><green>Το warp <white><name></white> διαγράφηκε.</green>
+    missing: <prefix><yellow>Το warp <white><name></white> δεν υπάρχει.</yellow>
+    invalid-name: <prefix><red>Μη έγκυρο όνομα warp. Χρησιμοποίησε 1-<white><max></white> γράμματα, αριθμούς, κάτω παύλες ή παύλες.</red>
+    denied: <prefix><red>Δεν έχεις άδεια να χρησιμοποιήσεις το warp <white><name></white>.</red>
+    none: <prefix><yellow>Δεν υπάρχουν διαθέσιμα warp.</yellow>
+    teleported: <prefix><green>Τηλεμεταφέρθηκες στο warp <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warp</bold></gradient>
+  tpa:
+    sent: <prefix><green>Το αίτημα τηλεμεταφοράς στάλθηκε στον/στη <white><player></white>.</green>
+    sent-here: <prefix><green>Ζήτησες από τον/την <white><player></white> να τηλεμεταφερθεί σε εσένα.</green>
+    received: <prefix><gold><player></gold> <gray>θέλει να τηλεμεταφερθεί σε εσένα.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>σου ζητά να τηλεμεταφερθείς σε αυτόν/αυτήν.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Δεν μπορείς να στείλεις αίτημα τηλεμεταφοράς στον εαυτό σου.</red>
+    busy: <prefix><yellow>Έχεις ήδη ένα εκκρεμές αίτημα προς <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Έχεις πολλά απεσταλμένα αιτήματα (<white><max></white>).</yellow>
+    disabled: <prefix><red>Τα αιτήματα τηλεμεταφοράς είναι απενεργοποιημένα.</red>
+    none: <prefix><yellow>Δεν έχεις εκκρεμή αιτήματα τηλεμεταφοράς.</yellow>
+    unknown: <prefix><yellow>Δεν υπάρχει εκκρεμές αίτημα από <white><player></white>.</yellow>
+    accepted: <prefix><green><player> αποδέχτηκε το αίτημα τηλεμεταφοράς σου.</green>
+    accepted-target: <prefix><green>Αποδέχτηκες το αίτημα τηλεμεταφοράς του/της <white><player></white>.</green>
+    denied: <prefix><red><player> απέρριψε το αίτημα τηλεμεταφοράς σου.</red>
+    denied-target: <prefix><yellow>Απέρριψες το αίτημα τηλεμεταφοράς του/της <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> δεν είναι πια συνδεδεμένος/η.</yellow>
+    teleported: <prefix><green>Τηλεμεταφέρθηκες στον/στη <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Το spawn ορίστηκε για τον κόσμο <white><world></white>.</green>
+    missing: <prefix><red>Δεν έχει οριστεί spawn.</red>
+    disabled: <prefix><red>Η τηλεμεταφορά στο spawn είναι απενεργοποιημένη.</red>
+    teleported: <prefix><green>Τηλεμεταφέρθηκες στο spawn.</green>
+  rtp:
+    disabled: <prefix><red>Η τυχαία τηλεμεταφορά είναι απενεργοποιημένη εδώ.</red>
+    failed: <prefix><red>Δεν βρέθηκε ασφαλής τοποθεσία. Δοκίμασε ξανά.</red>
+    teleported: <prefix><green>Τηλεμεταφέρθηκες σε τυχαία τοποθεσία.</green>

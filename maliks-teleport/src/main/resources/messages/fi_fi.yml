@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Maailma <white><world></white> ei ole ladattu.</red>
+  cooldown: <prefix><yellow>Odota <white><seconds></white> sekunti(a) ennen kuin teleporttaat uudelleen.</yellow>
+  failed: <prefix><red>Teleporttaus epäonnistui. Yritä uudelleen.</red>
+  warmup-started: <prefix><gray>Teleporttaus <white><seconds></white> sekunnin kuluttua. Älä liiku.</gray>
+  warmup-cancelled: <prefix><red>Teleporttaus peruutettu.</red>
+  warmup-busy: <prefix><yellow>Sinulla on jo teleporttaus käynnissä.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Maailma: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Sijainti: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Napsauta teleporttaaksesi</green>
+  home:
+    set: <prefix><green>Koti <white><name></white> asetettu.</green>
+    deleted: <prefix><green>Koti <white><name></white> poistettu.</green>
+    missing: <prefix><yellow>Kotia <white><name></white> ei ole olemassa.</yellow>
+    limit: <prefix><red>Olet saavuttanut kodillesi rajan <white><limit></white>.</red> <gray>Poista yksi komennolla <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Sinulla ei ole vielä koteja. Käytä komentoa <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Virheellinen kodin nimi. Käytä 1-<white><max></white> kirjainta, numeroa, alaviivaa tai yhdysviivaa.</red>
+    teleported: <prefix><green>Teleportattu kotiin <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Kotisi</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> asetettu.</green>
+    deleted: <prefix><green>Warp <white><name></white> poistettu.</green>
+    missing: <prefix><yellow>Warppia <white><name></white> ei ole olemassa.</yellow>
+    invalid-name: <prefix><red>Virheellinen warp-nimi. Käytä 1-<white><max></white> kirjainta, numeroa, alaviivaa tai yhdysviivaa.</red>
+    denied: <prefix><red>Sinulla ei ole lupaa käyttää warppia <white><name></white>.</red>
+    none: <prefix><yellow>Warppeja ei ole saatavilla.</yellow>
+    teleported: <prefix><green>Teleportattu warppiin <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warpit</bold></gradient>
+  tpa:
+    sent: <prefix><green>Teleporttauspyyntö lähetetty pelaajalle <white><player></white>.</green>
+    sent-here: <prefix><green>Pyysit pelaajaa <white><player></white> teleporttamaan luoksesi.</green>
+    received: <prefix><gold><player></gold> <gray>haluaa teleportata luoksesi.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>pyytää sinua teleporttaamaan luokseen.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Et voi lähettää teleporttauspyyntöä itsellesi.</red>
+    busy: <prefix><yellow>Sinulla on jo odottava pyyntö pelaajalle <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Sinulla on liian monta lähetettyä pyyntöä (<white><max></white>).</yellow>
+    disabled: <prefix><red>Teleporttauspyynnöt on poistettu käytöstä.</red>
+    none: <prefix><yellow>Sinulla ei ole odottavia teleporttauspyyntöjä.</yellow>
+    unknown: <prefix><yellow>Ei odottavaa pyyntöä pelaajalta <white><player></white>.</yellow>
+    accepted: <prefix><green><player> hyväksyi teleporttauspyyntösi.</green>
+    accepted-target: <prefix><green>Hyväksyit pelaajan <white><player></white> teleporttauspyynnön.</green>
+    denied: <prefix><red><player> hylkäsi teleporttauspyyntösi.</red>
+    denied-target: <prefix><yellow>Hylkäsit pelaajan <white><player></white> teleporttauspyynnön.</yellow>
+    offline: <prefix><yellow><player> ei ole enää paikalla.</yellow>
+    teleported: <prefix><green>Teleportattu pelaajan <white><player></white> luo.</green>
+  spawn:
+    set: <prefix><green>Spawn asetettu maailmalle <white><world></white>.</green>
+    missing: <prefix><red>Spawnia ei ole asetettu.</red>
+    disabled: <prefix><red>Spawn-teleporttaus on poistettu käytöstä.</red>
+    teleported: <prefix><green>Teleportattu spawniin.</green>
+  rtp:
+    disabled: <prefix><red>Satunnainen teleporttaus on poistettu käytöstä täällä.</red>
+    failed: <prefix><red>Turvallista sijaintia ei löytynyt. Yritä uudelleen.</red>
+    teleported: <prefix><green>Teleportattu satunnaiseen sijaintiin.</green>

@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Мир <white><world></white> не загружен.</red>
+  cooldown: <prefix><yellow>Подождите <white><seconds></white> сек. перед следующим телепортом.</yellow>
+  failed: <prefix><red>Телепорт не удался. Попробуйте снова.</red>
+  warmup-started: <prefix><gray>Телепорт через <white><seconds></white> сек. Не двигайтесь.</gray>
+  warmup-cancelled: <prefix><red>Телепорт отменён.</red>
+  warmup-busy: <prefix><yellow>У вас уже идёт телепорт.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Мир: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Место: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Нажмите, чтобы телепортироваться</green>
+  home:
+    set: <prefix><green>Дом <white><name></white> установлен.</green>
+    deleted: <prefix><green>Дом <white><name></white> удалён.</green>
+    missing: <prefix><yellow>Дом <white><name></white> не существует.</yellow>
+    limit: '<prefix><red>Вы достигли лимита домов: <white><limit></white>.</red> <gray>Удалите один командой <white>/delhome <name></white>.</gray>'
+    none: <prefix><yellow>У вас ещё нет домов. Используйте <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Неверное имя дома. Используйте 1-<white><max></white> букв, цифр, подчёркиваний или дефисов.</red>
+    teleported: <prefix><green>Телепорт к дому <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Ваши дома</bold></gradient>
+  warp:
+    set: <prefix><green>Варп <white><name></white> установлен.</green>
+    deleted: <prefix><green>Варп <white><name></white> удалён.</green>
+    missing: <prefix><yellow>Варп <white><name></white> не существует.</yellow>
+    invalid-name: <prefix><red>Неверное имя варпа. Используйте 1-<white><max></white> букв, цифр, подчёркиваний или дефисов.</red>
+    denied: <prefix><red>У вас нет прав на использование варпа <white><name></white>.</red>
+    none: <prefix><yellow>Варпов нет.</yellow>
+    teleported: <prefix><green>Телепорт к варпу <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Варпы</bold></gradient>
+  tpa:
+    sent: <prefix><green>Запрос на телепорт отправлен <white><player></white>.</green>
+    sent-here: <prefix><green><white><player></white> попросили телепортироваться к вам.</green>
+    received: <prefix><gold><player></gold> <gray>хочет телепортироваться к вам.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>просит вас телепортироваться к ним.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Вы не можете отправить запрос на телепорт самому себе.</red>
+    busy: <prefix><yellow>У вас уже есть запрос к <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Слишком много исходящих запросов (<white><max></white>).</yellow>
+    disabled: <prefix><red>Запросы на телепорт отключены.</red>
+    none: <prefix><yellow>У вас нет ожидающих запросов на телепорт.</yellow>
+    unknown: <prefix><yellow>Нет ожидающих запросов от <white><player></white>.</yellow>
+    accepted: <prefix><green><player> принял ваш запрос на телепорт.</green>
+    accepted-target: <prefix><green>Вы приняли запрос на телепорт от <white><player></white>.</green>
+    denied: <prefix><red><player> отклонил ваш запрос на телепорт.</red>
+    denied-target: <prefix><yellow>Вы отклонили запрос на телепорт от <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> больше не в сети.</yellow>
+    teleported: <prefix><green>Телепорт к <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Спавн установлен для мира <white><world></white>.</green>
+    missing: <prefix><red>Спавн не установлен.</red>
+    disabled: <prefix><red>Телепорт на спавн отключён.</red>
+    teleported: <prefix><green>Телепорт на спавн.</green>
+  rtp:
+    disabled: <prefix><red>Случайный телепорт здесь отключён.</red>
+    failed: <prefix><red>Не удалось найти безопасное место. Попробуйте снова.</red>
+    teleported: <prefix><green>Телепорт в случайное место.</green>

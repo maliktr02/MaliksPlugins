@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>ワールド <white><world></white> は読み込まれていません。</red>
+  cooldown: <prefix><yellow>再度テレポートするまで <white><seconds></white> 秒お待ちください。</yellow>
+  failed: <prefix><red>テレポートに失敗しました。もう一度お試しください。</red>
+  warmup-started: <prefix><gray><white><seconds></white> 秒後にテレポートします。動かないでください。</gray>
+  warmup-cancelled: <prefix><red>テレポートはキャンセルされました。</red>
+  warmup-busy: <prefix><yellow>すでにテレポートが進行中です。</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>ワールド: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>場所: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>クリックしてテレポート</green>
+  home:
+    set: <prefix><green>ホーム <white><name></white> を設定しました。</green>
+    deleted: <prefix><green>ホーム <white><name></white> を削除しました。</green>
+    missing: <prefix><yellow>ホーム <white><name></white> は存在しません。</yellow>
+    limit: <prefix><red>ホームの上限 <white><limit></white> に達しました。</red> <gray><white>/delhome <name></white> で削除してください。</gray>
+    none: <prefix><yellow>まだホームがありません。<white>/sethome [name]</white> を使ってください。</yellow>
+    invalid-name: <prefix><red>無効なホーム名です。1-<white><max></white> 文字の英数字、アンダースコア、ハイフンを使ってください。</red>
+    teleported: <prefix><green>ホーム <white><name></white> にテレポートしました。</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>あなたのホーム</bold></gradient>
+  warp:
+    set: <prefix><green>ワープ <white><name></white> を設定しました。</green>
+    deleted: <prefix><green>ワープ <white><name></white> を削除しました。</green>
+    missing: <prefix><yellow>ワープ <white><name></white> は存在しません。</yellow>
+    invalid-name: <prefix><red>無効なワープ名です。1-<white><max></white> 文字の英数字、アンダースコア、ハイフンを使ってください。</red>
+    denied: <prefix><red>ワープ <white><name></white> を使用する権限がありません。</red>
+    none: <prefix><yellow>利用可能なワープはありません。</yellow>
+    teleported: <prefix><green>ワープ <white><name></white> にテレポートしました。</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>ワープ</bold></gradient>
+  tpa:
+    sent: <prefix><green><white><player></white> にテレポートリクエストを送信しました。</green>
+    sent-here: <prefix><green><white><player></white> にあなたへのテレポートを依頼しました。</green>
+    received: <prefix><gold><player></gold> <gray>があなたへテレポートしたがっています。</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>があなたにテレポートしてほしいと依頼しています。</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>自分自身にテレポートリクエストは送信できません。</red>
+    busy: <prefix><yellow><white><player></white> への保留中のリクエストがすでにあります。</yellow>
+    too-many: <prefix><yellow>送信済みリクエストが多すぎます (<white><max></white>)。</yellow>
+    disabled: <prefix><red>テレポートリクエストは無効になっています。</red>
+    none: <prefix><yellow>保留中のテレポートリクエストはありません。</yellow>
+    unknown: <prefix><yellow><white><player></white> からの保留中のリクエストはありません。</yellow>
+    accepted: <prefix><green><player> があなたのテレポートリクエストを承諾しました。</green>
+    accepted-target: <prefix><green><white><player></white> のテレポートリクエストを承諾しました。</green>
+    denied: <prefix><red><player> があなたのテレポートリクエストを拒否しました。</red>
+    denied-target: <prefix><yellow><white><player></white> のテレポートリクエストを拒否しました。</yellow>
+    offline: <prefix><yellow><player> はもうオンラインではありません。</yellow>
+    teleported: <prefix><green><white><player></white> にテレポートしました。</green>
+  spawn:
+    set: <prefix><green>ワールド <white><world></white> のスポーンを設定しました。</green>
+    missing: <prefix><red>スポーンは設定されていません。</red>
+    disabled: <prefix><red>スポーンへのテレポートは無効になっています。</red>
+    teleported: <prefix><green>スポーンにテレポートしました。</green>
+  rtp:
+    disabled: <prefix><red>ここではランダムテレポートは無効になっています。</red>
+    failed: <prefix><red>安全な場所が見つかりませんでした。もう一度お試しください。</red>
+    teleported: <prefix><green>ランダムな場所にテレポートしました。</green>

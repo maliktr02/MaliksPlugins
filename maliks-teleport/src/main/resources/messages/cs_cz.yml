@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Svět <white><world></white> není načten.</red>
+  cooldown: <prefix><yellow>Před další teleportací počkejte <white><seconds></white> sekund.</yellow>
+  failed: <prefix><red>Teleportace se nezdařila. Zkuste to znovu.</red>
+  warmup-started: <prefix><gray>Teleportace za <white><seconds></white> sekund. Nepohybujte se.</gray>
+  warmup-cancelled: <prefix><red>Teleportace zrušena.</red>
+  warmup-busy: <prefix><yellow>Už máte probíhající teleportaci.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Svět: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Poloha: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Klikněte pro teleportaci</green>
+  home:
+    set: <prefix><green>Domov <white><name></white> nastaven.</green>
+    deleted: <prefix><green>Domov <white><name></white> odstraněn.</green>
+    missing: <prefix><yellow>Domov <white><name></white> neexistuje.</yellow>
+    limit: <prefix><red>Dosáhli jste limitu <white><limit></white> domovů.</red> <gray>Odstraňte jeden pomocí <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Zatím nemáte žádné domovy. Použijte <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Neplatný název domova. Použijte 1-<white><max></white> písmen, číslic, podtržítek nebo pomlček.</red>
+    teleported: <prefix><green>Teleportováno do domova <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Vaše domovy</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> nastaven.</green>
+    deleted: <prefix><green>Warp <white><name></white> odstraněn.</green>
+    missing: <prefix><yellow>Warp <white><name></white> neexistuje.</yellow>
+    invalid-name: <prefix><red>Neplatný název warpu. Použijte 1-<white><max></white> písmen, číslic, podtržítek nebo pomlček.</red>
+    denied: <prefix><red>Nemáte oprávnění používat warp <white><name></white>.</red>
+    none: <prefix><yellow>Nejsou dostupné žádné warpy.</yellow>
+    teleported: <prefix><green>Teleportováno na warp <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warpy</bold></gradient>
+  tpa:
+    sent: <prefix><green>Žádost o teleportaci odeslána hráči <white><player></white>.</green>
+    sent-here: <prefix><green>Požádali jste <white><player></white> o teleportaci k vám.</green>
+    received: <prefix><gold><player></gold> <gray>se k vám chce teleportovat.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>žádá vás, abyste se k němu teleportovali.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Nemůžete poslat žádost o teleportaci sobě.</red>
+    busy: <prefix><yellow>Už máte čekající žádost hráči <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Máte příliš mnoho odeslaných žádostí (<white><max></white>).</yellow>
+    disabled: <prefix><red>Žádosti o teleportaci jsou vypnuty.</red>
+    none: <prefix><yellow>Nemáte žádné čekající žádosti o teleportaci.</yellow>
+    unknown: <prefix><yellow>Žádná čekající žádost od <white><player></white>.</yellow>
+    accepted: <prefix><green><player> přijal vaši žádost o teleportaci.</green>
+    accepted-target: <prefix><green>Přijata žádost o teleportaci od <white><player></white>.</green>
+    denied: <prefix><red><player> odmítl vaši žádost o teleportaci.</red>
+    denied-target: <prefix><yellow>Odmítnuta žádost o teleportaci od <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> už není online.</yellow>
+    teleported: <prefix><green>Teleportováno k <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Spawn nastaven pro svět <white><world></white>.</green>
+    missing: <prefix><red>Nebyl nastaven žádný spawn.</red>
+    disabled: <prefix><red>Teleportace na spawn je vypnuta.</red>
+    teleported: <prefix><green>Teleportováno na spawn.</green>
+  rtp:
+    disabled: <prefix><red>Náhodná teleportace je zde vypnuta.</red>
+    failed: <prefix><red>Nepodařilo se najít bezpečné místo. Zkuste to znovu.</red>
+    teleported: <prefix><green>Teleportováno na náhodné místo.</green>

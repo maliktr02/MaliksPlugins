@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>A <white><world></white> világ nincs betöltve.</red>
+  cooldown: <prefix><yellow>Kérjük, várj <white><seconds></white> másodpercet az újabb teleportálás előtt.</yellow>
+  failed: <prefix><red>A teleportálás nem sikerült. Próbáld újra.</red>
+  warmup-started: <prefix><gray>Teleportálás <white><seconds></white> másodperc múlva. Ne mozogj.</gray>
+  warmup-cancelled: <prefix><red>Teleportálás megszakítva.</red>
+  warmup-busy: <prefix><yellow>Már folyamatban van egy teleportálásod.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Világ: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Hely: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Kattints a teleportáláshoz</green>
+  home:
+    set: <prefix><green><white><name></white> otthon beállítva.</green>
+    deleted: <prefix><green><white><name></white> otthon törölve.</green>
+    missing: <prefix><yellow><white><name></white> nevű otthon nem létezik.</yellow>
+    limit: <prefix><red>Elérted a <white><limit></white> otthonos korlátot.</red> <gray>Törölj egyet a <white>/delhome <name></white> paranccsal.</gray>
+    none: <prefix><yellow>Még nincs otthonod. Használd a <white>/sethome [name]</white> parancsot.</yellow>
+    invalid-name: <prefix><red>Érvénytelen otthonnév. Használj 1-<white><max></white> betűt, számot, alulvonást vagy kötőjelet.</red>
+    teleported: <prefix><green>Teleportálva a(z) <white><name></white> otthonhoz.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Otthonaid</bold></gradient>
+  warp:
+    set: <prefix><green><white><name></white> warp beállítva.</green>
+    deleted: <prefix><green><white><name></white> warp törölve.</green>
+    missing: <prefix><yellow><white><name></white> nevű warp nem létezik.</yellow>
+    invalid-name: <prefix><red>Érvénytelen warpnév. Használj 1-<white><max></white> betűt, számot, alulvonást vagy kötőjelet.</red>
+    denied: <prefix><red>Nincs jogosultságod a(z) <white><name></white> warp használatához.</red>
+    none: <prefix><yellow>Nincsenek elérhető warp-ok.</yellow>
+    teleported: <prefix><green>Teleportálva a(z) <white><name></white> warp-hoz.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warp-ok</bold></gradient>
+  tpa:
+    sent: <prefix><green>Teleportálási kérés elküldve <white><player></white> játékosnak.</green>
+    sent-here: <prefix><green>Megkérted <white><player></white> játékost, hogy teleportáljon hozzád.</green>
+    received: <prefix><gold><player></gold> <gray>hozzád szeretne teleportálni.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>arra kér, hogy teleportálj hozzá.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Nem küldhetsz teleportálási kérést magadnak.</red>
+    busy: <prefix><yellow>Már van függőben lévő kérésed <white><player></white> felé.</yellow>
+    too-many: <prefix><yellow>Túl sok elküldött kérésed van (<white><max></white>).</yellow>
+    disabled: <prefix><red>A teleportálási kérések le vannak tiltva.</red>
+    none: <prefix><yellow>Nincs függőben lévő teleportálási kérésed.</yellow>
+    unknown: <prefix><yellow>Nincs függőben lévő kérés <white><player></white> felől.</yellow>
+    accepted: <prefix><green><player> elfogadta a teleportálási kérésedet.</green>
+    accepted-target: <prefix><green>Elfogadtad <white><player></white> teleportálási kérését.</green>
+    denied: <prefix><red><player> elutasította a teleportálási kérésedet.</red>
+    denied-target: <prefix><yellow>Elutasítottad <white><player></white> teleportálási kérését.</yellow>
+    offline: <prefix><yellow><player> már nincs bejelentkezve.</yellow>
+    teleported: <prefix><green>Teleportálva <white><player></white> játékoshoz.</green>
+  spawn:
+    set: <prefix><green>Spawn beállítva a(z) <white><world></world> világhoz.</green>
+    missing: <prefix><red>Nincs beállítva spawn.</red>
+    disabled: <prefix><red>A spawn teleportálás le van tiltva.</red>
+    teleported: <prefix><green>Teleportálva a spawnhoz.</green>
+  rtp:
+    disabled: <prefix><red>A véletlenszerű teleportálás itt le van tiltva.</red>
+    failed: <prefix><red>Nem található biztonságos hely. Próbáld újra.</red>
+    teleported: <prefix><green>Teleportálva egy véletlenszerű helyre.</green>

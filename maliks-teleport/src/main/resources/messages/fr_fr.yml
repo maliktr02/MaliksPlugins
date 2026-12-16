@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Le monde <white><world></white> n'est pas chargé.</red>
+  cooldown: <prefix><yellow>Attendez <white><seconds></white> seconde(s) avant de vous téléporter à nouveau.</yellow>
+  failed: <prefix><red>Téléportation échouée. Réessayez.</red>
+  warmup-started: <prefix><gray>Téléportation dans <white><seconds></white> seconde(s). Ne bougez pas.</gray>
+  warmup-cancelled: <prefix><red>Téléportation annulée.</red>
+  warmup-busy: <prefix><yellow>Vous avez déjà une téléportation en cours.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Monde : <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Position : <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Cliquez pour vous téléporter</green>
+  home:
+    set: <prefix><green>Foyer <white><name></white> défini.</green>
+    deleted: <prefix><green>Foyer <white><name></white> supprimé.</green>
+    missing: <prefix><yellow>Le foyer <white><name></white> n'existe pas.</yellow>
+    limit: <prefix><red>Vous avez atteint la limite de <white><limit></white> foyers.</red> <gray>Supprimez-en un avec <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Vous n'avez aucun foyer. Utilisez <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Nom de foyer invalide. Utilisez 1-<white><max></white> lettres, chiffres, tirets bas ou tirets.</red>
+    teleported: <prefix><green>Téléporté au foyer <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Vos foyers</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> défini.</green>
+    deleted: <prefix><green>Warp <white><name></white> supprimé.</green>
+    missing: <prefix><yellow>Le warp <white><name></white> n'existe pas.</yellow>
+    invalid-name: <prefix><red>Nom de warp invalide. Utilisez 1-<white><max></white> lettres, chiffres, tirets bas ou tirets.</red>
+    denied: <prefix><red>Vous n'avez pas la permission d'utiliser le warp <white><name></white>.</red>
+    none: <prefix><yellow>Aucun warp n'est disponible.</yellow>
+    teleported: <prefix><green>Téléporté au warp <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warps</bold></gradient>
+  tpa:
+    sent: <prefix><green>Demande de téléportation envoyée à <white><player></white>.</green>
+    sent-here: <prefix><green>Vous avez demandé à <white><player></white> de se téléporter vers vous.</green>
+    received: <prefix><gold><player></gold> <gray>souhaite se téléporter vers vous.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>vous demande de vous téléporter vers lui.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Vous ne pouvez pas vous envoyer une demande de téléportation.</red>
+    busy: <prefix><yellow>Vous avez déjà une demande en attente pour <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Vous avez trop de demandes envoyées (<white><max></white>).</yellow>
+    disabled: <prefix><red>Les demandes de téléportation sont désactivées.</red>
+    none: <prefix><yellow>Vous n'avez aucune demande de téléportation en attente.</yellow>
+    unknown: <prefix><yellow>Aucune demande en attente de <white><player></white>.</yellow>
+    accepted: <prefix><green><player> a accepté votre demande de téléportation.</green>
+    accepted-target: <prefix><green>Demande de téléportation de <white><player></white> acceptée.</green>
+    denied: <prefix><red><player> a refusé votre demande de téléportation.</red>
+    denied-target: <prefix><yellow>Demande de téléportation de <white><player></white> refusée.</yellow>
+    offline: <prefix><yellow><player> n'est plus en ligne.</yellow>
+    teleported: <prefix><green>Téléporté vers <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Spawn défini pour le monde <white><world></white>.</green>
+    missing: <prefix><red>Aucun spawn n'a été défini.</red>
+    disabled: <prefix><red>La téléportation au spawn est désactivée.</red>
+    teleported: <prefix><green>Téléporté au spawn.</green>
+  rtp:
+    disabled: <prefix><red>La téléportation aléatoire est désactivée ici.</red>
+    failed: <prefix><red>Aucun emplacement sûr trouvé. Réessayez.</red>
+    teleported: <prefix><green>Téléporté à un emplacement aléatoire.</green>

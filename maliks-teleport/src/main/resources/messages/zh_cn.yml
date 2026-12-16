@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>世界 <white><world></white> 未加载。</red>
+  cooldown: <prefix><yellow>请等待 <white><seconds></white> 秒后再传送。</yellow>
+  failed: <prefix><red>传送失败，请重试。</red>
+  warmup-started: <prefix><gray><white><seconds></white> 秒后传送，请不要移动。</gray>
+  warmup-cancelled: <prefix><red>传送已取消。</red>
+  warmup-busy: <prefix><yellow>你已有一个进行中的传送。</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: <gray>世界：<white><world></white></gray> <dark_gray>•</dark_gray> <gray>位置：<white><x></white>, <white><y></white>, <white><z></white></gray>
+    click: <green>点击传送</green>
+  home:
+    set: <prefix><green>家 <white><name></white> 已设置。</green>
+    deleted: <prefix><green>家 <white><name></white> 已删除。</green>
+    missing: <prefix><yellow>家 <white><name></white> 不存在。</yellow>
+    limit: <prefix><red>你已达到 <white><limit></white> 个家的上限。</red> <gray>使用 <white>/delhome <name></white> 删除一个。</gray>
+    none: <prefix><yellow>你还没有家。使用 <white>/sethome [name]</white>。</yellow>
+    invalid-name: <prefix><red>无效的家名称。请使用 1-<white><max></white> 个字母、数字、下划线或连字符。</red>
+    teleported: <prefix><green>已传送到家 <white><name></white>。</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>你的家</bold></gradient>
+  warp:
+    set: <prefix><green>地标 <white><name></white> 已设置。</green>
+    deleted: <prefix><green>地标 <white><name></white> 已删除。</green>
+    missing: <prefix><yellow>地标 <white><name></white> 不存在。</yellow>
+    invalid-name: <prefix><red>无效的地标名称。请使用 1-<white><max></white> 个字母、数字、下划线或连字符。</red>
+    denied: <prefix><red>你没有权限使用地标 <white><name></white>。</red>
+    none: <prefix><yellow>没有可用的地标。</yellow>
+    teleported: <prefix><green>已传送到地标 <white><name></white>。</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>地标</bold></gradient>
+  tpa:
+    sent: <prefix><green>已向 <white><player></white> 发送传送请求。</green>
+    sent-here: <prefix><green>已请求 <white><player></white> 传送到你这里。</green>
+    received: <prefix><gold><player></gold> <gray>想要传送到你这里。</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>请求你传送到他那里。</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>你不能向自己发送传送请求。</red>
+    busy: <prefix><yellow>你已有一个发往 <white><player></white> 的待处理请求。</yellow>
+    too-many: <prefix><yellow>你发送的请求过多（<white><max></white>）。</yellow>
+    disabled: <prefix><red>传送请求已禁用。</red>
+    none: <prefix><yellow>你没有待处理的传送请求。</yellow>
+    unknown: <prefix><yellow>没有来自 <white><player></white> 的待处理请求。</yellow>
+    accepted: <prefix><green><player> 接受了你的传送请求。</green>
+    accepted-target: <prefix><green>已接受 <white><player></white> 的传送请求。</green>
+    denied: <prefix><red><player> 拒绝了你的传送请求。</red>
+    denied-target: <prefix><yellow>已拒绝 <white><player></white> 的传送请求。</yellow>
+    offline: <prefix><yellow><player> 已不在线。</yellow>
+    teleported: <prefix><green>已传送到 <white><player></white>。</green>
+  spawn:
+    set: <prefix><green>已为世界 <white><world></white> 设置出生点。</green>
+    missing: <prefix><red>尚未设置出生点。</red>
+    disabled: <prefix><red>出生点传送已禁用。</red>
+    teleported: <prefix><green>已传送到出生点。</green>
+  rtp:
+    disabled: <prefix><red>此处已禁用随机传送。</red>
+    failed: <prefix><red>找不到安全的位置，请重试。</red>
+    teleported: <prefix><green>已传送到随机位置。</green>

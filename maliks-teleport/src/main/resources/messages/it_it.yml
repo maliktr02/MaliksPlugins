@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Il mondo <white><world></white> non è caricato.</red>
+  cooldown: <prefix><yellow>Attendi <white><seconds></white> secondo/i prima di teletrasportarti di nuovo.</yellow>
+  failed: <prefix><red>Teletrasporto fallito. Riprova.</red>
+  warmup-started: <prefix><gray>Teletrasporto tra <white><seconds></white> secondo/i. Non muoverti.</gray>
+  warmup-cancelled: <prefix><red>Teletrasporto annullato.</red>
+  warmup-busy: <prefix><yellow>Hai già un teletrasporto in corso.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Mondo: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Posizione: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Clicca per teletrasportarti</green>
+  home:
+    set: <prefix><green>Casa <white><name></white> impostata.</green>
+    deleted: <prefix><green>Casa <white><name></white> eliminata.</green>
+    missing: <prefix><yellow>La casa <white><name></white> non esiste.</yellow>
+    limit: <prefix><red>Hai raggiunto il limite di <white><limit></white> case.</red> <gray>Eliminane una con <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Non hai ancora case. Usa <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Nome della casa non valido. Usa 1-<white><max></white> lettere, numeri, trattini bassi o trattini.</red>
+    teleported: <prefix><green>Teletrasportato alla casa <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Le tue case</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> impostato.</green>
+    deleted: <prefix><green>Warp <white><name></white> eliminato.</green>
+    missing: <prefix><yellow>Il warp <white><name></white> non esiste.</yellow>
+    invalid-name: <prefix><red>Nome del warp non valido. Usa 1-<white><max></white> lettere, numeri, trattini bassi o trattini.</red>
+    denied: <prefix><red>Non hai il permesso di usare il warp <white><name></white>.</red>
+    none: <prefix><yellow>Nessun warp disponibile.</yellow>
+    teleported: <prefix><green>Teletrasportato al warp <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warps</bold></gradient>
+  tpa:
+    sent: <prefix><green>Richiesta di teletrasporto inviata a <white><player></white>.</green>
+    sent-here: <prefix><green>Hai chiesto a <white><player></white> di teletrasportarsi da te.</green>
+    received: <prefix><gold><player></gold> <gray>vuole teletrasportarsi da te.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>ti chiede di teletrasportarti da lui.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Non puoi inviare una richiesta di teletrasporto a te stesso.</red>
+    busy: <prefix><yellow>Hai già una richiesta in sospeso per <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Hai troppe richieste inviate (<white><max></white>).</yellow>
+    disabled: <prefix><red>Le richieste di teletrasporto sono disattivate.</red>
+    none: <prefix><yellow>Non hai richieste di teletrasporto in sospeso.</yellow>
+    unknown: <prefix><yellow>Nessuna richiesta in sospeso da <white><player></white>.</yellow>
+    accepted: <prefix><green><player> ha accettato la tua richiesta di teletrasporto.</green>
+    accepted-target: <prefix><green>Richiesta di teletrasporto di <white><player></white> accettata.</green>
+    denied: <prefix><red><player> ha rifiutato la tua richiesta di teletrasporto.</red>
+    denied-target: <prefix><yellow>Richiesta di teletrasporto di <white><player></white> rifiutata.</yellow>
+    offline: <prefix><yellow><player> non è più online.</yellow>
+    teleported: <prefix><green>Teletrasportato a <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Spawn impostato per il mondo <white><world></white>.</green>
+    missing: <prefix><red>Nessuno spawn è stato impostato.</red>
+    disabled: <prefix><red>Il teletrasporto allo spawn è disattivato.</red>
+    teleported: <prefix><green>Teletrasportato allo spawn.</green>
+  rtp:
+    disabled: <prefix><red>Il teletrasporto casuale è disattivato qui.</red>
+    failed: <prefix><red>Impossibile trovare una posizione sicura. Riprova.</red>
+    teleported: <prefix><green>Teletrasportato in una posizione casuale.</green>

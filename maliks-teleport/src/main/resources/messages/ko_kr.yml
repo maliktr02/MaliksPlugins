@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>월드 <white><world></white>이(가) 로드되지 않았습니다.</red>
+  cooldown: <prefix><yellow>다시 텔레포트하기 전에 <white><seconds></white>초 기다려 주세요.</yellow>
+  failed: <prefix><red>텔레포트에 실패했습니다. 다시 시도하세요.</red>
+  warmup-started: <prefix><gray><white><seconds></white>초 후 텔레포트됩니다. 움직이지 마세요.</gray>
+  warmup-cancelled: <prefix><red>텔레포트가 취소되었습니다.</red>
+  warmup-busy: <prefix><yellow>이미 진행 중인 텔레포트가 있습니다.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>월드: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>위치: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>클릭하여 텔레포트</green>
+  home:
+    set: <prefix><green>집 <white><name></white>이(가) 설정되었습니다.</green>
+    deleted: <prefix><green>집 <white><name></white>이(가) 삭제되었습니다.</green>
+    missing: <prefix><yellow>집 <white><name></white>이(가) 존재하지 않습니다.</yellow>
+    limit: <prefix><red><white><limit></white>개의 집 한도에 도달했습니다.</red> <gray><white>/delhome <name></white>으로 삭제하세요.</gray>
+    none: <prefix><yellow>아직 집이 없습니다. <white>/sethome [name]</white>을(를) 사용하세요.</yellow>
+    invalid-name: <prefix><red>잘못된 집 이름입니다. 1-<white><max></white>자의 문자, 숫자, 밑줄 또는 하이픈을 사용하세요.</red>
+    teleported: <prefix><green>집 <white><name></white>(으)로 텔레포트했습니다.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>내 집</bold></gradient>
+  warp:
+    set: <prefix><green>워프 <white><name></white>이(가) 설정되었습니다.</green>
+    deleted: <prefix><green>워프 <white><name></white>이(가) 삭제되었습니다.</green>
+    missing: <prefix><yellow>워프 <white><name></white>이(가) 존재하지 않습니다.</yellow>
+    invalid-name: <prefix><red>잘못된 워프 이름입니다. 1-<white><max></white>자의 문자, 숫자, 밑줄 또는 하이픈을 사용하세요.</red>
+    denied: <prefix><red>워프 <white><name></white>을(를) 사용할 권한이 없습니다.</red>
+    none: <prefix><yellow>사용 가능한 워프가 없습니다.</yellow>
+    teleported: <prefix><green>워프 <white><name></white>(으)로 텔레포트했습니다.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>워프</bold></gradient>
+  tpa:
+    sent: <prefix><green><white><player></white>에게 텔레포트 요청을 보냈습니다.</green>
+    sent-here: <prefix><green><white><player></white>에게 당신에게 텔레포트하도록 요청했습니다.</green>
+    received: <prefix><gold><player></gold> <gray>이(가) 당신에게 텔레포트하려 합니다.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>이(가) 당신에게 텔레포트해 달라고 요청합니다.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>자신에게 텔레포트 요청을 보낼 수 없습니다.</red>
+    busy: <prefix><yellow><white><player></white>에게 보낸 요청이 이미 있습니다.</yellow>
+    too-many: <prefix><yellow>보낸 요청이 너무 많습니다 (<white><max></white>).</yellow>
+    disabled: <prefix><red>텔레포트 요청이 비활성화되었습니다.</red>
+    none: <prefix><yellow>대기 중인 텔레포트 요청이 없습니다.</yellow>
+    unknown: <prefix><yellow><white><player></white>로부터 대기 중인 요청이 없습니다.</yellow>
+    accepted: <prefix><green><player>이(가) 당신의 텔레포트 요청을 수락했습니다.</green>
+    accepted-target: <prefix><green><white><player></white>의 텔레포트 요청을 수락했습니다.</green>
+    denied: <prefix><red><player>이(가) 당신의 텔레포트 요청을 거절했습니다.</red>
+    denied-target: <prefix><yellow><white><player></white>의 텔레포트 요청을 거절했습니다.</yellow>
+    offline: <prefix><yellow><player>이(가) 더 이상 온라인 상태가 아닙니다.</yellow>
+    teleported: <prefix><green><white><player></white>(으)로 텔레포트했습니다.</green>
+  spawn:
+    set: <prefix><green>월드 <white><world></white>의 스폰이 설정되었습니다.</green>
+    missing: <prefix><red>설정된 스폰이 없습니다.</red>
+    disabled: <prefix><red>스폰 텔레포트가 비활성화되었습니다.</red>
+    teleported: <prefix><green>스폰으로 텔레포트했습니다.</green>
+  rtp:
+    disabled: <prefix><red>여기에서는 무작위 텔레포트가 비활성화되었습니다.</red>
+    failed: <prefix><red>안전한 위치를 찾지 못했습니다. 다시 시도하세요.</red>
+    teleported: <prefix><green>무작위 위치로 텔레포트했습니다.</green>

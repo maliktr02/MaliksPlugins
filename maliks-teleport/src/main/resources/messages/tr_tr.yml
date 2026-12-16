@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red><white><world></white> dünyası yüklü değil.</red>
+  cooldown: <prefix><yellow>Tekrar ışınlanmadan önce <white><seconds></white> saniye bekleyin.</yellow>
+  failed: <prefix><red>Işınlanma başarısız oldu. Tekrar deneyin.</red>
+  warmup-started: <prefix><gray><white><seconds></white> saniye içinde ışınlanacaksınız. Hareket etmeyin.</gray>
+  warmup-cancelled: <prefix><red>Işınlanma iptal edildi.</red>
+  warmup-busy: <prefix><yellow>Zaten devam eden bir ışınlanmanız var.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Dünya: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Konum: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Işınlanmak için tıklayın</green>
+  home:
+    set: <prefix><green><white><name></white> evi kaydedildi.</green>
+    deleted: <prefix><green><white><name></white> evi silindi.</green>
+    missing: <prefix><yellow><white><name></white> adlı ev yok.</yellow>
+    limit: <prefix><red><white><limit></white> ev sınırına ulaştınız.</red> <gray>Birini <white>/delhome <name></white> ile silin.</gray>
+    none: <prefix><yellow>Henüz eviniz yok. <white>/sethome [name]</white> kullanın.</yellow>
+    invalid-name: <prefix><red>Geçersiz ev adı. 1-<white><max></white> harf, rakam, alt çizgi veya tire kullanın.</red>
+    teleported: <prefix><green><white><name></white> evine ışınlandınız.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Evleriniz</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> kaydedildi.</green>
+    deleted: <prefix><green>Warp <white><name></white> silindi.</green>
+    missing: '<prefix><yellow>Warp bulunamadı: <white><name></white></yellow>'
+    invalid-name: <prefix><red>Geçersiz warp adı. 1-<white><max></white> harf, rakam, alt çizgi veya tire kullanın.</red>
+    denied: '<prefix><red>Warp kullanma izniniz yok: <white><name></white></red>'
+    none: <prefix><yellow>Kullanılabilir warp yok.</yellow>
+    teleported: '<prefix><green>Warp noktasına ışınlandınız: <white><name></white></green>'
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warplar</bold></gradient>
+  tpa:
+    sent: <prefix><green><white><player></white> oyuncusuna ışınlanma isteği gönderildi.</green>
+    sent-here: <prefix><green><white><player></white> oyuncusundan size ışınlanması istendi.</green>
+    received: <prefix><gold><player></gold> <gray>size ışınlanmak istiyor.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>sizin ona ışınlanmanızı istiyor.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Kendinize ışınlanma isteği gönderemezsiniz.</red>
+    busy: <prefix><yellow><white><player></white> oyuncusuna zaten bekleyen bir isteğiniz var.</yellow>
+    too-many: <prefix><yellow>Çok fazla giden isteğiniz var (<white><max></white>).</yellow>
+    disabled: <prefix><red>Işınlanma istekleri devre dışı.</red>
+    none: <prefix><yellow>Bekleyen ışınlanma isteğiniz yok.</yellow>
+    unknown: <prefix><yellow><white><player></white> oyuncusundan bekleyen istek yok.</yellow>
+    accepted: <prefix><green><player> ışınlanma isteğinizi kabul etti.</green>
+    accepted-target: <prefix><green><white><player></white> oyuncusunun ışınlanma isteğini kabul ettiniz.</green>
+    denied: <prefix><red><player> ışınlanma isteğinizi reddetti.</red>
+    denied-target: <prefix><yellow><white><player></white> oyuncusunun ışınlanma isteğini reddettiniz.</yellow>
+    offline: <prefix><yellow><player> artık çevrimiçi değil.</yellow>
+    teleported: <prefix><green><white><player></white> oyuncusuna ışınlandınız.</green>
+  spawn:
+    set: <prefix><green><white><world></white> dünyası için spawn ayarlandı.</green>
+    missing: <prefix><red>Henüz spawn ayarlanmadı.</red>
+    disabled: <prefix><red>Spawn ışınlanması devre dışı.</red>
+    teleported: <prefix><green>Spawn noktasına ışınlandınız.</green>
+  rtp:
+    disabled: <prefix><red>Rastgele ışınlanma burada devre dışı.</red>
+    failed: <prefix><red>Güvenli bir konum bulunamadı. Tekrar deneyin.</red>
+    teleported: <prefix><green>Rastgele bir konuma ışınlandınız.</green>

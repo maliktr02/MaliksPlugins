@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Dunia <white><world></white> belum dimuat.</red>
+  cooldown: <prefix><yellow>Tunggu <white><seconds></white> detik sebelum teleportasi lagi.</yellow>
+  failed: <prefix><red>Teleportasi gagal. Coba lagi.</red>
+  warmup-started: <prefix><gray>Teleportasi dalam <white><seconds></white> detik. Jangan bergerak.</gray>
+  warmup-cancelled: <prefix><red>Teleportasi dibatalkan.</red>
+  warmup-busy: <prefix><yellow>Kamu sudah memiliki teleportasi yang sedang berlangsung.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Dunia: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Lokasi: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Klik untuk teleportasi</green>
+  home:
+    set: <prefix><green>Rumah <white><name></white> disimpan.</green>
+    deleted: <prefix><green>Rumah <white><name></white> dihapus.</green>
+    missing: <prefix><yellow>Rumah <white><name></white> tidak ada.</yellow>
+    limit: <prefix><red>Kamu mencapai batas <white><limit></white> rumah.</red> <gray>Hapus satu dengan <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Kamu belum punya rumah. Gunakan <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Nama rumah tidak valid. Gunakan 1-<white><max></white> huruf, angka, garis bawah, atau tanda hubung.</red>
+    teleported: <prefix><green>Diteleportasi ke rumah <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Rumahmu</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> disimpan.</green>
+    deleted: <prefix><green>Warp <white><name></white> dihapus.</green>
+    missing: <prefix><yellow>Warp <white><name></white> tidak ada.</yellow>
+    invalid-name: <prefix><red>Nama warp tidak valid. Gunakan 1-<white><max></white> huruf, angka, garis bawah, atau tanda hubung.</red>
+    denied: <prefix><red>Kamu tidak punya izin menggunakan warp <white><name></white>.</red>
+    none: <prefix><yellow>Tidak ada warp yang tersedia.</yellow>
+    teleported: <prefix><green>Diteleportasi ke warp <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warp</bold></gradient>
+  tpa:
+    sent: <prefix><green>Permintaan teleportasi dikirim ke <white><player></white>.</green>
+    sent-here: <prefix><green>Kamu meminta <white><player></white> untuk teleportasi ke tempatmu.</green>
+    received: <prefix><gold><player></gold> <gray>ingin teleportasi kepadamu.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>memintamu teleportasi ke tempatnya.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Kamu tidak bisa mengirim permintaan teleportasi ke dirimu sendiri.</red>
+    busy: <prefix><yellow>Kamu sudah punya permintaan tertunda ke <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Permintaan terkirim terlalu banyak (<white><max></white>).</yellow>
+    disabled: <prefix><red>Permintaan teleportasi dinonaktifkan.</red>
+    none: <prefix><yellow>Kamu tidak punya permintaan teleportasi tertunda.</yellow>
+    unknown: <prefix><yellow>Tidak ada permintaan tertunda dari <white><player></white>.</yellow>
+    accepted: <prefix><green><player> menerima permintaan teleportasimu.</green>
+    accepted-target: <prefix><green>Kamu menerima permintaan teleportasi dari <white><player></white>.</green>
+    denied: <prefix><red><player> menolak permintaan teleportasimu.</red>
+    denied-target: <prefix><yellow>Kamu menolak permintaan teleportasi dari <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> tidak lagi online.</yellow>
+    teleported: <prefix><green>Diteleportasi ke <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Spawn disetel untuk dunia <white><world></white>.</green>
+    missing: <prefix><red>Belum ada spawn yang disetel.</red>
+    disabled: <prefix><red>Teleportasi ke spawn dinonaktifkan.</red>
+    teleported: <prefix><green>Diteleportasi ke spawn.</green>
+  rtp:
+    disabled: <prefix><red>Teleportasi acak dinonaktifkan di sini.</red>
+    failed: <prefix><red>Tidak dapat menemukan lokasi aman. Coba lagi.</red>
+    teleported: <prefix><green>Diteleportasi ke lokasi acak.</green>

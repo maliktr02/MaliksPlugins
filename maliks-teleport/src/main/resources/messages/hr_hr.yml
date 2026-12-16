@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Svijet <white><world></white> nije učitan.</red>
+  cooldown: <prefix><yellow>Pričekajte <white><seconds></white> sekundu/e prije ponovne teleportacije.</yellow>
+  failed: <prefix><red>Teleportacija nije uspjela. Pokušajte ponovno.</red>
+  warmup-started: <prefix><gray>Teleportacija za <white><seconds></white> sekundu/e. Ne mičite se.</gray>
+  warmup-cancelled: <prefix><red>Teleportacija otkazana.</red>
+  warmup-busy: <prefix><yellow>Već imate teleportaciju u tijeku.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Svijet: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Lokacija: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Kliknite za teleportaciju</green>
+  home:
+    set: <prefix><green>Dom <white><name></white> postavljen.</green>
+    deleted: <prefix><green>Dom <white><name></white> izbrisan.</green>
+    missing: <prefix><yellow>Dom <white><name></white> ne postoji.</yellow>
+    limit: <prefix><red>Dostigli ste ograničenje od <white><limit></white> domova.</red> <gray>Izbrišite jedan s <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Još nemate domova. Upotrijebite <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Neispravan naziv doma. Upotrijebite 1-<white><max></white> slova, brojeva, donjih crta ili crtica.</red>
+    teleported: <prefix><green>Teleportirani ste do doma <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Vaši domovi</bold></gradient>
+  warp:
+    set: <prefix><green>Warp <white><name></white> postavljen.</green>
+    deleted: <prefix><green>Warp <white><name></white> izbrisan.</green>
+    missing: <prefix><yellow>Warp <white><name></white> ne postoji.</yellow>
+    invalid-name: <prefix><red>Neispravan naziv warpa. Upotrijebite 1-<white><max></white> slova, brojeva, donjih crta ili crtica.</red>
+    denied: <prefix><red>Nemate dopuštenje za korištenje warpa <white><name></white>.</red>
+    none: <prefix><yellow>Nema dostupnih warpova.</yellow>
+    teleported: <prefix><green>Teleportirani ste do warpa <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warpovi</bold></gradient>
+  tpa:
+    sent: <prefix><green>Zahtjev za teleportaciju poslan igraču <white><player></white>.</green>
+    sent-here: <prefix><green>Zamolili ste <white><player></white> da se teleportira k vama.</green>
+    received: <prefix><gold><player></gold> <gray>želi se teleportirati k vama.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>traži od vas da se teleportirate k njemu.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Ne možete poslati zahtjev za teleportaciju sami sebi.</red>
+    busy: <prefix><yellow>Već imate zahtjev na čekanju prema <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Imate previše poslanih zahtjeva (<white><max></white>).</yellow>
+    disabled: <prefix><red>Zahtjevi za teleportaciju su onemogućeni.</red>
+    none: <prefix><yellow>Nemate zahtjeva za teleportaciju na čekanju.</yellow>
+    unknown: <prefix><yellow>Nema zahtjeva na čekanju od <white><player></white>.</yellow>
+    accepted: <prefix><green><player> je prihvatio vaš zahtjev za teleportaciju.</green>
+    accepted-target: <prefix><green>Prihvatili ste zahtjev za teleportaciju od <white><player></white>.</green>
+    denied: <prefix><red><player> je odbio vaš zahtjev za teleportaciju.</red>
+    denied-target: <prefix><yellow>Odbili ste zahtjev za teleportaciju od <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> više nije online.</yellow>
+    teleported: <prefix><green>Teleportirani ste do <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Spawn je postavljen za svijet <white><world></white>.</green>
+    missing: <prefix><red>Spawn nije postavljen.</red>
+    disabled: <prefix><red>Teleportacija na spawn je onemogućena.</red>
+    teleported: <prefix><green>Teleportirani ste na spawn.</green>
+  rtp:
+    disabled: <prefix><red>Nasumična teleportacija je ovdje onemogućena.</red>
+    failed: <prefix><red>Nije pronađena sigurna lokacija. Pokušajte ponovno.</red>
+    teleported: <prefix><green>Teleportirani ste na nasumičnu lokaciju.</green>

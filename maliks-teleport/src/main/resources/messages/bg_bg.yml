@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>Светът <white><world></white> не е зареден.</red>
+  cooldown: <prefix><yellow>Изчакайте <white><seconds></white> секунда(и) преди следващата телепортация.</yellow>
+  failed: <prefix><red>Телепортацията не успя. Опитайте отново.</red>
+  warmup-started: <prefix><gray>Телепортация след <white><seconds></white> секунда(и). Не се движете.</gray>
+  warmup-cancelled: <prefix><red>Телепортацията е отменена.</red>
+  warmup-busy: <prefix><yellow>Вече имате телепортация в ход.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>Свят: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>Място: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>Кликнете за телепортация</green>
+  home:
+    set: <prefix><green>Дом <white><name></white> е зададен.</green>
+    deleted: <prefix><green>Дом <white><name></white> е изтрит.</green>
+    missing: <prefix><yellow>Дом <white><name></white> не съществува.</yellow>
+    limit: <prefix><red>Достигнахте лимита от <white><limit></white> дома.</red> <gray>Изтрийте един с <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>Още нямате домове. Използвайте <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>Невалидно име на дом. Използвайте 1-<white><max></white> букви, цифри, долни черти или тирета.</red>
+    teleported: <prefix><green>Телепортирахте се до дом <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Вашите домове</bold></gradient>
+  warp:
+    set: <prefix><green>Варп <white><name></white> е зададен.</green>
+    deleted: <prefix><green>Варп <white><name></white> е изтрит.</green>
+    missing: <prefix><yellow>Варп <white><name></white> не съществува.</yellow>
+    invalid-name: <prefix><red>Невалидно име на варп. Използвайте 1-<white><max></white> букви, цифри, долни черти или тирета.</red>
+    denied: <prefix><red>Нямате права да използвате варп <white><name></white>.</red>
+    none: <prefix><yellow>Няма налични варпове.</yellow>
+    teleported: <prefix><green>Телепортирахте се до варп <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Варпове</bold></gradient>
+  tpa:
+    sent: <prefix><green>Заявка за телепортация е изпратена до <white><player></white>.</green>
+    sent-here: <prefix><green>Поискахте от <white><player></white> да се телепортира при вас.</green>
+    received: <prefix><gold><player></gold> <gray>иска да се телепортира при вас.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>ви моли да се телепортирате при него.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>Не можете да изпратите заявка за телепортация до себе си.</red>
+    busy: <prefix><yellow>Вече имате чакаща заявка до <white><player></white>.</yellow>
+    too-many: <prefix><yellow>Имате твърде много изпратени заявки (<white><max></white>).</yellow>
+    disabled: <prefix><red>Заявките за телепортация са изключени.</red>
+    none: <prefix><yellow>Нямате чакащи заявки за телепортация.</yellow>
+    unknown: <prefix><yellow>Няма чакаща заявка от <white><player></white>.</yellow>
+    accepted: <prefix><green><player> прие вашата заявка за телепортация.</green>
+    accepted-target: <prefix><green>Приехте заявката за телепортация от <white><player></white>.</green>
+    denied: <prefix><red><player> отхвърли вашата заявка за телепортация.</red>
+    denied-target: <prefix><yellow>Отхвърлихте заявката за телепортация от <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> вече не е онлайн.</yellow>
+    teleported: <prefix><green>Телепортирахте се до <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>Спаунът е зададен за свят <white><world></white>.</green>
+    missing: <prefix><red>Не е зададен спаун.</red>
+    disabled: <prefix><red>Телепортацията към спаун е изключена.</red>
+    teleported: <prefix><green>Телепортирахте се към спаун.</green>
+  rtp:
+    disabled: <prefix><red>Случайната телепортация е изключена тук.</red>
+    failed: <prefix><red>Не е намерено безопасно място. Опитайте отново.</red>
+    teleported: <prefix><green>Телепортирахте се на случайно място.</green>

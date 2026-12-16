@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>विश्व <white><world></white> लोड नहीं है।</red>
+  cooldown: <prefix><yellow>फिर से टेलीपोर्ट करने से पहले <white><seconds></white> सेकंड प्रतीक्षा करें।</yellow>
+  failed: <prefix><red>टेलीपोर्ट विफल रहा। फिर से प्रयास करें।</red>
+  warmup-started: <prefix><gray><white><seconds></white> सेकंड में टेलीपोर्ट होगा। हिलें नहीं।</gray>
+  warmup-cancelled: <prefix><red>टेलीपोर्ट रद्द कर दिया गया।</red>
+  warmup-busy: <prefix><yellow>आपका पहले से ही एक टेलीपोर्ट चल रहा है।</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>विश्व: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>स्थान: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>टेलीपोर्ट करने के लिए क्लिक करें</green>
+  home:
+    set: <prefix><green>घर <white><name></white> सेट हो गया।</green>
+    deleted: <prefix><green>घर <white><name></white> हटा दिया गया।</green>
+    missing: <prefix><yellow>घर <white><name></white> मौजूद नहीं है।</yellow>
+    limit: <prefix><red>आप <white><limit></white> घरों की सीमा पर पहुँच गए हैं।</red> <gray>एक को <white>/delhome <name></white> से हटाएँ।</gray>
+    none: <prefix><yellow>आपका अभी कोई घर नहीं है। <white>/sethome [name]</white> का उपयोग करें।</yellow>
+    invalid-name: <prefix><red>अमान्य घर का नाम। 1-<white><max></white> अक्षर, अंक, अंडरस्कोर या हाइफ़न का उपयोग करें।</red>
+    teleported: <prefix><green>घर <white><name></white> पर टेलीपोर्ट हो गया।</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>आपके घर</bold></gradient>
+  warp:
+    set: <prefix><green>वार्प <white><name></white> सेट हो गया।</green>
+    deleted: <prefix><green>वार्प <white><name></white> हटा दिया गया।</green>
+    missing: <prefix><yellow>वार्प <white><name></white> मौजूद नहीं है।</yellow>
+    invalid-name: <prefix><red>अमान्य वार्प नाम। 1-<white><max></white> अक्षर, अंक, अंडरस्कोर या हाइफ़न का उपयोग करें।</red>
+    denied: <prefix><red>आपको वार्प <white><name></white> का उपयोग करने की अनुमति नहीं है।</red>
+    none: <prefix><yellow>कोई वार्प उपलब्ध नहीं है।</yellow>
+    teleported: <prefix><green>वार्प <white><name></white> पर टेलीपोर्ट हो गया।</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>वार्प</bold></gradient>
+  tpa:
+    sent: <prefix><green><white><player></white> को टेलीपोर्ट अनुरोध भेजा गया।</green>
+    sent-here: <prefix><green><white><player></white> को आपके पास टेलीपोर्ट करने के लिए कहा गया।</green>
+    received: <prefix><gold><player></gold> <gray>आपके पास टेलीपोर्ट करना चाहता है।</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>आपसे उनके पास टेलीपोर्ट करने का अनुरोध करता है।</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>आप स्वयं को टेलीपोर्ट अनुरोध नहीं भेज सकते।</red>
+    busy: <prefix><yellow>आपका <white><player></white> को पहले से एक लंबित अनुरोध है।</yellow>
+    too-many: <prefix><yellow>आपके बहुत अधिक भेजे गए अनुरोध हैं (<white><max></white>)।</yellow>
+    disabled: <prefix><red>टेलीपोर्ट अनुरोध अक्षम हैं।</red>
+    none: <prefix><yellow>आपका कोई लंबित टेलीपोर्ट अनुरोध नहीं है।</yellow>
+    unknown: <prefix><yellow><white><player></white> से कोई लंबित अनुरोध नहीं है।</yellow>
+    accepted: <prefix><green><player> ने आपका टेलीपोर्ट अनुरोध स्वीकार कर लिया।</green>
+    accepted-target: <prefix><green><white><player></white> का टेलीपोर्ट अनुरोध स्वीकार किया।</green>
+    denied: <prefix><red><player> ने आपका टेलीपोर्ट अनुरोध अस्वीकार कर दिया।</red>
+    denied-target: <prefix><yellow><white><player></white> का टेलीपोर्ट अनुरोध अस्वीकार किया।</yellow>
+    offline: <prefix><yellow><player> अब ऑनलाइन नहीं है।</yellow>
+    teleported: <prefix><green><white><player></white> पर टेलीपोर्ट हो गया।</green>
+  spawn:
+    set: <prefix><green>विश्व <white><world></white> के लिए स्पॉन सेट हो गया।</green>
+    missing: <prefix><red>कोई स्पॉन सेट नहीं किया गया है।</red>
+    disabled: <prefix><red>स्पॉन टेलीपोर्ट अक्षम है।</red>
+    teleported: <prefix><green>स्पॉन पर टेलीपोर्ट हो गया।</green>
+  rtp:
+    disabled: <prefix><red>यहाँ यादृच्छिक टेलीपोर्ट अक्षम है।</red>
+    failed: <prefix><red>सुरक्षित स्थान नहीं मिला। फिर से प्रयास करें।</red>
+    teleported: <prefix><green>यादृच्छिक स्थान पर टेलीपोर्ट हो गया।</green>

@@ -1,0 +1,55 @@
+teleport:
+  world-missing: <prefix><red>العالم <white><world></white> غير محمّل.</red>
+  cooldown: <prefix><yellow>يرجى الانتظار <white><seconds></white> ثانية قبل الانتقال مرة أخرى.</yellow>
+  failed: <prefix><red>فشل الانتقال. حاول مرة أخرى.</red>
+  warmup-started: <prefix><gray>سيتم الانتقال خلال <white><seconds></white> ثانية. لا تتحرك.</gray>
+  warmup-cancelled: <prefix><red>تم إلغاء الانتقال.</red>
+  warmup-busy: <prefix><yellow>لديك بالفعل عملية انتقال جارية.</yellow>
+  menu:
+    name: <aqua><name></aqua>
+    lore: '<gray>العالم: <white><world></white></gray> <dark_gray>•</dark_gray> <gray>الموقع: <white><x></white>, <white><y></white>, <white><z></white></gray>'
+    click: <green>انقر للانتقال</green>
+  home:
+    set: <prefix><green>تم تعيين المنزل <white><name></white>.</green>
+    deleted: <prefix><green>تم حذف المنزل <white><name></white>.</green>
+    missing: <prefix><yellow>المنزل <white><name></white> غير موجود.</yellow>
+    limit: <prefix><red>وصلت إلى الحد الأقصى <white><limit></white> من المنازل.</red> <gray>احذف واحدًا عبر <white>/delhome <name></white>.</gray>
+    none: <prefix><yellow>ليس لديك منازل بعد. استخدم <white>/sethome [name]</white>.</yellow>
+    invalid-name: <prefix><red>اسم المنزل غير صالح. استخدم 1-<white><max></white> حرفًا أو رقمًا أو شرطة سفلية أو شرطة.</red>
+    teleported: <prefix><green>تم الانتقال إلى المنزل <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>منازلك</bold></gradient>
+  warp:
+    set: <prefix><green>تم تعيين الـ warp <white><name></white>.</green>
+    deleted: <prefix><green>تم حذف الـ warp <white><name></white>.</green>
+    missing: <prefix><yellow>الـ warp <white><name></white> غير موجود.</yellow>
+    invalid-name: <prefix><red>اسم الـ warp غير صالح. استخدم 1-<white><max></white> حرفًا أو رقمًا أو شرطة سفلية أو شرطة.</red>
+    denied: <prefix><red>ليس لديك إذن لاستخدام الـ warp <white><name></white>.</red>
+    none: <prefix><yellow>لا توجد warps متاحة.</yellow>
+    teleported: <prefix><green>تم الانتقال إلى الـ warp <white><name></white>.</green>
+    menu-title: <gradient:#5b8cff:#8f6bff><bold>Warps</bold></gradient>
+  tpa:
+    sent: <prefix><green>تم إرسال طلب الانتقال إلى <white><player></white>.</green>
+    sent-here: <prefix><green>طلبت من <white><player></white> الانتقال إليك.</green>
+    received: <prefix><gold><player></gold> <gray>يريد الانتقال إليك.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    received-here: <prefix><gold><player></gold> <gray>يطلب منك الانتقال إليه.</gray> <green>/tpaccept <player></green> <dark_gray>|</dark_gray> <red>/tpdeny <player></red>
+    self: <prefix><red>لا يمكنك إرسال طلب انتقال إلى نفسك.</red>
+    busy: <prefix><yellow>لديك بالفعل طلب معلّق إلى <white><player></white>.</yellow>
+    too-many: <prefix><yellow>لديك طلبات مرسلة كثيرة جدًا (<white><max></white>).</yellow>
+    disabled: <prefix><red>طلبات الانتقال معطّلة.</red>
+    none: <prefix><yellow>ليس لديك طلبات انتقال معلّقة.</yellow>
+    unknown: <prefix><yellow>لا يوجد طلب معلّق من <white><player></white>.</yellow>
+    accepted: <prefix><green>وافق <player> على طلب الانتقال الخاص بك.</green>
+    accepted-target: <prefix><green>وافقت على طلب الانتقال من <white><player></white>.</green>
+    denied: <prefix><red>رفض <player> طلب الانتقال الخاص بك.</red>
+    denied-target: <prefix><yellow>رفضت طلب الانتقال من <white><player></white>.</yellow>
+    offline: <prefix><yellow><player> لم يعد متصلًا.</yellow>
+    teleported: <prefix><green>تم الانتقال إلى <white><player></white>.</green>
+  spawn:
+    set: <prefix><green>تم تعيين spawn للعالم <white><world></world>.</green>
+    missing: <prefix><red>لم يتم تعيين أي spawn.</red>
+    disabled: <prefix><red>الانتقال إلى spawn معطّل.</red>
+    teleported: <prefix><green>تم الانتقال إلى spawn.</green>
+  rtp:
+    disabled: <prefix><red>الانتقال العشوائي معطّل هنا.</red>
+    failed: <prefix><red>لم يتم العثور على مكان آمن. حاول مرة أخرى.</red>
+    teleported: <prefix><green>تم الانتقال إلى مكان عشوائي.</green>
