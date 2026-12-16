@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Операцията е неуспешна. Проверете конзолата за подробности.</red>
+  reloaded: <prefix><green>Конфигурацията и правата на MaliksPerms са презаредени.</green>
+  node:
+    added: <prefix><green>Зададено <white><node></white> = <white><value></white> за <white><group></white>.</green>
+    removed: <prefix><green>Премахнато <white><node></white> от <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> е създаден: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> вече съществува: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Неизвестен <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> е изтрит: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Групата е обновена: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> вече наследява от <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> вече не наследява от <white><parent></white>.</green>
+    cycle: <prefix><red>Това наследяване би създало цикъл или вече съществува.</red>
+    info-header: '<prefix><gray>Група <white><group></white> <dark_gray>(тегло <white><weight></white>, префикс: <white><prefix></white>, суфикс: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>наследява от</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Няма какво да се покаже.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> е добавен към групата <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> е премахнат от групата <white><group></white>.</green>
+    primary: <prefix><green>Основната група на <white><player></white> вече е <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> е повишен до <white><group></white> по пътя <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> е понижен от <white><group></white> по пътя <white><track></white>.</green>
+    no-track: <prefix><yellow><player> не може да се променя повече по пътя <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Играч <white><player></white> <dark_gray>(основна: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>група</gray> <white><group></white>
+  track:
+    added: <prefix><green>Групата <white><group></white> е добавена към пътя <white><track></white>.</green>
+    removed: <prefix><green>Групата <white><group></white> е премахната от пътя <white><track></white>.</green>
+    list-header: <prefix><gray>Път <white><track></white>:</gray>
+    empty: <prefix><yellow>Този път все още няма групи.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Групи с права:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(тегло <white><weight></white>, префикс: <white><prefix></white>, суфикс: <white><suffix></white>, родители: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Все още няма групи с права.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms не е инсталиран.</red>
+    started: <prefix><yellow>Импортиране на групи и играчи от LuckPerms...</yellow>
+    done: <prefix><green>Импортирани <white><groups></white> групи и <white><users></white> играчи от LuckPerms.</green>
+    failed: <prefix><red>Импортирането от LuckPerms е неуспешно. Проверете конзолата за подробности.</red>

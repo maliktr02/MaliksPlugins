@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Der Vorgang ist fehlgeschlagen. Details stehen in der Konsole.</red>
+  reloaded: <prefix><green>MaliksPerms-Konfiguration und Berechtigungen neu geladen.</green>
+  node:
+    added: <prefix><green><white><node></white> = <white><value></white> für <white><group></white> gesetzt.</green>
+    removed: <prefix><green><white><node></white> von <white><group></white> entfernt.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> erstellt: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> existiert bereits: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Unbekanntes <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> gelöscht: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Gruppe aktualisiert: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> erbt jetzt von <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> erbt nicht mehr von <white><parent></white>.</green>
+    cycle: <prefix><red>Diese Vererbung würde einen Zyklus erzeugen oder existiert bereits.</red>
+    info-header: '<prefix><gray>Gruppe <white><group></white> <dark_gray>(Gewicht <white><weight></white>, Präfix: <white><prefix></white>, Suffix: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>erbt von</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Nichts anzuzeigen.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> zur Gruppe <white><group></white> hinzugefügt.</green>
+    removed-group: <prefix><green><white><player></white> aus Gruppe <white><group></white> entfernt.</green>
+    primary: <prefix><green>Die Hauptgruppe von <white><player></white> ist jetzt <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> auf der Spur <white><track></white> zu <white><group></white> befördert.</green>
+    demoted: <prefix><green><white><player></white> auf der Spur <white><track></white> von <white><group></white> herabgestuft.</green>
+    no-track: <prefix><yellow><player> kann auf der Spur <white><track></white> nicht weiter geändert werden.</yellow>
+    info-header: '<prefix><gray>Spieler <white><player></white> <dark_gray>(Hauptgruppe: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>Gruppe</gray> <white><group></white>
+  track:
+    added: <prefix><green>Gruppe <white><group></white> zur Spur <white><track></white> hinzugefügt.</green>
+    removed: <prefix><green>Gruppe <white><group></white> von Spur <white><track></white> entfernt.</green>
+    list-header: <prefix><gray>Spur <white><track></white>:</gray>
+    empty: <prefix><yellow>Diese Spur hat noch keine Gruppen.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Berechtigungsgruppen:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(Gewicht <white><weight></white>, Präfix: <white><prefix></white>, Suffix: <white><suffix></white>, Eltern: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Es existieren noch keine Berechtigungsgruppen.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms ist nicht installiert.</red>
+    started: <prefix><yellow>Importiere Gruppen und Spieler aus LuckPerms...</yellow>
+    done: <prefix><green><white><groups></white> Gruppen und <white><users></white> Spieler aus LuckPerms importiert.</green>
+    failed: <prefix><red>Der LuckPerms-Import ist fehlgeschlagen. Details stehen in der Konsole.</red>

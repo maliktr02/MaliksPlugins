@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Operace selhala. Podrobnosti najdete v konzoli.</red>
+  reloaded: <prefix><green>Konfigurace a oprávnění MaliksPerms byly znovu načteny.</green>
+  node:
+    added: <prefix><green>Pro <white><group></white> nastaveno <white><node></white> = <white><value></white>.</green>
+    removed: <prefix><green>Odebráno <white><node></white> z <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> vytvořen: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> již existuje: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Neznámý <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> smazán: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Skupina aktualizována: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> nyní dědí z <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> již nedědí z <white><parent></white>.</green>
+    cycle: <prefix><red>Toto dědění by vytvořilo cyklus nebo již existuje.</red>
+    info-header: '<prefix><gray>Skupina <white><group></white> <dark_gray>(váha <white><weight></white>, prefix: <white><prefix></white>, suffix: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>dědí z</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Nic k zobrazení.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> přidán do skupiny <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> odebrán ze skupiny <white><group></white>.</green>
+    primary: <prefix><green>Hlavní skupina hráče <white><player></white> je nyní <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> povýšen na <white><group></white> na dráze <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> degradován z <white><group></white> na dráze <white><track></white>.</green>
+    no-track: <prefix><yellow><player> již nelze dále měnit na dráze <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Hráč <white><player></white> <dark_gray>(hlavní: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>skupina</gray> <white><group></white>
+  track:
+    added: <prefix><green>Skupina <white><group></white> přidána na dráhu <white><track></white>.</green>
+    removed: <prefix><green>Skupina <white><group></white> odebrána z dráhy <white><track></white>.</green>
+    list-header: <prefix><gray>Dráha <white><track></white>:</gray>
+    empty: <prefix><yellow>Tato dráha zatím nemá žádné skupiny.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Skupiny oprávnění:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(váha <white><weight></white>, prefix: <white><prefix></white>, suffix: <white><suffix></white>, rodiče: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Zatím neexistují žádné skupiny oprávnění.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms není nainstalován.</red>
+    started: <prefix><yellow>Importuji skupiny a hráče z LuckPerms...</yellow>
+    done: <prefix><green>Importováno <white><groups></white> skupin a <white><users></white> hráčů z LuckPerms.</green>
+    failed: <prefix><red>Import z LuckPerms selhal. Podrobnosti najdete v konzoli.</red>

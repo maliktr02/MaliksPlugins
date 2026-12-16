@@ -1,0 +1,23 @@
+# MaliksPerms configuration
+
+config-version: 1
+
+# Name used for the "server" permission context. Leave empty to use the
+# server's own name from server.properties.
+server-name: ''
+
+# Group every player implicitly belongs to.
+default-group: default
+
+# What happens when no node matches a permission check:
+#   bukkit - defer to Bukkit (permission defaults, attachments, OP)
+#   true   - grant
+#   false  - deny
+unmapped-permissions: bukkit
+
+# When true, server operators always pass permission checks.
+op-bypass: true
+
+# How often (seconds) to check the shared database version row for changes
+# written by another server. 0 disables the check.
+sync-interval-seconds: 10

@@ -46,6 +46,7 @@ jobs:
           cp maliks-core/plugin/build/libs/MaliksCore-*.jar dist/
           cp maliks-eco/build/libs/MaliksEco-*.jar dist/
           cp maliks-rewards/build/libs/MaliksRewards-*.jar dist/
+          cp maliks-perms/build/libs/MaliksPerms-*.jar dist/
           cp maliks-moderation/build/libs/MaliksModeration-*.jar dist/
           cp maliks-opt/build/libs/MaliksOpt-*.jar dist/
           cp maliks-ac/build/libs/MaliksAC-*.jar dist/
@@ -63,6 +64,7 @@ jobs:
             dist/MaliksCore-*.jar
             dist/MaliksEco-*.jar
             dist/MaliksRewards-*.jar
+            dist/MaliksPerms-*.jar
             dist/MaliksModeration-*.jar
             dist/MaliksOpt-*.jar
             dist/MaliksAC-*.jar

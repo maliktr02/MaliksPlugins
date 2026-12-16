@@ -1,0 +1,44 @@
+perms:
+  failed: '<prefix><red>The operation failed. Check the console for details.</red>'
+  reloaded: '<prefix><green>MaliksPerms configuration and permissions reloaded.</green>'
+  node:
+    added: '<prefix><green>Set <white><node></white> = <white><value></white> for <white><group></white>.</green>'
+    removed: '<prefix><green>Removed <white><node></white> from <white><group></white>.</green>'
+    line: '<dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>'
+  entry:
+    created: '<prefix><green><type> created: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> already exists: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Unknown <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> deleted: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Group updated: <white><group></white>.</green>'
+    inherited: '<prefix><green><white><group></white> now inherits from <white><parent></white>.</green>'
+    uninherited: '<prefix><green><white><group></white> no longer inherits from <white><parent></white>.</green>'
+    cycle: '<prefix><red>That inheritance would create a cycle or already exists.</red>'
+    info-header: '<prefix><gray>Group <white><group></white> <dark_gray>(weight <white><weight></white>, prefix: <white><prefix></white>, suffix: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: '<dark_gray> • </dark_gray><gray>inherits</gray> <white><parent></white>'
+    info-empty: '<prefix><yellow>Nothing to show.</yellow>'
+  user:
+    added-group: '<prefix><green>Added <white><player></white> to group <white><group></white>.</green>'
+    removed-group: '<prefix><green>Removed <white><player></white> from group <white><group></white>.</green>'
+    primary: '<prefix><green>Primary group of <white><player></white> is now <white><group></white>.</green>'
+    promoted: '<prefix><green>Promoted <white><player></white> to <white><group></white> on track <white><track></white>.</green>'
+    demoted: '<prefix><green>Demoted <white><player></white> from <white><group></white> on track <white><track></white>.</green>'
+    no-track: '<prefix><yellow><player> cannot be changed further on track <white><track></white>.</yellow>'
+    info-header: '<prefix><gray>Player <white><player></white> <dark_gray>(primary: <white><group></white>)</dark_gray></gray>'
+    info-group: '<dark_gray> • </dark_gray><gray>group</gray> <white><group></white>'
+  track:
+    added: '<prefix><green>Added group <white><group></white> to track <white><track></white>.</green>'
+    removed: '<prefix><green>Removed group <white><group></white> from track <white><track></white>.</green>'
+    list-header: '<prefix><gray>Track <white><track></white>:</gray>'
+    empty: '<prefix><yellow>This track has no groups yet.</yellow>'
+    line: '<dark_gray> • </dark_gray><white><group></white>'
+  list:
+    header: '<prefix><gray>Permission groups:</gray>'
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(weight <white><weight></white>, prefix: <white><prefix></white>, suffix: <white><suffix></white>, parents: <white><parents></white>)</dark_gray>'
+    empty: '<prefix><yellow>No permission groups exist yet.</yellow>'
+  import:
+    missing: '<prefix><red>LuckPerms is not installed.</red>'
+    started: '<prefix><yellow>Importing groups and users from LuckPerms...</yellow>'
+    done: '<prefix><green>Imported <white><groups></white> groups and <white><users></white> users from LuckPerms.</green>'
+    failed: '<prefix><red>LuckPerms import failed. Check the console for details.</red>'

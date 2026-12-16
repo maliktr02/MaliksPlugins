@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>فشلت العملية. تحقق من وحدة التحكم للتفاصيل.</red>
+  reloaded: <prefix><green>تم إعادة تحميل إعدادات وصلاحيات MaliksPerms.</green>
+  node:
+    added: <prefix><green>تم تعيين <white><node></white> = <white><value></white> للمجموعة <white><group></white>.</green>
+    removed: <prefix><green>تمت إزالة <white><node></white> من <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green>تم إنشاء <type>: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> موجود بالفعل: <white><name></white>.</yellow>'
+    missing: '<prefix><red><type> غير معروف: <white><name></white></red>'
+    deleted: '<prefix><green>تم حذف <type>: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>تم تحديث المجموعة: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> يرث الآن من <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> لم يعد يرث من <white><parent></white>.</green>
+    cycle: <prefix><red>هذا الوراثة ستُنشئ حلقة أو موجودة بالفعل.</red>
+    info-header: '<prefix><gray>المجموعة <white><group></white> <dark_gray>(الوزن <white><weight></white>، البادئة: <white><prefix></white>، اللاحقة: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>يرث من</gray> <white><parent></white>
+    info-empty: <prefix><yellow>لا يوجد شيء لعرضه.</yellow>
+  user:
+    added-group: <prefix><green>تمت إضافة <white><player></white> إلى المجموعة <white><group></white>.</green>
+    removed-group: <prefix><green>تمت إزالة <white><player></white> من المجموعة <white><group></white>.</green>
+    primary: <prefix><green>المجموعة الأساسية لـ <white><player></white> أصبحت الآن <white><group></white>.</green>
+    promoted: <prefix><green>تمت ترقية <white><player></white> إلى <white><group></white> على المسار <white><track></white>.</green>
+    demoted: <prefix><green>تم تخفيض <white><player></white> من <white><group></white> على المسار <white><track></white>.</green>
+    no-track: <prefix><yellow>لا يمكن تغيير <player> أكثر على المسار <white><track></white>.</yellow>
+    info-header: '<prefix><gray>اللاعب <white><player></white> <dark_gray>(الأساسية: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>مجموعة</gray> <white><group></white>
+  track:
+    added: <prefix><green>تمت إضافة المجموعة <white><group></white> إلى المسار <white><track></white>.</green>
+    removed: <prefix><green>تمت إزالة المجموعة <white><group></white> من المسار <white><track></white>.</green>
+    list-header: <prefix><gray>المسار <white><track></white>:</gray>
+    empty: <prefix><yellow>لا تحتوي هذه المسار على مجموعات بعد.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>مجموعات الصلاحيات:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(الوزن <white><weight></white>، البادئة: <white><prefix></white>، اللاحقة: <white><suffix></white>، الأصول: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>لا توجد مجموعات صلاحيات بعد.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms غير مثبت.</red>
+    started: <prefix><yellow>جارٍ استيراد المجموعات واللاعبين من LuckPerms...</yellow>
+    done: <prefix><green>تم استيراد <white><groups></white> مجموعة و <white><users></white> لاعب من LuckPerms.</green>
+    failed: <prefix><red>فشل الاستيراد من LuckPerms. تحقق من وحدة التحكم للتفاصيل.</red>

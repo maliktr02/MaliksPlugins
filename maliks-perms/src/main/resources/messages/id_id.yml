@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Operasi gagal. Periksa konsol untuk detailnya.</red>
+  reloaded: <prefix><green>Konfigurasi dan izin MaliksPerms dimuat ulang.</green>
+  node:
+    added: <prefix><green>Menyetel <white><node></white> = <white><value></white> untuk <white><group></white>.</green>
+    removed: <prefix><green>Menghapus <white><node></white> dari <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> dibuat: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> sudah ada: <white><name></white>.</yellow>'
+    missing: '<prefix><red><type> tidak dikenal: <white><name></white></red>'
+    deleted: '<prefix><green><type> dihapus: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Grup diperbarui: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> sekarang mewarisi dari <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> tidak lagi mewarisi dari <white><parent></white>.</green>
+    cycle: <prefix><red>Pewarisan itu akan membuat siklus atau sudah ada.</red>
+    info-header: '<prefix><gray>Grup <white><group></white> <dark_gray>(bobot <white><weight></white>, prefiks: <white><prefix></white>, sufiks: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>mewarisi dari</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Tidak ada yang ditampilkan.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> ditambahkan ke grup <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> dihapus dari grup <white><group></white>.</green>
+    primary: <prefix><green>Grup utama <white><player></white> sekarang <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> dipromosikan ke <white><group></white> pada jalur <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> diturunkan dari <white><group></white> pada jalur <white><track></white>.</green>
+    no-track: <prefix><yellow><player> tidak dapat diubah lagi pada jalur <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Pemain <white><player></white> <dark_gray>(utama: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>grup</gray> <white><group></white>
+  track:
+    added: <prefix><green>Grup <white><group></white> ditambahkan ke jalur <white><track></white>.</green>
+    removed: <prefix><green>Grup <white><group></white> dihapus dari jalur <white><track></white>.</green>
+    list-header: <prefix><gray>Jalur <white><track></white>:</gray>
+    empty: <prefix><yellow>Jalur ini belum memiliki grup.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Grup izin:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(bobot <white><weight></white>, prefiks: <white><prefix></white>, sufiks: <white><suffix></white>, induk: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Belum ada grup izin.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms tidak terpasang.</red>
+    started: <prefix><yellow>Mengimpor grup dan pemain dari LuckPerms...</yellow>
+    done: <prefix><green>Mengimpor <white><groups></white> grup dan <white><users></white> pemain dari LuckPerms.</green>
+    failed: <prefix><red>Impor LuckPerms gagal. Periksa konsol untuk detailnya.</red>

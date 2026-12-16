@@ -41,6 +41,31 @@ notes which module changed.
   SQLite, MySQL/MariaDB and PostgreSQL.
 - Bundled message files in all 31 locales; docs in `docs/modules/rewards.md`.
 
+**MaliksCore (permissions API)**
+
+- `PermsService` read-only API contract in `dev.maliks.api.perms`, with `PermissionContext`,
+  `PermissionCheck` and `GroupData`.
+
+**MaliksPerms**
+
+- Standalone permissions engine with groups, weight, prefix/suffix, cycle-safe inheritance,
+  explicit allow/deny nodes, `*` / `foo.*` / `foo*` wildcards, `world` and `server` contexts and
+  node expiry.
+- Bukkit enforcement through a custom `Permissible` injected on join, with `unmapped-permissions`
+  (`bukkit`, `true`, `false`) and `op-bypass`.
+- Tracks with `/perms user promote|demote`, and `/perms group|user|track|list` administration
+  commands with tab completion.
+- Multi-server sync through a shared `perms_version` row and `sync-interval-seconds` polling.
+- Vault permission provider, PlaceholderAPI expansion (`%maliks_perms_prefix%`,
+  `%maliks_perms_suffix%`, `%maliks_perms_group%`, `%maliks_perms_groups%`,
+  `%maliks_perms_weight%`, `%maliks_perms_has_<node>%`).
+- `/perms import luckperms` using LuckPerms' public API through reflection, with no compile
+  dependency.
+- Permissions schema migration (`perms_groups`, `perms_inheritance`, `perms_nodes`,
+  `perms_players`, `perms_user_groups`, `perms_tracks`, `perms_track_groups`, `perms_version`) for
+  SQLite, MySQL/MariaDB and PostgreSQL.
+- Bundled message files in all 31 locales; docs in `docs/modules/perms.md`.
+
 ## [1.1.0] - 2026-12-13
 
 ### Added

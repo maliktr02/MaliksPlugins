@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>L'opération a échoué. Consultez la console pour plus de détails.</red>
+  reloaded: <prefix><green>Configuration et permissions de MaliksPerms rechargées.</green>
+  node:
+    added: <prefix><green><white><node></white> = <white><value></white> défini pour <white><group></white>.</green>
+    removed: <prefix><green><white><node></white> retiré de <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> créé : <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> existe déjà : <white><name></white>.</yellow>'
+    missing: '<prefix><red><type> inconnu : <white><name></white></red>'
+    deleted: '<prefix><green><type> supprimé : <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Groupe mis à jour : <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> hérite désormais de <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> n'hérite plus de <white><parent></white>.</green>
+    cycle: <prefix><red>Cet héritage créerait une boucle ou existe déjà.</red>
+    info-header: '<prefix><gray>Groupe <white><group></white> <dark_gray>(poids <white><weight></white>, préfixe : <white><prefix></white>, suffixe : <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>hérite de</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Rien à afficher.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> ajouté au groupe <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> retiré du groupe <white><group></white>.</green>
+    primary: <prefix><green>Le groupe principal de <white><player></white> est maintenant <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> promu à <white><group></white> sur le parcours <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> rétrogradé de <white><group></white> sur le parcours <white><track></white>.</green>
+    no-track: <prefix><yellow><player> ne peut plus être modifié sur le parcours <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Joueur <white><player></white> <dark_gray>(principal : <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>groupe</gray> <white><group></white>
+  track:
+    added: <prefix><green>Groupe <white><group></white> ajouté au parcours <white><track></white>.</green>
+    removed: <prefix><green>Groupe <white><group></white> retiré du parcours <white><track></white>.</green>
+    list-header: <prefix><gray>Parcours <white><track></white> :</gray>
+    empty: <prefix><yellow>Ce parcours n'a pas encore de groupes.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Groupes de permissions :</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(poids <white><weight></white>, préfixe : <white><prefix></white>, suffixe : <white><suffix></white>, parents : <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Aucun groupe de permissions n'existe encore.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms n'est pas installé.</red>
+    started: <prefix><yellow>Importation des groupes et joueurs depuis LuckPerms...</yellow>
+    done: <prefix><green><white><groups></white> groupes et <white><users></white> joueurs importés depuis LuckPerms.</green>
+    failed: <prefix><red>L'importation LuckPerms a échoué. Consultez la console pour plus de détails.</red>

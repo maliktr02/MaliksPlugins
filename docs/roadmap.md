@@ -41,7 +41,7 @@ Status: living document. Update it when a decision changes, not when a commit la
 | MaliksOpt | shipped | Entity caps, hopper throttle, diagnostics |
 | MaliksAC | shipped | Event-based reach, attack rate, killaura, speed |
 | MaliksRewards | in development (1.2.0 wave, unreleased) | Daily streaks, condition rewards, quests, codes |
-| MaliksPerms | planned 1.3.0 | Standalone groups, inheritance, Vault provider, LuckPerms import |
+| MaliksPerms | in development (1.3.0 wave, unreleased) | Standalone groups, inheritance, tracks, contexts, Vault provider, LuckPerms import |
 | MaliksTeleport | planned 1.4.0 | Homes, warps, tpa, spawn, rtp |
 | MaliksKits | planned 1.4.0 | Cooldowns, permission tiers, preview menu |
 | MaliksStats | planned 1.5.0 | Counters, leaderboards, placeholders |

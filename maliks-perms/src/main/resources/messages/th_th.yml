@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>การดำเนินการล้มเหลว ตรวจสอบคอนโซลสำหรับรายละเอียด</red>
+  reloaded: <prefix><green>โหลดการตั้งค่าและสิทธิ์ของ MaliksPerms ใหม่แล้ว</green>
+  node:
+    added: <prefix><green>ตั้งค่า <white><node></white> = <white><value></white> สำหรับ <white><group></white> แล้ว</green>
+    removed: <prefix><green>ลบ <white><node></white> ออกจาก <white><group></white> แล้ว</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green>สร้าง<type>แล้ว: <white><name></white></green>'
+    exists: '<prefix><yellow><type> มีอยู่แล้ว: <white><name></white></yellow>'
+    missing: '<prefix><red>ไม่รู้จัก <type>: <white><name></white></red>'
+    deleted: '<prefix><green>ลบ<type>แล้ว: <white><name></white></green>'
+  group:
+    updated: '<prefix><green>อัปเดตกลุ่มแล้ว: <white><group></white></green>'
+    inherited: <prefix><green><white><group></white> สืบทอดจาก <white><parent></white> แล้ว</green>
+    uninherited: <prefix><green><white><group></white> ไม่สืบทอดจาก <white><parent></white> อีกต่อไป</green>
+    cycle: <prefix><red>การสืบทอดนี้จะสร้างวงวนหรือมีอยู่แล้ว</red>
+    info-header: '<prefix><gray>กลุ่ม <white><group></white> <dark_gray>(น้ำหนัก <white><weight></white>, คำนำหน้า: <white><prefix></white>, คำต่อท้าย: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>สืบทอดจาก</gray> <white><parent></white>
+    info-empty: <prefix><yellow>ไม่มีอะไรให้แสดง</yellow>
+  user:
+    added-group: <prefix><green>เพิ่ม <white><player></white> เข้ากลุ่ม <white><group></white> แล้ว</green>
+    removed-group: <prefix><green>ลบ <white><player></white> ออกจากกลุ่ม <white><group></white> แล้ว</green>
+    primary: <prefix><green>กลุ่มหลักของ <white><player></white> คือ <white><group></white> แล้ว</green>
+    promoted: <prefix><green>เลื่อน <white><player></white> ขึ้นเป็น <white><group></white> ในสาย <white><track></white> แล้ว</green>
+    demoted: <prefix><green>ลด <white><player></white> จาก <white><group></white> ในสาย <white><track></white> แล้ว</green>
+    no-track: <prefix><yellow><player> ไม่สามารถเปลี่ยนแปลงเพิ่มเติมในสาย <white><track></white> ได้</yellow>
+    info-header: '<prefix><gray>ผู้เล่น <white><player></white> <dark_gray>(กลุ่มหลัก: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>กลุ่ม</gray> <white><group></white>
+  track:
+    added: <prefix><green>เพิ่มกลุ่ม <white><group></white> ลงในสาย <white><track></white> แล้ว</green>
+    removed: <prefix><green>ลบกลุ่ม <white><group></white> ออกจากสาย <white><track></white> แล้ว</green>
+    list-header: <prefix><gray>สาย <white><track></white>:</gray>
+    empty: <prefix><yellow>สายนี้ยังไม่มีกลุ่ม</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>กลุ่มสิทธิ์:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(น้ำหนัก <white><weight></white>, คำนำหน้า: <white><prefix></white>, คำต่อท้าย: <white><suffix></white>, กลุ่มแม่: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>ยังไม่มีกลุ่มสิทธิ์</yellow>
+  import:
+    missing: <prefix><red>ไม่ได้ติดตั้ง LuckPerms</red>
+    started: <prefix><yellow>กำลังนำเข้ากลุ่มและผู้เล่นจาก LuckPerms...</yellow>
+    done: <prefix><green>นำเข้า <white><groups></white> กลุ่มและ <white><users></white> ผู้เล่นจาก LuckPerms แล้ว</green>
+    failed: <prefix><red>การนำเข้าจาก LuckPerms ล้มเหลว ตรวจสอบคอนโซลสำหรับรายละเอียด</red>

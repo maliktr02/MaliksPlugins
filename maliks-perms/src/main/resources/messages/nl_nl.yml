@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>De bewerking is mislukt. Zie de console voor details.</red>
+  reloaded: <prefix><green>MaliksPerms-configuratie en rechten herladen.</green>
+  node:
+    added: <prefix><green><white><node></white> = <white><value></white> ingesteld voor <white><group></white>.</green>
+    removed: <prefix><green><white><node></white> verwijderd uit <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> aangemaakt: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> bestaat al: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Onbekende <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> verwijderd: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Groep bijgewerkt: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> erft nu van <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> erft niet meer van <white><parent></white>.</green>
+    cycle: <prefix><red>Deze overerving zou een cyclus maken of bestaat al.</red>
+    info-header: '<prefix><gray>Groep <white><group></white> <dark_gray>(gewicht <white><weight></white>, prefix: <white><prefix></white>, suffix: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>erft van</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Niets om te tonen.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> toegevoegd aan groep <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> verwijderd uit groep <white><group></white>.</green>
+    primary: <prefix><green>De hoofdgroep van <white><player></white> is nu <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> gepromoveerd naar <white><group></white> op het spoor <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> gedegradeerd van <white><group></white> op het spoor <white><track></white>.</green>
+    no-track: <prefix><yellow><player> kan niet verder worden aangepast op het spoor <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Speler <white><player></white> <dark_gray>(hoofdgroep: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>groep</gray> <white><group></white>
+  track:
+    added: <prefix><green>Groep <white><group></white> toegevoegd aan spoor <white><track></white>.</green>
+    removed: <prefix><green>Groep <white><group></white> verwijderd uit spoor <white><track></white>.</green>
+    list-header: <prefix><gray>Spoor <white><track></white>:</gray>
+    empty: <prefix><yellow>Dit spoor heeft nog geen groepen.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Rechtengroepen:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(gewicht <white><weight></white>, prefix: <white><prefix></white>, suffix: <white><suffix></white>, ouders: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Er bestaan nog geen rechtengroepen.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms is niet geïnstalleerd.</red>
+    started: <prefix><yellow>Groepen en spelers uit LuckPerms importeren...</yellow>
+    done: <prefix><green><white><groups></white> groepen en <white><users></white> spelers uit LuckPerms geïmporteerd.</green>
+    failed: <prefix><red>De LuckPerms-import is mislukt. Zie de console voor details.</red>

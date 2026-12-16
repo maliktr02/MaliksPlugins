@@ -10,6 +10,7 @@ text is versioned with the code instead of living in a browser tab.
 | `maliks-core.md` | Project page for MaliksCore |
 | `maliks-eco.md` | Project page for MaliksEco |
 | `maliks-rewards.md` | Project page for MaliksRewards |
+| `maliks-perms.md` | Project page for MaliksPerms |
 | `maliks-moderation.md` | Project page for MaliksModeration |
 | `maliks-opt.md` | Project page for MaliksOpt |
 | `maliks-ac.md` | Project page for MaliksAC |

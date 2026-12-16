@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Åtgärden misslyckades. Se konsolen för detaljer.</red>
+  reloaded: <prefix><green>MaliksPerms konfiguration och behörigheter har laddats om.</green>
+  node:
+    added: <prefix><green><white><node></white> = <white><value></white> inställt för <white><group></white>.</green>
+    removed: <prefix><green><white><node></white> borttaget från <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> skapad: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> finns redan: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Okänd <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> raderad: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Gruppen uppdaterad: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> ärver nu från <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> ärver inte längre från <white><parent></white>.</green>
+    cycle: <prefix><red>Det arvet skulle skapa en cykel eller finns redan.</red>
+    info-header: '<prefix><gray>Grupp <white><group></white> <dark_gray>(vikt <white><weight></white>, prefix: <white><prefix></white>, suffix: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>ärver från</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Inget att visa.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> lades till i gruppen <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> togs bort från gruppen <white><group></white>.</green>
+    primary: <prefix><green>Huvudgruppen för <white><player></white> är nu <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> befordrades till <white><group></white> på spåret <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> degraderades från <white><group></white> på spåret <white><track></white>.</green>
+    no-track: <prefix><yellow><player> kan inte ändras mer på spåret <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Spelare <white><player></white> <dark_gray>(huvudgrupp: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>grupp</gray> <white><group></white>
+  track:
+    added: <prefix><green>Gruppen <white><group></white> lades till i spåret <white><track></white>.</green>
+    removed: <prefix><green>Gruppen <white><group></white> togs bort från spåret <white><track></white>.</green>
+    list-header: <prefix><gray>Spår <white><track></white>:</gray>
+    empty: <prefix><yellow>Detta spår har inga grupper ännu.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Behörighetsgrupper:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(vikt <white><weight></white>, prefix: <white><prefix></white>, suffix: <white><suffix></white>, föräldrar: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Det finns inga behörighetsgrupper ännu.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms är inte installerat.</red>
+    started: <prefix><yellow>Importerar grupper och spelare från LuckPerms...</yellow>
+    done: <prefix><green>Importerade <white><groups></white> grupper och <white><users></white> spelare från LuckPerms.</green>
+    failed: <prefix><red>LuckPerms-importen misslyckades. Se konsolen för detaljer.</red>

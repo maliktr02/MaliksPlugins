@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Операция не выполнена. Подробности смотрите в консоли.</red>
+  reloaded: <prefix><green>Конфигурация и права MaliksPerms перезагружены.</green>
+  node:
+    added: <prefix><green>Для <white><group></white> задано <white><node></white> = <white><value></white>.</green>
+    removed: <prefix><green>Узел <white><node></white> удалён у <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> создан: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> уже существует: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Неизвестный <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> удалён: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Группа обновлена: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> теперь наследует права от <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> больше не наследует права от <white><parent></white>.</green>
+    cycle: <prefix><red>Такое наследование создаст цикл или уже существует.</red>
+    info-header: '<prefix><gray>Группа <white><group></white> <dark_gray>(вес <white><weight></white>, префикс: <white><prefix></white>, суффикс: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>наследует от</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Нечего показать.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> добавлен в группу <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> удалён из группы <white><group></white>.</green>
+    primary: <prefix><green>Основная группа <white><player></white> теперь <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> повышен до <white><group></white> по ветке <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> понижен с <white><group></white> по ветке <white><track></white>.</green>
+    no-track: <prefix><yellow><player> больше нельзя изменить по ветке <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Игрок <white><player></white> <dark_gray>(основная: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>группа</gray> <white><group></white>
+  track:
+    added: <prefix><green>Группа <white><group></white> добавлена в ветку <white><track></white>.</green>
+    removed: <prefix><green>Группа <white><group></white> удалена из ветки <white><track></white>.</green>
+    list-header: <prefix><gray>Ветка <white><track></white>:</gray>
+    empty: <prefix><yellow>В этой ветке пока нет групп.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Группы прав:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(вес <white><weight></white>, префикс: <white><prefix></white>, суффикс: <white><suffix></white>, родители: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Групп прав ещё нет.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms не установлен.</red>
+    started: <prefix><yellow>Импорт групп и игроков из LuckPerms...</yellow>
+    done: <prefix><green>Импортировано <white><groups></white> групп и <white><users></white> игроков из LuckPerms.</green>
+    failed: <prefix><red>Импорт из LuckPerms не выполнен. Подробности смотрите в консоли.</red>

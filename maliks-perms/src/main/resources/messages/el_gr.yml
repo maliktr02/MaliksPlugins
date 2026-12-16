@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Η ενέργεια απέτυχε. Δες την κονσόλα για λεπτομέρειες.</red>
+  reloaded: <prefix><green>Η διαμόρφωση και τα δικαιώματα του MaliksPerms επαναφορτώθηκαν.</green>
+  node:
+    added: <prefix><green>Ορίστηκε <white><node></white> = <white><value></white> για <white><group></white>.</green>
+    removed: <prefix><green>Αφαιρέθηκε το <white><node></white> από <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green>Δημιουργήθηκε <type>: <white><name></white>.</green>'
+    exists: '<prefix><yellow>Το <type> υπάρχει ήδη: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Άγνωστο <type>: <white><name></white></red>'
+    deleted: '<prefix><green>Διαγράφηκε <type>: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Η ομάδα ενημερώθηκε: <white><group></white>.</green>'
+    inherited: <prefix><green>Το <white><group></white> κληρονομεί πλέον από το <white><parent></white>.</green>
+    uninherited: <prefix><green>Το <white><group></white> δεν κληρονομεί πλέον από το <white><parent></white>.</green>
+    cycle: <prefix><red>Αυτή η κληρονομικότητα θα δημιουργούσε κύκλο ή υπάρχει ήδη.</red>
+    info-header: '<prefix><gray>Ομάδα <white><group></white> <dark_gray>(βάρος <white><weight></white>, πρόθεμα: <white><prefix></white>, επίθεμα: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>κληρονομεί από</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Τίποτα να εμφανιστεί.</yellow>
+  user:
+    added-group: <prefix><green>Ο <white><player></white> προστέθηκε στην ομάδα <white><group></white>.</green>
+    removed-group: <prefix><green>Ο <white><player></white> αφαιρέθηκε από την ομάδα <white><group></white>.</green>
+    primary: <prefix><green>Η κύρια ομάδα του <white><player></white> είναι πλέον <white><group></white>.</green>
+    promoted: <prefix><green>Ο <white><player></white> προήχθη σε <white><group></white> στη διαδρομή <white><track></white>.</green>
+    demoted: <prefix><green>Ο <white><player></white> υποβιβάστηκε από <white><group></white> στη διαδρομή <white><track></white>.</green>
+    no-track: <prefix><yellow>Ο <player> δεν μπορεί να αλλάξει περαιτέρω στη διαδρομή <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Παίκτης <white><player></white> <dark_gray>(κύρια: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>ομάδα</gray> <white><group></white>
+  track:
+    added: <prefix><green>Η ομάδα <white><group></white> προστέθηκε στη διαδρομή <white><track></white>.</green>
+    removed: <prefix><green>Η ομάδα <white><group></white> αφαιρέθηκε από τη διαδρομή <white><track></white>.</green>
+    list-header: <prefix><gray>Διαδρομή <white><track></white>:</gray>
+    empty: <prefix><yellow>Αυτή η διαδρομή δεν έχει ακόμη ομάδες.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Ομάδες δικαιωμάτων:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(βάρος <white><weight></white>, πρόθεμα: <white><prefix></white>, επίθεμα: <white><suffix></white>, γονείς: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Δεν υπάρχουν ακόμη ομάδες δικαιωμάτων.</yellow>
+  import:
+    missing: <prefix><red>Το LuckPerms δεν είναι εγκατεστημένο.</red>
+    started: <prefix><yellow>Εισαγωγή ομάδων και παικτών από το LuckPerms...</yellow>
+    done: <prefix><green>Εισήχθησαν <white><groups></white> ομάδες και <white><users></white> παίκτες από το LuckPerms.</green>
+    failed: <prefix><red>Η εισαγωγή από το LuckPerms απέτυχε. Δες την κονσόλα για λεπτομέρειες.</red>

@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Operacja nie powiodła się. Szczegóły znajdziesz w konsoli.</red>
+  reloaded: <prefix><green>Przeładowano konfigurację i uprawnienia MaliksPerms.</green>
+  node:
+    added: <prefix><green>Ustawiono <white><node></white> = <white><value></white> dla <white><group></white>.</green>
+    removed: <prefix><green>Usunięto <white><node></white> z <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green>Utworzono <type>: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> już istnieje: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Nieznany <type>: <white><name></white></red>'
+    deleted: '<prefix><green>Usunięto <type>: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Zaktualizowano grupę: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> dziedziczy teraz po <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> nie dziedziczy już po <white><parent></white>.</green>
+    cycle: <prefix><red>To dziedziczenie utworzyłoby cykl lub już istnieje.</red>
+    info-header: '<prefix><gray>Grupa <white><group></white> <dark_gray>(waga <white><weight></white>, prefiks: <white><prefix></white>, sufiks: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>dziedziczy po</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Brak danych do wyświetlenia.</yellow>
+  user:
+    added-group: <prefix><green>Dodano <white><player></white> do grupy <white><group></white>.</green>
+    removed-group: <prefix><green>Usunięto <white><player></white> z grupy <white><group></white>.</green>
+    primary: <prefix><green>Główna grupa gracza <white><player></white> to teraz <white><group></white>.</green>
+    promoted: <prefix><green>Awansowano <white><player></white> na <white><group></white> na ścieżce <white><track></white>.</green>
+    demoted: <prefix><green>Zdegradowano <white><player></white> z <white><group></white> na ścieżce <white><track></white>.</green>
+    no-track: <prefix><yellow><player> nie może już zostać zmieniony na ścieżce <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Gracz <white><player></white> <dark_gray>(główna: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>grupa</gray> <white><group></white>
+  track:
+    added: <prefix><green>Dodano grupę <white><group></white> do ścieżki <white><track></white>.</green>
+    removed: <prefix><green>Usunięto grupę <white><group></white> ze ścieżki <white><track></white>.</green>
+    list-header: <prefix><gray>Ścieżka <white><track></white>:</gray>
+    empty: <prefix><yellow>Ta ścieżka nie ma jeszcze grup.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Grupy uprawnień:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(waga <white><weight></white>, prefiks: <white><prefix></white>, sufiks: <white><suffix></white>, rodzice: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Nie istnieją jeszcze żadne grupy uprawnień.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms nie jest zainstalowany.</red>
+    started: <prefix><yellow>Importowanie grup i graczy z LuckPerms...</yellow>
+    done: <prefix><green>Zaimportowano <white><groups></white> grup i <white><users></white> graczy z LuckPerms.</green>
+    failed: <prefix><red>Import z LuckPerms nie powiódł się. Szczegóły znajdziesz w konsoli.</red>

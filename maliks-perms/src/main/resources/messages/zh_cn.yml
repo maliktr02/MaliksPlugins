@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>操作失败，请查看控制台了解详情。</red>
+  reloaded: <prefix><green>MaliksPerms 配置和权限已重新加载。</green>
+  node:
+    added: <prefix><green>已为 <white><group></white> 设置 <white><node></white> = <white><value></white>。</green>
+    removed: <prefix><green>已从 <white><group></white> 移除 <white><node></white>。</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: <prefix><green>已创建<type>：<white><name></white>。</green>
+    exists: <prefix><yellow><type> 已存在：<white><name></white>。</yellow>
+    missing: <prefix><red>未知的<type>：<white><name></white></red>
+    deleted: <prefix><green>已删除<type>：<white><name></white>。</green>
+  group:
+    updated: <prefix><green>已更新组：<white><group></white>。</green>
+    inherited: <prefix><green><white><group></white> 现在继承 <white><parent></white>。</green>
+    uninherited: <prefix><green><white><group></white> 不再继承 <white><parent></white>。</green>
+    cycle: <prefix><red>该继承会形成循环或已经存在。</red>
+    info-header: <prefix><gray>组 <white><group></white> <dark_gray>(权重 <white><weight></white>，前缀：<white><prefix></white>，后缀：<white><suffix></white>)</dark_gray></gray>
+    info-parent: <dark_gray> • </dark_gray><gray>继承</gray> <white><parent></white>
+    info-empty: <prefix><yellow>没有可显示的内容。</yellow>
+  user:
+    added-group: <prefix><green>已将 <white><player></white> 加入组 <white><group></white>。</green>
+    removed-group: <prefix><green>已将 <white><player></white> 从组 <white><group></white> 移除。</green>
+    primary: <prefix><green><white><player></white> 的主组现在是 <white><group></white>。</green>
+    promoted: <prefix><green>已在路线 <white><track></white> 上将 <white><player></white> 提升为 <white><group></white>。</green>
+    demoted: <prefix><green>已在路线 <white><track></white> 上将 <white><player></white> 从 <white><group></white> 降级。</green>
+    no-track: <prefix><yellow><player> 在路线 <white><track></white> 上无法继续变更。</yellow>
+    info-header: <prefix><gray>玩家 <white><player></white> <dark_gray>(主组：<white><group></white>)</dark_gray></gray>
+    info-group: <dark_gray> • </dark_gray><gray>组</gray> <white><group></white>
+  track:
+    added: <prefix><green>已将组 <white><group></white> 加入路线 <white><track></white>。</green>
+    removed: <prefix><green>已将组 <white><group></white> 从路线 <white><track></white> 移除。</green>
+    list-header: <prefix><gray>路线 <white><track></white>：</gray>
+    empty: <prefix><yellow>此路线还没有组。</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>权限组：</gray>
+    line: <dark_gray> • </dark_gray><white><group></white> <dark_gray>(权重 <white><weight></white>，前缀：<white><prefix></white>，后缀：<white><suffix></white>，父组：<white><parents></white>)</dark_gray>
+    empty: <prefix><yellow>还没有权限组。</yellow>
+  import:
+    missing: <prefix><red>未安装 LuckPerms。</red>
+    started: <prefix><yellow>正在从 LuckPerms 导入组和玩家...</yellow>
+    done: <prefix><green>已从 LuckPerms 导入 <white><groups></white> 个组和 <white><users></white> 名玩家。</green>
+    failed: <prefix><red>LuckPerms 导入失败，请查看控制台了解详情。</red>

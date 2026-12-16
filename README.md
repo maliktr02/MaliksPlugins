@@ -19,23 +19,87 @@ dialect and permission scheme, and can be installed **only when you actually nee
 
 | Module | Responsibility | Status |
 | --- | --- | --- |
-| [MaliksCore](docs/modules/core.md) | Storage, schema migrations, messages, event bus, scheduler, service registry, `/maliks` command | ✅ v1.0 |
+| [MaliksCore](docs/modules/core.md) | Storage, schema migrations, messages, event bus, scheduler, service registry, claim ledger, menus, permissions API, `/maliks` command | ✅ v1.0 |
 | [MaliksEco](docs/modules/eco.md) | Auditable player economy with Vault and PlaceholderAPI integration | ✅ v1.0 |
-| [MaliksRewards](docs/modules/rewards.md) | Daily streaks, condition rewards, quest objectives and `/redeem` codes | 🚧 next |
-| [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | 🚧 v1.1 |
-| [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | 🚧 v1.1 |
-| [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | 🚧 v1.1 |
+| [MaliksRewards](docs/modules/rewards.md) | Daily streaks, condition rewards, quest objectives, `/redeem` codes and rewards menu | 🚧 1.2.0 wave |
+| [MaliksPerms](docs/modules/perms.md) | Standalone permissions: groups, inheritance, contexts, tracks, Vault, PlaceholderAPI, LuckPerms import | 🚧 1.3.0 wave |
+| [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
+| [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
+| [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | ✅ v1.1 |
 
 To run a module you only need **MaliksCore** plus that module's jar. Modules never depend on each
 other at compile time; optional integrations are discovered at runtime through the
 `MaliksServices` registry, so a missing module degrades gracefully instead of breaking startup.
 
+## What each module gives you
+
+### MaliksCore — the foundation
+
+- Asynchronous storage on SQLite, MySQL/MariaDB or PostgreSQL with a versioned migration runner.
+- MiniMessage message service with 31 bundled locales, per-player client locales and per-module
+  overrides in `plugins/<Module>/messages/`.
+- Paper/Folia scheduler abstraction, type-safe async event bus, service registry.
+- Shared services used by other modules: the idempotent claim ledger (`ClaimService`), chest menu
+  builder (`MenuService`), objective tracker API (`ObjectiveTracker`) and the read-only permissions
+  API (`PermsService`).
+- `/maliks` (alias `/mlks`) with `version`, `modules`, `doctor` and `reload`.
+
+### MaliksRewards — rewards that cannot be paid twice
+
+- Daily login rewards with streaks, reset hour, time zone and stacking streak tiers.
+- Condition-based rewards gated by permission, playtime or minimum balance, on `once`, `daily`,
+  `weekly` or `monthly` periods, triggered on join or claimed manually.
+- Quest objectives (`break.<material>`, `kill.<entity>`, `craft.<material>`, `vote` through
+  NuVotifier, or custom keys through the API) with optional auto-claim.
+- `/redeem <code>` codes with per-player use, global usage limits, expiry and permission.
+- `/rewards` chest menu, `RewardsService` API and `%maliks_rewards_*%` placeholders.
+- Every claim is a row in the Core claim ledger keyed by `(player, reward key, period key)`, so a
+  double click, reconnect or second server cannot grant twice.
+
+### MaliksPerms — standalone permissions
+
+- Groups with weight, prefix, suffix and cycle-safe inheritance; explicit allow/deny nodes with
+  `*`, `foo.*` and `foo*` wildcards, `world`/`server` contexts and node expiry.
+- Exact nodes beat wildcards and explicit denies win ties; user nodes are evaluated before groups
+  and inherited parents.
+- Tracks (`/perms user promote|demote`) walking players through an ordered group list.
+- Bukkit enforcement through a custom `Permissible` injected on join, with configurable fallback
+  for unmapped permissions (`bukkit`, `true`, `false`) and optional operator bypass.
+- Vault permission provider and PlaceholderAPI expansion (`%maliks_perms_*%`).
+- Multi-server sync through a shared `perms_version` row with a configurable poll interval.
+- `/perms import luckperms` reads groups, users, nodes and inheritance from LuckPerms using
+  reflection; MaliksPerms has no compile dependency on LuckPerms and is not built on top of it.
+
+### MaliksModeration — clear rules, recorded actions
+
+- Permanent and temporary bans, mutes and warnings, recorded kicks, revocation by name or id and
+  async pre-login ban enforcement.
+- Chat filter with blocked words, regex, domain-aware link blocking, caps and spam checks, plus
+  optional auto-mute.
+- `/ban`, `/tempban`, `/unban`, `/mute`, `/tempmute`, `/unmute`, `/kick`, `/warn`, `/warnings`,
+  `/history` and `/mod reload`, with a `PunishmentService` API.
+
+### MaliksOpt — visible performance guardrails
+
+- Per-chunk caps for monsters, animals, water/ambient creatures, dropped items and a combined total.
+- Optional culling task that protects players, villagers, tamed animals, named entities, armour
+  stands and passengers.
+- Hopper throttle covering both push and pull direction, including hopper minecarts.
+- `/opt status`, `/opt chunks [world]`, `/opt reload` and the `OptService` API.
+
+### MaliksAC — event-based anti-cheat
+
+- Reach, attack-rate, killaura and speed checks built on the Bukkit event bus.
+- Per-check violation levels with decay, staff alerts each player can toggle, bounded history.
+- Optional auto-punish through `PunishmentService` (`ban`, `mute`, `warn`, `kick`) and setbacks.
+- `/ac status`, `/ac violations`, `/ac reset`, `/ac alerts`, `/ac reload` and the `AcService` API.
+
 ## Why MaliksPlugins?
 
-- **Zero conflicts.** Every module shares the `maliks.*` permission namespace, one command layout
-  and one database connection pool.
+- **Zero conflicts.** Every module shares the `maliks.*` permission namespace, one command layout,
+  one config dialect and one database connection pool managed by MaliksCore.
 - **Paper-first performance.** The main thread never waits on the database. All I/O is asynchronous
-  and every balance mutation is a single atomic SQL transaction.
+  and every module answers hot-path reads from an in-memory snapshot or cache.
 - **Folia ready.** Scheduler access goes through an abstraction that maps to paper region schedulers
   on Folia and to the main thread on Paper.
 - **One jar, wide support.** The same artifact runs on Paper **1.21.8 → 26.3**. It is compiled
@@ -43,30 +107,56 @@ other at compile time; optional integrations are discovered at runtime through t
   covered.
 - **Auditable economy.** Every balance change is recorded, transfers are idempotent, and money is
   handled as `BigDecimal` instead of `double`.
+- **Rewards without double pays.** The claim ledger's primary key makes every reward grant
+  idempotent across reconnects, double clicks and multiple servers.
+- **Permissions without lock-in.** MaliksPerms is its own engine with Bukkit, Vault and
+  PlaceholderAPI bridges, and it can import an existing LuckPerms setup in one command.
 - **Tested beyond unit tests.** CI boots real Paper servers, loads the jars and drives them over
   RCON on every release.
-- **Guardrails without guesswork.** Per-chunk entity caps, a hopper throttle and `/opt status` make
-  lag sources visible before they turn into a restart.
+- **Speaks your players' language.** All 31 locales ship in every module; players see messages in
+  their own client language.
 
 ## Quick start
 
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
-2. Add the modules you want, for example `MaliksEco.jar`, `MaliksRewards.jar`,
-   `MaliksModeration.jar`, `MaliksOpt.jar` and `MaliksAC.jar`.
+2. Add the modules you want: `MaliksEco.jar`, `MaliksRewards.jar`, `MaliksPerms.jar`,
+   `MaliksModeration.jar`, `MaliksOpt.jar` and/or `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
+5. Run `/maliks modules` to see which modules loaded and registered their services.
 
 SQLite is used by default and needs no setup. To use MySQL, MariaDB or PostgreSQL, edit the
 `storage` block in `plugins/MaliksCore/config.yml`. Schema migrations are applied automatically on
 startup and are recorded in the `maliks_schema_migrations` table, so they never run twice.
 
+Each module creates its own config under `plugins/<Module>/config.yml` and its own message files
+under `plugins/<Module>/messages/`. A typical rewards setup only needs
+`plugins/MaliksRewards/config.yml`; a permissions setup starts with a working `default` group and is
+managed through `/perms`.
+
+## Commands at a glance
+
+| Command | Module | Purpose |
+| --- | --- | --- |
+| `/maliks <version\|modules\|doctor\|reload>` | Core | Suite status and diagnostics (alias `/mlks`) |
+| `/balance`, `/pay`, `/baltop`, `/eco ...` | Eco | Player economy and administration |
+| `/rewards ...`, `/redeem <code>` | Rewards | Daily rewards, quests, condition rewards, codes and a chest menu |
+| `/perms ...` | Perms | Users, groups, tracks, import and reload (alias `/mlksperms`) |
+| `/ban`, `/mute`, `/warn`, `/history`, `/mod ...` | Moderation | Punishments and chat moderation |
+| `/opt status`, `/opt chunks`, `/opt reload` | Opt | Lag diagnostics and entity caps |
+| `/ac status`, `/ac violations`, `/ac alerts`, `/ac reload` | AC | Anti-cheat checks and staff alerts |
+
+See each module page under [docs/modules](docs/modules) for full command tables, permissions,
+configuration keys, placeholders and APIs.
+
 ## Requirements
 
 | Component | Requirement |
 | --- | --- |
-| Server | Paper 1.21.8 → 26.3 (Folia supported) |
+| Server | Paper 1.21.8 → 26.3 (Purpur and Folia supported) |
 | Java | 21 on 1.21.x servers, 25+ on 26.x servers |
 | Database | SQLite (bundled), MySQL 8+, MariaDB 10.6+, PostgreSQL 14+ |
+| Optional | Vault, PlaceholderAPI, NuVotifier (Rewards vote objective), LuckPerms (Perms import source) |
 
 ## Localization
 
@@ -90,12 +180,14 @@ needed.
 ./gradlew build
 ```
 
-Artifacts:
+Artifacts (one shaded jar per module; `-plain`, `-sources` and `-javadoc` jars are not needed on a
+server):
 
 ```
 maliks-core/plugin/build/libs/MaliksCore-<version>.jar
 maliks-eco/build/libs/MaliksEco-<version>.jar
 maliks-rewards/build/libs/MaliksRewards-<version>.jar
+maliks-perms/build/libs/MaliksPerms-<version>.jar
 maliks-moderation/build/libs/MaliksModeration-<version>.jar
 maliks-opt/build/libs/MaliksOpt-<version>.jar
 maliks-ac/build/libs/MaliksAC-<version>.jar
@@ -104,9 +196,9 @@ maliks-ac/build/libs/MaliksAC-<version>.jar
 Useful tasks:
 
 ```bash
-./gradlew spotlessApply      # apply formatting
-./gradlew test               # unit tests only
-./gradlew :maliks-eco:build  # build a single module
+./gradlew spotlessApply          # apply formatting
+./gradlew test                   # unit tests only
+./gradlew :maliks-perms:build    # build a single module
 ```
 
 Real-server smoke test (downloads Paper, loads the jars, drives commands over RCON, inspects the
@@ -122,26 +214,44 @@ log):
 ```
 maliks-core/
 ├── api/       Public contracts with no Paper dependency at the type level
-├── common/    JDBC storage, migration runner, event bus (unit tested, Paper-free)
-└── plugin/    Paper bootstrap, /maliks command, message service, scheduler
-maliks-eco/    Economy module (commands, Vault bridge, placeholders)
-maliks-rewards/  Daily streaks, condition rewards, quests, redeem codes
+├── common/    JDBC storage, migration runner, claim ledger, event bus (unit tested, Paper-free)
+└── plugin/    Paper bootstrap, /maliks command, message service, menu service, scheduler
+maliks-eco/         Economy module (commands, Vault bridge, placeholders)
+maliks-rewards/     Daily streaks, condition rewards, quests, redeem codes, rewards menu
+maliks-perms/       Standalone permissions engine, Bukkit/Vault/PAPI bridges, LuckPerms import
 maliks-moderation/  Punishments, chat filter, history commands
-maliks-opt/    Entity caps, hopper throttle, diagnostics command
-maliks-ac/     Reach, attack-rate, killaura and speed checks
-build-logic/   Gradle convention plugins shared by every module
-docs/          Per-module documentation
-scripts/       Developer tooling (smoke test)
+maliks-opt/         Entity caps, hopper throttle, diagnostics command
+maliks-ac/          Reach, attack-rate, killaura and speed checks
+build-logic/        Gradle convention plugins shared by every module
+docs/               Per-module documentation, roadmap and Modrinth copy
+scripts/            Developer tooling (smoke test, Modrinth publisher)
 ```
 
-The split matters: `common` contains the interesting logic and compiles without Paper, which keeps
-tests fast and the design honest. `plugin` only wires Paper specifics.
+The split matters: `common` and the MaliksPerms engine package contain the interesting logic and
+compile without Paper, which keeps tests fast and the design honest. Each plugin class only wires
+Paper specifics.
+
+## CI and releases
+
+- `build.yml` — format check, unit tests and shaded jar builds on JDK 21.
+- `integration.yml` — boots real Paper servers (1.21.8, 1.21.11, 26.2, 26.3) in Docker, loads every
+  jar and asserts commands work over RCON.
+- `release.yml` — builds from a `v*` tag and attaches the jars plus a zip bundle to the GitHub
+  release.
+- `codeql.yml`, `dependency-review.yml` and `scorecard.yml` cover static analysis, dependency
+  advisories and OpenSSF Scorecard.
+
+Modrinth uploads are manual and deliberate; see [docs/modrinth/README.md](docs/modrinth/README.md)
+and `scripts/modrinth-projects.json`.
 
 ## Development
 
 - Public API: `maliks-core/api`. External modules compile against this module only.
 - Shared infrastructure: `maliks-core/common`.
 - Build logic: `build-logic`, one convention plugin pair used by every module.
+- New modules follow the same package layout (`dev.maliks.<module>`), ship their own database
+  migrations per dialect and their own 31 locale files, and register optional integrations through
+  `MaliksServices` rather than hard dependencies.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for coding rules, commit conventions and the pull request
 checklist, and [SECURITY.md](SECURITY.md) for responsible disclosure. Planned modules and the
@@ -151,7 +261,9 @@ release policy live in [docs/roadmap.md](docs/roadmap.md); the Modrinth copy for
 ## Versioning
 
 The whole suite shares a single SemVer version. A `v1.0.0` tag marks a set of mutually compatible
-module builds, and all modules are always released together. See [CHANGELOG.md](CHANGELOG.md).
+module builds, and all modules are always released together. Feature waves move the minor version,
+fixes move the patch version, and breaking changes are reserved for a major release. See
+[CHANGELOG.md](CHANGELOG.md) and [docs/roadmap.md](docs/roadmap.md).
 
 ## License
 

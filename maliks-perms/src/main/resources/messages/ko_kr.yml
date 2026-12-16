@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>작업이 실패했습니다. 자세한 내용은 콘솔을 확인하세요.</red>
+  reloaded: <prefix><green>MaliksPerms 설정 및 권한이 다시 로드되었습니다.</green>
+  node:
+    added: <prefix><green><white><group></white>에 <white><node></white> = <white><value></white> 설정됨.</green>
+    removed: <prefix><green><white><group></white>에서 <white><node></white> 제거됨.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> 생성됨: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type>이(가) 이미 존재합니다: <white><name></white>.</yellow>'
+    missing: '<prefix><red>알 수 없는 <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> 삭제됨: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>그룹 업데이트됨: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white>이(가) 이제 <white><parent></white>을(를) 상속합니다.</green>
+    uninherited: <prefix><green><white><group></white>이(가) 더 이상 <white><parent></white>을(를) 상속하지 않습니다.</green>
+    cycle: <prefix><red>이 상속은 순환을 만들거나 이미 존재합니다.</red>
+    info-header: '<prefix><gray>그룹 <white><group></white> <dark_gray>(가중치 <white><weight></white>, 접두사: <white><prefix></white>, 접미사: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>상속</gray> <white><parent></white>
+    info-empty: <prefix><yellow>표시할 내용이 없습니다.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white>을(를) <white><group></white> 그룹에 추가했습니다.</green>
+    removed-group: <prefix><green><white><player></white>을(를) <white><group></white> 그룹에서 제거했습니다.</green>
+    primary: <prefix><green><white><player></white>의 기본 그룹이 이제 <white><group></white>입니다.</green>
+    promoted: <prefix><green><white><track></white> 경로에서 <white><player></white>을(를) <white><group></white>(으)로 승급했습니다.</green>
+    demoted: <prefix><green><white><track></white> 경로에서 <white><player></white>을(를) <white><group></white>에서 강등했습니다.</green>
+    no-track: <prefix><yellow><player>은(는) <white><track></white> 경로에서 더 이상 변경할 수 없습니다.</yellow>
+    info-header: '<prefix><gray>플레이어 <white><player></white> <dark_gray>(기본: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>그룹</gray> <white><group></white>
+  track:
+    added: <prefix><green><white><group></white> 그룹을 <white><track></white> 경로에 추가했습니다.</green>
+    removed: <prefix><green><white><group></white> 그룹을 <white><track></white> 경로에서 제거했습니다.</green>
+    list-header: <prefix><gray>경로 <white><track></white>:</gray>
+    empty: <prefix><yellow>이 경로에는 아직 그룹이 없습니다.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>권한 그룹:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(가중치 <white><weight></white>, 접두사: <white><prefix></white>, 접미사: <white><suffix></white>, 상위 그룹: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>아직 권한 그룹이 없습니다.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms가 설치되어 있지 않습니다.</red>
+    started: <prefix><yellow>LuckPerms에서 그룹과 플레이어를 가져오는 중...</yellow>
+    done: <prefix><green>LuckPerms에서 <white><groups></white>개 그룹과 <white><users></white>명의 플레이어를 가져왔습니다.</green>
+    failed: <prefix><red>LuckPerms 가져오기에 실패했습니다. 자세한 내용은 콘솔을 확인하세요.</red>

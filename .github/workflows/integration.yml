@@ -7,6 +7,7 @@ on:
       - 'maliks-core/**'
       - 'maliks-eco/**'
       - 'maliks-rewards/**'
+      - 'maliks-perms/**'
       - 'maliks-moderation/**'
       - 'maliks-opt/**'
       - 'maliks-ac/**'
@@ -75,13 +76,15 @@ jobs:
           core_jar=$(find maliks-core/plugin/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           eco_jar=$(find maliks-eco/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           rewards_jar=$(find maliks-rewards/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
+          perms_jar=$(find maliks-perms/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           moderation_jar=$(find maliks-moderation/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           opt_jar=$(find maliks-opt/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           ac_jar=$(find maliks-ac/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
-          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
+          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$perms_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
           cp "$core_jar" smoke/plugins/MaliksCore.jar
           cp "$eco_jar" smoke/plugins/MaliksEco.jar
           cp "$rewards_jar" smoke/plugins/MaliksRewards.jar
+          cp "$perms_jar" smoke/plugins/MaliksPerms.jar
           cp "$moderation_jar" smoke/plugins/MaliksModeration.jar
           cp "$opt_jar" smoke/plugins/MaliksOpt.jar
           cp "$ac_jar" smoke/plugins/MaliksAC.jar
@@ -130,6 +133,7 @@ jobs:
           docker exec "$CONTAINER" rcon-cli baltop | tee out-baltop.txt
           docker exec "$CONTAINER" rcon-cli rewards | tee out-rewards.txt
           docker exec "$CONTAINER" rcon-cli redeem | tee out-redeem.txt
+          docker exec "$CONTAINER" rcon-cli perms | tee out-perms.txt
           docker exec "$CONTAINER" rcon-cli mod | tee out-mod.txt
           docker exec "$CONTAINER" rcon-cli opt | tee out-opt.txt
           docker exec "$CONTAINER" rcon-cli opt status | tee out-opt-status.txt
@@ -138,6 +142,7 @@ jobs:
 
           grep -q 'MaliksEco' out-modules.txt
           grep -q 'MaliksRewards' out-modules.txt
+          grep -q 'MaliksPerms' out-modules.txt
           grep -q 'MaliksModeration' out-modules.txt
           grep -q 'MaliksOpt' out-modules.txt
           grep -q 'MaliksAC' out-modules.txt
@@ -145,6 +150,7 @@ jobs:
           grep -qi 'Usage' out-eco.txt
           grep -qi 'Usage' out-rewards.txt
           grep -qi 'player' out-redeem.txt
+          grep -qi 'Usage' out-perms.txt
           grep -qi 'Usage' out-mod.txt
           grep -qi 'Usage' out-opt.txt
           grep -qi 'Usage' out-ac.txt
@@ -156,6 +162,7 @@ jobs:
           grep -q 'MaliksCore .*enabled' server.log
           grep -q 'MaliksEco .*enabled' server.log
           grep -q 'MaliksRewards .*enabled' server.log
+          grep -q 'MaliksPerms .*enabled' server.log
           grep -q 'MaliksModeration .*enabled' server.log
           grep -q 'MaliksOpt .*enabled' server.log
           grep -q 'MaliksAC .*enabled' server.log

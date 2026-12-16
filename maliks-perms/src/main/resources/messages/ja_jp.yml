@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>操作に失敗しました。詳細はコンソールを確認してください。</red>
+  reloaded: <prefix><green>MaliksPerms の設定と権限を再読み込みしました。</green>
+  node:
+    added: <prefix><green><white><group></white> に <white><node></white> = <white><value></white> を設定しました。</green>
+    removed: <prefix><green><white><group></white> から <white><node></white> を削除しました。</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> を作成しました: <white><name></white>。</green>'
+    exists: '<prefix><yellow><type> は既に存在します: <white><name></white>。</yellow>'
+    missing: '<prefix><red>不明な <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> を削除しました: <white><name></white>。</green>'
+  group:
+    updated: '<prefix><green>グループを更新しました: <white><group></white>。</green>'
+    inherited: <prefix><green><white><group></white> は <white><parent></white> を継承するようになりました。</green>
+    uninherited: <prefix><green><white><group></white> は <white><parent></white> を継承しなくなりました。</green>
+    cycle: <prefix><red>その継承は循環を作成するか、既に存在します。</red>
+    info-header: '<prefix><gray>グループ <white><group></white> <dark_gray>(重み <white><weight></white>、接頭辞: <white><prefix></white>、接尾辞: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>継承</gray> <white><parent></white>
+    info-empty: <prefix><yellow>表示する内容がありません。</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> をグループ <white><group></white> に追加しました。</green>
+    removed-group: <prefix><green><white><player></white> をグループ <white><group></white> から削除しました。</green>
+    primary: <prefix><green><white><player></white> のメイングループは <white><group></white> になりました。</green>
+    promoted: <prefix><green>トラック <white><track></white> で <white><player></white> を <white><group></white> に昇格しました。</green>
+    demoted: <prefix><green>トラック <white><track></white> で <white><player></white> を <white><group></white> から降格しました。</green>
+    no-track: <prefix><yellow><player> はトラック <white><track></white> でこれ以上変更できません。</yellow>
+    info-header: '<prefix><gray>プレイヤー <white><player></white> <dark_gray>(メイン: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>グループ</gray> <white><group></white>
+  track:
+    added: <prefix><green>グループ <white><group></white> をトラック <white><track></white> に追加しました。</green>
+    removed: <prefix><green>グループ <white><group></white> をトラック <white><track></white> から削除しました。</green>
+    list-header: <prefix><gray>トラック <white><track></white>:</gray>
+    empty: <prefix><yellow>このトラックにはまだグループがありません。</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>権限グループ:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(重み <white><weight></white>、接頭辞: <white><prefix></white>、接尾辞: <white><suffix></white>、親: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>権限グループはまだありません。</yellow>
+  import:
+    missing: <prefix><red>LuckPerms がインストールされていません。</red>
+    started: <prefix><yellow>LuckPerms からグループとプレイヤーをインポートしています...</yellow>
+    done: <prefix><green>LuckPerms から <white><groups></white> グループと <white><users></white> プレイヤーをインポートしました。</green>
+    failed: <prefix><red>LuckPerms のインポートに失敗しました。詳細はコンソールを確認してください。</red>

@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Operația a eșuat. Verifică consola pentru detalii.</red>
+  reloaded: <prefix><green>Configurația și permisiunile MaliksPerms au fost reîncărcate.</green>
+  node:
+    added: <prefix><green>S-a setat <white><node></white> = <white><value></white> pentru <white><group></white>.</green>
+    removed: <prefix><green>S-a eliminat <white><node></white> din <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> creat: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> există deja: <white><name></white>.</yellow>'
+    missing: '<prefix><red><type> necunoscut: <white><name></white></red>'
+    deleted: '<prefix><green><type> șters: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Grupă actualizată: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> moștenește acum de la <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> nu mai moștenește de la <white><parent></white>.</green>
+    cycle: <prefix><red>Această moștenire ar crea un ciclu sau există deja.</red>
+    info-header: '<prefix><gray>Grupă <white><group></white> <dark_gray>(greutate <white><weight></white>, prefix: <white><prefix></white>, sufix: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>moștenește de la</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Nimic de afișat.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> adăugat în grupul <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> eliminat din grupul <white><group></white>.</green>
+    primary: <prefix><green>Grupul principal al lui <white><player></white> este acum <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> promovat la <white><group></white> pe traseul <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> retrogradat de la <white><group></white> pe traseul <white><track></white>.</green>
+    no-track: <prefix><yellow><player> nu mai poate fi modificat pe traseul <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Jucător <white><player></white> <dark_gray>(principal: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>grup</gray> <white><group></white>
+  track:
+    added: <prefix><green>Grupul <white><group></white> adăugat pe traseul <white><track></white>.</green>
+    removed: <prefix><green>Grupul <white><group></white> eliminat de pe traseul <white><track></white>.</green>
+    list-header: <prefix><gray>Traseu <white><track></white>:</gray>
+    empty: <prefix><yellow>Acest traseu nu are încă grupuri.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Grupuri de permisiuni:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(greutate <white><weight></white>, prefix: <white><prefix></white>, sufix: <white><suffix></white>, părinți: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Nu există încă grupuri de permisiuni.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms nu este instalat.</red>
+    started: <prefix><yellow>Se importă grupuri și jucători din LuckPerms...</yellow>
+    done: <prefix><green>Importate <white><groups></white> grupuri și <white><users></white> jucători din LuckPerms.</green>
+    failed: <prefix><red>Importul din LuckPerms a eșuat. Verifică consola pentru detalii.</red>

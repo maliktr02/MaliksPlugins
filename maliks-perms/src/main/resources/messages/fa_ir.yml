@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>عملیات ناموفق بود. جزئیات را در کنسول ببینید.</red>
+  reloaded: <prefix><green>پیکربندی و مجوزهای MaliksPerms دوباره بارگذاری شد.</green>
+  node:
+    added: <prefix><green>برای <white><group></white> مقدار <white><node></white> = <white><value></white> تنظیم شد.</green>
+    removed: <prefix><green><white><node></white> از <white><group></white> حذف شد.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> ساخته شد: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> از قبل وجود دارد: <white><name></white>.</yellow>'
+    missing: '<prefix><red><type> ناشناخته: <white><name></white></red>'
+    deleted: '<prefix><green><type> حذف شد: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>گروه به‌روزرسانی شد: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> اکنون از <white><parent></white> ارث می‌برد.</green>
+    uninherited: <prefix><green><white><group></white> دیگر از <white><parent></white> ارث نمی‌برد.</green>
+    cycle: <prefix><red>این ارث‌بری حلقه ایجاد می‌کند یا از قبل وجود دارد.</red>
+    info-header: '<prefix><gray>گروه <white><group></white> <dark_gray>(وزن <white><weight></white>، پیشوند: <white><prefix></white>، پسوند: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>ارث می‌برد از</gray> <white><parent></white>
+    info-empty: <prefix><yellow>چیزی برای نمایش نیست.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> به گروه <white><group></white> اضافه شد.</green>
+    removed-group: <prefix><green><white><player></white> از گروه <white><group></white> حذف شد.</green>
+    primary: <prefix><green>گروه اصلی <white><player></white> اکنون <white><group></white> است.</green>
+    promoted: <prefix><green><white><player></white> در مسیر <white><track></white> به <white><group></white> ارتقا یافت.</green>
+    demoted: <prefix><green><white><player></white> در مسیر <white><track></white> از <white><group></white> تنزل یافت.</green>
+    no-track: <prefix><yellow><player> دیگر در مسیر <white><track></white> قابل تغییر نیست.</yellow>
+    info-header: '<prefix><gray>بازیکن <white><player></white> <dark_gray>(اصلی: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>گروه</gray> <white><group></white>
+  track:
+    added: <prefix><green>گروه <white><group></white> به مسیر <white><track></white> اضافه شد.</green>
+    removed: <prefix><green>گروه <white><group></white> از مسیر <white><track></white> حذف شد.</green>
+    list-header: <prefix><gray>مسیر <white><track></white>:</gray>
+    empty: <prefix><yellow>این مسیر هنوز گروهی ندارد.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>گروه‌های مجوز:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(وزن <white><weight></white>، پیشوند: <white><prefix></white>، پسوند: <white><suffix></white>، والدین: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>هنوز هیچ گروه مجوزی وجود ندارد.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms نصب نیست.</red>
+    started: <prefix><yellow>در حال وارد کردن گروه‌ها و بازیکنان از LuckPerms...</yellow>
+    done: <prefix><green><white><groups></white> گروه و <white><users></white> بازیکن از LuckPerms وارد شد.</green>
+    failed: <prefix><red>وارد کردن از LuckPerms ناموفق بود. جزئیات را در کنسول ببینید.</red>

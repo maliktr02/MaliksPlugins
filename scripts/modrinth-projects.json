@@ -26,6 +26,12 @@
       ]
     },
     {
+      "module": "MaliksPerms",
+      "slug": "maliks-perms",
+      "jar": "maliks-perms/build/libs/MaliksPerms-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
       "module": "MaliksModeration",
       "slug": "maliks-moderation",
       "jar": "maliks-moderation/build/libs/MaliksModeration-{version}.jar",

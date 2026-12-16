@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Toiminto epäonnistui. Tarkista konsolista lisätiedot.</red>
+  reloaded: <prefix><green>MaliksPerms-asetukset ja käyttöoikeudet ladattu uudelleen.</green>
+  node:
+    added: <prefix><green><white><node></white> = <white><value></white> asetettu ryhmälle <white><group></white>.</green>
+    removed: <prefix><green><white><node></white> poistettu ryhmältä <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> luotu: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> on jo olemassa: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Tuntematon <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> poistettu: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Ryhmä päivitetty: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> perii nyt ryhmältä <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> ei enää peri ryhmältä <white><parent></white>.</green>
+    cycle: <prefix><red>Tämä perintä aiheuttaisi kierteen tai on jo olemassa.</red>
+    info-header: '<prefix><gray>Ryhmä <white><group></white> <dark_gray>(paino <white><weight></white>, etuliite: <white><prefix></white>, jälkiliite: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>perii</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Ei mitään näytettävää.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> lisätty ryhmään <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> poistettu ryhmästä <white><group></white>.</green>
+    primary: <prefix><green><white><player></white> ensisijainen ryhmä on nyt <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> ylennettiin ryhmään <white><group></white> polulla <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> alennettiin ryhmästä <white><group></white> polulla <white><track></white>.</green>
+    no-track: <prefix><yellow><player> ei voi muuttaa enää polulla <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Pelaaja <white><player></white> <dark_gray>(ensisijainen: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>ryhmä</gray> <white><group></white>
+  track:
+    added: <prefix><green>Ryhmä <white><group></white> lisätty polulle <white><track></white>.</green>
+    removed: <prefix><green>Ryhmä <white><group></white> poistettu polulta <white><track></white>.</green>
+    list-header: <prefix><gray>Polku <white><track></white>:</gray>
+    empty: <prefix><yellow>Tällä polulla ei ole vielä ryhmiä.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Käyttöoikeusryhmät:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(paino <white><weight></white>, etuliite: <white><prefix></white>, jälkiliite: <white><suffix></white>, vanhemmat: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Käyttöoikeusryhmiä ei ole vielä.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms ei ole asennettu.</red>
+    started: <prefix><yellow>Tuodaan ryhmiä ja pelaajia LuckPermsistä...</yellow>
+    done: <prefix><green>Tuotiin <white><groups></white> ryhmää ja <white><users></white> pelaajaa LuckPermsistä.</green>
+    failed: <prefix><red>LuckPerms-tuonti epäonnistui. Tarkista konsolista lisätiedot.</red>

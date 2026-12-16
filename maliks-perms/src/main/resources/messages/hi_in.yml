@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>कार्रवाई विफल रही। विवरण के लिए कंसोल देखें।</red>
+  reloaded: <prefix><green>MaliksPerms कॉन्फ़िगरेशन और अनुमतियाँ पुनः लोड हो गईं।</green>
+  node:
+    added: <prefix><green><white><group></white> के लिए <white><node></white> = <white><value></white> सेट किया गया।</green>
+    removed: <prefix><green><white><group></white> से <white><node></white> हटाया गया।</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> बनाया गया: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> पहले से मौजूद है: <white><name></white>.</yellow>'
+    missing: '<prefix><red>अज्ञात <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> हटाया गया: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>समूह अपडेट किया गया: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> अब <white><parent></white> से विरासत में लेता है।</green>
+    uninherited: <prefix><green><white><group></white> अब <white><parent></white> से विरासत में नहीं लेता।</green>
+    cycle: <prefix><red>यह विरासत चक्र बनाएगी या पहले से मौजूद है।</red>
+    info-header: '<prefix><gray>समूह <white><group></white> <dark_gray>(भार <white><weight></white>, उपसर्ग: <white><prefix></white>, प्रत्यय: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>विरासत</gray> <white><parent></white>
+    info-empty: <prefix><yellow>दिखाने के लिए कुछ नहीं है।</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> को समूह <white><group></white> में जोड़ा गया।</green>
+    removed-group: <prefix><green><white><player></white> को समूह <white><group></white> से हटाया गया।</green>
+    primary: <prefix><green><white><player></white> का प्राथमिक समूह अब <white><group></white> है।</green>
+    promoted: <prefix><green><white><player></white> को ट्रैक <white><track></white> पर <white><group></white> पर पदोन्नत किया गया।</green>
+    demoted: <prefix><green><white><player></white> को ट्रैक <white><track></white> पर <white><group></white> से पदावनत किया गया।</green>
+    no-track: <prefix><yellow><player> को ट्रैक <white><track></white> पर और नहीं बदला जा सकता।</yellow>
+    info-header: '<prefix><gray>खिलाड़ी <white><player></white> <dark_gray>(प्राथमिक: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>समूह</gray> <white><group></white>
+  track:
+    added: <prefix><green>समूह <white><group></white> को ट्रैक <white><track></white> में जोड़ा गया।</green>
+    removed: <prefix><green>समूह <white><group></white> को ट्रैक <white><track></white> से हटाया गया।</green>
+    list-header: <prefix><gray>ट्रैक <white><track></white>:</gray>
+    empty: <prefix><yellow>इस ट्रैक में अभी कोई समूह नहीं है।</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>अनुमति समूह:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(भार <white><weight></white>, उपसर्ग: <white><prefix></white>, प्रत्यय: <white><suffix></white>, मूल: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>अभी कोई अनुमति समूह मौजूद नहीं है।</yellow>
+  import:
+    missing: <prefix><red>LuckPerms इंस्टॉल नहीं है।</red>
+    started: <prefix><yellow>LuckPerms से समूह और खिलाड़ी आयात किए जा रहे हैं...</yellow>
+    done: <prefix><green>LuckPerms से <white><groups></white> समूह और <white><users></white> खिलाड़ी आयात किए गए।</green>
+    failed: <prefix><red>LuckPerms आयात विफल रहा। विवरण के लिए कंसोल देखें।</red>

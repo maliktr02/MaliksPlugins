@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>İşlem başarısız oldu. Ayrıntılar için konsola bakın.</red>
+  reloaded: <prefix><green>MaliksPerms yapılandırması ve izinler yeniden yüklendi.</green>
+  node:
+    added: <prefix><green><white><group></white> için <white><node></white> = <white><value></white> ayarlandı.</green>
+    removed: <prefix><green><white><node></white> düğümü <white><group></white> üzerinden kaldırıldı.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> oluşturuldu: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> zaten mevcut: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Bilinmeyen <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> silindi: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Grup güncellendi: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> artık <white><parent></white> grubundan kalıtım alıyor.</green>
+    uninherited: <prefix><green><white><group></white> artık <white><parent></white> grubundan kalıtım almıyor.</green>
+    cycle: <prefix><red>Bu kalıtım döngü oluşturur veya zaten mevcut.</red>
+    info-header: '<prefix><gray>Grup <white><group></white> <dark_gray>(ağırlık <white><weight></white>, önek: <white><prefix></white>, sonek: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>kalıtım</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Gösterilecek bir şey yok.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> oyuncusu <white><group></white> grubuna eklendi.</green>
+    removed-group: <prefix><green><white><player></white> oyuncusu <white><group></white> grubundan çıkarıldı.</green>
+    primary: <prefix><green><white><player></white> oyuncusunun birincil grubu artık <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> oyuncusu <white><track></white> hattında <white><group></white> grubuna terfi ettirildi.</green>
+    demoted: <prefix><green><white><player></white> oyuncusu <white><track></white> hattında <white><group></white> grubundan indirildi.</green>
+    no-track: <prefix><yellow><player> oyuncusu <white><track></white> hattında daha fazla değiştirilemez.</yellow>
+    info-header: '<prefix><gray>Oyuncu <white><player></white> <dark_gray>(birincil: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>grup</gray> <white><group></white>
+  track:
+    added: <prefix><green><white><group></white> grubu <white><track></white> hattına eklendi.</green>
+    removed: <prefix><green><white><group></white> grubu <white><track></white> hattından kaldırıldı.</green>
+    list-header: <prefix><gray>Hat <white><track></white>:</gray>
+    empty: <prefix><yellow>Bu hatta henüz grup yok.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>İzin grupları:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(ağırlık <white><weight></white>, önek: <white><prefix></white>, sonek: <white><suffix></white>, üst gruplar: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Henüz izin grubu yok.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms yüklü değil.</red>
+    started: <prefix><yellow>LuckPerms grupları ve oyuncuları içe aktarılıyor...</yellow>
+    done: <prefix><green>LuckPerms üzerinden <white><groups></white> grup ve <white><users></white> oyuncu içe aktarıldı.</green>
+    failed: <prefix><red>LuckPerms içe aktarımı başarısız oldu. Ayrıntılar için konsola bakın.</red>

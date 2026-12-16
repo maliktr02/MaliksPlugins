@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Thao tác thất bại. Xem console để biết chi tiết.</red>
+  reloaded: <prefix><green>Đã tải lại cấu hình và quyền của MaliksPerms.</green>
+  node:
+    added: <prefix><green>Đã đặt <white><node></white> = <white><value></white> cho <white><group></white>.</green>
+    removed: <prefix><green>Đã xóa <white><node></white> khỏi <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green>Đã tạo <type>: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> đã tồn tại: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Không rõ <type>: <white><name></white></red>'
+    deleted: '<prefix><green>Đã xóa <type>: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Đã cập nhật nhóm: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> giờ kế thừa từ <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> không còn kế thừa từ <white><parent></white>.</green>
+    cycle: <prefix><red>Kế thừa đó sẽ tạo vòng lặp hoặc đã tồn tại.</red>
+    info-header: '<prefix><gray>Nhóm <white><group></white> <dark_gray>(trọng số <white><weight></white>, tiền tố: <white><prefix></white>, hậu tố: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>kế thừa từ</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Không có gì để hiển thị.</yellow>
+  user:
+    added-group: <prefix><green>Đã thêm <white><player></white> vào nhóm <white><group></white>.</green>
+    removed-group: <prefix><green>Đã xóa <white><player></white> khỏi nhóm <white><group></white>.</green>
+    primary: <prefix><green>Nhóm chính của <white><player></white> giờ là <white><group></white>.</green>
+    promoted: <prefix><green>Đã thăng cấp <white><player></white> lên <white><group></white> trên lộ trình <white><track></white>.</green>
+    demoted: <prefix><green>Đã giáng cấp <white><player></white> khỏi <white><group></white> trên lộ trình <white><track></white>.</green>
+    no-track: <prefix><yellow><player> không thể thay đổi thêm trên lộ trình <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Người chơi <white><player></white> <dark_gray>(chính: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>nhóm</gray> <white><group></white>
+  track:
+    added: <prefix><green>Đã thêm nhóm <white><group></white> vào lộ trình <white><track></white>.</green>
+    removed: <prefix><green>Đã xóa nhóm <white><group></white> khỏi lộ trình <white><track></white>.</green>
+    list-header: <prefix><gray>Lộ trình <white><track></white>:</gray>
+    empty: <prefix><yellow>Lộ trình này chưa có nhóm nào.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Các nhóm quyền:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(trọng số <white><weight></white>, tiền tố: <white><prefix></white>, hậu tố: <white><suffix></white>, nhóm cha: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Chưa có nhóm quyền nào.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms chưa được cài đặt.</red>
+    started: <prefix><yellow>Đang nhập nhóm và người chơi từ LuckPerms...</yellow>
+    done: <prefix><green>Đã nhập <white><groups></white> nhóm và <white><users></white> người chơi từ LuckPerms.</green>
+    failed: <prefix><red>Nhập từ LuckPerms thất bại. Xem console để biết chi tiết.</red>

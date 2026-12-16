@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>A művelet nem sikerült. A részletekért nézd meg a konzolt.</red>
+  reloaded: <prefix><green>A MaliksPerms beállításai és jogosultságai újratöltve.</green>
+  node:
+    added: '<prefix><green><white><group></white> részére beállítva: <white><node></white> = <white><value></white>.</green>'
+    removed: '<prefix><green><white><node></white> eltávolítva innen: <white><group></white>.</green>'
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> létrehozva: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> már létezik: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Ismeretlen <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> törölve: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Csoport frissítve: <white><group></white>.</green>'
+    inherited: '<prefix><green><white><group></white> mostantól örököl ettől: <white><parent></white>.</green>'
+    uninherited: '<prefix><green><white><group></white> már nem örököl ettől: <white><parent></white>.</green>'
+    cycle: <prefix><red>Ez az öröklés ciklust hozna létre, vagy már létezik.</red>
+    info-header: '<prefix><gray>Csoport <white><group></white> <dark_gray>(súly <white><weight></white>, előtag: <white><prefix></white>, utótag: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>örököl</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Nincs mit megjeleníteni.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> hozzáadva a(z) <white><group></white> csoporthoz.</green>
+    removed-group: <prefix><green><white><player></white> eltávolítva a(z) <white><group></white> csoportból.</green>
+    primary: <prefix><green><white><player></white> elsődleges csoportja mostantól <white><group></white>.</green>
+    promoted: '<prefix><green><white><player></white> előléptetve erre: <white><group></white> a(z) <white><track></white> sávon.</green>'
+    demoted: '<prefix><green><white><player></white> lefokozva erről: <white><group></white> a(z) <white><track></white> sávon.</green>'
+    no-track: <prefix><yellow><player> a(z) <white><track></white> sávon nem módosítható tovább.</yellow>
+    info-header: '<prefix><gray>Játékos <white><player></white> <dark_gray>(elsődleges: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>csoport</gray> <white><group></white>
+  track:
+    added: <prefix><green><white><group></white> csoport hozzáadva a(z) <white><track></white> sávhoz.</green>
+    removed: <prefix><green><white><group></white> csoport eltávolítva a(z) <white><track></white> sávról.</green>
+    list-header: <prefix><gray>Sáv <white><track></white>:</gray>
+    empty: <prefix><yellow>Ennek a sávnak még nincsenek csoportjai.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Jogosultsági csoportok:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(súly <white><weight></white>, előtag: <white><prefix></white>, utótag: <white><suffix></white>, szülők: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Még nem léteznek jogosultsági csoportok.</yellow>
+  import:
+    missing: <prefix><red>A LuckPerms nincs telepítve.</red>
+    started: <prefix><yellow>Csoportok és játékosok importálása a LuckPerms-ből...</yellow>
+    done: <prefix><green><white><groups></white> csoport és <white><users></white> játékos importálva a LuckPerms-ből.</green>
+    failed: <prefix><red>A LuckPerms importálás nem sikerült. A részletekért nézd meg a konzolt.</red>

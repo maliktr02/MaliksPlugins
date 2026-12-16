@@ -1,0 +1,44 @@
+perms:
+  failed: <prefix><red>Radnja nije uspjela. Provjerite konzolu za detalje.</red>
+  reloaded: <prefix><green>Konfiguracija i dozvole MaliksPerms su ponovno učitane.</green>
+  node:
+    added: <prefix><green>Postavljeno <white><node></white> = <white><value></white> za <white><group></white>.</green>
+    removed: <prefix><green>Uklonjeno <white><node></white> iz <white><group></white>.</green>
+    line: <dark_gray> • </dark_gray><white><node></white> <gray>=</gray> <green><value></green> <dark_gray><context></dark_gray>
+  entry:
+    created: '<prefix><green><type> stvoren: <white><name></white>.</green>'
+    exists: '<prefix><yellow><type> već postoji: <white><name></white>.</yellow>'
+    missing: '<prefix><red>Nepoznat <type>: <white><name></white></red>'
+    deleted: '<prefix><green><type> obrisan: <white><name></white>.</green>'
+  group:
+    updated: '<prefix><green>Grupa ažurirana: <white><group></white>.</green>'
+    inherited: <prefix><green><white><group></white> sada nasljeđuje od <white><parent></white>.</green>
+    uninherited: <prefix><green><white><group></white> više ne nasljeđuje od <white><parent></white>.</green>
+    cycle: <prefix><red>To nasljeđivanje bi stvorilo ciklus ili već postoji.</red>
+    info-header: '<prefix><gray>Grupa <white><group></white> <dark_gray>(težina <white><weight></white>, prefiks: <white><prefix></white>, sufiks: <white><suffix></white>)</dark_gray></gray>'
+    info-parent: <dark_gray> • </dark_gray><gray>nasljeđuje od</gray> <white><parent></white>
+    info-empty: <prefix><yellow>Nema što za prikazati.</yellow>
+  user:
+    added-group: <prefix><green><white><player></white> dodan u grupu <white><group></white>.</green>
+    removed-group: <prefix><green><white><player></white> uklonjen iz grupe <white><group></white>.</green>
+    primary: <prefix><green>Primarna grupa igrača <white><player></white> sada je <white><group></white>.</green>
+    promoted: <prefix><green><white><player></white> unaprijeđen na <white><group></white> na stazi <white><track></white>.</green>
+    demoted: <prefix><green><white><player></white> degradiran s <white><group></white> na stazi <white><track></white>.</green>
+    no-track: <prefix><yellow><player> se više ne može mijenjati na stazi <white><track></white>.</yellow>
+    info-header: '<prefix><gray>Igrač <white><player></white> <dark_gray>(primarna: <white><group></white>)</dark_gray></gray>'
+    info-group: <dark_gray> • </dark_gray><gray>grupa</gray> <white><group></white>
+  track:
+    added: <prefix><green>Grupa <white><group></white> dodana na stazu <white><track></white>.</green>
+    removed: <prefix><green>Grupa <white><group></white> uklonjena sa staze <white><track></white>.</green>
+    list-header: <prefix><gray>Staza <white><track></white>:</gray>
+    empty: <prefix><yellow>Ova staza još nema grupa.</yellow>
+    line: <dark_gray> • </dark_gray><white><group></white>
+  list:
+    header: <prefix><gray>Grupe dozvola:</gray>
+    line: '<dark_gray> • </dark_gray><white><group></white> <dark_gray>(težina <white><weight></white>, prefiks: <white><prefix></white>, sufiks: <white><suffix></white>, roditelji: <white><parents></white>)</dark_gray>'
+    empty: <prefix><yellow>Još nema grupa dozvola.</yellow>
+  import:
+    missing: <prefix><red>LuckPerms nije instaliran.</red>
+    started: <prefix><yellow>Uvozim grupe i igrače iz LuckPerms...</yellow>
+    done: <prefix><green>Uvezeno <white><groups></white> grupa i <white><users></white> igrača iz LuckPerms.</green>
+    failed: <prefix><red>Uvoz iz LuckPerms nije uspio. Provjerite konzolu za detalje.</red>

@@ -1,0 +1,21 @@
+name: MaliksPerms
+version: '@version@'
+main: dev.maliks.perms.MaliksPermsPlugin
+api-version: '1.21'
+description: Standalone permissions with groups, inheritance, contexts, tracks, Vault and PlaceholderAPI.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [Vault, PlaceholderAPI, LuckPerms]
+folia-supported: true
+
+commands:
+  perms:
+    description: Permissions administration command.
+    usage: /perms <user|group|track|list|import|reload> ...
+    aliases: [mlksperms]
+
+permissions:
+  maliks.perms.admin:
+    description: Manage users, groups, tracks and imports.
+    default: op
