@@ -1,0 +1,35 @@
+name: MaliksKits
+version: '@version@'
+main: dev.maliks.kits.MaliksKitsPlugin
+api-version: '1.21'
+description: Configurable kits with cooldowns, permission tiers, preview menus and shared storage for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  kit:
+    description: Claims a kit or lists the available kits.
+    usage: /kit [name]
+  kits:
+    description: Opens the kit preview menu.
+    usage: /kits
+  kitadmin:
+    description: MaliksKits administration command.
+    usage: /kitadmin <reload|reset <player> [kit]>
+    permission: maliks.kits.admin
+
+permissions:
+  maliks.kits.use:
+    description: Claim kits with /kit.
+    default: true
+  maliks.kits.menu:
+    description: Open the kit preview menu with /kits.
+    default: true
+  maliks.kits.cooldown.bypass:
+    description: Skip kit cooldowns.
+    default: op
+  maliks.kits.admin:
+    description: Access to /kitadmin.
+    default: op

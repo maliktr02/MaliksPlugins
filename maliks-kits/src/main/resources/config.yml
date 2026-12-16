@@ -1,0 +1,95 @@
+# MaliksKits configuration
+
+config-version: 1
+
+# Cooldown in seconds for kits that do not set cooldown-seconds themselves.
+default-cooldown-seconds: 3600
+
+# Cooldown permission tiers. Each key is a permission suffix:
+# maliks.kits.cooldown.<suffix> multiplies the kit cooldown by the value.
+# A player's lowest multiplier wins. Values are clamped to 0.0-1.0.
+# Players with maliks.kits.cooldown.bypass skip cooldowns entirely.
+cooldowns:
+  tiers:
+    vip: 0.5
+    elite: 0.25
+
+# Kits are keyed by their lowercase id (a-z, 0-9, _ and -).
+# Each kit supports:
+#   display-name        MiniMessage name shown in /kits and chat
+#   icon                material shown in the /kits menu
+#   cooldown-seconds    seconds between claims; 0 disables the cooldown,
+#                       omit the key to use default-cooldown-seconds
+#   permission          extra permission node required to claim; '' means none
+#   one-time            true records the kit in Core's claim ledger so each
+#                       player can claim it only once
+#   items               list of { material, amount, name, lore, enchantments }
+#   commands            console commands run on claim; <player>, <uuid> and
+#                       <kit> are replaced
+#   messages            MiniMessage lines sent to the player on claim
+kits:
+  starter:
+    display-name: '<green>Starter Kit</green>'
+    icon: CHEST
+    cooldown-seconds: 86400
+    permission: ''
+    one-time: false
+    items:
+      - material: STONE_SWORD
+        amount: 1
+      - material: STONE_PICKAXE
+        amount: 1
+      - material: STONE_AXE
+        amount: 1
+      - material: BREAD
+        amount: 16
+      - material: OAK_LOG
+        amount: 8
+    commands: []
+    messages:
+      - '<green>Enjoy your starter kit!</green>'
+
+  pvp:
+    display-name: '<red>PvP Kit</red>'
+    icon: IRON_SWORD
+    cooldown-seconds: 3600
+    permission: 'maliks.kits.pvp'
+    one-time: false
+    items:
+      - material: IRON_SWORD
+        amount: 1
+        name: '<aqua>Arena Blade</aqua>'
+        enchantments:
+          sharpness: 1
+      - material: IRON_CHESTPLATE
+        amount: 1
+        enchantments:
+          protection: 1
+      - material: GOLDEN_APPLE
+        amount: 3
+    commands: []
+    messages:
+      - '<green>Your PvP kit is ready. Good luck!</green>'
+
+  vip:
+    display-name: '<gold>VIP Kit</gold>'
+    icon: DIAMOND
+    cooldown-seconds: 0
+    permission: 'maliks.kits.vip'
+    one-time: true
+    items:
+      - material: DIAMOND_SWORD
+        amount: 1
+        name: '<gradient:#5b8cff:#8f6bff>VIP Blade</gradient>'
+        enchantments:
+          sharpness: 2
+          unbreaking: 2
+      - material: DIAMOND_PICKAXE
+        amount: 1
+        enchantments:
+          efficiency: 2
+      - material: GOLDEN_APPLE
+        amount: 8
+    commands: []
+    messages:
+      - '<gold>Your one-time VIP kit has been unlocked!</gold>'
