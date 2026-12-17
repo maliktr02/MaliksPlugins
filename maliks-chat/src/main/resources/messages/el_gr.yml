@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>Χρήση: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>Τώρα μιλάς στο <white><channel></white>.</green>
+  unknown: <prefix><red>Δεν υπάρχει κανάλι με όνομα <white><channel></white>. Δες <white>/chat list</white>.</red>
+  no-permission: <prefix><red>Δεν μπορείς να μιλήσεις στο <white><channel></white>.</red>
+  list-header: <prefix><green>Κανάλια συνομιλίας:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: τρέχον
+  state-joined: ενεργό
+  state-locked: κλειδωμένο
+  player-only: <prefix><red>Μόνο οι παίκτες μπορούν να μπουν σε κανάλι; το reload δουλεύει από την κονσόλα.</red>
+  reloaded: <prefix><green>Το MaliksChat επαναφορτώθηκε.</green>

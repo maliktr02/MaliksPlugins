@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>Korištenje: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>Sada razgovarate u <white><channel></white>.</green>
+  unknown: <prefix><red>Nema kanala pod imenom <white><channel></white>. Pogledajte <white>/chat list</white>.</red>
+  no-permission: <prefix><red>Ne možete razgovarati u <white><channel></white>.</red>
+  list-header: <prefix><green>Chat kanali:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: trenutni
+  state-joined: član
+  state-locked: zaključan
+  player-only: <prefix><red>Samo igrači mogu ući u kanal; reload radi iz konzole.</red>
+  reloaded: <prefix><green>MaliksChat je ponovno učitan.</green>

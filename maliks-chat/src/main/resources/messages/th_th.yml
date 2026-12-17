@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>การใช้งาน: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>ตอนนี้คุณคุยอยู่ใน <white><channel></white></green>
+  unknown: <prefix><red>ไม่มีชื่อแชนแนล <white><channel></white> ดู <white>/chat list</white></red>
+  no-permission: <prefix><red>คุณคุยใน <white><channel></white> ไม่ได้</red>
+  list-header: <prefix><green>แชนแนลแชท:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: ปัจจุบัน
+  state-joined: เข้าร่วม
+  state-locked: ล็อก
+  player-only: <prefix><red>ผู้เล่นเท่านั้นที่เข้าร่วมแชนแนลได้ reload ใช้ได้จากคอนโซล</red>
+  reloaded: <prefix><green>โหลด MaliksChat ใหม่แล้ว</green>

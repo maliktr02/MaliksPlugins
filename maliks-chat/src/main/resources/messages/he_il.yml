@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>שימוש: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>מעכשיו אתה מדבר ב־<white><channel></white>.</green>
+  unknown: <prefix><red>אין ערוץ בשם <white><channel></white>. ראה <white>/chat list</white>.</red>
+  no-permission: <prefix><red>אי אפשר לדבר ב־<white><channel></white>.</red>
+  list-header: <prefix><green>ערוצי צ'אט:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: נוכחי
+  state-joined: מצטרף
+  state-locked: נעול
+  player-only: <prefix><red>רק שחקנים יכולים להצטרף לערוץ; reload עובד מהקונסולה.</red>
+  reloaded: <prefix><green>MaliksChat נטען מחדש.</green>

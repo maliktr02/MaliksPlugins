@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>Použití: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>Nyní mluvíš v <white><channel></white>.</green>
+  unknown: <prefix><red>Žádný kanál jménem <white><channel></white>. Viz <white>/chat list</white>.</red>
+  no-permission: <prefix><red>V <white><channel></white> mluvit nemůžeš.</red>
+  list-header: <prefix><green>Kanály chatu:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: současný
+  state-joined: připojeno
+  state-locked: zamčeno
+  player-only: <prefix><red>Do kanálu se mohou připojit pouze hráči; reload funguje z konzole.</red>
+  reloaded: <prefix><green>MaliksChat znovu načten.</green>

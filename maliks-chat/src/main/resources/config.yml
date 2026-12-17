@@ -1,0 +1,38 @@
+# MaliksChat — channels, per-group formats and mentions.
+# Delivery rewrites the vanilla chat event in place: no cancellation, no
+# duplicate listeners, and MaliksBridge's relay keeps seeing the final line.
+
+# Channel every player starts in, and the fallback when a stored or requested
+# channel no longer exists or the permission was revoked.
+default-channel: global
+
+# Channels are keyed by id; the id is lower case and the talk/listen
+# permission is maliks.chat.channel.<id>.
+channels:
+  global:
+    display: '<aqua>Global</aqua>'
+    format: '<prefix><suffix><white><player></white><dark_gray>:</dark_gray> <message>'
+    # 0 shows the line server-wide; any radius delivers only to players in the
+    # sender's world within that many blocks.
+    radius: 0
+    default: true
+    # Optional per-group overrides; the group is MaliksPerms' primary group,
+    # or "default" without MaliksPerms.
+    group-formats:
+      admin: '<red><player></red><dark_gray>:</dark_gray> <message>'
+  local:
+    display: '<green>Local</green>'
+    format: '<prefix><suffix><green><player></green><dark_gray>:</dark_gray> <message>'
+    radius: 64
+  staff:
+    display: '<red>Staff</red>'
+    format: '<dark_gray>(</dark_gray><red><channel></red><dark_gray>)</dark_gray> <prefix><suffix><white><player></white><dark_gray>:</dark_gray> <message>'
+    radius: 0
+
+# @Name mentions: the name must match an online player exactly (case
+# insensitive); the sender is never mentioned.
+mentions:
+  enabled: true
+  sound: entity.experience_orb.pickup
+  volume: 0.6
+  pitch: 1.4

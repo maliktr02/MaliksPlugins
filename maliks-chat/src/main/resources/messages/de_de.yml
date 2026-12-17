@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>Verwendung: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>Du sprichst jetzt in <white><channel></white>.</green>
+  unknown: <prefix><red>Kein Kanal namens <white><channel></white>. Siehe <white>/chat list</white>.</red>
+  no-permission: <prefix><red>Du kannst in <white><channel></white> nicht sprechen.</red>
+  list-header: <prefix><green>Chatkanäle:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: aktuell
+  state-joined: beitreten
+  state-locked: gesperrt
+  player-only: <prefix><red>Nur Spieler können einem Kanal beitreten; reload funktioniert in der Konsole.</red>
+  reloaded: <prefix><green>MaliksChat neu geladen.</green>

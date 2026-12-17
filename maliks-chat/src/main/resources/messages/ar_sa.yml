@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>الاستخدام: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>أنت الآن تتحدث في <white><channel></white>.</green>
+  unknown: <prefix><red>لا توجد قناة باسم <white><channel></white>. انظر إلى <white>/chat list</white>.</red>
+  no-permission: <prefix><red>لا يمكنك التحدث في <white><channel></white>.</red>
+  list-header: <prefix><green>قنوات الدردشة:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: الحالية
+  state-joined: منضم
+  state-locked: مقفلة
+  player-only: <prefix><red>اللاعبون فقط يمكنهم الانضمام إلى قناة؛ reload يعمل من الطرفية.</red>
+  reloaded: <prefix><green>تمت إعادة تحميل MaliksChat.</green>

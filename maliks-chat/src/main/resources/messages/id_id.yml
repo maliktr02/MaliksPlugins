@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>Penggunaan: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>Kamu sekarang berbicara di <white><channel></white>.</green>
+  unknown: <prefix><red>Tidak ada kanal bernama <white><channel></white>. Lihat <white>/chat list</white>.</red>
+  no-permission: <prefix><red>Kamu tidak dapat berbicara di <white><channel></white>.</red>
+  list-header: <prefix><green>Kanal chat:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: saat ini
+  state-joined: bergabung
+  state-locked: terkunci
+  player-only: <prefix><red>Hanya pemain yang dapat bergabung ke kanal; reload berfungsi dari konsol.</red>
+  reloaded: <prefix><green>MaliksChat dimuat ulang.</green>

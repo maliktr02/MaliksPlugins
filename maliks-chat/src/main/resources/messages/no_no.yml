@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>Bruk: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>Du snakker nå i <white><channel></white>.</green>
+  unknown: <prefix><red>Ingen kanal som heter <white><channel></white>. Se <white>/chat list</white>.</red>
+  no-permission: <prefix><red>Du kan ikke snakke i <white><channel></white>.</red>
+  list-header: <prefix><green>Chatkanaler:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: nåværende
+  state-joined: med
+  state-locked: låst
+  player-only: <prefix><red>Bare spillere kan bli med i en kanal; reload fungerer fra konsollet.</red>
+  reloaded: <prefix><green>MaliksChat er lastet inn på nytt.</green>

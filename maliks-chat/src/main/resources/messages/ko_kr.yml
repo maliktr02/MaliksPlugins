@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>사용법: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>이제 <white><channel></white>에서 대화합니다.</green>
+  unknown: <prefix><red><white><channel></white>라는 채널이 없습니다. <white>/chat list</white>를 보세요.</red>
+  no-permission: <prefix><red><white><channel></white>에서 대화할 수 없습니다.</red>
+  list-header: <prefix><green>채팅 채널:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: 현재
+  state-joined: 참여 중
+  state-locked: 잠김
+  player-only: <prefix><red>플레이어만 채널에 참여할 수 있습니다; reload는 콘솔에서 실행됩니다.</red>
+  reloaded: <prefix><green>MaliksChat을 다시 불러왔습니다.</green>

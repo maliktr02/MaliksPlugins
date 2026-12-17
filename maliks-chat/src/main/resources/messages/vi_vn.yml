@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>Cách dùng: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>Bạn đang trò chuyện trong <white><channel></white>.</green>
+  unknown: <prefix><red>Không có kênh nào tên <white><channel></white>. Xem <white>/chat list</white>.</red>
+  no-permission: <prefix><red>Bạn không thể trò chuyện trong <white><channel></white>.</red>
+  list-header: <prefix><green>Kênh trò chuyện:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: hiện tại
+  state-joined: đã tham gia
+  state-locked: bị khóa
+  player-only: <prefix><red>Chỉ người chơi mới tham gia kênh; reload chạy từ console.</red>
+  reloaded: <prefix><green>MaliksChat đã tải lại.</green>

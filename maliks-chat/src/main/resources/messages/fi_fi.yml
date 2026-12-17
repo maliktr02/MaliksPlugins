@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>Käyttö: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>Puhut nyt kanavalla <white><channel></white>.</green>
+  unknown: <prefix><red>Ei kanavaa nimeltä <white><channel></white>. Katso <white>/chat list</white>.</red>
+  no-permission: <prefix><red>Et voi puhua kanavalla <white><channel></white>.</red>
+  list-header: <prefix><green>Keskustelukanavat:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: nykyinen
+  state-joined: ' liittynyt'
+  state-locked: lukittu
+  player-only: <prefix><red>Vain pelaajat voivat liittyä kanavalle; reload toimii konsolista.</red>
+  reloaded: <prefix><green>MaliksChat ladattu uudelleen.</green>

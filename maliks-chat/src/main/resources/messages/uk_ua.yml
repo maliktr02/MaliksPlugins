@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>Використання: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>Тепер ви говорите у <white><channel></white>.</green>
+  unknown: <prefix><red>Немає каналу на ім'я <white><channel></white>. Дивіться <white>/chat list</white>.</red>
+  no-permission: <prefix><red>Ви не можете говорити у <white><channel></white>.</red>
+  list-header: <prefix><green>Канали чату:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: поточний
+  state-joined: учасник
+  state-locked: закрито
+  player-only: <prefix><red>До каналу можуть входити лише гравці; reload працює з консолі.</red>
+  reloaded: <prefix><green>MaliksChat перезавантажено.</green>

@@ -1,0 +1,12 @@
+chat:
+  usage: '<prefix><gray>使い方: <white>/chat <channel>|list|reload</white></gray>'
+  switched: <prefix><green>これから <white><channel></white> で話します。</green>
+  unknown: <prefix><red><white><channel></white> というチャンネルはありません。<white>/chat list</white> を見てください。</red>
+  no-permission: <prefix><red><white><channel></white> では話せません。</red>
+  list-header: <prefix><green>チャットチャンネル:</green>
+  list-entry: <prefix><gray>- <white><channel></white> · <yellow><state></yellow></gray>
+  state-current: 現在
+  state-joined: 参加中
+  state-locked: ロック中
+  player-only: <prefix><red>チャンネルに参加できるのはプレイヤーのみ; reload はコンソールから実行できます。</red>
+  reloaded: <prefix><green>MaliksChat を再読み込みしました。</green>

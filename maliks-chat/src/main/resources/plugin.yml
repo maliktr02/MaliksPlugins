@@ -1,0 +1,33 @@
+name: MaliksChat
+version: '@version@'
+main: dev.maliks.chat.MaliksChatPlugin
+api-version: '1.21'
+description: Channels, per-group chat formats and mentions for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  chat:
+    description: Switch chat channels and list them.
+    usage: /chat <channel|list|reload>
+    aliases: [channel]
+    permission: maliks.chat.use
+
+permissions:
+  maliks.chat.use:
+    description: Talk and switch channels.
+    default: true
+  maliks.chat.channel.global:
+    description: Talk and listen in the global channel.
+    default: true
+  maliks.chat.channel.local:
+    description: Talk and listen in the local channel.
+    default: true
+  maliks.chat.channel.staff:
+    description: Talk and listen in the staff channel.
+    default: op
+  maliks.chat.admin:
+    description: Reload MaliksChat.
+    default: op
