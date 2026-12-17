@@ -13,6 +13,7 @@ on:
       - 'maliks-audit/**'
       - 'maliks-tab/**'
       - 'maliks-shop/**'
+      - 'maliks-npc/**'
       - 'maliks-moderation/**'
       - 'maliks-opt/**'
       - 'maliks-ac/**'
@@ -87,10 +88,11 @@ jobs:
           audit_jar=$(find maliks-audit/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           tab_jar=$(find maliks-tab/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           shop_jar=$(find maliks-shop/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
+          npc_jar=$(find maliks-npc/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           moderation_jar=$(find maliks-moderation/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           opt_jar=$(find maliks-opt/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           ac_jar=$(find maliks-ac/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
-          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$perms_jar" && test -n "$teleport_jar" && test -n "$kits_jar" && test -n "$audit_jar" && test -n "$tab_jar" && test -n "$shop_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
+          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$perms_jar" && test -n "$teleport_jar" && test -n "$kits_jar" && test -n "$audit_jar" && test -n "$tab_jar" && test -n "$shop_jar" && test -n "$npc_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
           cp "$core_jar" smoke/plugins/MaliksCore.jar
           cp "$eco_jar" smoke/plugins/MaliksEco.jar
           cp "$rewards_jar" smoke/plugins/MaliksRewards.jar
@@ -100,6 +102,7 @@ jobs:
           cp "$audit_jar" smoke/plugins/MaliksAudit.jar
           cp "$tab_jar" smoke/plugins/MaliksTab.jar
           cp "$shop_jar" smoke/plugins/MaliksShop.jar
+          cp "$npc_jar" smoke/plugins/MaliksNpc.jar
           cp "$moderation_jar" smoke/plugins/MaliksModeration.jar
           cp "$opt_jar" smoke/plugins/MaliksOpt.jar
           cp "$ac_jar" smoke/plugins/MaliksAC.jar
@@ -156,6 +159,7 @@ jobs:
           docker exec "$CONTAINER" rcon-cli tab | tee out-tab.txt
           docker exec "$CONTAINER" rcon-cli shop | tee out-shop.txt
           docker exec "$CONTAINER" rcon-cli shopadmin | tee out-shopadmin.txt
+          docker exec "$CONTAINER" rcon-cli npc | tee out-npc.txt
           docker exec "$CONTAINER" rcon-cli mod | tee out-mod.txt
           docker exec "$CONTAINER" rcon-cli opt | tee out-opt.txt
           docker exec "$CONTAINER" rcon-cli opt status | tee out-opt-status.txt
@@ -170,6 +174,7 @@ jobs:
           grep -q 'MaliksAudit' out-modules.txt
           grep -q 'MaliksTab' out-modules.txt
           grep -q 'MaliksShop' out-modules.txt
+          grep -q 'MaliksNpc' out-modules.txt
           grep -q 'MaliksModeration' out-modules.txt
           grep -q 'MaliksOpt' out-modules.txt
           grep -q 'MaliksAC' out-modules.txt
@@ -184,6 +189,7 @@ jobs:
           grep -qi '/tab reload' out-tab.txt
           grep -qi '/shop \[category|sell\]' out-shop.txt
           grep -qi 'shopadmin reload' out-shopadmin.txt
+          grep -qi 'npc create <id>' out-npc.txt
           grep -qi 'Usage' out-mod.txt
           grep -qi 'Usage' out-opt.txt
           grep -qi 'Usage' out-ac.txt
@@ -201,6 +207,7 @@ jobs:
           grep -q 'MaliksAudit .*enabled' server.log
           grep -q 'MaliksTab .*enabled' server.log
           grep -q 'MaliksShop .*enabled' server.log
+          grep -q 'MaliksNpc .*enabled' server.log
           grep -q 'MaliksModeration .*enabled' server.log
           grep -q 'MaliksOpt .*enabled' server.log
           grep -q 'MaliksAC .*enabled' server.log
