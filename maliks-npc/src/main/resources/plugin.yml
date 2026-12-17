@@ -1,0 +1,23 @@
+name: MaliksNpc
+version: '@version@'
+main: dev.maliks.npc.MaliksNpcPlugin
+api-version: '1.21'
+description: Armour-stand NPCs with player-head skins and click actions for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  npc:
+    description: MaliksNpc administration command.
+    usage: /npc <create|remove|move|setname|skin|action|list|reload>
+    permission: maliks.npc.admin
+
+permissions:
+  maliks.npc.use:
+    description: Interact with NPCs.
+    default: true
+  maliks.npc.admin:
+    description: Access to /npc.
+    default: op

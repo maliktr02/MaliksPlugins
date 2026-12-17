@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS npc_npcs (
+    npc_id VARCHAR(32) PRIMARY KEY,
+    name   VARCHAR(128) NOT NULL,
+    skin   VARCHAR(16),
+    action VARCHAR(16) NOT NULL,
+    data   VARCHAR(512),
+    world  VARCHAR(64) NOT NULL,
+    x      DOUBLE NOT NULL,
+    y      DOUBLE NOT NULL,
+    z      DOUBLE NOT NULL,
+    yaw    DOUBLE NOT NULL DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

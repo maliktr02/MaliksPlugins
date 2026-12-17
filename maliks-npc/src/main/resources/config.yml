@@ -1,0 +1,15 @@
+# MaliksNpc configuration
+
+config-version: 1
+
+interaction:
+  # Which click triggers an NPC: any, left or right.
+  trigger: any
+  # Seconds a player must wait between two triggers of the same NPC.
+  cooldown-seconds: 1
+
+npc:
+  # Show the NPC name as a floating hologram.
+  hologram: true
+  # Give the armour stand arms; the head always shows with or without them.
+  arms: true
