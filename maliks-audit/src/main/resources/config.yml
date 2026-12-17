@@ -1,0 +1,42 @@
+# MaliksAudit configuration
+
+config-version: 1
+
+# Which events are recorded. The keys follow the /audit type names.
+# Events that other modules send through the Core AuditService contract obey
+# these toggles too; unknown custom events are always recorded.
+log:
+  block-break: true
+  block-place: true
+  chat: true
+  commands: true
+  # Opening chests, barrels, hoppers and shulker boxes generates a lot of
+  # rows; enable it only when you need it.
+  containers: false
+  deaths: true
+  sessions: true
+  teleports: true
+  game-modes: false
+  punishments: true
+  economy: false
+
+# Events are buffered in memory and written to the database in batches, so
+# recording never touches the main thread. When the queue is full (for example
+# while the database is down) the oldest events are dropped and a warning is
+# logged.
+queue-capacity: 20000
+flush-interval-seconds: 5
+batch-size: 250
+
+# Rows older than retention-days are removed by a background task that runs
+# every purge-interval-minutes. Set retention-days to 0 to keep everything.
+retention-days: 30
+purge-interval-minutes: 60
+
+query:
+  # Entries shown by /audit unless a limit is given.
+  default-limit: 15
+  # Largest limit a staff member may request.
+  max-limit: 100
+  # Entries shown by /audit block.
+  block-history-limit: 15

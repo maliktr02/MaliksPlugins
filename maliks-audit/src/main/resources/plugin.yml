@@ -1,0 +1,27 @@
+name: MaliksAudit
+version: '@version@'
+main: dev.maliks.audit.MaliksAuditPlugin
+api-version: '1.21'
+description: Block, command, chat and session history with /audit queries and retention purge for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  audit:
+    description: Searches the audit history of a player or a position.
+    usage: /audit <player> [type] [limit] | /audit block <x> <y> <z>
+    permission: maliks.audit.query
+  auditadmin:
+    description: MaliksAudit administration command.
+    usage: /auditadmin <reload|purge [days]>
+    permission: maliks.audit.admin
+
+permissions:
+  maliks.audit.query:
+    description: Search audit and block history with /audit.
+    default: op
+  maliks.audit.admin:
+    description: Access to /auditadmin.
+    default: op
