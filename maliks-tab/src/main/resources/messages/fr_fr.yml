@@ -1,0 +1,3 @@
+tab:
+  usage: '<prefix><gray>Utilisation : <white>/tab reload</white></gray>'
+  reloaded: <prefix><green>MaliksTab rechargé.</green>

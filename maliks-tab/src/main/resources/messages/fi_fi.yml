@@ -1,0 +1,3 @@
+tab:
+  usage: '<prefix><gray>Käyttö: <white>/tab reload</white></gray>'
+  reloaded: <prefix><green>MaliksTab ladattu uudelleen.</green>

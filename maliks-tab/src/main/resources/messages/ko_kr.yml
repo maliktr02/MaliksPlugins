@@ -1,0 +1,3 @@
+tab:
+  usage: '<prefix><gray>사용법: <white>/tab reload</white></gray>'
+  reloaded: <prefix><green>MaliksTab를 다시 불러왔습니다.</green>
