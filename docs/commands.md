@@ -1,0 +1,127 @@
+# Commands at a glance
+
+Every command of the suite on one page. Full command tables — subcommands, arguments, tab
+completion, permissions and examples — live on each module's page under [modules](modules).
+
+Player-facing commands need no permission unless noted; `admin` nodes are op-default and can be
+granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
+
+## MaliksCore ([docs](modules/core.md))
+
+| Command | Description |
+| --- | --- |
+| `/maliks version` | Suite version and loaded module list (alias `/mlks`) |
+| `/maliks modules` | Which modules are loaded, their versions and services |
+| `/maliks doctor` | Storage, Java, Folia and TPS diagnostics |
+| `/maliks reload` | Reload Core config and messages · `maliks.core.admin` |
+
+## MaliksEco ([docs](modules/eco.md))
+
+| Command | Description |
+| --- | --- |
+| `/balance [player]` | Show your or another player's balance |
+| `/pay <player> <amount>` | Transfer money |
+| `/baltop` | Top balances |
+| `/eco <give\|take\|set\|history> ...` | Administration · `maliks.eco.admin` |
+
+## MaliksRewards ([docs](modules/rewards.md))
+
+| Command | Description |
+| --- | --- |
+| `/rewards` | Chest menu of daily, condition and quest rewards |
+| `/redeem <code>` | Redeem a code |
+| `/rewardsadmin <grant\|revoke\|reset\|reload> ...` | Administration · `maliks.rewards.admin` |
+
+## MaliksPerms ([docs](modules/perms.md))
+
+| Command | Description |
+| --- | --- |
+| `/perms user <player> ...` | User nodes, groups and info (alias `/mlksperms`) |
+| `/perms group <group> ...` | Group nodes, inheritance, prefix/suffix |
+| `/perms track ...` | Promote/demote through ordered group tracks |
+| `/perms import luckperms` | One-command LuckPerms import |
+| `/perms reload` | Reload config, messages and snapshot · `maliks.perms.admin` |
+
+## MaliksTeleport ([docs](modules/teleport.md))
+
+| Command | Description |
+| --- | --- |
+| `/sethome [name]` · `/home [name]` · `/delhome <name>` | Personal homes |
+| `/homes` | Homes chest menu |
+| `/warp [name]` · `/warps` | Public warps and filtered menu |
+| `/tpa` · `/tpahere` · `/tpaccept` · `/tpdeny` | Teleport requests |
+| `/spawn` | World spawn with fallback |
+| `/rtp` | Safe random teleport |
+| `/warpadmin ...` · `/spawnadmin ...` | Administration · `maliks.teleport.admin` |
+
+## MaliksKits ([docs](modules/kits.md))
+
+| Command | Description |
+| --- | --- |
+| `/kit [name]` | List kits or claim one |
+| `/kits` | Preview chest menu |
+| `/kitadmin reset <player> [kit]` | Reset cooldowns and one-time claims · `maliks.kits.admin` |
+
+## MaliksAudit ([docs](modules/audit.md))
+
+| Command | Description |
+| --- | --- |
+| `/audit <player> [type] [limit]` | Search player history |
+| `/audit block <x> <y> <z>` | Block change history at a position |
+| `/auditadmin purge [days]` · `/auditadmin reload` | Retention and reload · `maliks.audit.admin` |
+
+## MaliksTab ([docs](modules/tab.md))
+
+| Command | Description |
+| --- | --- |
+| `/tab reload` | Reload config and refresh every tab list · `maliks.tab.admin` |
+
+## MaliksShop ([docs](modules/shop.md))
+
+| Command | Description |
+| --- | --- |
+| `/shop [category\|sell]` | Browse, buy and sell |
+| `/shopadmin reload\|reset\|prices reset` | Reload, reset limits, reset market · `maliks.shop.admin` |
+
+## MaliksNpc ([docs](modules/npc.md))
+
+| Command | Description |
+| --- | --- |
+| `/npc create <id> \| remove <id> \| move <id> \| setname <id> ...` | NPC management · `maliks.npc.admin` |
+| `/npc skin <id> [player] \| action <id> ... \| list \| reload` | Skins, click actions, listing |
+
+## MaliksBridge ([docs](modules/bridge.md))
+
+| Command | Description |
+| --- | --- |
+| `/bridge status` | DiscordSRV wiring and feed toggles · `maliks.bridge.admin` |
+| `/bridge test [text]` | Send a test line to Discord |
+| `/bridge reload` | Reload config and re-pick the forwarder |
+
+## MaliksModeration ([docs](modules/moderation.md))
+
+| Command | Description |
+| --- | --- |
+| `/ban` · `/tempban` · `/unban` | Bans |
+| `/mute` · `/tempmute` · `/unmute` | Mutes |
+| `/kick` · `/warn` · `/warnings` | Kicks and warnings |
+| `/history <player>` | Punishment history |
+| `/mod reload` | Reload config · `maliks.moderation.admin` |
+
+## MaliksOpt ([docs](modules/opt.md))
+
+| Command | Description |
+| --- | --- |
+| `/opt status` | Entity caps and diagnostics overview |
+| `/opt chunks [world]` | Per-chunk entity counts |
+| `/opt reload` | Reload config · `maliks.opt.admin` |
+
+## MaliksAC ([docs](modules/ac.md))
+
+| Command | Description |
+| --- | --- |
+| `/ac status` | Enabled checks and violation summary |
+| `/ac violations [player]` | Violation history |
+| `/ac reset [player]` | Clear violations · `maliks.ac.admin` |
+| `/ac alerts` | Toggle your own staff alerts |
+| `/ac reload` | Reload config · `maliks.ac.admin` |

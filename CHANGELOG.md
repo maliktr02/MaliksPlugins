@@ -7,6 +7,29 @@ All notable changes to this project are documented here. The format follows
 Because every module shares one version number, a release entry describes the suite as a whole and
 notes which module changed.
 
+## [Unreleased]
+
+### Added
+
+**Documentation**
+
+- `docs/commands.md` collects every suite command on one page; `docs/development.md` collects the
+  build, layout, CI and versioning guides. The README slims to an overview with links.
+- MkDocs Material site published to GitHub Pages from `docs/` on every `main` update.
+
+**CI**
+
+- `locales.yml` verifies every bundled locale file matches its `en_us` key set and MiniMessage
+  tag set (`scripts/verify-locales.py`).
+- `api-compat.yml` runs japicmp on the Core API against the latest release tag, so binary
+  incompatible public API changes fail the build.
+
+### Changed
+
+- README is now an overview: the per-module prose lives only on the module pages under
+  `docs/modules`, one page per module.
+
+
 ## [1.2.0] - 2026-12-17
 
 ### Added
