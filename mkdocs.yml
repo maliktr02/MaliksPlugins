@@ -63,6 +63,7 @@ nav:
       - MaliksStats: modules/stats.md
       - MaliksChat: modules/chat.md
       - MaliksScoreboard: modules/scoreboard.md
+      - MaliksAFK: modules/afk.md
       - MaliksBridge: modules/bridge.md
       - MaliksModeration: modules/moderation.md
       - MaliksOpt: modules/opt.md
@@ -82,6 +83,7 @@ nav:
       - maliks-stats.md: modrinth/maliks-stats.md
       - maliks-chat.md: modrinth/maliks-chat.md
       - maliks-scoreboard.md: modrinth/maliks-scoreboard.md
+      - maliks-afk.md: modrinth/maliks-afk.md
       - maliks-bridge.md: modrinth/maliks-bridge.md
       - maliks-moderation.md: modrinth/maliks-moderation.md
       - maliks-opt.md: modrinth/maliks-opt.md

@@ -57,6 +57,7 @@ jobs:
             maliks-stats/build/libs/MaliksStats-*.jar
             maliks-chat/build/libs/MaliksChat-*.jar
             maliks-scoreboard/build/libs/MaliksScoreboard-*.jar
+            maliks-afk/build/libs/MaliksAFK-*.jar
             maliks-bridge/build/libs/MaliksBridge-*.jar
             maliks-moderation/build/libs/MaliksModeration-*.jar
             maliks-opt/build/libs/MaliksOpt-*.jar

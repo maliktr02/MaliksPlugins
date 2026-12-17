@@ -5,7 +5,7 @@
 .DESCRIPTION
     Boots a real Paper server in a temporary directory, loads the MaliksCore,
     MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab,
-    MaliksShop, MaliksNpc, MaliksStats, MaliksChat, MaliksScoreboard, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC jars, runs a
+    MaliksShop, MaliksNpc, MaliksStats, MaliksChat, MaliksScoreboard, MaliksAFK, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC jars, runs a
     few commands over RCON and checks the console log for errors.
 
 .EXAMPLE
@@ -28,6 +28,7 @@ param(
     [string]$StatsJar = (Join-Path $PSScriptRoot '..\maliks-stats\build\libs\MaliksStats-1.2.0.jar'),
     [string]$ChatJar = (Join-Path $PSScriptRoot '..\maliks-chat\build\libs\MaliksChat-1.2.0.jar'),
     [string]$ScoreboardJar = (Join-Path $PSScriptRoot '..\maliks-scoreboard\build\libs\MaliksScoreboard-1.2.0.jar'),
+    [string]$AfkJar = (Join-Path $PSScriptRoot '..\maliks-afk\build\libs\MaliksAFK-1.2.0.jar'),
     [string]$BridgeJar = (Join-Path $PSScriptRoot '..\maliks-bridge\build\libs\MaliksBridge-1.2.0.jar'),
     [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.2.0.jar'),
     [string]$OptJar = (Join-Path $PSScriptRoot '..\maliks-opt\build\libs\MaliksOpt-1.2.0.jar'),
@@ -139,6 +140,9 @@ if (-not (Test-Path $ChatJar)) {
 if (-not (Test-Path $ScoreboardJar)) {
     throw "MaliksScoreboard jar not found: $ScoreboardJar (run ./gradlew build first)"
 }
+if (-not (Test-Path $AfkJar)) {
+    throw "MaliksAFK jar not found: $AfkJar (run ./gradlew build first)"
+}
 if (-not (Test-Path $BridgeJar)) {
     throw "MaliksBridge jar not found: $BridgeJar (run ./gradlew build first)"
 }
@@ -187,6 +191,7 @@ try {
     Copy-Item $StatsJar (Join-Path $workDir 'plugins\MaliksStats.jar') -Force
     Copy-Item $ChatJar (Join-Path $workDir 'plugins\MaliksChat.jar') -Force
     Copy-Item $ScoreboardJar (Join-Path $workDir 'plugins\MaliksScoreboard.jar') -Force
+    Copy-Item $AfkJar (Join-Path $workDir 'plugins\MaliksAFK.jar') -Force
     Copy-Item $BridgeJar (Join-Path $workDir 'plugins\MaliksBridge.jar') -Force
     Copy-Item $ModerationJar (Join-Path $workDir 'plugins\MaliksModeration.jar') -Force
     Copy-Item $OptJar (Join-Path $workDir 'plugins\MaliksOpt.jar') -Force
@@ -262,6 +267,7 @@ broadcast-rcon-to-ops=false
         'statsadmin',
         'chat list',
         'scoreboard slots',
+        'afk',
         'bridge',
         'mod',
         'opt',
@@ -299,7 +305,7 @@ Write-Step 'Checking the log'
 $log = Get-Content $logFile -Raw
 $problems = @()
 
-foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksKits', 'MaliksAudit', 'MaliksTab', 'MaliksShop', 'MaliksNpc', 'MaliksStats', 'MaliksChat', 'MaliksScoreboard', 'MaliksBridge', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
+foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksKits', 'MaliksAudit', 'MaliksTab', 'MaliksShop', 'MaliksNpc', 'MaliksStats', 'MaliksChat', 'MaliksScoreboard', 'MaliksAFK', 'MaliksBridge', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
     if ($log -notmatch "$plugin .* enabled") {
         $problems += "$plugin was not enabled."
     }
@@ -381,6 +387,9 @@ if ($joined -notmatch 'MaliksChat') {
 if ($joined -notmatch 'MaliksScoreboard') {
     $problems += 'RCON: /maliks modules did not list MaliksScoreboard.'
 }
+if ($joined -notmatch 'MaliksAFK') {
+    $problems += 'RCON: /maliks modules did not list MaliksAFK.'
+}
 if ($joined -notmatch 'MaliksBridge') {
     $problems += 'RCON: /maliks modules did not list MaliksBridge.'
 }
@@ -429,6 +438,9 @@ if ($joined -notmatch 'Chat channels') {
 if ($joined -notmatch 'Layout') {
     $problems += 'RCON: /scoreboard slots did not report the layout.'
 }
+if ($joined -notmatch '/afk <reload>') {
+    $problems += 'RCON: /afk did not print its usage.'
+}
 if ($joined -notmatch '/bridge status') {
     $problems += 'RCON: /bridge did not print its usage.'
 }
@@ -456,4 +468,4 @@ if ($problems.Count -gt 0) {
 }
 
 Write-Host ''
-Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab, MaliksShop, MaliksNpc, MaliksStats, MaliksChat, MaliksScoreboard, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green
+Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab, MaliksShop, MaliksNpc, MaliksStats, MaliksChat, MaliksScoreboard, MaliksAFK, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green

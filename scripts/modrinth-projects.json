@@ -99,6 +99,12 @@
       "dependencies": [{ "slug": "maliks-core", "type": "required" }]
     },
     {
+      "module": "MaliksAFK",
+      "slug": "maliks-afk",
+      "jar": "maliks-afk/build/libs/MaliksAFK-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
       "module": "MaliksBridge",
       "slug": "maliks-bridge",
       "jar": "maliks-bridge/build/libs/MaliksBridge-{version}.jar",

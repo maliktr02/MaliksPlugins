@@ -32,6 +32,7 @@ notes which module changed.
   slow values (`%balance%` via Vault, `%maliksstats_*%` via `StatsService`) are fetched
   asynchronously and painted from the last completed snapshot. `/scoreboard <toggle|slots|reload>`
   controls the sidebar without any database.
+- **MaliksAFK** — idle detection from movement (distance-thresholded), commands, chat, interaction and damage; transitions broadcast, ping the player with a configurable sound and pause/resume the MaliksStats playtime clock through `StatsService.setPlaytimePaused`. The Core API gains the `AfkService` contract (findOrNoop) so teleport and mail consumers can ask who is away; `/afk` toggles manually, `maliks.afk.bypass` exempts, and the module is config-only with in-memory state.
 
 **Documentation**
 

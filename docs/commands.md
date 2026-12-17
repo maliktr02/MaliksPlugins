@@ -114,6 +114,13 @@ granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
 | `/scoreboard slots` | Report the active layout, line count and refresh rate |
 | `/scoreboard reload` | Reload config and messages · `maliks.scoreboard.admin` |
 
+## MaliksAFK ([docs](modules/afk.md))
+
+| Command | Description |
+| --- | --- |
+| `/afk` | Toggle your away state |
+| `/afk reload` | Reload config and messages · `maliks.afk.admin` |
+
 ## MaliksBridge ([docs](modules/bridge.md))
 
 | Command | Description |
