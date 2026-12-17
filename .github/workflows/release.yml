@@ -51,6 +51,7 @@ jobs:
           cp maliks-kits/build/libs/MaliksKits-*.jar dist/
           cp maliks-audit/build/libs/MaliksAudit-*.jar dist/
           cp maliks-tab/build/libs/MaliksTab-*.jar dist/
+          cp maliks-shop/build/libs/MaliksShop-*.jar dist/
           cp maliks-moderation/build/libs/MaliksModeration-*.jar dist/
           cp maliks-opt/build/libs/MaliksOpt-*.jar dist/
           cp maliks-ac/build/libs/MaliksAC-*.jar dist/
@@ -73,6 +74,7 @@ jobs:
             dist/MaliksKits-*.jar
             dist/MaliksAudit-*.jar
             dist/MaliksTab-*.jar
+            dist/MaliksShop-*.jar
             dist/MaliksModeration-*.jar
             dist/MaliksOpt-*.jar
             dist/MaliksAC-*.jar

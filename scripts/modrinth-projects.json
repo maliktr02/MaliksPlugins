@@ -59,6 +59,16 @@
       ]
     },
     {
+      "module": "MaliksShop",
+      "slug": "maliks-shop",
+      "jar": "maliks-shop/build/libs/MaliksShop-{version}.jar",
+      "dependencies": [
+        { "slug": "maliks-core", "type": "required" },
+        { "slug": "maliks-eco", "type": "optional" },
+        { "slug": "maliks-audit", "type": "optional" }
+      ]
+    },
+    {
       "module": "MaliksModeration",
       "slug": "maliks-moderation",
       "jar": "maliks-moderation/build/libs/MaliksModeration-{version}.jar",

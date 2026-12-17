@@ -52,6 +52,7 @@ jobs:
             maliks-kits/build/libs/MaliksKits-*.jar
             maliks-audit/build/libs/MaliksAudit-*.jar
             maliks-tab/build/libs/MaliksTab-*.jar
+            maliks-shop/build/libs/MaliksShop-*.jar
             maliks-moderation/build/libs/MaliksModeration-*.jar
             maliks-opt/build/libs/MaliksOpt-*.jar
             maliks-ac/build/libs/MaliksAC-*.jar
