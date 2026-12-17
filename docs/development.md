@@ -1,8 +1,9 @@
 # Development guide
 
 How to build the suite, how the repository is laid out and how CI and releases work. Coding rules,
-commit conventions and the pull request checklist live in [CONTRIBUTING.md](../CONTRIBUTING.md);
-planned modules and the release policy live in [roadmap.md](roadmap.md).
+commit conventions and the pull request checklist live in
+[CONTRIBUTING.md](https://github.com/maliktr02/MaliksPlugins/blob/main/CONTRIBUTING.md); planned
+modules and the release policy live in [roadmap.md](roadmap.md).
 
 ## Building
 
@@ -112,4 +113,5 @@ against `en_us`. Literal command arguments and subcommands stay untranslated eve
 The whole suite shares a single SemVer version. A `v1.0.0` tag marks a set of mutually compatible
 module builds, and all modules are always released together. Feature waves move the minor version,
 fixes move the patch version, and breaking changes are reserved for a major release. See
-[CHANGELOG.md](../CHANGELOG.md) and [roadmap.md](roadmap.md).
+[CHANGELOG.md](https://github.com/maliktr02/MaliksPlugins/blob/main/CHANGELOG.md) and
+[roadmap.md](roadmap.md).

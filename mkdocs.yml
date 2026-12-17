@@ -1,0 +1,82 @@
+site_name: MaliksPlugins
+site_description: Modular, high-performance plugin suite for modern Paper servers.
+site_url: https://maliktr02.github.io/MaliksPlugins/
+repo_url: https://github.com/maliktr02/MaliksPlugins
+repo_name: maliktr02/MaliksPlugins
+copyright: MIT licensed
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: light blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue grey
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/maliktr02/MaliksPlugins
+
+nav:
+  - Home: index.md
+  - Commands: commands.md
+  - Development: development.md
+  - Roadmap: roadmap.md
+  - Modules:
+      - MaliksCore: modules/core.md
+      - MaliksEco: modules/eco.md
+      - MaliksRewards: modules/rewards.md
+      - MaliksPerms: modules/perms.md
+      - MaliksTeleport: modules/teleport.md
+      - MaliksKits: modules/kits.md
+      - MaliksAudit: modules/audit.md
+      - MaliksTab: modules/tab.md
+      - MaliksShop: modules/shop.md
+      - MaliksNpc: modules/npc.md
+      - MaliksBridge: modules/bridge.md
+      - MaliksModeration: modules/moderation.md
+      - MaliksOpt: modules/opt.md
+      - MaliksAC: modules/ac.md
+  - Modrinth copy:
+      - Publishing guide: modrinth/README.md
+      - maliks-core.md: modrinth/maliks-core.md
+      - maliks-eco.md: modrinth/maliks-eco.md
+      - maliks-rewards.md: modrinth/maliks-rewards.md
+      - maliks-perms.md: modrinth/maliks-perms.md
+      - maliks-teleport.md: modrinth/maliks-teleport.md
+      - maliks-kits.md: modrinth/maliks-kits.md
+      - maliks-audit.md: modrinth/maliks-audit.md
+      - maliks-tab.md: modrinth/maliks-tab.md
+      - maliks-shop.md: modrinth/maliks-shop.md
+      - maliks-npc.md: modrinth/maliks-npc.md
+      - maliks-bridge.md: modrinth/maliks-bridge.md
+      - maliks-moderation.md: modrinth/maliks-moderation.md
+      - maliks-opt.md: modrinth/maliks-opt.md
+      - maliks-ac.md: modrinth/maliks-ac.md
