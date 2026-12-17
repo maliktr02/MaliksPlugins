@@ -26,6 +26,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | [MaliksTeleport](docs/modules/teleport.md) | Homes, warps, TPA, spawn, safe random teleport with warmups, cooldowns and chest menus | 🚧 1.2.0 wave |
 | [MaliksKits](docs/modules/kits.md) | Configurable kits with shared cooldowns, permission tiers, one-time rewards and a preview menu | 🚧 1.2.0 wave |
 | [MaliksAudit](docs/modules/audit.md) | Block, chat, command, container and session history with `/audit` queries and retention purge | 🚧 1.2.0 wave |
+| [MaliksTab](docs/modules/tab.md) | Animated tab header/footer and group prefixes/suffixes via scoreboard teams, public APIs only | 🚧 1.2.0 wave |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
 | [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | ✅ v1.1 |
@@ -108,6 +109,17 @@ other at compile time; optional integrations are discovered at runtime through t
 - Retention purge by `retention-days` and `/auditadmin purge [days]`; other modules log through
   Core's `AuditService` contract without depending on this jar.
 
+### MaliksTab — a tab list without protocol hacks
+
+- Animated, per-viewer header/footer sent with Paper's player-list API: MiniMessage frames with
+  `%players%`, `%max_players%`, `%ping%`, `%world%` and `%tps%` placeholders.
+- Group prefixes and suffixes applied with scoreboard teams — no packets, no NMS — so sidebar
+  plugins keep their scoreboards and Minecraft updates can't break the module.
+- Groups follow the player's MaliksPerms primary group when installed and otherwise any
+  `maliks.tab.group.<id>` node; same-group players are listed as one block.
+- `/tab reload` refreshes config, messages and every open tab; teams are cleaned up on quit and
+  on disable.
+
 ### MaliksModeration — clear rules, recorded actions
 
 - Permanent and temporary bans, mutes and warnings, recorded kicks, revocation by name or id and
@@ -165,8 +177,8 @@ other at compile time; optional integrations are discovered at runtime through t
 
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
 2. Add the modules you want: `MaliksEco.jar`, `MaliksRewards.jar`, `MaliksPerms.jar`,
-   `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksAudit.jar`, `MaliksModeration.jar`,
-   `MaliksOpt.jar` and/or `MaliksAC.jar`.
+   `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksAudit.jar`, `MaliksTab.jar`,
+   `MaliksModeration.jar`, `MaliksOpt.jar` and/or `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 5. Run `/maliks modules` to see which modules loaded and registered their services.
@@ -191,6 +203,7 @@ managed through `/perms`.
 | `/sethome`, `/home`, `/homes`, `/warp`, `/warps`, `/tpa`, `/spawn`, `/rtp` | Teleport | Homes, warps, teleport requests, spawn and safe random teleport |
 | `/kit`, `/kits`, `/kitadmin` | Kits | Claim kits, preview the kit menu and manage cooldowns |
 | `/audit <player> [type] [limit]`, `/audit block <x> <y> <z>`, `/auditadmin ...` | Audit | Search audit and block history, reload, purge |
+| `/tab reload` | Tab | Reload tab configuration and refresh every player list |
 | `/ban`, `/mute`, `/warn`, `/history`, `/mod ...` | Moderation | Punishments and chat moderation |
 | `/opt status`, `/opt chunks`, `/opt reload` | Opt | Lag diagnostics and entity caps |
 | `/ac status`, `/ac violations`, `/ac alerts`, `/ac reload` | AC | Anti-cheat checks and staff alerts |
@@ -240,6 +253,7 @@ maliks-perms/build/libs/MaliksPerms-<version>.jar
 maliks-teleport/build/libs/MaliksTeleport-<version>.jar
 maliks-kits/build/libs/MaliksKits-<version>.jar
 maliks-audit/build/libs/MaliksAudit-<version>.jar
+maliks-tab/build/libs/MaliksTab-<version>.jar
 maliks-moderation/build/libs/MaliksModeration-<version>.jar
 maliks-opt/build/libs/MaliksOpt-<version>.jar
 maliks-ac/build/libs/MaliksAC-<version>.jar
@@ -274,6 +288,7 @@ maliks-perms/       Standalone permissions engine, Bukkit/Vault/PAPI bridges, Lu
 maliks-teleport/    Homes, warps, TPA, spawn, safe random teleport, chest menus
 maliks-kits/        Kits, cooldown tiers, one-time claims, preview menu
 maliks-audit/       Audit trail: block/chat/command/session history, queries, retention purge
+maliks-tab/         Tab header/footer animation, scoreboard-team group prefixes/suffixes
 maliks-moderation/  Punishments, chat filter, history commands
 maliks-opt/         Entity caps, hopper throttle, diagnostics command
 maliks-ac/          Reach, attack-rate, killaura and speed checks

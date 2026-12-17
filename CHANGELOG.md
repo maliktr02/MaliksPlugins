@@ -99,6 +99,23 @@ notes which module changed.
   PostgreSQL.
 - Bundled message files in all 31 locales; docs in `docs/modules/audit.md`.
 
+**MaliksTab**
+
+- Animated per-viewer player-list header and footer using Paper's
+  `sendPlayerListHeaderAndFooter` API: MiniMessage frames on independent
+  rotation timers with `%players%`, `%max_players%`, `%ping%`, `%world%` and
+  `%tps%` placeholders.
+- Group prefixes and suffixes applied with scoreboard teams on every viewer's
+  scoreboard, so same-group players list as one block without packets, NMS or
+  reflection; entries are cleaned up on quit and teams unregistered on
+  disable.
+- Group resolution prefers the MaliksPerms primary group through the Core
+  `PermsService` contract, falls back to `maliks.tab.group.<id>` permission
+  nodes and finally to the `default` group.
+- `/tab reload` to reload config and messages and refresh every tab instantly.
+- No storage: everything is rebuilt from `config.yml`; bundled message files in
+  all 31 locales; docs in `docs/modules/tab.md`.
+
 **MaliksCore (permissions API)**
 
 - `PermsService` read-only API contract in `dev.maliks.api.perms`, with `PermissionContext`,
