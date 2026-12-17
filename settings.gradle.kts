@@ -19,6 +19,9 @@ dependencyResolutionManagement {
         maven("https://repo.extendedclip.com/content/repositories/placeholderapi/") {
             name = "placeholderapi"
         }
+        maven("https://nexus.scarsz.me/content/groups/public/") {
+            name = "discordsrv"
+        }
     }
 }
 
@@ -36,6 +39,7 @@ include(":maliks-audit")
 include(":maliks-tab")
 include(":maliks-shop")
 include(":maliks-npc")
+include(":maliks-bridge")
 include(":maliks-moderation")
 include(":maliks-opt")
 include(":maliks-ac")
