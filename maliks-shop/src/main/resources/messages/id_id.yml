@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Penggunaan: <white>/shop [kategori|sell]</white></gray>'
+  unknown-category: '<prefix><red>Kategori tidak dikenal: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Tidak ada penyedia ekonomi; toko ditutup.</red>
+  bought: <prefix><green>Membeli <white><amount>x <item></white> seharga <white><price></white>.</green>
+  sold: <prefix><green>Menjual <white><amount>x <item></white> seharga <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> tidak dapat dibeli.</red>
+  cannot-sell: <prefix><red><white><item></white> tidak dapat dijual.</red>
+  not-enough-money: <prefix><red>Butuh <white><price></white> tetapi kamu hanya punya <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Inventarimu penuh; sisanya jatuh di kakimu.</yellow>
+  limit-reached: '<prefix><red>Batas <white><item></white> tercapai: <white><used></white>/<white><limit></white> periode ini.</red>'
+  no-sellables: <prefix><yellow>Kamu tidak punya sesuatu untuk dijual di toko ini.</yellow>
+  sell-locked: <prefix><red>Kamu tidak boleh menjual item.</red>
+  admin:
+    usage: '<prefix><gray>Penggunaan: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [item]</white> · <white>/shopadmin prices reset [item]</white></gray>'
+    reloaded: <prefix><green>MaliksShop dimuat ulang.</green>
+    unknown-item: '<prefix><red>Item tidak dikenal: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> harus daring.</red>
+    purchases-reset: <prefix><green>Penghitung pembelian <white><player></white> telah direset.</green>
+    prices-reset: <prefix><green>Penghitung pasar telah direset.</green>

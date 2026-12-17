@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Cách dùng: <white>/shop [danhmuc|sell]</white></gray>'
+  unknown-category: '<prefix><red>Danh mục không rõ: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Không có plugin kinh tế; cửa hàng đang đóng.</red>
+  bought: <prefix><green>Đã mua <white><amount>x <item></white> với giá <white><price></white>.</green>
+  sold: <prefix><green>Đã bán <white><amount>x <item></white> với giá <white><price></white>.</green>
+  cannot-buy: <prefix><red>Không thể mua <white><item></white>.</red>
+  cannot-sell: <prefix><red>Không thể bán <white><item></white>.</red>
+  not-enough-money: <prefix><red>Cần <white><price></white> nhưng bạn chỉ có <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Túi đồ đã đầy; phần còn lại rơi xuống chân bạn.</yellow>
+  limit-reached: '<prefix><red>Đã đạt giới hạn <white><item></white>: <white><used></white>/<white><limit></white> trong kỳ này.</red>'
+  no-sellables: <prefix><yellow>Bạn không có gì để bán ở cửa hàng này.</yellow>
+  sell-locked: <prefix><red>Bạn không được bán vật phẩm.</red>
+  admin:
+    usage: '<prefix><gray>Cách dùng: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [vatpham]</white> · <white>/shopadmin prices reset [vatpham]</white></gray>'
+    reloaded: <prefix><green>MaliksShop đã tải lại.</green>
+    unknown-item: '<prefix><red>Vật phẩm không rõ: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> phải trực tuyến.</red>
+    purchases-reset: <prefix><green>Đã đặt lại bộ đếm mua của <white><player></white>.</green>
+    prices-reset: <prefix><green>Đã đặt lại bộ đếm thị trường.</green>

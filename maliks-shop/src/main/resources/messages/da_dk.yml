@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Brug: <white>/shop [kategori|sell]</white></gray>'
+  unknown-category: '<prefix><red>Ukendt kategori: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Ingen økonomiudbyder er tilgængelig; butikken er lukket.</red>
+  bought: <prefix><green>Købte <white><amount>x <item></white> for <white><price></white>.</green>
+  sold: <prefix><green>Solgte <white><amount>x <item></white> for <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> kan ikke købes.</red>
+  cannot-sell: <prefix><red><white><item></white> kan ikke sælges.</red>
+  not-enough-money: <prefix><red>Du skal bruge <white><price></white>, men har kun <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Din behållning var full; resten faldt ved dine fødder.</yellow>
+  limit-reached: '<prefix><red>Grænse nået for <white><item></white>: <white><used></white>/<white><limit></white> denne periode.</red>'
+  no-sellables: <prefix><yellow>Du har intet at sælge i denne butik.</yellow>
+  sell-locked: <prefix><red>Du må ikke sælge genstande.</red>
+  admin:
+    usage: '<prefix><gray>Brug: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [genstand]</white> · <white>/shopadmin prices reset [genstand]</white></gray>'
+    reloaded: <prefix><green>MaliksShop er genindlæst.</green>
+    unknown-item: '<prefix><red>Ukendt genstand: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> skal være online.</red>
+    purchases-reset: <prefix><green>Købstællerne for <white><player></white> er nulstillet.</green>
+    prices-reset: <prefix><green>Markedstællerne er nulstillet.</green>

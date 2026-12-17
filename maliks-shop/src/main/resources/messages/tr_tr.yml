@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Kullanım: <white>/shop [kategori|sell]</white></gray>'
+  unknown-category: '<prefix><red>Bilinmeyen kategori: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Hiçbir ekonomi sağlayıcısı yok; mağaza kapalı.</red>
+  bought: <prefix><green><white><amount>x <item></white> için <white><price></white> ödeyerek aldın.</green>
+  sold: <prefix><green><white><amount>x <item></white> için <white><price></white> kazandın.</green>
+  cannot-buy: <prefix><red><white><item></white> satın alınamaz.</red>
+  cannot-sell: <prefix><red><white><item></white> satılamaz.</red>
+  not-enough-money: <prefix><red><white><price></white> gerekiyor ama yalnızca <white><balance></white> var.</red>
+  inventory-full: <prefix><yellow>Envanterin doluydu; kalanlar ayaklarının dibine atıldı.</yellow>
+  limit-reached: '<prefix><red><white><item></white> limiti doldu: bu dönem <white><used></white>/<white><limit></white>.</red>'
+  no-sellables: <prefix><yellow>Bu mağazadan satabileceğin bir şey yok.</yellow>
+  sell-locked: <prefix><red>Eşya satma iznin yok.</red>
+  admin:
+    usage: '<prefix><gray>Kullanım: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [eşya]</white> · <white>/shopadmin prices reset [eşya]</white></gray>'
+    reloaded: <prefix><green>MaliksShop yeniden yüklendi.</green>
+    unknown-item: '<prefix><red>Bilinmeyen eşya: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> çevrimiçi olmalı.</red>
+    purchases-reset: <prefix><green><white><player></white> için alım sayaçları sıfırlandı.</green>
+    prices-reset: <prefix><green>Piyasa sayaçları sıfırlandı.</green>

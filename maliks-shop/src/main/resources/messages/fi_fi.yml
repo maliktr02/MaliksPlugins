@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Käyttö: <white>/shop [kategoria|sell]</white></gray>'
+  unknown-category: '<prefix><red>Tuntematon kategoria: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Talouslaajennusta ei ole saatavilla; kauppa on suljettu.</red>
+  bought: <prefix><green>Ostettu <white><amount>x <item></white> hintaan <white><price></white>.</green>
+  sold: <prefix><green>Myyty <white><amount>x <item></white> hintaan <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> ei voi ostaa.</red>
+  cannot-sell: <prefix><red><white><item></white> ei voi myydä.</red>
+  not-enough-money: <prefix><red>Tarvitset <white><price></white> mutta sinulla on vain <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Reppusi oli täynnä; loput putosivat jalkoihisi.</yellow>
+  limit-reached: '<prefix><red>Raja saavutettu (<white><item></white>): <white><used></white>/<white><limit></white> tällä kaudella.</red>'
+  no-sellables: <prefix><yellow>Sinulla ei ole myytävää tässä kaupassa.</yellow>
+  sell-locked: <prefix><red>Et voi myydä esineitä.</red>
+  admin:
+    usage: '<prefix><gray>Käyttö: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [esine]</white> · <white>/shopadmin prices reset [esine]</white></gray>'
+    reloaded: <prefix><green>MaliksShop ladattu uudelleen.</green>
+    unknown-item: '<prefix><red>Tuntematon esine: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> on oltava paikalla.</red>
+    purchases-reset: <prefix><green>Pelaajan <white><player></white> ostolaskimet nollattu.</green>
+    prices-reset: <prefix><green>Markinalaskimet nollattu.</green>

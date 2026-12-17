@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>שימוש: <white>/shop [קטגוריה|sell]</white></gray>'
+  unknown-category: '<prefix><red>קטגוריה לא מוכרת: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>אין ספק כלכלה זמין; החנות סגורה.</red>
+  bought: <prefix><green>קנית <white><amount>x <item></white> תמורת <white><price></white>.</green>
+  sold: <prefix><green>מכרת <white><amount>x <item></white> תמורת <white><price></white>.</green>
+  cannot-buy: <prefix><red>אי אפשר לקנות את <white><item></white>.</red>
+  cannot-sell: <prefix><red>אי אפשר למכור את <white><item></white>.</red>
+  not-enough-money: <prefix><red>אתה צריך <white><price></white> אבל יש לך רק <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>התיק שלך היה מלא; השאר נפל לרגליך.</yellow>
+  limit-reached: '<prefix><red>הגעת למגבלה של <white><item></white>: <white><used></white>/<white><limit></white> בתקופה זו.</red>'
+  no-sellables: <prefix><yellow>אין לך מה למכור בחנות הזו.</yellow>
+  sell-locked: <prefix><red>אין לך רשות למכור פריטים.</red>
+  admin:
+    usage: '<prefix><gray>שימוש: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [פריט]</white> · <white>/shopadmin prices reset [פריט]</white></gray>'
+    reloaded: <prefix><green>MaliksShop נטען מחדש.</green>
+    unknown-item: '<prefix><red>פריט לא מוכר: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> חייב להיות מחובר.</red>
+    purchases-reset: <prefix><green>מוני הרכישות של <white><player></white> אופסו.</green>
+    prices-reset: <prefix><green>מוני השוק אופסו.</green>

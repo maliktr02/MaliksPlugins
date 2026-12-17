@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>使い方: <white>/shop [カテゴリ|sell]</white></gray>'
+  unknown-category: '<prefix><red>不明なカテゴリ: <white><category></white>。</red>'
+  economy-unavailable: <prefix><red>経済プラグインがありません。ショップは閉鎖中です。</red>
+  bought: <prefix><green><white><amount>x <item></white>を<white><price></white>で購入しました。</green>
+  sold: <prefix><green><white><amount>x <item></white>を<white><price></white>で売却しました。</green>
+  cannot-buy: <prefix><red><white><item></white>は購入できません。</red>
+  cannot-sell: <prefix><red><white><item></white>は売却できません。</red>
+  not-enough-money: <prefix><red><white><price></white>必要ですが、<white><balance></white>しかありません。</red>
+  inventory-full: <prefix><yellow>インベントリがいっぱいだったため、残り足元に落ちました。</yellow>
+  limit-reached: '<prefix><red><white><item></white>の上限に達しました: 今回の期間 <white><used></white>/<white><limit></white>。</red>'
+  no-sellables: <prefix><yellow>このショップで売却できるアイテムがありません。</yellow>
+  sell-locked: <prefix><red>アイテムを売却する権限がありません。</red>
+  admin:
+    usage: '<prefix><gray>使い方: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [アイテム]</white> · <white>/shopadmin prices reset [アイテム]</white></gray>'
+    reloaded: <prefix><green>MaliksShop を再読み込みしました。</green>
+    unknown-item: '<prefix><red>不明なアイテム: <white><item></white>。</red>'
+    player-offline: <prefix><red><white><player></white>はオンラインである必要があります。</red>
+    purchases-reset: <prefix><green><white><player></white>の購入回数カウンターをリセットしました。</green>
+    prices-reset: <prefix><green>市場カウンターをリセットしました。</green>

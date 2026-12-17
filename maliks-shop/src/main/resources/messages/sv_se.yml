@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Användning: <white>/shop [kategori|sell]</white></gray>'
+  unknown-category: '<prefix><red>Okänd kategori: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Ingen economy-leverantör är tillgänglig; butiken är stängd.</red>
+  bought: <prefix><green>Köpte <white><amount>x <item></white> för <white><price></white>.</green>
+  sold: <prefix><green>Sålde <white><amount>x <item></white> för <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> kan inte köpas.</red>
+  cannot-sell: <prefix><red><white><item></white> kan inte säljas.</red>
+  not-enough-money: <prefix><red>Du behöver <white><price></white> men har bara <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Ditt inventarie var fullt; resten föll vid dina fötter.</yellow>
+  limit-reached: '<prefix><red>Gräns nådd för <white><item></white>: <white><used></white>/<white><limit></white> denna period.</red>'
+  no-sellables: <prefix><yellow>Du har inget att sälja i denna butik.</yellow>
+  sell-locked: <prefix><red>Du får inte sälja föremål.</red>
+  admin:
+    usage: '<prefix><gray>Användning: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [foremal]</white> · <white>/shopadmin prices reset [foremal]</white></gray>'
+    reloaded: <prefix><green>MaliksShop har laddats om.</green>
+    unknown-item: '<prefix><red>Okänt föremål: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> måste vara online.</red>
+    purchases-reset: <prefix><green>Köpräknarna för <white><player></white> har återställts.</green>
+    prices-reset: <prefix><green>Marknadsräknarna har återställts.</green>

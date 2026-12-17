@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>الاستخدام: <white>/shop [فئة|sell]</white></gray>'
+  unknown-category: '<prefix><red>فئة غير معروفة: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>لا يوجد مزود اقتصاد؛ المتجر مغلق.</red>
+  bought: <prefix><green>اشتريت <white><amount>x <item></white> مقابل <white><price></white>.</green>
+  sold: <prefix><green>بعت <white><amount>x <item></white> مقابل <white><price></white>.</green>
+  cannot-buy: <prefix><red>لا يمكن شراء <white><item></white>.</red>
+  cannot-sell: <prefix><red>لا يمكن بيع <white><item></white>.</red>
+  not-enough-money: <prefix><red>تحتاج <white><price></white> لكن لديك <white><balance></white> فقط.</red>
+  inventory-full: <prefix><yellow>كانت حقيمتك ممتلئة؛ سقطت البقية عند قدميك.</yellow>
+  limit-reached: '<prefix><red>بلغت حد <white><item></white>: <white><used></white>/<white><limit></white> لهذه الفترة.</red>'
+  no-sellables: <prefix><yellow>ليس لديك ما تبيعه في هذا المتجر.</yellow>
+  sell-locked: <prefix><red>لا يمكنك بيع العناصر.</red>
+  admin:
+    usage: '<prefix><gray>الاستخدام: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [عنصر]</white> · <white>/shopadmin prices reset [عنصر]</white></gray>'
+    reloaded: <prefix><green>تمت إعادة تحميل MaliksShop.</green>
+    unknown-item: '<prefix><red>عنصر غير معروف: <white><item></white>.</red>'
+    player-offline: <prefix><red>يجب أن يكون <white><player></white> متصلاً.</red>
+    purchases-reset: <prefix><green>تمت إعادة ضبط عدادات شراء <white><player></white>.</green>
+    prices-reset: <prefix><green>تمت إعادة ضبط عدادات السوق.</green>

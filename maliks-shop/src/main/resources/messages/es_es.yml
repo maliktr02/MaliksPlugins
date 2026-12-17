@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Uso: <white>/shop [categoria|sell]</white></gray>'
+  unknown-category: '<prefix><red>Categoría desconocida: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>No hay ningún proveedor de economía; la tienda está cerrada.</red>
+  bought: <prefix><green>Compraste <white><amount>x <item></white> por <white><price></white>.</green>
+  sold: <prefix><green>Vendiste <white><amount>x <item></white> por <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> no se puede comprar.</red>
+  cannot-sell: <prefix><red><white><item></white> no se puede vender.</red>
+  not-enough-money: <prefix><red>Necesitas <white><price></white> pero solo tienes <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Tu inventario estaba lleno; lo que sobró cayó a tus pies.</yellow>
+  limit-reached: '<prefix><red>Límite alcanzado para <white><item></white>: <white><used></white>/<white><limit></white> este período.</red>'
+  no-sellables: <prefix><yellow>No tienes nada que vender en esta tienda.</yellow>
+  sell-locked: <prefix><red>No puedes vender objetos.</red>
+  admin:
+    usage: '<prefix><gray>Uso: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [objeto]</white> · <white>/shopadmin prices reset [objeto]</white></gray>'
+    reloaded: <prefix><green>MaliksShop recargado.</green>
+    unknown-item: '<prefix><red>Objeto desconocido: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> debe estar conectado.</red>
+    purchases-reset: <prefix><green>Se restablecieron los contadores de compras de <white><player></white>.</green>
+    prices-reset: <prefix><green>Los contadores del mercado se restablecieron.</green>

@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Korištenje: <white>/shop [kategorija|sell]</white></gray>'
+  unknown-category: '<prefix><red>Nepoznata kategorija: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Nema dostupnog ekonomskog providera; trgovina je zatvorena.</red>
+  bought: <prefix><green>Kupljeno <white><amount>x <item></white> za <white><price></white>.</green>
+  sold: <prefix><green>Prodano <white><amount>x <item></white> za <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> se ne može kupiti.</red>
+  cannot-sell: <prefix><red><white><item></white> se ne može prodati.</red>
+  not-enough-money: <prefix><red>Trebaš <white><price></white>, ali imaš samo <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Spremište ti je bilo puno; ostatak je pao do nogu.</yellow>
+  limit-reached: '<prefix><red>Dosegnut limit za <white><item></white>: <white><used></white>/<white><limit></white> u ovom razdoblju.</red>'
+  no-sellables: <prefix><yellow>Nemaš što prodati u ovoj trgovini.</yellow>
+  sell-locked: <prefix><red>Ne možeš prodavati predmete.</red>
+  admin:
+    usage: '<prefix><gray>Korištenje: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [predmet]</white> · <white>/shopadmin prices reset [predmet]</white></gray>'
+    reloaded: <prefix><green>MaliksShop je ponovno učitan.</green>
+    unknown-item: '<prefix><red>Nepoznat predmet: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> mora biti na mreži.</red>
+    purchases-reset: <prefix><green>Brojači kupnji igrača <white><player></white> su poništeni.</green>
+    prices-reset: <prefix><green>Brojači tržišta su poništeni.</green>

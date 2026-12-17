@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>การใช้งาน: <white>/shop [หมวด|sell]</white></gray>'
+  unknown-category: '<prefix><red>ไม่พบหมวดหมู่: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>ไม่มีปลั๊กอินเศรษฐกิจ ร้านจึงปิดอยู่</red>
+  bought: <prefix><green>ซื้อ <white><amount>x <item></white> ในราคา <white><price></white> แล้ว</green>
+  sold: <prefix><green>ขาย <white><amount>x <item></white> ได้ <white><price></white> แล้ว</green>
+  cannot-buy: <prefix><red>ซื้อ <white><item></white> ไม่ได้</red>
+  cannot-sell: <prefix><red>ขาย <white><item></white> ไม่ได้</red>
+  not-enough-money: <prefix><red>ต้องใช้อย่างน้อย <white><price></white> แต่คุณมีเพียง <white><balance></white></red>
+  inventory-full: <prefix><yellow>กระเป๋าเต็มแล้ว ของที่เหลือหล่นที่เท้าคุณ</yellow>
+  limit-reached: '<prefix><red>ถึงจำนวนจำกัดของ <white><item></white> แล้ว: <white><used></white>/<white><limit></white> ในช่วงนี้</red>'
+  no-sellables: <prefix><yellow>คุณไม่มีอะไรจะขายในร้านนี้</yellow>
+  sell-locked: <prefix><red>คุณไม่สามารถขายไอเทมได้</red>
+  admin:
+    usage: '<prefix><gray>การใช้งาน: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [ไอเทม]</white> · <white>/shopadmin prices reset [ไอเทม]</white></gray>'
+    reloaded: <prefix><green>โหลด MaliksShop ใหม้แล้ว</green>
+    unknown-item: '<prefix><red>ไม่พบไอเทม: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> ต้องออนไลน์อยู่</red>
+    purchases-reset: <prefix><green>รีเซ็ตจำนวนซื้อของ <white><player></white> แล้ว</green>
+    prices-reset: <prefix><green>รีเซ็ตตัวเลขตลาดแล้ว</green>

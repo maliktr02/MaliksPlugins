@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>उपयोग: <white>/shop [श्रेणी|sell]</white></gray>'
+  unknown-category: '<prefix><red>अज्ञात श्रेणी: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>कोई अर्थव्यवस्था प्रदाता उपलब्ध नहीं; दुकान बंद है।</red>
+  bought: <prefix><green><white><price></white> में <white><amount>x <item></white> खरीदा।</green>
+  sold: <prefix><green><white><price></white> में <white><amount>x <item></white> बेचा।</green>
+  cannot-buy: <prefix><red><white><item></white> नहीं खरीदा जा सकता।</red>
+  cannot-sell: <prefix><red><white><item></white> नहीं बेचा जा सकता।</red>
+  not-enough-money: <prefix><red>आपको <white><price></white> चाहिए लेकिन आपके पास केवल <white><balance></white> है।</red>
+  inventory-full: <prefix><yellow>आपका इन्वेंटरी भरा था; बचा हुआ आपके पैरों में गिरा।</yellow>
+  limit-reached: '<prefix><red><white><item></white> की सीमा पूरी: इस अवधि में <white><used></white>/<white><limit></white>।</red>'
+  no-sellables: <prefix><yellow>आपके पास इस दुकान में बेचने के लिए कुछ नहीं है।</yellow>
+  sell-locked: <prefix><red>आप वस्तुएँ नहीं बेच सकते।</red>
+  admin:
+    usage: '<prefix><gray>उपयोग: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [वस्तु]</white> · <white>/shopadmin prices reset [वस्तु]</white></gray>'
+    reloaded: <prefix><green>MaliksShop पुनः लोड हुआ।</green>
+    unknown-item: '<prefix><red>अज्ञात वस्तु: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> ऑनलाइन होना चाहिए।</red>
+    purchases-reset: <prefix><green><white><player></white> की खरीद गिनतियाँ रीसेट की गईं।</green>
+    prices-reset: <prefix><green>बाज़ार गिनतियाँ रीसेट की गईं।</green>

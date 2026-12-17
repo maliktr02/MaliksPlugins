@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Употреба: <white>/shop [категория|sell]</white></gray>'
+  unknown-category: '<prefix><red>Непозната категория: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Няма наличен икономически доставчик; магазинът е затворен.</red>
+  bought: <prefix><green>Купихте <white><amount>x <item></white> за <white><price></white>.</green>
+  sold: <prefix><green>Продадохте <white><amount>x <item></white> за <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> не може да се купи.</red>
+  cannot-sell: <prefix><red><white><item></white> не може да се продаде.</red>
+  not-enough-money: <prefix><red>Трябват ви <white><price></white>, но имате само <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Инвентарът ви беше пълен; останалото падна в краката ви.</yellow>
+  limit-reached: '<prefix><red>Лимитът за <white><item></white> е достигнат: <white><used></white>/<white><limit></white> за този период.</red>'
+  no-sellables: <prefix><yellow>Нямате нищо за продаване в този магазин.</yellow>
+  sell-locked: <prefix><red>Не можете да продавате предмети.</red>
+  admin:
+    usage: '<prefix><gray>Употреба: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [предмет]</white> · <white>/shopadmin prices reset [предмет]</white></gray>'
+    reloaded: <prefix><green>MaliksShop презареден.</green>
+    unknown-item: '<prefix><red>Непознат предмет: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> трябва да е на линия.</red>
+    purchases-reset: <prefix><green>Броячите на покупките на <white><player></white> са нулирани.</green>
+    prices-reset: <prefix><green>Пазарните броячи са нулирани.</green>

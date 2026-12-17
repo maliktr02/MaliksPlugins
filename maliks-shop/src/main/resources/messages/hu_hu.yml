@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Használat: <white>/shop [kategoria|sell]</white></gray>'
+  unknown-category: '<prefix><red>Ismeretlen kategória: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Nincs elérhető gazdasági bővítmény; a bolt zárva van.</red>
+  bought: <prefix><green><white><amount>x <item></white> megvéve <white><price></white> árón.</green>
+  sold: <prefix><green><white><amount>x <item></white> eladva <white><price></white> árón.</green>
+  cannot-buy: <prefix><red><white><item></white> nem vásárolható meg.</red>
+  cannot-sell: <prefix><red><white><item></white> nem adható el.</red>
+  not-enough-money: <prefix><red><white><price></white> kell, de csak <white><balance></white> van.</red>
+  inventory-full: <prefix><yellow>Az eszköztárad tele volt; a maradék a lábadhoz esett.</yellow>
+  limit-reached: '<prefix><red>Elérted a(z) <white><item></white> limitet: <white><used></white>/<white><limit></white> ebben az időszakban.</red>'
+  no-sellables: <prefix><yellow>Nincs eladó tárgyad ebben a boltban.</yellow>
+  sell-locked: <prefix><red>Nem adhatsz el tárgyakat.</red>
+  admin:
+    usage: '<prefix><gray>Használat: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [targy]</white> · <white>/shopadmin prices reset [targy]</white></gray>'
+    reloaded: <prefix><green>MaliksShop újratöltve.</green>
+    unknown-item: '<prefix><red>Ismeretlen tárgy: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> online legyen.</red>
+    purchases-reset: <prefix><green><white><player></white> vásárlási számlálói alaphelyzetbe.</green>
+    prices-reset: <prefix><green>A piac számlálói alaphelyzetbe.</green>

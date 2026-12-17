@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>استفاده: <white>/shop [دسته|sell]</white></gray>'
+  unknown-category: '<prefix><red>دستهٔ ناشناخته: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>هیچ ارائه‌دهندهٔ اقتصادی موجود نیست؛ فروشگاه بسته است.</red>
+  bought: <prefix><green><white><amount>x <item></white> را به قیمت <white><price></white> خریدید.</green>
+  sold: <prefix><green><white><amount>x <item></white> را به قیمت <white><price></white> فروختید.</green>
+  cannot-buy: <prefix><red><white><item></white> قابل خریدن نیست.</red>
+  cannot-sell: <prefix><red><white><item></white> قابل فروش نیست.</red>
+  not-enough-money: <prefix><red>به <white><price></white> نیاز دارید اما فقط <white><balance></white> دارید.</red>
+  inventory-full: <prefix><yellow>کیف شما پر بود؛ باقی‌مانده به پای شما افتاد.</yellow>
+  limit-reached: '<prefix><red>سقف <white><item></white> پر شده: <white><used></white>/<white><limit></white> در این دوره.</red>'
+  no-sellables: <prefix><yellow>چیزی برای فروش در این فروشگاه ندارید.</yellow>
+  sell-locked: <prefix><red>شما اجازهٔ فروش آیتم ندارید.</red>
+  admin:
+    usage: '<prefix><gray>استفاده: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [آیتم]</white> · <white>/shopadmin prices reset [آیتم]</white></gray>'
+    reloaded: <prefix><green>MaliksShop دوباره بارگذاری شد.</green>
+    unknown-item: '<prefix><red>آیتم ناشناخته: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> باید آنلاین باشد.</red>
+    purchases-reset: <prefix><green>شمارندهٔ خریدهای <white><player></white> بازنشانی شد.</green>
+    prices-reset: <prefix><green>شمارندهٔ بازار بازنشانی شد.</green>

@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Použití: <white>/shop [kategorie|sell]</white></gray>'
+  unknown-category: '<prefix><red>Neznámá kategorie: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Není dostupný žádný ekonomický provider; obchod je zavřený.</red>
+  bought: <prefix><green>Koupeno <white><amount>x <item></white> za <white><price></white>.</green>
+  sold: <prefix><green>Prodáno <white><amount>x <item></white> za <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> nelze koupit.</red>
+  cannot-sell: <prefix><red><white><item></white> nelze prodat.</red>
+  not-enough-money: <prefix><red>Potřebuješ <white><price></white>, ale máš jen <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Inventář byl plný; zbytek spadl k tvým nohám.</yellow>
+  limit-reached: '<prefix><red>Limit pro <white><item></white> dosažen: <white><used></white>/<white><limit></white> toto období.</red>'
+  no-sellables: <prefix><yellow>Nemáš co prodat v tomto obchodě.</yellow>
+  sell-locked: <prefix><red>Nemůžeš prodávat předměty.</red>
+  admin:
+    usage: '<prefix><gray>Použití: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [predmet]</white> · <white>/shopadmin prices reset [predmet]</white></gray>'
+    reloaded: <prefix><green>MaliksShop znovu načten.</green>
+    unknown-item: '<prefix><red>Neznámý předmět: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> musí být online.</red>
+    purchases-reset: <prefix><green>Počítadla nákupů hráče <white><player></white> byla resetována.</green>
+    prices-reset: <prefix><green>Počítadla trhu byla resetována.</green>

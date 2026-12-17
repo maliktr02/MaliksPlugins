@@ -1,0 +1,20 @@
+shop:
+  usage: <prefix><gray>用法：<white>/shop [分类|sell]</white></gray>
+  unknown-category: <prefix><red>未知分类：<white><category></white>。</red>
+  economy-unavailable: <prefix><red>没有可用的经济插件；商店已关闭。</red>
+  bought: <prefix><green>以 <white><price></white> 购买了 <white><amount>x <item></white>。</green>
+  sold: <prefix><green>以 <white><price></white> 出售了 <white><amount>x <item></white>。</green>
+  cannot-buy: <prefix><red><white><item></white> 无法购买。</red>
+  cannot-sell: <prefix><red><white><item></white> 无法出售。</red>
+  not-enough-money: <prefix><red>需要 <white><price></white>，但你只有 <white><balance></white>。</red>
+  inventory-full: <prefix><yellow>背包已满，多余物品掉落在你脚下。</yellow>
+  limit-reached: <prefix><red><white><item></white> 已达本期限购：<white><used></white>/<white><limit></white>。</red>
+  no-sellables: <prefix><yellow>你没有可以在本店出售的物品。</yellow>
+  sell-locked: <prefix><red>你不能出售物品。</red>
+  admin:
+    usage: <prefix><gray>用法：<white>/shopadmin reload</white> · <white>/shopadmin reset <player> [物品]</white> · <white>/shopadmin prices reset [物品]</white></gray>
+    reloaded: <prefix><green>MaliksShop 已重新加载。</green>
+    unknown-item: <prefix><red>未知物品：<white><item></white>。</red>
+    player-offline: <prefix><red><white><player></white> 必须在线。</red>
+    purchases-reset: <prefix><green><white><player></white> 的购买计数已重置。</green>
+    prices-reset: <prefix><green>市场计数器已重置。</green>

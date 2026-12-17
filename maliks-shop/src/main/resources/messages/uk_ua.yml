@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Використання: <white>/shop [категорія|sell]</white></gray>'
+  unknown-category: '<prefix><red>Невідома категорія: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Економія недоступна; магазин закрито.</red>
+  bought: <prefix><green>Куплено <white><amount>x <item></white> за <white><price></white>.</green>
+  sold: <prefix><green>Продано <white><amount>x <item></white> за <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> не можна купити.</red>
+  cannot-sell: <prefix><red><white><item></white> не можна продати.</red>
+  not-enough-money: <prefix><red>Потрібно <white><price></white>, але у вас лише <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Інвентар був повний; залишки впали під ноги.</yellow>
+  limit-reached: '<prefix><red>Ліміт для <white><item></white> досягнуто: <white><used></white>/<white><limit></white> за період.</red>'
+  no-sellables: <prefix><yellow>Вам нічого продавати в цьому магазині.</yellow>
+  sell-locked: <prefix><red>Ви не можете продавати предмети.</red>
+  admin:
+    usage: '<prefix><gray>Використання: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [предмет]</white> · <white>/shopadmin prices reset [предмет]</white></gray>'
+    reloaded: <prefix><green>MaliksShop перезавантажено.</green>
+    unknown-item: '<prefix><red>Невідомий предмет: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> має бути в мережі.</red>
+    purchases-reset: <prefix><green>Лічильники покупок <white><player></white> скинуто.</green>
+    prices-reset: <prefix><green>Лічильники ринку скинуто.</green>

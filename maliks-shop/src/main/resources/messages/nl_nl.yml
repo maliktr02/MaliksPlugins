@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Gebruik: <white>/shop [categorie|sell]</white></gray>'
+  unknown-category: '<prefix><red>Onbekende categorie: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Geen economy-provider beschikbaar; de winkel is gesloten.</red>
+  bought: <prefix><green><white><amount>x <item></white> gekocht voor <white><price></white>.</green>
+  sold: <prefix><green><white><amount>x <item></white> verkocht voor <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> kan niet gekocht worden.</red>
+  cannot-sell: <prefix><red><white><item></white> kan niet verkocht worden.</red>
+  not-enough-money: <prefix><red>Je hebt <white><price></white> nodig maar hebt maar <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Je inventaris was vol; de rest viel voor je voeten.</yellow>
+  limit-reached: '<prefix><red>Limiet bereikt voor <white><item></white>: <white><used></white>/<white><limit></white> deze periode.</red>'
+  no-sellables: <prefix><yellow>Je hebt niets om in deze winkel te verkopen.</yellow>
+  sell-locked: <prefix><red>Je mag geen items verkopen.</red>
+  admin:
+    usage: '<prefix><gray>Gebruik: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [item]</white> · <white>/shopadmin prices reset [item]</white></gray>'
+    reloaded: <prefix><green>MaliksShop opnieuw geladen.</green>
+    unknown-item: '<prefix><red>Onbekend item: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> moet online zijn.</red>
+    purchases-reset: <prefix><green>De aankooptellers van <white><player></white> zijn gereset.</green>
+    prices-reset: <prefix><green>De markttellers zijn gereset.</green>

@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Χρήση: <white>/shop [κατηγορια|sell]</white></gray>'
+  unknown-category: '<prefix><red>Άγνωστη κατηγορία: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Δεν υπάρχει διαθέσιμος οικονομικός πάροχος· το κατάστημα είναι κλειστό.</red>
+  bought: <prefix><green>Αγόρασες <white><amount>x <item></white> για <white><price></white>.</green>
+  sold: <prefix><green>Πούλησες <white><amount>x <item></white> για <white><price></white>.</green>
+  cannot-buy: <prefix><red>Το <white><item></white> δεν μπορεί να αγοραστεί.</red>
+  cannot-sell: <prefix><red>Το <white><item></white> δεν μπορεί να πουληθεί.</red>
+  not-enough-money: <prefix><red>Χρειάζεσαι <white><price></white> αλλά έχεις μόνο <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Η αποσκευή σου ήταν γεμάτη· τα υπόλοιπα έπεσαν στα πόδια σου.</yellow>
+  limit-reached: '<prefix><red>Όριο για <white><item></white>: <white><used></white>/<white><limit></white> αυτή την περίοδο.</red>'
+  no-sellables: <prefix><yellow>Δεν έχεις κάτι να πουλήσεις σε αυτό το κατάστημα.</yellow>
+  sell-locked: <prefix><red>Δεν μπορείς να πουλήσεις αντικείμενα.</red>
+  admin:
+    usage: '<prefix><gray>Χρήση: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [αντικειμενο]</white> · <white>/shopadmin prices reset [αντικειμενο]</white></gray>'
+    reloaded: <prefix><green>Το MaliksShop επαναφορτώθηκε.</green>
+    unknown-item: '<prefix><red>Άγνωστο αντικείμενο: <white><item></white>.</red>'
+    player-offline: <prefix><red>Ο/Η <white><player></white> πρέπει να είναι συνδεδεμένος.</red>
+    purchases-reset: <prefix><green>Οι μετρητές αγορών του/της <white><player></white> μηδενίστηκαν.</green>
+    prices-reset: <prefix><green>Οι μετρητές της αγοράς μηδενίστηκαν.</green>

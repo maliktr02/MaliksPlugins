@@ -1,0 +1,20 @@
+shop:
+  usage: '<prefix><gray>Folosire: <white>/shop [categorie|sell]</white></gray>'
+  unknown-category: '<prefix><red>Categorie necunoscută: <white><category></white>.</red>'
+  economy-unavailable: <prefix><red>Niciun provider de economie disponibil; magazinul este închis.</red>
+  bought: <prefix><green>Ai cumpărat <white><amount>x <item></white> pentru <white><price></white>.</green>
+  sold: <prefix><green>Ai vândut <white><amount>x <item></white> pentru <white><price></white>.</green>
+  cannot-buy: <prefix><red><white><item></white> nu poate fi cumpărat.</red>
+  cannot-sell: <prefix><red><white><item></white> nu poate fi vândut.</red>
+  not-enough-money: <prefix><red>Ai nevoie de <white><price></white>, dar ai doar <white><balance></white>.</red>
+  inventory-full: <prefix><yellow>Inventarul tău era plin; restul a căzut la picioarele tale.</yellow>
+  limit-reached: '<prefix><red>Limită atinsă pentru <white><item></white>: <white><used></white>/<white><limit></white> în această perioadă.</red>'
+  no-sellables: <prefix><yellow>Nu ai nimic de vândut în acest magazin.</yellow>
+  sell-locked: <prefix><red>Nu poți vinde obiecte.</red>
+  admin:
+    usage: '<prefix><gray>Folosire: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [obiect]</white> · <white>/shopadmin prices reset [obiect]</white></gray>'
+    reloaded: <prefix><green>MaliksShop a fost reîncărcat.</green>
+    unknown-item: '<prefix><red>Obiect necunoscut: <white><item></white>.</red>'
+    player-offline: <prefix><red><white><player></white> trebuie să fie online.</red>
+    purchases-reset: <prefix><green>Countoarele de cumpărare ale lui <white><player></white> au fost resetate.</green>
+    prices-reset: <prefix><green>Countoarele pieței au fost resetate.</green>
