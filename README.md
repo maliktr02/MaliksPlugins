@@ -22,9 +22,10 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | [MaliksCore](docs/modules/core.md) | Storage, schema migrations, messages, event bus, scheduler, service registry, claim ledger, menus, permissions API, `/maliks` command | ✅ v1.0 |
 | [MaliksEco](docs/modules/eco.md) | Auditable player economy with Vault and PlaceholderAPI integration | ✅ v1.0 |
 | [MaliksRewards](docs/modules/rewards.md) | Daily streaks, condition rewards, quest objectives, `/redeem` codes and rewards menu | 🚧 1.2.0 wave |
-| [MaliksPerms](docs/modules/perms.md) | Standalone permissions: groups, inheritance, contexts, tracks, Vault, PlaceholderAPI, LuckPerms import | 🚧 1.3.0 wave |
-| [MaliksTeleport](docs/modules/teleport.md) | Homes, warps, TPA, spawn, safe random teleport with warmups, cooldowns and chest menus | 🚧 1.4.0 wave |
-| [MaliksKits](docs/modules/kits.md) | Configurable kits with shared cooldowns, permission tiers, one-time rewards and a preview menu | 🚧 1.4.0 wave |
+| [MaliksPerms](docs/modules/perms.md) | Standalone permissions: groups, inheritance, contexts, tracks, Vault, PlaceholderAPI, LuckPerms import | 🚧 1.2.0 wave |
+| [MaliksTeleport](docs/modules/teleport.md) | Homes, warps, TPA, spawn, safe random teleport with warmups, cooldowns and chest menus | 🚧 1.2.0 wave |
+| [MaliksKits](docs/modules/kits.md) | Configurable kits with shared cooldowns, permission tiers, one-time rewards and a preview menu | 🚧 1.2.0 wave |
+| [MaliksAudit](docs/modules/audit.md) | Block, chat, command, container and session history with `/audit` queries and retention purge | 🚧 1.2.0 wave |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
 | [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | ✅ v1.1 |
@@ -96,6 +97,17 @@ other at compile time; optional integrations are discovered at runtime through t
 - `/kit [name]` listing and claims, a clickable `/kits` preview menu built on Core's
   `MenuService`, and the `KitService` API.
 
+### MaliksAudit — know what happened, when and by whom
+
+- Records block changes, chat, commands, container opens, deaths, joins/leaves, teleports,
+  game-mode changes, punishments and balance changes; each type has its own config toggle.
+- Block history lives in a position-indexed table, so `/audit block <x> <y> <z>` stays fast even
+  on busy servers; everything else goes to `/audit <player> [type] [limit]`.
+- Recording is fully asynchronous: a bounded queue plus batched transactional flushes, with the
+  oldest records dropped (and warned about) only if the database falls behind.
+- Retention purge by `retention-days` and `/auditadmin purge [days]`; other modules log through
+  Core's `AuditService` contract without depending on this jar.
+
 ### MaliksModeration — clear rules, recorded actions
 
 - Permanent and temporary bans, mutes and warnings, recorded kicks, revocation by name or id and
@@ -141,6 +153,9 @@ other at compile time; optional integrations are discovered at runtime through t
   database, so players keep their `/home` and `/warp` across servers.
 - **Kits with shared cooldowns.** MaliksKits records kit timers in the same database, so a player
   cannot claim on one server and immediately claim again on another.
+- **One audit log for the suite.** Any module can record through Core's `AuditService` contract;
+  when MaliksAudit is installed the events land in its tables, otherwise they are dropped without
+  a single line of integration code changing.
 - **Tested beyond unit tests.** CI boots real Paper servers, loads the jars and drives them over
   RCON on every release.
 - **Speaks your players' language.** All 31 locales ship in every module; players see messages in
@@ -150,8 +165,8 @@ other at compile time; optional integrations are discovered at runtime through t
 
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
 2. Add the modules you want: `MaliksEco.jar`, `MaliksRewards.jar`, `MaliksPerms.jar`,
-   `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksModeration.jar`, `MaliksOpt.jar` and/or
-   `MaliksAC.jar`.
+   `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksAudit.jar`, `MaliksModeration.jar`,
+   `MaliksOpt.jar` and/or `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 5. Run `/maliks modules` to see which modules loaded and registered their services.
@@ -175,6 +190,7 @@ managed through `/perms`.
 | `/perms ...` | Perms | Users, groups, tracks, import and reload (alias `/mlksperms`) |
 | `/sethome`, `/home`, `/homes`, `/warp`, `/warps`, `/tpa`, `/spawn`, `/rtp` | Teleport | Homes, warps, teleport requests, spawn and safe random teleport |
 | `/kit`, `/kits`, `/kitadmin` | Kits | Claim kits, preview the kit menu and manage cooldowns |
+| `/audit <player> [type] [limit]`, `/audit block <x> <y> <z>`, `/auditadmin ...` | Audit | Search audit and block history, reload, purge |
 | `/ban`, `/mute`, `/warn`, `/history`, `/mod ...` | Moderation | Punishments and chat moderation |
 | `/opt status`, `/opt chunks`, `/opt reload` | Opt | Lag diagnostics and entity caps |
 | `/ac status`, `/ac violations`, `/ac alerts`, `/ac reload` | AC | Anti-cheat checks and staff alerts |
@@ -223,6 +239,7 @@ maliks-rewards/build/libs/MaliksRewards-<version>.jar
 maliks-perms/build/libs/MaliksPerms-<version>.jar
 maliks-teleport/build/libs/MaliksTeleport-<version>.jar
 maliks-kits/build/libs/MaliksKits-<version>.jar
+maliks-audit/build/libs/MaliksAudit-<version>.jar
 maliks-moderation/build/libs/MaliksModeration-<version>.jar
 maliks-opt/build/libs/MaliksOpt-<version>.jar
 maliks-ac/build/libs/MaliksAC-<version>.jar
@@ -256,6 +273,7 @@ maliks-rewards/     Daily streaks, condition rewards, quests, redeem codes, rewa
 maliks-perms/       Standalone permissions engine, Bukkit/Vault/PAPI bridges, LuckPerms import
 maliks-teleport/    Homes, warps, TPA, spawn, safe random teleport, chest menus
 maliks-kits/        Kits, cooldown tiers, one-time claims, preview menu
+maliks-audit/       Audit trail: block/chat/command/session history, queries, retention purge
 maliks-moderation/  Punishments, chat filter, history commands
 maliks-opt/         Entity caps, hopper throttle, diagnostics command
 maliks-ac/          Reach, attack-rate, killaura and speed checks

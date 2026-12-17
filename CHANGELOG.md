@@ -74,6 +74,31 @@ notes which module changed.
 - Kits schema migration (`kit_cooldowns`) for SQLite, MySQL/MariaDB and PostgreSQL.
 - Bundled message files in all 31 locales; docs in `docs/modules/kits.md`.
 
+**MaliksCore (audit API)**
+
+- `AuditService` contract in `dev.maliks.api.audit` with `AuditType` (config-toggle keys) and the
+  self-truncating `AuditEvent` record; `AuditService.findOrNoop` lets any module record without a
+  hard dependency, falling back to a no-op when MaliksAudit is absent.
+
+**MaliksAudit**
+
+- Records block breaks and places, chat, commands, container opens (chest, barrel, hopper,
+  shulker box), deaths with killer, joins/leaves, teleports and game-mode changes, each behind a
+  `log.<type>` toggle; container, game-mode and economy logging start disabled.
+- Punishments (`PunishmentAppliedEvent`/`PunishmentRevokedEvent`) and balance changes
+  (`BalanceChangeEvent`) are captured from the Core event bus; other modules can record custom
+  events through the Core `AuditService` contract.
+- Asynchronous storage: a bounded in-memory queue drained in batched transactions every
+  `flush-interval-seconds`, drop-oldest with a warning on overflow, and a synchronous drain
+  (max five seconds) on shutdown.
+- Retention task deleting rows older than `retention-days` every `purge-interval-minutes`
+  (`0` disables purging).
+- `/audit <player> [type] [limit]` for recent history, `/audit block <x> <y> <z>` for
+  position-indexed block history, `/auditadmin reload` and `/auditadmin purge [days]`.
+- Audit schema migration (`audit_events`, `block_history`) for SQLite, MySQL/MariaDB and
+  PostgreSQL.
+- Bundled message files in all 31 locales; docs in `docs/modules/audit.md`.
+
 **MaliksCore (permissions API)**
 
 - `PermsService` read-only API contract in `dev.maliks.api.perms`, with `PermissionContext`,
