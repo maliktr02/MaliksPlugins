@@ -1,0 +1,52 @@
+# MaliksTab configuration
+
+config-version: 1
+
+# The header and footer are sent with Paper's player-list header/footer API.
+# Every frame is a MiniMessage string. Placeholders: %players% (online
+# players), %max_players%, %ping% (the viewer's own ping), %world% (the
+# viewer's world name) and %tps% (server TPS, one decimal).
+header:
+  enabled: true
+  # Ticks between animation frames.
+  interval-ticks: 120
+  frames:
+    - |-
+      <gradient:#5e4fa2:#b71fe5><bold>MaliksNetwork</bold></gradient>
+      <gray>Playing: <white>%players%</white>/<white>%max_players%</white></gray>
+    - |-
+      <gradient:#5e4fa2:#b71fe5><bold>MaliksNetwork</bold></gradient>
+      <gray> TPS <white>%tps%</white> · Your ping <white>%ping% ms</white></gray>
+
+footer:
+  enabled: true
+  interval-ticks: 120
+  frames:
+    - |-
+      <dark_gray>Play fair. Report issues to staff.</dark_gray>
+
+# Player prefixes and suffixes are applied with scoreboard teams, which every
+# client shows in the tab list without any protocol hacks. Players in the same
+# group are listed as one block; each group is a team on the viewer's
+# scoreboard, so sidebar plugins keep their own objectives.
+names:
+  enabled: true
+  # Ticks between group re-checks. Group changes appear within this interval.
+  refresh-ticks: 40
+  # Groups are matched in configuration order. When MaliksPerms is installed
+  # the player's primary group is compared with the group name (case
+  # insensitive). Otherwise the first group whose maliks.tab.group.<id> node
+  # the player has wins. Players that match nothing get the group "default".
+  groups:
+    admin:
+      prefix: '<red>[Admin] </red>'
+      suffix: ''
+    mod:
+      prefix: '<blue>[Mod] </blue>'
+      suffix: ''
+    vip:
+      prefix: '<gold>[VIP] </gold>'
+      suffix: ''
+    default:
+      prefix: '<gray>[Player] </gray>'
+      suffix: ''

@@ -1,0 +1,20 @@
+name: MaliksTab
+version: '@version@'
+main: dev.maliks.tab.MaliksTabPlugin
+api-version: '1.21'
+description: Animated tab header/footer and group prefixes/suffixes through public APIs for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  tab:
+    description: MaliksTab administration command.
+    usage: /tab <reload>
+    permission: maliks.tab.admin
+
+permissions:
+  maliks.tab.admin:
+    description: Access to /tab.
+    default: op
