@@ -36,3 +36,6 @@ logs/
 
 # MkDocs output
 site/
+
+# Python bytecode
+__pycache__/
