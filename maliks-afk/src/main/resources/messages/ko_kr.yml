@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>사용법: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>이제 <white>자리 비움</white>으로 표시됩니다.</gray>
+  exited: <prefix><green>다시 오신 것을 환영합니다!</green>
+  enter-broadcast: <prefix><gray><white><player></white> 님이 자리를 비웠습니다.</gray>
+  exit-broadcast: <prefix><green><white><player></white> 님이 돌아왔습니다.</green>
+  no-permission: <prefix><red>MaliksAFK를 다시 불러올 수 없습니다.</red>
+  player-only: <prefix><red>플레이어만 AFK를 켜고 끌 수 있습니다.</red>
+  reloaded: <prefix><green>MaliksAFK을 다시 불러왔습니다.</green>

@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>उपयोग: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>अब आप <white>अनुपसथ</white> में चनहहत हैं।</gray>
+  exited: <prefix><green>वापस पर स्वागत है!</green>
+  enter-broadcast: <prefix><gray><white><player></white> AFK हुआ।</gray>
+  exit-broadcast: <prefix><green><white><player></white> वापस आ गया।</green>
+  no-permission: <prefix><red>आप MaliksAFK पুনः लोड नह क सकत।</red>
+  player-only: <prefix><red>केवल खिलड़ी AFK बदल सकत हैँ।</red>
+  reloaded: <prefix><green>MaliksAFK पूनः लोड हुआ।</green>

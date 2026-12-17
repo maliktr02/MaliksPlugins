@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>使い方: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>これから<white>席外し</white>として表示されます。</gray>
+  exited: <prefix><green>おかえりなさい！</green>
+  enter-broadcast: <prefix><gray><white><player></white> が席を外しました。</gray>
+  exit-broadcast: <prefix><green><white><player></white> が戻りました。</green>
+  no-permission: <prefix><red>MaliksAFK を再読み込みできません。</red>
+  player-only: <prefix><red>AFK を切り替えられるのはプレイヤーのみです。</red>
+  reloaded: <prefix><green>MaliksAFK を再読み込みしました。</green>

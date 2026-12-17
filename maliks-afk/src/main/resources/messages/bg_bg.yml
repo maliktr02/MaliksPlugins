@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Употреба: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Сега сте маркиран като <white>отсъстващ</white>.</gray>
+  exited: <prefix><green>Добре дошли отново!</green>
+  enter-broadcast: <prefix><gray><white><player></white> излезе.</gray>
+  exit-broadcast: <prefix><green><white><player></white> се върна.</green>
+  no-permission: <prefix><red>Не можете да презаредите MaliksAFK.</red>
+  player-only: <prefix><red>Само играчите могат да превключват AFK.</red>
+  reloaded: <prefix><green>MaliksAFK е презареден.</green>

@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Käyttö: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Sinut on nyt merkitty <white>poissa</white> olevaksi.</gray>
+  exited: <prefix><green>Tervetuloa takaisin!</green>
+  enter-broadcast: <prefix><gray><white><player></white> poistui paikalta.</gray>
+  exit-broadcast: <prefix><green><white><player></white> on takaisin.</green>
+  no-permission: <prefix><red>Et voi ladata MaliksAFK:ta uudelleen.</red>
+  player-only: <prefix><red>Vain pelaajat voivat vaihtaa AFK-tilan.</red>
+  reloaded: <prefix><green>MaliksAFK ladattu uudelleen.</green>

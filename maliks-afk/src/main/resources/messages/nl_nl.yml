@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Gebruik: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Je bent nu gemarkeerd als <white>afwezig</white>.</gray>
+  exited: <prefix><green>Welkom terug!</green>
+  enter-broadcast: <prefix><gray><white><player></white> is AFK gegaan.</gray>
+  exit-broadcast: <prefix><green><white><player></white> is terug.</green>
+  no-permission: <prefix><red>Je kunt MaliksAFK niet herladen.</red>
+  player-only: <prefix><red>Alleen spelers kunnen AFK schakelen.</red>
+  reloaded: <prefix><green>MaliksAFK herladen.</green>

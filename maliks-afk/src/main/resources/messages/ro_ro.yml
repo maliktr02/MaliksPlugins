@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Folosire: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Acum ești marcat ca <white>plecat</white>.</gray>
+  exited: <prefix><green>Bine ai revenit!</green>
+  enter-broadcast: <prefix><gray><white><player></white> a plecat.</gray>
+  exit-broadcast: <prefix><green><white><player></white> s-a întors.</green>
+  no-permission: <prefix><red>Nu poți reîncărca MaliksAFK.</red>
+  player-only: <prefix><red>Doar jucătorii pot comuta AFK.</red>
+  reloaded: <prefix><green>MaliksAFK a fost reîncărcat.</green>

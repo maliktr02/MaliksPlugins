@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Χρήση: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Τώρα είσαι σημειωμένος ως <white>απών</white>.</gray>
+  exited: <prefix><green>Καλωσόρισες πίσω!</green>
+  enter-broadcast: <prefix><gray><white><player></white> έφυγε.</gray>
+  exit-broadcast: <prefix><green><white><player></white> επέστρεψε.</green>
+  no-permission: <prefix><red>Δεν μπορείς να επαναφορτώσεις το MaliksAFK.</red>
+  player-only: <prefix><red>Μόνο οι παίκτες μπορούν να εναλλάσσουν το AFK.</red>
+  reloaded: <prefix><green>Το MaliksAFK επαναφορτώθηκε.</green>

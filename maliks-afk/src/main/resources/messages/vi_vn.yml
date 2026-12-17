@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Cách dùng: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Bạn đã được đánh dấu là <white>vắng mặt</white>.</gray>
+  exited: <prefix><green>Chào mừng trở lại!</green>
+  enter-broadcast: <prefix><gray><white><player></white> đã rời đi.</gray>
+  exit-broadcast: <prefix><green><white><player></white> đã quay lại.</green>
+  no-permission: <prefix><red>Bạn không thể tải lại MaliksAFK.</red>
+  player-only: <prefix><red>Chỉ người chơi mới bật tắt AFK.</red>
+  reloaded: <prefix><green>MaliksAFK đã tải lại.</green>

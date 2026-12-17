@@ -1,0 +1,27 @@
+name: MaliksAFK
+version: '@version@'
+main: dev.maliks.afk.MaliksAFKPlugin
+api-version: '1.21'
+description: Idle detection that pauses the MaliksStats playtime clock for the MaliksPlugins suite.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [MaliksStats]
+folia-supported: true
+
+commands:
+  afk:
+    description: Toggle your away-from-keyboard state.
+    usage: /afk [reload]
+    permission: maliks.afk.use
+
+permissions:
+  maliks.afk.use:
+    description: Toggle the AFK state manually.
+    default: true
+  maliks.afk.bypass:
+    description: Never be marked as away.
+    default: false
+  maliks.afk.admin:
+    description: Reload MaliksAFK.
+    default: op

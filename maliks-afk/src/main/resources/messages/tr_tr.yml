@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Kullanım: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Artık <white>uzakta</white> olarak işaretlendin.</gray>
+  exited: <prefix><green>Tekrar hoş geldin!</green>
+  enter-broadcast: <prefix><gray><white><player></white> AFK oldu.</gray>
+  exit-broadcast: <prefix><green><white><player></white> geri döndü.</green>
+  no-permission: <prefix><red>MaliksAFK'yı yeniden yükleyemezsin.</red>
+  player-only: <prefix><red>AFK durumunu yalnızca oyuncular değiştirebilir.</red>
+  reloaded: <prefix><green>MaliksAFK yeniden yüklendi.</green>

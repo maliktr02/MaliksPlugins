@@ -1,0 +1,27 @@
+# MaliksAFK — idle detection for the suite, config-only.
+# While a player is away, the MaliksStats playtime clock is paused through
+# StatsService.setPlaytimePaused and AfkService reports the state to other
+# modules (teleport checks, mail notices, scoreboard badges).
+
+# Seconds without input after which a player goes AFK (30–86400).
+# Input is: moving, typing a command, chatting, interacting, taking damage.
+timeout-seconds: 300
+
+# Ticks between idle checks (10–200).
+check-interval-ticks: 20
+
+# Moving at least this many blocks (same world) counts as activity.
+# Smaller steps are ignored, e.g. turning around or jump-spamming in place.
+move-threshold-blocks: 1.0
+
+announcements:
+  # Broadcast to the whole server when someone goes away or returns.
+  broadcast: true
+  # Play a sound to the idle player at both transitions.
+  sound: true
+  sound-id: entity.enderman.teleport
+  volume: 0.5
+  pitch: 0.8
+
+# Players with maliks.afk.bypass are never marked automatically; a manual
+# /afk still works for them.

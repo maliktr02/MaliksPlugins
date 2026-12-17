@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>การใช้งาน: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>คถกทำหมายไว้วา <white>ไมอยู่</white> แล้ว</gray>
+  exited: <prefix><green>ต้อนรบั กลบั สู่!</green>
+  enter-broadcast: <prefix><gray><white><player></white> ออกไปเสย</gray>
+  exit-broadcast: <prefix><green><white><player></white> กลบั มาแล้ว</green>
+  no-permission: <prefix><red>คถนโหลด MaliksAFK ใหมไมได</red>
+  player-only: <prefix><red>เฉพาะผเลนนเทานั้ นทเปลี่ยน AFK ได</red>
+  reloaded: <prefix><green>โหลด MaliksAFK ใหมแล้ว</green>

@@ -1,0 +1,9 @@
+afk:
+  usage: <prefix><gray>用法： <white>/afk <reload></white></gray>
+  entered: <prefix><gray>你现在被标记为<white>离开</white>。</gray>
+  exited: <prefix><green>欢迎回来！</green>
+  enter-broadcast: <prefix><gray><white><player></white> 已离开。</gray>
+  exit-broadcast: <prefix><green><white><player></white> 已回来。</green>
+  no-permission: <prefix><red>你不能重新加载 MaliksAFK。</red>
+  player-only: <prefix><red>只有玩家可以切换 AFK。</red>
+  reloaded: <prefix><green>MaliksAFK 已重新加载。</green>

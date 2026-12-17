@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Penggunaan: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Kamu sekarang ditandai <white>tidak aktif</white>.</gray>
+  exited: <prefix><green>Selamat datang kembali!</green>
+  enter-broadcast: <prefix><gray><white><player></white> pergi sejenak.</gray>
+  exit-broadcast: <prefix><green><white><player></white> kembali.</green>
+  no-permission: <prefix><red>Kamu tidak dapat memuat ulang MaliksAFK.</red>
+  player-only: <prefix><red>Hanya pemain yang dapat memasang surut AFK.</red>
+  reloaded: <prefix><green>MaliksAFK dimuat ulang.</green>

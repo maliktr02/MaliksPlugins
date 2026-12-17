@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>الاستخدام: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>تم تعليمك الآن على أنك <white>غائب</white>.</gray>
+  exited: <prefix><green>مرحبًا بعودتك!</green>
+  enter-broadcast: <prefix><gray><white><player></white> غاب.</gray>
+  exit-broadcast: <prefix><green><white><player></white> عاد.</green>
+  no-permission: <prefix><red>لا يمكنك إعادة تحميل MaliksAFK.</red>
+  player-only: <prefix><red>اللاعبون فقط يمكنهم تبديل AFK.</red>
+  reloaded: <prefix><green>تمت إعادة تحميل MaliksAFK.</green>

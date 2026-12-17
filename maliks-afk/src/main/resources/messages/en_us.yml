@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Usage: <white>/afk <reload></white></gray>'
+  entered: '<prefix><gray>You are now marked as <white>away</white>.</gray>'
+  exited: '<prefix><green>Welcome back!</green>'
+  enter-broadcast: '<prefix><gray><white><player></white> went AFK.</gray>'
+  exit-broadcast: '<prefix><green><white><player></white> is back.</green>'
+  no-permission: '<prefix><red>You cannot reload MaliksAFK.</red>'
+  player-only: '<prefix><red>Only players can toggle AFK.</red>'
+  reloaded: '<prefix><green>MaliksAFK reloaded.</green>'

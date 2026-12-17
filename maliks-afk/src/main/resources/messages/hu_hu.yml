@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Használat: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Most <white>távol</white> vagy jelölve.</gray>
+  exited: <prefix><green>Üdv újra!</green>
+  enter-broadcast: <prefix><gray><white><player></white> AFK-ra váltott.</gray>
+  exit-broadcast: <prefix><green><white><player></white> visszatért.</green>
+  no-permission: <prefix><red>Nem töltheted újra a MaliksAFK-t.</red>
+  player-only: <prefix><red>Csak játékosok kapcsolhatják az AFK-t.</red>
+  reloaded: <prefix><green>MaliksAFK újratöltve.</green>

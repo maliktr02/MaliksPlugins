@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>Použití: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>Nyní jsi označen jako <white>nepřítomný</white>.</gray>
+  exited: <prefix><green>Vítej zpět!</green>
+  enter-broadcast: <prefix><gray><white><player></white> je AFK.</gray>
+  exit-broadcast: <prefix><green><white><player></white> je zpět.</green>
+  no-permission: <prefix><red>MaliksAFK nemůžeš znovu načíst.</red>
+  player-only: <prefix><red>AFK mohou přepínat pouze hráči.</red>
+  reloaded: <prefix><green>MaliksAFK znovu načten.</green>

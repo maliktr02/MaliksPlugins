@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>שימוש: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>עכשיו אתה מסומן כ<white>נעדר</white>.</gray>
+  exited: <prefix><green>ברוך שובך!</green>
+  enter-broadcast: <prefix><gray><white><player></white> נעדר.</gray>
+  exit-broadcast: <prefix><green><white><player></white> חזר.</green>
+  no-permission: <prefix><red>אי אפשר לטעון מחדש את MaliksAFK.</red>
+  player-only: <prefix><red>רק שחקנים יכולים להחליף AFK.</red>
+  reloaded: <prefix><green>MaliksAFK נטען מחדש.</green>

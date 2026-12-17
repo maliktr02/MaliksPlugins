@@ -1,0 +1,9 @@
+afk:
+  usage: '<prefix><gray>استفاده: <white>/afk <reload></white></gray>'
+  entered: <prefix><gray>اکنون به عنوان <white>غایب</white> علامت‌گذاری شدید.</gray>
+  exited: <prefix><green>خوش آمدید!</green>
+  enter-broadcast: <prefix><gray><white><player></white> غایب شد.</gray>
+  exit-broadcast: <prefix><green><white><player></white> برگشت.</green>
+  no-permission: <prefix><red>نمی‌توانید MaliksAFK را دوباره بارگذاری کنید.</red>
+  player-only: <prefix><red>فقط بازیکنان می‌توانند AFK را تغییر دهند.</red>
+  reloaded: <prefix><green>MaliksAFK دوباره بارگذاری شد.</green>
