@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Penggunaan: <white>/audit <player> [jenis] [batas]</white> atau <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Penggunaan: <white>/auditadmin reload|purge [hari]</white></gray>'
+  unknown-type: '<prefix><red>Jenis tidak dikenal: <white><type></white>. Jenis: <white><types></white></red>'
+  invalid-limit: <prefix><red>Batas harus antara <white>1</white> dan <white><max></white>.</red>
+  player-only: <prefix><red>Pencarian blok memerlukan pengirim pemain untuk memilih dunia.</red>
+  history-header: <prefix><gray>Riwayat audit untuk <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Tidak ada entri audit ditemukan untuk <white><player></white>.</yellow>
+  block-header: <prefix><gray>Riwayat blok untuk <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>oleh <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Tidak ada riwayat blok di posisi itu.</yellow>
+  failed: <prefix><red>Kueri audit gagal. Periksa konsol.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit dimuat ulang.</green>
+    purged: <prefix><green>Menghapus <white><events></white> kejadian dan <white><blocks></white> catatan blok lebih tua dari <white><days></white> hari.</green>

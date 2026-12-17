@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Korištenje: <white>/audit <player> [vrsta] [ograničenje]</white> ili <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Korištenje: <white>/auditadmin reload|purge [dana]</white></gray>'
+  unknown-type: '<prefix><red>Nepoznata vrsta: <white><type></white>. Vrste: <white><types></white></red>'
+  invalid-limit: <prefix><red>Ograničenje mora biti između <white>1</white> i <white><max></white>.</red>
+  player-only: <prefix><red>Pretraga blokova zahtijeva igrača da odabere svijet.</red>
+  history-header: <prefix><gray>Povijest revizije za <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Nema pronađenih zapisa revizije za <white><player></white>.</yellow>
+  block-header: <prefix><gray>Povijest blokova za <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>igrača <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Nema pronađene povijesti blokova na tom položaju.</yellow>
+  failed: <prefix><red>Upit revizije nije uspio. Provjerite konzolu.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit je ponovno učitan.</green>
+    purged: <prefix><green>Uklonjeno <white><events></white> događaja i <white><blocks></white> zapisa blokova starijih od <white><days></white> dana.</green>

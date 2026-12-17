@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>使い方: <white>/audit <player> [種類] [件数]</white> または <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>使い方: <white>/auditadmin reload|purge [日数]</white></gray>'
+  unknown-type: '<prefix><red>不明な種類: <white><type></white>。種類: <white><types></white></red>'
+  invalid-limit: <prefix><red>件数は <white>1</white> から <white><max></white> の間である必要があります。</red>
+  player-only: <prefix><red>ブロック検索はワールドを選ぶためにプレイヤーからの送信が必要です。</red>
+  history-header: <prefix><gray><white><player></white> の監査履歴 <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow><white><player></white> の監査記録が見つかりません。</yellow>
+  block-header: <prefix><gray><white><world> <x> <y> <z></white> のブロック履歴:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>by <player></gray></dark_gray>
+  block-empty: <prefix><yellow>その位置のブロック履歴が見つかりません。</yellow>
+  failed: <prefix><red>監査クエリに失敗しました。コンソールを確認してください。</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit を再読み込みしました。</green>
+    purged: <prefix><green><white><days></white> 日以上前のイベント <white><events></white> 件とブロック記録 <white><blocks></white> 件を削除しました。</green>

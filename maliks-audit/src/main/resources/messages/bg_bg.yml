@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Употреба: <white>/audit <player> [тип] [лимит]</white> или <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Употреба: <white>/auditadmin reload|purge [дни]</white></gray>'
+  unknown-type: '<prefix><red>Неизвестен тип: <white><type></white>. Типове: <white><types></white></red>'
+  invalid-limit: <prefix><red>Лимитът трябва да е между <white>1</white> и <white><max></white>.</red>
+  player-only: <prefix><red>Търсенето по блокове изисква играч, за да избере света.</red>
+  history-header: <prefix><gray>Одитна история за <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Няма намерени одитни записи за <white><player></white>.</yellow>
+  block-header: <prefix><gray>Блокова история за <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>от <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Не е намерена блокова история на тази позиция.</yellow>
+  failed: <prefix><red>Одитната заявка е неуспешна. Проверете конзолата.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit презареден.</green>
+    purged: <prefix><green>Премахнати <white><events></white> събития и <white><blocks></white> блокови записи по-стари от <white><days></white> дни.</green>

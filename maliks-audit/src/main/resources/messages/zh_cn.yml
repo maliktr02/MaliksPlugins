@@ -1,0 +1,16 @@
+audit:
+  usage: <prefix><gray>用法：<white>/audit <player> [类型] [数量]</white> 或 <white>/audit block <x> <y> <z></white></gray>
+  admin-usage: <prefix><gray>用法：<white>/auditadmin reload|purge [天数]</white></gray>
+  unknown-type: <prefix><red>未知类型：<white><type></white>。类型：<white><types></white></red>
+  invalid-limit: <prefix><red>数量必须在 <white>1</white> 到 <white><max></white> 之间。</red>
+  player-only: <prefix><red>方块查询需要玩家发送者来选择世界。</red>
+  history-header: <prefix><gray><white><player></white> 的审计历史 <dark_gray>(<filter>)</dark_gray>：</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>未找到 <white><player></white> 的审计记录。</yellow>
+  block-header: <prefix><gray><white><world> <x> <y> <z></white> 的方块历史：</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>由 <player></gray></dark_gray>
+  block-empty: <prefix><yellow>该位置没有方块历史记录。</yellow>
+  failed: <prefix><red>审计查询失败。请检查控制台。</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit 已重新加载。</green>
+    purged: <prefix><green>已移除早于 <white><days></white> 天的 <white><events></white> 条事件和 <white><blocks></white> 条方块记录。</green>

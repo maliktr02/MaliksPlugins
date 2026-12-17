@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Cách dùng: <white>/audit <player> [loại] [giới hạn]</white> hoặc <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Cách dùng: <white>/auditadmin reload|purge [ngày]</white></gray>'
+  unknown-type: '<prefix><red>Loại không xác định: <white><type></white>. Các loại: <white><types></white></red>'
+  invalid-limit: <prefix><red>Giới hạn phải từ <white>1</white> đến <white><max></white>.</red>
+  player-only: <prefix><red>Tìm kiếm khối cần người gửi là người chơi để chọn thế giới.</red>
+  history-header: <prefix><gray>Lịch sử kiểm tra của <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Không tìm thấy mục kiểm tra nào cho <white><player></white>.</yellow>
+  block-header: <prefix><gray>Lịch sử khối tại <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>bởi <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Không tìm thấy lịch sử khối tại vị trí đó.</yellow>
+  failed: <prefix><red>Truy vấn kiểm tra thất bại. Hãy kiểm tra bảng điều khiển.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit đã tải lại.</green>
+    purged: <prefix><green>Đã xóa <white><events></white> sự kiện và <white><blocks></white> bản ghi khối cũ hơn <white><days></white> ngày.</green>

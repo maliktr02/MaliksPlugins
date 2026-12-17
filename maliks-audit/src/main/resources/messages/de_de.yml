@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Verwendung: <white>/audit <player> [Typ] [Limit]</white> oder <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Verwendung: <white>/auditadmin reload|purge [Tage]</white></gray>'
+  unknown-type: '<prefix><red>Unbekannter Typ: <white><type></white>. Typen: <white><types></white></red>'
+  invalid-limit: <prefix><red>Das Limit muss zwischen <white>1</white> und <white><max></white> liegen.</red>
+  player-only: <prefix><red>Block-Suchen benötigen einen Spieler als Absender, um die Welt zu wählen.</red>
+  history-header: <prefix><gray>Audit-Verlauf für <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Keine Audit-Einträge für <white><player></white> gefunden.</yellow>
+  block-header: <prefix><gray>Block-Verlauf für <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>von <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Kein Block-Verlauf an dieser Position gefunden.</yellow>
+  failed: <prefix><red>Die Audit-Abfrage ist fehlgeschlagen. Prüfe die Konsole.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit neu geladen.</green>
+    purged: <prefix><green><white><events></white> Ereignisse und <white><blocks></white> Block-Einträge älter als <white><days></white> Tage entfernt.</green>

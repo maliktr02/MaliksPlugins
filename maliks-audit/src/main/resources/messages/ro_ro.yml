@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Folosire: <white>/audit <player> [tip] [limită]</white> sau <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Folosire: <white>/auditadmin reload|purge [zile]</white></gray>'
+  unknown-type: '<prefix><red>Tip necunoscut: <white><type></white>. Tipuri: <white><types></white></red>'
+  invalid-limit: <prefix><red>Limita trebuie să fie între <white>1</white> și <white><max></white>.</red>
+  player-only: <prefix><red>Căutarea pe blocuri are nevoie de un jucător pentru a alege lumea.</red>
+  history-header: <prefix><gray>Istoric de audit pentru <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Nicio intrare de audit găsită pentru <white><player></white>.</yellow>
+  block-header: <prefix><gray>Istoric de blocuri pentru <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>de la <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Niciun istoric de blocuri găsit la acea poziție.</yellow>
+  failed: <prefix><red>Interogarea de audit a eșuat. Verifică consola.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit a fost reîncărcat.</green>
+    purged: <prefix><green>Au fost eliminate <white><events></white> evenimente și <white><blocks></white> înregistrări de blocuri mai vechi de <white><days></white> zile.</green>

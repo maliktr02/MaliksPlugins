@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Gebruik: <white>/audit <player> [type] [limiet]</white> of <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Gebruik: <white>/auditadmin reload|purge [dagen]</white></gray>'
+  unknown-type: '<prefix><red>Onbekend type: <white><type></white>. Types: <white><types></white></red>'
+  invalid-limit: <prefix><red>Het limiet moet tussen <white>1</white> en <white><max></white> zijn.</red>
+  player-only: <prefix><red>Blokzoeken heeft een speler nodig om de wereld te kiezen.</red>
+  history-header: <prefix><gray>Auditgeschiedenis voor <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Geen auditregels gevonden voor <white><player></white>.</yellow>
+  block-header: <prefix><gray>Blokgeschiedenis voor <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>door <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Geen blokgeschiedenis gevonden op die positie.</yellow>
+  failed: <prefix><red>De auditquery is mislukt. Controleer de console.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit opnieuw geladen.</green>
+    purged: <prefix><green><white><events></white> events en <white><blocks></white> blokrecords ouder dan <white><days></white> dagen verwijderd.</green>

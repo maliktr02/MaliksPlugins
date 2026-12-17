@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Kullanım: <white>/audit <player> [tür] [sınır]</white> veya <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Kullanım: <white>/auditadmin reload|purge [gün]</white></gray>'
+  unknown-type: '<prefix><red>Bilinmeyen tür: <white><type></white>. Türler: <white><types></white></red>'
+  invalid-limit: <prefix><red>Sınır <white>1</white> ile <white><max></white> arasında olmalı.</red>
+  player-only: <prefix><red>Konum sorgusu için dünyayı seçecek bir oyuncu gerekir.</red>
+  history-header: <prefix><gray><white><player></white> için denetim geçmişi <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow><white><player></white> için denetim kaydı bulunamadı.</yellow>
+  block-header: <prefix><gray><white><world> <x> <y> <z></white> konumunun blok geçmişi:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray><player> tarafından</gray></dark_gray>
+  block-empty: <prefix><yellow>Bu konumda blok geçmişi bulunamadı.</yellow>
+  failed: <prefix><red>Denetim sorgusu başarısız oldu. Konsolu kontrol edin.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit yeniden yüklendi.</green>
+    purged: <prefix><green><white><days></white> günden eski <white><events></white> olay ve <white><blocks></white> blok kaydı silindi.</green>

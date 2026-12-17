@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Użycie: <white>/audit <player> [typ] [limit]</white> lub <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Użycie: <white>/auditadmin reload|purge [dni]</white></gray>'
+  unknown-type: '<prefix><red>Nieznany typ: <white><type></white>. Typy: <white><types></white></red>'
+  invalid-limit: <prefix><red>Limit musi być między <white>1</white> a <white><max></white>.</red>
+  player-only: <prefix><red>Wyszukiwanie bloków wymaga gracza, aby wybrać świat.</red>
+  history-header: <prefix><gray>Historia audytu gracza <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Nie znaleziono wpisów audytu dla <white><player></white>.</yellow>
+  block-header: <prefix><gray>Historia bloków dla <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>przez <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Nie znaleziono historii bloków w tej pozycji.</yellow>
+  failed: <prefix><red>Zapytanie audytu nie powiodło się. Sprawdź konsolę.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit przeładowany.</green>
+    purged: <prefix><green>Usunięto <white><events></white> zdarzeń i <white><blocks></white> wpisów bloków starszych niż <white><days></white> dni.</green>

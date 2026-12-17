@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>การใช้งาน: <white>/audit <player> [ประเภท] [จำนวน]</white> หรือ <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>การใช้งาน: <white>/auditadmin reload|purge [วัน]</white></gray>'
+  unknown-type: '<prefix><red>ประเภทที่ไม่รู้จัก: <white><type></white>. ประเภท: <white><types></white></red>'
+  invalid-limit: <prefix><red>จำนวนต้องอยู่ระหว่าง <white>1</white> กับ <white><max></white></red>
+  player-only: <prefix><red>การค้นหาก้อนต้องส่งโดยผู้เล่นเพื่อเลือกโลก</red>
+  history-header: <prefix><gray>ประวัติการตรวจสอบของ <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>ไม่พบรายการตรวจสอบสำหรับ <white><player></white></yellow>
+  block-header: <prefix><gray>ประวัติก้อนที่ <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>โดย <player></gray></dark_gray>
+  block-empty: <prefix><yellow>ไม่พบประวัติก้อนในตำแหน่งนั้น</yellow>
+  failed: <prefix><red>คำขอตรวจสอบล้มเหลว ตรวจสอบคอนโซล</red>
+  admin:
+    reloaded: <prefix><green>โหลด MaliksAudit ใหม่แล้ว</green>
+    purged: <prefix><green>ลบ <white><events></white> เหตุการณ์และ <white><blocks></white> ประวัติก้อนที่เก่ากว่า <white><days></white> วันแล้ว</green>

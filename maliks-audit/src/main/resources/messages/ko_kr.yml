@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>사용법: <white>/audit <player> [유형] [수량]</white> 또는 <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>사용법: <white>/auditadmin reload|purge [일]</white></gray>'
+  unknown-type: '<prefix><red>알 수 없는 유형: <white><type></white>. 유형: <white><types></white></red>'
+  invalid-limit: <prefix><red>수량은 <white>1</white>부터 <white><max></white>까지입니다.</red>
+  player-only: <prefix><red>블록 검색은 월드를 선택하려면 플레이어 발신자가 필요합니다.</red>
+  history-header: <prefix><gray><white><player></white>의 감사 기록 <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow><white><player></white>에 대한 감사 기록이 없습니다.</yellow>
+  block-header: <prefix><gray><white><world> <x> <y> <z></white>의 블록 기록:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray><player>님</gray></dark_gray>
+  block-empty: <prefix><yellow>해당 위치의 블록 기록이 없습니다.</yellow>
+  failed: <prefix><red>감사 조회에 실패했습니다. 콘솔을 확인하세요.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit를 다시 불러왔습니다.</green>
+    purged: <prefix><green><white><days></white>일보다 오래된 이벤트 <white><events></white>개와 블록 기록 <white><blocks></white>개를 삭제했습니다.</green>

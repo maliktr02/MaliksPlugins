@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Χρήση: <white>/audit <player> [τύπος] [όριο]</white> ή <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Χρήση: <white>/auditadmin reload|purge [μέρες]</white></gray>'
+  unknown-type: '<prefix><red>Άγνωστος τύπος: <white><type></white>. Τύποι: <white><types></white></red>'
+  invalid-limit: <prefix><red>Το όριο πρέπει να είναι μεταξύ <white>1</white> και <white><max></white>.</red>
+  player-only: <prefix><red>Η αναζήτηση μπλοκ χρειάζεται έναν παίκτη για να επιλέξει τον κόσμο.</red>
+  history-header: <prefix><gray>Ιστορικό ελέγχου για <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Δεν βρέθηκαν καταχωρήσεις ελέγχου για <white><player></white>.</yellow>
+  block-header: <prefix><gray>Ιστορικό μπλοκ για <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>από <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Δεν βρέθηκε ιστορικό μπλοκ σε αυτή τη θέση.</yellow>
+  failed: <prefix><red>Το ερώτημα ελέγχου απέτυχε. Έλεγξε την κονσόλα.</red>
+  admin:
+    reloaded: <prefix><green>Το MaliksAudit επαναφορτώθηκε.</green>
+    purged: <prefix><green>Καταργήθηκαν <white><events></white> συμβάντα και <white><blocks></white> εγγραφές μπλοκ παλαιότερες από <white><days></white> ημέρες.</green>

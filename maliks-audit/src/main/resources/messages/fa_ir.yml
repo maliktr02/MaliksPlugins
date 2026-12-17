@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>استفاده: <white>/audit <player> [نوع] [محدوده]</white> یا <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>استفاده: <white>/auditadmin reload|purge [روز]</white></gray>'
+  unknown-type: '<prefix><red>نوع ناشناخته: <white><type></white>. انواع: <white><types></white></red>'
+  invalid-limit: <prefix><red>محدوده باید بین <white>1</white> و <white><max></white> باشد.</red>
+  player-only: <prefix><red>جست‌وجوی بلوک برای انتخاب جهان به یک بازیکن نیاز دارد.</red>
+  history-header: <prefix><gray>تاریخچه ممیزی برای <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>هیچ ورودی ممیزی برای <white><player></white> یافت نشد.</yellow>
+  block-header: <prefix><gray>تاریخچه بلوک برای <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>توسط <player></gray></dark_gray>
+  block-empty: <prefix><yellow>تاریخچه بلوکی در آن موقعیت یافت نشد.</yellow>
+  failed: <prefix><red>کوئری ممیزی ناموفق بود. کنسول را بررسی کنید.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit دوباره بارگذاری شد.</green>
+    purged: <prefix><green><white><events></white> رویداد و <white><blocks></white> سابقه بلوک قدیمی‌تر از <white><days></white> روز حذف شد.</green>

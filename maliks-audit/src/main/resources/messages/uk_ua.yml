@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Використання: <white>/audit <player> [тип] [ліміт]</white> або <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Використання: <white>/auditadmin reload|purge [днів]</white></gray>'
+  unknown-type: '<prefix><red>Невідомий тип: <white><type></white>. Типи: <white><types></white></red>'
+  invalid-limit: <prefix><red>Ліміт має бути від <white>1</white> до <white><max></white>.</red>
+  player-only: <prefix><red>Для пошуку за блоками потрібен гравець, щоб вибрати світ.</red>
+  history-header: <prefix><gray>Історія аудиту гравця <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Записи аудиту для <white><player></white> не знайдені.</yellow>
+  block-header: <prefix><gray>Історія блоків у <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>гравцем <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Історію блоків у цій позиції не знайдено.</yellow>
+  failed: <prefix><red>Запит аудиту завершився помилкою. Перевірте консоль.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit перезавантажено.</green>
+    purged: <prefix><green>Видалено <white><events></white> подій і <white><blocks></white> записів про блоки старіших за <white><days></white> дн.</green>

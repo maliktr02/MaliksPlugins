@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>שימוש: <white>/audit <player> [סוג] [מגבלה]</white> או <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>שימוש: <white>/auditadmin reload|purge [ימים]</white></gray>'
+  unknown-type: '<prefix><red>סוג לא מוכר: <white><type></white>. סוגים: <white><types></white></red>'
+  invalid-limit: <prefix><red>המגבלה חייבת להיות בין <white>1</white> ל־<white><max></white>.</red>
+  player-only: <prefix><red>חיפוש בלוקים דורש שחקן כדי לבחור את העולם.</red>
+  history-header: <prefix><gray>היסטוריית ביקורת עבור <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>לא נמצאו רשומות ביקורת עבור <white><player></white>.</yellow>
+  block-header: <prefix><gray>היסטוריית בלוקים עבור <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>על ידי <player></gray></dark_gray>
+  block-empty: <prefix><yellow>לא נמצאה היסטוריית בלוקים במיקום הזה.</yellow>
+  failed: <prefix><red>שאילתת הביקורת נכשלה. בדוק את המסוף.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit נטען מחדש.</green>
+    purged: <prefix><green>הוסרו <white><events></white> אירועים ו־<white><blocks></white> רשומות בלוקים ישנות מ־<white><days></white> ימים.</green>

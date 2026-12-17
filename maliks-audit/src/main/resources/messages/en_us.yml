@@ -1,11 +1,11 @@
 audit:
   usage: '<prefix><gray>Usage: <white>/audit <player> [type] [limit]</white> or <white>/audit block <x> <y> <z></white></gray>'
-  admin-usage: '<prefix><gray>Usage: <white>/auditadmin <reload|purge [days]></white></gray>'
+  admin-usage: '<prefix><gray>Usage: <white>/auditadmin reload|purge [days]</white></gray>'
   unknown-type: '<prefix><red>Unknown type: <white><type></white>. Types: <white><types></white></red>'
   invalid-limit: '<prefix><red>The limit must be between <white>1</white> and <white><max></white>.</red>'
   player-only: '<prefix><red>Block lookups need a player sender to pick the world.</red>'
   history-header: '<prefix><gray>Audit history for <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>'
-  history-entry: '<dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white> <gray><actor></gray> <dark_gray><target><details></details></dark_gray></dark_gray>'
+  history-entry: '<dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>'
   history-empty: '<prefix><yellow>No audit entries found for <white><player></white>.</yellow>'
   block-header: '<prefix><gray>Block history for <white><world> <x> <y> <z></white>:</gray>'
   block-entry: '<dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>by <player></gray></dark_gray>'

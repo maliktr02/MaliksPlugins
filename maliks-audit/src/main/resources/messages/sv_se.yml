@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Användning: <white>/audit <player> [typ] [gräns]</white> eller <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Användning: <white>/auditadmin reload|purge [dagar]</white></gray>'
+  unknown-type: '<prefix><red>Okänd typ: <white><type></white>. Typer: <white><types></white></red>'
+  invalid-limit: <prefix><red>Gränsen måste vara mellan <white>1</white> och <white><max></white>.</red>
+  player-only: <prefix><red>Blocksökning behöver en spelare för att välja världen.</red>
+  history-header: <prefix><gray>Granskningshistorik för <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Inga granskningsposter hittades för <white><player></white>.</yellow>
+  block-header: <prefix><gray>Blockhistorik för <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>av <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Ingen blockhistorik hittades på den positionen.</yellow>
+  failed: <prefix><red>Granskningsfrågan misslyckades. Kontrollera konsolen.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit har laddats om.</green>
+    purged: <prefix><green>Tog bort <white><events></white> händelser och <white><blocks></white> blockposter äldre än <white><days></white> dagar.</green>

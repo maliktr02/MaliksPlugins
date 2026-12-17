@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Uso: <white>/audit <player> [tipo] [limite]</white> o <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Uso: <white>/auditadmin reload|purge [giorni]</white></gray>'
+  unknown-type: '<prefix><red>Tipo sconosciuto: <white><type></white>. Tipi: <white><types></white></red>'
+  invalid-limit: <prefix><red>Il limite deve essere tra <white>1</white> e <white><max></white>.</red>
+  player-only: <prefix><red>La ricerca per blocco richiede un giocatore per scegliere il mondo.</red>
+  history-header: <prefix><gray>Cronologia audit di <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Nessuna voce di audit trovata per <white><player></white>.</yellow>
+  block-header: <prefix><gray>Cronologia blocchi per <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>da <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Nessuna cronologia blocchi trovata in quella posizione.</yellow>
+  failed: <prefix><red>La query di audit non è riuscita. Controlla la console.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit ricaricato.</green>
+    purged: <prefix><green>Rimossi <white><events></white> eventi e <white><blocks></white> registrazioni di blocchi più vecchi di <white><days></white> giorni.</green>

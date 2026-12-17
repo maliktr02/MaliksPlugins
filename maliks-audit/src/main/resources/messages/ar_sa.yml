@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>الاستخدام: <white>/audit <player> [النوع] [الحد]</white> أو <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>الاستخدام: <white>/auditadmin reload|purge [أيام]</white></gray>'
+  unknown-type: '<prefix><red>نوع غير معروف: <white><type></white>. الأنواع: <white><types></white></red>'
+  invalid-limit: <prefix><red>يجب أن يكون الحد بين <white>1</white> و <white><max></white>.</red>
+  player-only: <prefix><red>البحث بالمربعات يتطلب لاعبًا لاختيار العالم.</red>
+  history-header: <prefix><gray>سجل التدقيق لـ <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>لم يتم العثور على سجلات تدقيق لـ <white><player></white>.</yellow>
+  block-header: <prefix><gray>سجل المربعات في <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>بواسطة <player></gray></dark_gray>
+  block-empty: <prefix><yellow>لم يتم العثور على سجل مربعات في هذا الموقع.</yellow>
+  failed: <prefix><red>فشل استعلام التدقيق. تحقق من الوحدة.</red>
+  admin:
+    reloaded: <prefix><green>تمت إعادة تحميل MaliksAudit.</green>
+    purged: <prefix><green>تمت إزالة <white><events></white> حدثًا و <white><blocks></white> سجل مربعات أقدم من <white><days></white> يومًا.</green>

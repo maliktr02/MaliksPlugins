@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Használat: <white>/audit <player> [típus] [korlát]</white> vagy <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Használat: <white>/auditadmin reload|purge [nap]</white></gray>'
+  unknown-type: '<prefix><red>Ismeretlen típus: <white><type></white>. Típusok: <white><types></white></red>'
+  invalid-limit: <prefix><red>A korlátnak <white>1</white> és <white><max></white> között kell lennie.</red>
+  player-only: <prefix><red>A blokkkereséshez játékosra van szükség a világ kiválasztásához.</red>
+  history-header: <prefix><gray><white><player></white> auditelőzményei <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: '<prefix><yellow>Nem található auditbejegyzés: <white><player></white>.</yellow>'
+  block-header: '<prefix><gray>Blokkelőzmények itt: <white><world> <x> <y> <z></white>:</gray>'
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray><player> által</gray></dark_gray>
+  block-empty: <prefix><yellow>Nem található blokkelőzmény ezen a pozíción.</yellow>
+  failed: <prefix><red>Az auditlekérdezés sikertelen. Ellenőrizd a konzolt.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit újratöltve.</green>
+    purged: <prefix><green><white><days></white> napnál régebbi <white><events></white> esemény és <white><blocks></white> blokktörlés törölve.</green>

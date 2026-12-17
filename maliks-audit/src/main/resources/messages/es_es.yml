@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Uso: <white>/audit <player> [tipo] [límite]</white> o <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Uso: <white>/auditadmin reload|purge [días]</white></gray>'
+  unknown-type: '<prefix><red>Tipo desconocido: <white><type></white>. Tipos: <white><types></white></red>'
+  invalid-limit: <prefix><red>El límite debe estar entre <white>1</white> y <white><max></white>.</red>
+  player-only: <prefix><red>Las búsquedas por bloque necesitan un jugador para elegir el mundo.</red>
+  history-header: <prefix><gray>Historial de auditoría de <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>No se encontraron registros de auditoría para <white><player></white>.</yellow>
+  block-header: <prefix><gray>Historial de bloques de <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>por <player></gray></dark_gray>
+  block-empty: <prefix><yellow>No se encontró historial de bloques en esa posición.</yellow>
+  failed: <prefix><red>La consulta de auditoría falló. Revisa la consola.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit recargado.</green>
+    purged: <prefix><green>Se eliminaron <white><events></white> eventos y <white><blocks></white> registros de bloques de hace más de <white><days></white> días.</green>

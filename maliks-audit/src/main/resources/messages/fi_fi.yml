@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Käyttö: <white>/audit <player> [tyyppi] [raja]</white> tai <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Käyttö: <white>/auditadmin reload|purge [päivää]</white></gray>'
+  unknown-type: '<prefix><red>Tuntematon tyyppi: <white><type></white>. Tyypit: <white><types></white></red>'
+  invalid-limit: <prefix><red>Rajan on oltava <white>1</white> ja <white><max></white> välillä.</red>
+  player-only: <prefix><red>Lohkohaku tarvitsee pelaajan valitsemaan maailman.</red>
+  history-header: <prefix><gray>Pelaajan <white><player></white> tarkashistoria <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Tarkastusmerkintöjä ei löytynyt pelaajalle <white><player></white>.</yellow>
+  block-header: <prefix><gray>Lohkohistoria kohdassa <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>pelaaja <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Lohkohistoriaa ei löytynyt tästä kohdasta.</yellow>
+  failed: <prefix><red>Tarkaskysely epäonnistui. Tarkista konsoli.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit ladattu uudelleen.</green>
+    purged: <prefix><green>Poistettiin <white><events></white> tapahtumaa ja <white><blocks></white> lohkotietuetta, jotka ovat vanhempia kuin <white><days></white> päivää.</green>

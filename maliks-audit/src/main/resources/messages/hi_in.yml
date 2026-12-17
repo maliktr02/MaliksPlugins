@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>उपयोग: <white>/audit <player> [प्रकार] [सीमा]</white> या <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>उपयोग: <white>/auditadmin reload|purge [दिन]</white></gray>'
+  unknown-type: '<prefix><red>अज्ञात प्रकार: <white><type></white>. प्रकार: <white><types></white></red>'
+  invalid-limit: <prefix><red>सीमा <white>1</white> और <white><max></white> के बीच होनी चाहिए।</red>
+  player-only: <prefix><red>ब्लॉक खोज के लिए संसार चुनने हेतु एक खिलाड़ी चाहिए।</red>
+  history-header: <prefix><gray><white><player></white> का ऑडिट इतिहास <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow><white><player></white> के लिए कोई ऑडिट प्रविष्टि नहीं मिली।</yellow>
+  block-header: <prefix><gray><white><world> <x> <y> <z></white> का ब्लॉक इतिहास:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray><player> द्वारा</gray></dark_gray>
+  block-empty: <prefix><yellow>उस स्थान पर कोई ब्लॉक इतिहास नहीं मिला।</yellow>
+  failed: <prefix><red>ऑडिट क्वेरी विफल हुई। कंसोल देखें।</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit पुनः लोड हुआ।</green>
+    purged: <prefix><green><white><days></white> दिन से पुराने <white><events></white> इवेंट और <white><blocks></white> ब्लॉक रिकॉर्ड हटाए गए।</green>

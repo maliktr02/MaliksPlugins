@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Použití: <white>/audit <player> [typ] [limit]</white> nebo <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Použití: <white>/auditadmin reload|purge [dní]</white></gray>'
+  unknown-type: '<prefix><red>Neznámý typ: <white><type></white>. Typy: <white><types></white></red>'
+  invalid-limit: <prefix><red>Limit musí být mezi <white>1</white> a <white><max></white>.</red>
+  player-only: <prefix><red>Vyhledávání bloků vyžaduje hráče, aby zvolil svět.</red>
+  history-header: <prefix><gray>Historie auditu hráče <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Pro <white><player></white> nebyly nalezeny žádné záznamy auditu.</yellow>
+  block-header: <prefix><gray>Historie bloků pro <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>hráčem <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Na této pozici nebyla nalezena žádná historie bloků.</yellow>
+  failed: <prefix><red>Dotaz auditu selhal. Zkontrolujte konzoli.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit znovu načten.</green>
+    purged: <prefix><green>Odstraněno <white><events></white> událostí a <white><blocks></white> záznamů bloků starších než <white><days></white> dní.</green>

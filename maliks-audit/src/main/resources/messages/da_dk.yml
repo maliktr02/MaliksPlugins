@@ -1,0 +1,16 @@
+audit:
+  usage: '<prefix><gray>Brug: <white>/audit <player> [type] [grænse]</white> eller <white>/audit block <x> <y> <z></white></gray>'
+  admin-usage: '<prefix><gray>Brug: <white>/auditadmin reload|purge [dage]</white></gray>'
+  unknown-type: '<prefix><red>Ukendt type: <white><type></white>. Typer: <white><types></white></red>'
+  invalid-limit: <prefix><red>Grænsen skal være mellem <white>1</white> og <white><max></white>.</red>
+  player-only: <prefix><red>Blokopslag kræver en spiller for at vælge verdenen.</red>
+  history-header: <prefix><gray>Revisionshistorik for <white><player></white> <dark_gray>(<filter>)</dark_gray>:</gray>
+  history-entry: <dark_gray>[<white><time></white>] <yellow><type></yellow> <white><action></white></dark_gray> <gray><actor></gray> <dark_gray><target> <details></dark_gray>
+  history-empty: <prefix><yellow>Ingen revisionsposter fundet for <white><player></white>.</yellow>
+  block-header: <prefix><gray>Blokhistorik for <white><world> <x> <y> <z></white>:</gray>
+  block-entry: <dark_gray>[<white><time></white>] <yellow><action></yellow> <white><material></white> <gray>af <player></gray></dark_gray>
+  block-empty: <prefix><yellow>Ingen blokhistorik fundet på den position.</yellow>
+  failed: <prefix><red>Revisionsforespørgslen mislykkedes. Tjek konsollen.</red>
+  admin:
+    reloaded: <prefix><green>MaliksAudit er genindlæst.</green>
+    purged: <prefix><green>Fjernede <white><events></white> hændelser og <white><blocks></white> blokposter ældre end <white><days></white> dage.</green>
