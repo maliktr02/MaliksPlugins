@@ -136,6 +136,20 @@ notes which module changed.
   PostgreSQL.
 - Bundled message files in all 31 locales; docs in `docs/modules/shop.md`.
 
+**MaliksNpc**
+
+- Armour-stand NPCs with player-head skins (SkullMeta owner profiles), hologram names and full
+  protection: no damage, no equipping, no pushing, never culled — public API only, no fake
+  players, no packets, no NMS.
+- Click actions run a command as the player, a command from the console or a MiniMessage reply,
+  with `<player>` and `<uuid>` substitution; configurable trigger side and per-player cooldown.
+- Entities are non-persistent and rebuilt from `npc_npcs` on start, world load and a 30-second
+  guard task, so the database is the single source of truth.
+- `/npc create|remove|move|setname|skin|action|list|reload`; create and remove recorded through
+  the Core `AuditService` contract.
+- Npc schema migration (`npc_npcs`) for SQLite, MySQL/MariaDB and PostgreSQL.
+- Bundled message files in all 31 locales; docs in `docs/modules/npc.md`.
+
 **MaliksCore (permissions API)**
 
 - `PermsService` read-only API contract in `dev.maliks.api.perms`, with `PermissionContext`,
