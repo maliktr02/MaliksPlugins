@@ -106,6 +106,14 @@ granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
 | `/chat list` | List channels with join state |
 | `/chat reload` | Reload config and messages · `maliks.chat.admin` |
 
+## MaliksScoreboard ([docs](modules/scoreboard.md))
+
+| Command | Description |
+| --- | --- |
+| `/scoreboard [toggle]` | Hide or show the sidebar · `maliks.scoreboard.use` |
+| `/scoreboard slots` | Report the active layout, line count and refresh rate |
+| `/scoreboard reload` | Reload config and messages · `maliks.scoreboard.admin` |
+
 ## MaliksBridge ([docs](modules/bridge.md))
 
 | Command | Description |

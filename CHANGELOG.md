@@ -26,6 +26,12 @@ notes which module changed.
   MaliksModeration filter keeps running first and the MaliksBridge relay still sees exactly one
   final line. `@Name` mentions ping online players; `/chat <channel|list|reload>` manages the
   last-join-per-player state stored in `chat_channels`.
+- **MaliksScoreboard** — animated per-player sidebars on personal Bukkit scoreboards: public API
+  only, so MaliksTab's team-based tab prefixes keep working on the new board. Layouts are
+  config-only with per-primary-group overrides, one line may hold several rotating frames, and
+  slow values (`%balance%` via Vault, `%maliksstats_*%` via `StatsService`) are fetched
+  asynchronously and painted from the last completed snapshot. `/scoreboard <toggle|slots|reload>`
+  controls the sidebar without any database.
 
 **Documentation**
 

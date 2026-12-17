@@ -93,6 +93,12 @@
       "dependencies": [{ "slug": "maliks-core", "type": "required" }]
     },
     {
+      "module": "MaliksScoreboard",
+      "slug": "maliks-scoreboard",
+      "jar": "maliks-scoreboard/build/libs/MaliksScoreboard-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
       "module": "MaliksBridge",
       "slug": "maliks-bridge",
       "jar": "maliks-bridge/build/libs/MaliksBridge-{version}.jar",
