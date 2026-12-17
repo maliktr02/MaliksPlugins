@@ -9,15 +9,15 @@ log:
   block-break: true
   block-place: true
   chat: true
-  commands: true
+  command: true
   # Opening chests, barrels, hoppers and shulker boxes generates a lot of
   # rows; enable it only when you need it.
-  containers: false
-  deaths: true
-  sessions: true
-  teleports: true
-  game-modes: false
-  punishments: true
+  container: false
+  death: true
+  session: true
+  teleport: true
+  game-mode: false
+  punishment: true
   economy: false
 
 # Events are buffered in memory and written to the database in batches, so
