@@ -44,6 +44,12 @@
       "dependencies": [{ "slug": "maliks-core", "type": "required" }]
     },
     {
+      "module": "MaliksAudit",
+      "slug": "maliks-audit",
+      "jar": "maliks-audit/build/libs/MaliksAudit-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
       "module": "MaliksModeration",
       "slug": "maliks-moderation",
       "jar": "maliks-moderation/build/libs/MaliksModeration-{version}.jar",

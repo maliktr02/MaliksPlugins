@@ -49,6 +49,7 @@ jobs:
           cp maliks-perms/build/libs/MaliksPerms-*.jar dist/
           cp maliks-teleport/build/libs/MaliksTeleport-*.jar dist/
           cp maliks-kits/build/libs/MaliksKits-*.jar dist/
+          cp maliks-audit/build/libs/MaliksAudit-*.jar dist/
           cp maliks-moderation/build/libs/MaliksModeration-*.jar dist/
           cp maliks-opt/build/libs/MaliksOpt-*.jar dist/
           cp maliks-ac/build/libs/MaliksAC-*.jar dist/
@@ -69,6 +70,7 @@ jobs:
             dist/MaliksPerms-*.jar
             dist/MaliksTeleport-*.jar
             dist/MaliksKits-*.jar
+            dist/MaliksAudit-*.jar
             dist/MaliksModeration-*.jar
             dist/MaliksOpt-*.jar
             dist/MaliksAC-*.jar

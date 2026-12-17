@@ -50,6 +50,7 @@ jobs:
             maliks-perms/build/libs/MaliksPerms-*.jar
             maliks-teleport/build/libs/MaliksTeleport-*.jar
             maliks-kits/build/libs/MaliksKits-*.jar
+            maliks-audit/build/libs/MaliksAudit-*.jar
             maliks-moderation/build/libs/MaliksModeration-*.jar
             maliks-opt/build/libs/MaliksOpt-*.jar
             maliks-ac/build/libs/MaliksAC-*.jar
