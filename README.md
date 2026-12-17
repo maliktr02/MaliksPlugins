@@ -31,6 +31,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | [MaliksShop](docs/modules/shop.md) | Menu-driven buy/sell with dynamic market prices and per-player purchase limits | ✅ v1.2 |
 | [MaliksNpc](docs/modules/npc.md) | Armour-stand NPCs with player-head skins and click actions, public APIs only | ✅ v1.2 |
 | [MaliksStats](docs/modules/stats.md) | Buffered activity counters, leaderboards, playtime clock and `%maliksstats_*%` placeholders | ✅ v1.3 |
+| [MaliksChat](docs/modules/chat.md) | Permission-gated channels, per-group formats, radius chat and @mentions on the vanilla event | ✅ v1.3 |
 | [MaliksBridge](docs/modules/bridge.md) | DiscordSRV-soft punishment and chat feeds; no bot token of its own | ✅ v1.2 |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
@@ -65,8 +66,8 @@ configuration keys, placeholders and API. All commands are also on one page:
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
 2. Add the modules you want: `MaliksEco.jar`, `MaliksRewards.jar`, `MaliksPerms.jar`,
    `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksAudit.jar`, `MaliksTab.jar`, `MaliksShop.jar`,
-   `MaliksNpc.jar`, `MaliksStats.jar`, `MaliksBridge.jar`, `MaliksModeration.jar`, `MaliksOpt.jar`
-   and/or `MaliksAC.jar`.
+   `MaliksNpc.jar`, `MaliksStats.jar`, `MaliksChat.jar`, `MaliksBridge.jar`, `MaliksModeration.jar`,
+   `MaliksOpt.jar` and/or `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 5. Run `/maliks modules` to see which modules loaded and registered their services.

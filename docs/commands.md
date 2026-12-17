@@ -98,6 +98,14 @@ granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
 | `/stats top <counter> [period] [limit]` | Leaderboard for one counter |
 | `/statsadmin reload \| wipe <player> [counter\|all] \| counters` | Admin tools · `maliks.stats.admin` |
 
+## MaliksChat ([docs](modules/chat.md))
+
+| Command | Description |
+| --- | --- |
+| `/chat <channel>` | Join a channel · `maliks.chat.channel.<name>` |
+| `/chat list` | List channels with join state |
+| `/chat reload` | Reload config and messages · `maliks.chat.admin` |
+
 ## MaliksBridge ([docs](modules/bridge.md))
 
 | Command | Description |

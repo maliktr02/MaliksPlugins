@@ -20,6 +20,12 @@ notes which module changed.
   rotation needs no job. The Core API gains the `StatsService`/`StatsPeriod` contract with the
   findOrNoop pattern, `/stats` and `/statsadmin` serve overviews, leaderboards and wipes, and
   `%maliksstats_*%` answers from an async cache.
+- **MaliksChat** — permission-gated chat channels (global/local/staff out of the box) with
+  per-primary-group MiniMessage formats, MaliksPerms prefixes/suffixes as trusted tags and
+  radius-based local delivery. The vanilla chat event is rewritten, never cancelled: the
+  MaliksModeration filter keeps running first and the MaliksBridge relay still sees exactly one
+  final line. `@Name` mentions ping online players; `/chat <channel|list|reload>` manages the
+  last-join-per-player state stored in `chat_channels`.
 
 **Documentation**
 

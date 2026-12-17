@@ -15,6 +15,7 @@ on:
       - 'maliks-shop/**'
       - 'maliks-npc/**'
       - 'maliks-stats/**'
+      - 'maliks-chat/**'
       - 'maliks-bridge/**'
       - 'maliks-moderation/**'
       - 'maliks-opt/**'
@@ -92,11 +93,12 @@ jobs:
           shop_jar=$(find maliks-shop/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           npc_jar=$(find maliks-npc/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           stats_jar=$(find maliks-stats/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
+          chat_jar=$(find maliks-chat/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           bridge_jar=$(find maliks-bridge/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           moderation_jar=$(find maliks-moderation/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           opt_jar=$(find maliks-opt/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           ac_jar=$(find maliks-ac/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
-          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$perms_jar" && test -n "$teleport_jar" && test -n "$kits_jar" && test -n "$audit_jar" && test -n "$tab_jar" && test -n "$shop_jar" && test -n "$npc_jar" && test -n "$stats_jar" && test -n "$bridge_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
+          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$perms_jar" && test -n "$teleport_jar" && test -n "$kits_jar" && test -n "$audit_jar" && test -n "$tab_jar" && test -n "$shop_jar" && test -n "$npc_jar" && test -n "$stats_jar" && test -n "$chat_jar" && test -n "$bridge_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
           cp "$core_jar" smoke/plugins/MaliksCore.jar
           cp "$eco_jar" smoke/plugins/MaliksEco.jar
           cp "$rewards_jar" smoke/plugins/MaliksRewards.jar
@@ -108,6 +110,7 @@ jobs:
           cp "$shop_jar" smoke/plugins/MaliksShop.jar
           cp "$npc_jar" smoke/plugins/MaliksNpc.jar
           cp "$stats_jar" smoke/plugins/MaliksStats.jar
+          cp "$chat_jar" smoke/plugins/MaliksChat.jar
           cp "$bridge_jar" smoke/plugins/MaliksBridge.jar
           cp "$moderation_jar" smoke/plugins/MaliksModeration.jar
           cp "$opt_jar" smoke/plugins/MaliksOpt.jar
@@ -168,6 +171,8 @@ jobs:
           docker exec "$CONTAINER" rcon-cli npc | tee out-npc.txt
           docker exec "$CONTAINER" rcon-cli stats top | tee out-stats.txt
           docker exec "$CONTAINER" rcon-cli statsadmin | tee out-statsadmin.txt
+          docker exec "$CONTAINER" rcon-cli chat | tee out-chat.txt
+          docker exec "$CONTAINER" rcon-cli chat list | tee out-chat-list.txt
           docker exec "$CONTAINER" rcon-cli bridge | tee out-bridge.txt
           docker exec "$CONTAINER" rcon-cli mod | tee out-mod.txt
           docker exec "$CONTAINER" rcon-cli opt | tee out-opt.txt
@@ -185,6 +190,7 @@ jobs:
           grep -q 'MaliksShop' out-modules.txt
           grep -q 'MaliksNpc' out-modules.txt
           grep -q 'MaliksStats' out-modules.txt
+          grep -q 'MaliksChat' out-modules.txt
           grep -q 'MaliksBridge' out-modules.txt
           grep -q 'MaliksModeration' out-modules.txt
           grep -q 'MaliksOpt' out-modules.txt
@@ -203,6 +209,8 @@ jobs:
           grep -qi 'npc create <id>' out-npc.txt
           grep -qi 'Usage' out-stats.txt
           grep -qi 'statsadmin reload' out-statsadmin.txt
+          grep -qi '/chat <channel' out-chat.txt
+          grep -qi 'Chat channels' out-chat-list.txt
           grep -qi '/bridge status' out-bridge.txt
           grep -qi 'Usage' out-mod.txt
           grep -qi 'Usage' out-opt.txt
@@ -223,6 +231,7 @@ jobs:
           grep -q 'MaliksShop .*enabled' server.log
           grep -q 'MaliksNpc .*enabled' server.log
           grep -q 'MaliksStats .*enabled' server.log
+          grep -q 'MaliksChat .*enabled' server.log
           grep -q 'MaliksBridge .*enabled' server.log
           grep -q 'MaliksModeration .*enabled' server.log
           grep -q 'MaliksOpt .*enabled' server.log

@@ -87,6 +87,12 @@
       ]
     },
     {
+      "module": "MaliksChat",
+      "slug": "maliks-chat",
+      "jar": "maliks-chat/build/libs/MaliksChat-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
       "module": "MaliksBridge",
       "slug": "maliks-bridge",
       "jar": "maliks-bridge/build/libs/MaliksBridge-{version}.jar",
