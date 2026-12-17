@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>Χρήση: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': ναι
+  'no': όχι
+  test-sent: <prefix><green>Μήνυμα δοκιμής στάλθηκε στο Discord.</green>
+  unavailable: '<prefix><red>Δεν υπάρχει σύνδεση Discord: εγκατέστησε και ρύθμισε πρώτα το DiscordSRV.</red>'
+  reloaded: <prefix><green>Το MaliksBridge επαναφορτώθηκε.</green>

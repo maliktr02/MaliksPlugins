@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>Kullanım: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': evet
+  'no': hayır
+  test-sent: <prefix><green>Test mesajı Discord'a gönderildi.</green>
+  unavailable: '<prefix><red>Discord bağlantısı yok: önce DiscordSRV''yi kurup yapılandırın.</red>'
+  reloaded: <prefix><green>MaliksBridge yeniden yüklendi.</green>

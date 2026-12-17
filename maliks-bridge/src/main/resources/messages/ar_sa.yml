@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>الاستخدام: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': نعم
+  'no': لا
+  test-sent: <prefix><green>تم إرسال رسالة تجريبية إلى Discord.</green>
+  unavailable: '<prefix><red>لا يوجد اتصال بـ Discord: ثبّت DiscordSRV واعده أولاً.</red>'
+  reloaded: <prefix><green>تمت إعادة تحميل MaliksBridge.</green>

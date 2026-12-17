@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>Folosire: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': da
+  'no': nu
+  test-sent: <prefix><green>Mesaj de test trimis pe Discord.</green>
+  unavailable: '<prefix><red>Fără conexiune Discord: instalează și configurează mai întâi DiscordSRV.</red>'
+  reloaded: <prefix><green>MaliksBridge a fost reîncărcat.</green>

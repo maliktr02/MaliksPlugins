@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>Penggunaan: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': ya
+  'no': tidak
+  test-sent: <prefix><green>Pesan uji dikirim ke Discord.</green>
+  unavailable: '<prefix><red>Tidak ada koneksi Discord: pasang dan konfigurasikan DiscordSRV terlebih dahulu.</red>'
+  reloaded: <prefix><green>MaliksBridge dimuat ulang.</green>

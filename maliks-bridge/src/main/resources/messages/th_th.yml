@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>การใช้งาน: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': ใช่
+  'no': ไม่
+  test-sent: <prefix><green>ส่งข้อความทดสอบไป Discord แล้ว</green>
+  unavailable: <prefix><red>ไม่มີการเชื่อมต่อ Discord ติดตัังและตัังค่า DiscordSRV ก่อน</red>
+  reloaded: <prefix><green>โหลด MaliksBridge ใหม้แล้ว</green>

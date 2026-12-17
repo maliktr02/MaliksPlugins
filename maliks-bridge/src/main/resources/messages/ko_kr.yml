@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>사용법: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': 예
+  'no': 아니요
+  test-sent: <prefix><green>테스트 메시지를 Discord로 보냈습니다.</green>
+  unavailable: '<prefix><red>Discord 연결이 없습니다: 먼저 DiscordSRV를 설치하고 설정하세요.</red>'
+  reloaded: <prefix><green>MaliksBridge를 다시 불러왔습니다.</green>

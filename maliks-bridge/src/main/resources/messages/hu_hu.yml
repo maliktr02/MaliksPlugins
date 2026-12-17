@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>Használat: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': igen
+  'no': nem
+  test-sent: <prefix><green>Tesztüzenet elküldve Discordra.</green>
+  unavailable: '<prefix><red>Nincs Discord kapcsolat: először telepítsd és állítsd be a DiscordSRV-t.</red>'
+  reloaded: <prefix><green>MaliksBridge újratöltve.</green>

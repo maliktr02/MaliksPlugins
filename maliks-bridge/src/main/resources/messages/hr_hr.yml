@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>Korištenje: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': da
+  'no': ne
+  test-sent: <prefix><green>Testna poruka poslana na Discord.</green>
+  unavailable: '<prefix><red>Nema Discord veze: prvo instaliraj i konfiguriraj DiscordSRV.</red>'
+  reloaded: <prefix><green>MaliksBridge je ponovno učitan.</green>

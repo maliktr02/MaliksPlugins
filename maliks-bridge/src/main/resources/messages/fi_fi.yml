@@ -1,0 +1,8 @@
+bridge:
+  usage: '<prefix><gray>Käyttö: <white>/bridge status</white> · <white>/bridge test [text]</white> · <white>/bridge reload</white></gray>'
+  status: '<prefix><green>DiscordSRV: <white><discordsrv></white> · Discord: <white><ready></white> · Channel: <white><channel></white> · Punishments: <white><punishments></white> · Chat: <white><chat></white></green>'
+  'yes': kyllä
+  'no': ei
+  test-sent: <prefix><green>Testiviesti lähetetty Discordiin.</green>
+  unavailable: '<prefix><red>Ei Discord-yhteyttä: asenna ja määritä DiscordSRV ensin.</red>'
+  reloaded: <prefix><green>MaliksBridge ladattu uudelleen.</green>
