@@ -1,0 +1,17 @@
+stats:
+  usage: <prefix><gray>用法：<white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>
+  admin-usage: <prefix><gray>用法：<white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>
+  header: <prefix><green><white><player></white> 的统计 · <white><period></white>：</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow><white><player></white> 暂无统计数据。</yellow>
+  top-header: <prefix><green>排行 · <white><counter></white> · <white><period></white>：</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>此时间段内 <white><counter></white> 暂无记录。</yellow>
+  other-forbidden: <prefix><red>你只能查看自己的统计。</red>
+  player-only: <prefix><red>只有玩家有统计数据；控制台请使用 <white>/stats top <counter></white>。</red>
+  unknown-player: <prefix><red>未知玩家：<white><player></white>。</red>
+  wiped: <prefix><green>已删除 <white><player></white> 的统计（<white><scope></white>）。</green>
+  counters-list: <prefix><green>已知计数器（<white><count></white>）：</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>尚无计数器记录。</yellow>
+  reloaded: <prefix><green>MaliksStats 已重新加载。</green>

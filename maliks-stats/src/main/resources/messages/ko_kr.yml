@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>사용법: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>사용법: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green><white><player></white> 통계 · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow><white><player></white>에게 아직 통계가 없습니다.</yellow>
+  top-header: <prefix><green>상위 · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>이 기간에 <white><counter></white> 기록이 아직 없습니다.</yellow>
+  other-forbidden: <prefix><red>자기 자신의 통계만 볼 수 있습니다.</red>
+  player-only: <prefix><red>플레이어만 통계가 있습니다; 콘솔에서는 <white>/stats top <counter></white>를 사용하세요.</red>
+  unknown-player: '<prefix><red>알 수 없는 플레이어: <white><player></white>.</red>'
+  wiped: <prefix><green><white><player></white>의 통계를 삭제했습니다 (<white><scope></white>).</green>
+  counters-list: <prefix><green>알려진 카운터 (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>아직 기록된 카운터가 없습니다.</yellow>
+  reloaded: <prefix><green>MaliksStats를 다시 불러왔습니다.</green>

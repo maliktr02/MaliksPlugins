@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>Употреба: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>Употреба: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green>Статистика за <white><player></white> · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow>Все още няма статистика за <white><player></white>.</yellow>
+  top-header: <prefix><green>Водещи · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>Няма записано нищо за <white><counter></white> в този период.</yellow>
+  other-forbidden: <prefix><red>Можете да виждате само собствената си статистика.</red>
+  player-only: <prefix><red>Само играчите имат статистика; от конзолата използвайте <white>/stats top <counter></white>.</red>
+  unknown-player: '<prefix><red>Неизвестен играч: <white><player></white>.</red>'
+  wiped: <prefix><green>Статистиката на <white><player></white> е изтрита (<white><scope></white>).</green>
+  counters-list: <prefix><green>Познати броячи (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>Все още няма записани броячи.</yellow>
+  reloaded: <prefix><green>MaliksStats е презареден.</green>

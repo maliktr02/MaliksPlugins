@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>Käyttö: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>Käyttö: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green>Pelaajan <white><player></white> tilastot · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow>Pelaajalle <white><player></white> ei ole vielä tilastoja.</yellow>
+  top-header: <prefix><green>Parhaat · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: '<prefix><yellow>Tältä jaksolta ei vielä mitään: <white><counter></white>.</yellow>'
+  other-forbidden: <prefix><red>Näet vain omat tilastosi.</red>
+  player-only: <prefix><red>Vain pelaajilla on tilastoja; käytä konsolissa komentoa <white>/stats top <counter></white>.</red>
+  unknown-player: '<prefix><red>Tuntematon pelaaja: <white><player></white>.</red>'
+  wiped: <prefix><green>Pelaajan <white><player></white> tilastot poistettu (<white><scope></white>).</green>
+  counters-list: <prefix><green>Tunnetut laskurit (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>Laskureita ei ole vielä tallennettu.</yellow>
+  reloaded: <prefix><green>MaliksStats ladattu uudelleen.</green>

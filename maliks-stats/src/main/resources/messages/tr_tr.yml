@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>Kullanım: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>Kullanım: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green><white><player></white> istatistikleri · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow><white><player></white> için henüz istatistik yok.</yellow>
+  top-header: <prefix><green>En iyiler · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>Bu dönemde <white><counter></white> için henüz kayıt yok.</yellow>
+  other-forbidden: <prefix><red>Yalnızca kendi istatistiklerini görebilirsin.</red>
+  player-only: <prefix><red>İstatistikler yalnızca oyuncular içindir; konsoldan <white>/stats top <counter></white> kullanın.</red>
+  unknown-player: '<prefix><red>Bilinmeyen oyuncu: <white><player></white>.</red>'
+  wiped: <prefix><green><white><player></white> istatistikleri silindi (<white><scope></white>).</green>
+  counters-list: <prefix><green>Bilinen sayaçlar (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>Henüz sayaç kaydı yok.</yellow>
+  reloaded: <prefix><green>MaliksStats yeniden yüklendi.</green>

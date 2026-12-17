@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>Использование: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>Использование: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green>Статистика <white><player></white> · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow>У <white><player></white> пока нет статистики.</yellow>
+  top-header: <prefix><green>Лучшие · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>За этот период по <white><counter></white> пока ничего нет.</yellow>
+  other-forbidden: <prefix><red>Вы видите только свою статистику.</red>
+  player-only: <prefix><red>Статистика есть только у игроков; из консоли используйте <white>/stats top <counter></white>.</red>
+  unknown-player: '<prefix><red>Неизвестный игрок: <white><player></white>.</red>'
+  wiped: <prefix><green>Статистика <white><player></white> удалена (<white><scope></white>).</green>
+  counters-list: <prefix><green>Известные счётчики (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>Счётчики пока не записаны.</yellow>
+  reloaded: <prefix><green>MaliksStats перезагружен.</green>

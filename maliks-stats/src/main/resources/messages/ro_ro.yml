@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>Folosire: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>Folosire: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green>Statistici pentru <white><player></white> · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow>Nu există încă statistici pentru <white><player></white>.</yellow>
+  top-header: <prefix><green>Top · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>Nimic înregistrat pentru <white><counter></white> în această perioadă.</yellow>
+  other-forbidden: <prefix><red>Poți vedea doar statisticile tale.</red>
+  player-only: <prefix><red>Doar jucătorii au statistici; folosește <white>/stats top <counter></white> din consolă.</red>
+  unknown-player: '<prefix><red>Jucător necunoscut: <white><player></white>.</red>'
+  wiped: <prefix><green>Statistici pentru <white><player></white> șterse (<white><scope></white>).</green>
+  counters-list: <prefix><green>Contoare cunoscute (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>Nu există încă contoare înregistrate.</yellow>
+  reloaded: <prefix><green>MaliksStats a fost reîncărcat.</green>

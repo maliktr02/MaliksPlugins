@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>استفاده: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>استفاده: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green>آمار <white><player></white> · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow>برای <white><player></white> هنوز آماری ثبت نشده است.</yellow>
+  top-header: <prefix><green>برترین‌ها · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>در این بازه برای <white><counter></white> چیزی ثبت نشده است.</yellow>
+  other-forbidden: <prefix><red>فقط می‌توانید آمار خودتان را ببینید.</red>
+  player-only: <prefix><red>فقط بازیکنان آمار دارند؛ از کنسول <white>/stats top <counter></white> را استفاده کنید.</red>
+  unknown-player: '<prefix><red>بازیکن ناشناس: <white><player></white>.</red>'
+  wiped: <prefix><green>آمار <white><player></white> حذف شد (<white><scope></white>).</green>
+  counters-list: <prefix><green>شمارنده‌های شناخته‌شده (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>هنوز شمارنده‌ای ثبت نشده است.</yellow>
+  reloaded: <prefix><green>MaliksStats دوباره بارگذاری شد.</green>

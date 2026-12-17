@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>Användning: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>Användning: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green>Statistik för <white><player></white> · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow>Ingen statistik har sparats för <white><player></white> än.</yellow>
+  top-header: <prefix><green>Topp · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>Inget har sparats för <white><counter></white> under denna period.</yellow>
+  other-forbidden: <prefix><red>Du kan bara se din egen statistik.</red>
+  player-only: <prefix><red>Bara spelare har statistik; använd <white>/stats top <counter></white> från konsolen.</red>
+  unknown-player: '<prefix><red>Okänd spelare: <white><player></white>.</red>'
+  wiped: <prefix><green>Statistik för <white><player></white> borttagen (<white><scope></white>).</green>
+  counters-list: <prefix><green>Kända räknare (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>Inga räknare har sparats än.</yellow>
+  reloaded: <prefix><green>MaliksStats har laddats om.</green>

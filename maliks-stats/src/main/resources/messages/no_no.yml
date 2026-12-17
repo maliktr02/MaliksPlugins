@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>Bruk: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>Bruk: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green>Statistikk for <white><player></white> · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow>Ingen statistikk er lagret for <white><player></white> ennå.</yellow>
+  top-header: <prefix><green>Topp · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>Ingenting er lagret for <white><counter></white> i denne perioden.</yellow>
+  other-forbidden: <prefix><red>Du kan bare se din egen statistikk.</red>
+  player-only: <prefix><red>Bare spillere har statistikk; bruk <white>/stats top <counter></white> fra konsollet.</red>
+  unknown-player: '<prefix><red>Ukjent spiller: <white><player></white>.</red>'
+  wiped: <prefix><green>Statistikk for <white><player></white> er slettet (<white><scope></white>).</green>
+  counters-list: <prefix><green>Kjente tellere (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>Ingen tellere er lagret ennå.</yellow>
+  reloaded: <prefix><green>MaliksStats er lastet inn på nytt.</green>

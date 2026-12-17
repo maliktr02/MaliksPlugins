@@ -1,0 +1,17 @@
+stats:
+  usage: '<prefix><gray>שימוש: <white>/stats [player]</white> · <white>/stats top <counter> [period] [limit]</white></gray>'
+  admin-usage: '<prefix><gray>שימוש: <white>/statsadmin reload</white> · <white>/statsadmin wipe <player> [counter|all]</white> · <white>/statsadmin counters</white></gray>'
+  header: <prefix><green>הסטטיסטיקה של <white><player></white> · <white><period></white>:</green>
+  entry: <prefix><gray>- <white><counter></white> · <yellow><value></yellow></gray>
+  no-data: <prefix><yellow>אין עדיין סטטיסטיקות עבור <white><player></white>.</yellow>
+  top-header: <prefix><green>המובילים · <white><counter></white> · <white><period></white>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> · <yellow><value></yellow></gray>
+  top-empty: <prefix><yellow>אין עדיין רישומים עבור <white><counter></white> בתקופה זו.</yellow>
+  other-forbidden: <prefix><red>אתה יכול לראות רק את הסטטיסטיקות שלך.</red>
+  player-only: <prefix><red>רק לשחקנים יש סטטיסטיקות; מהקונסולה השתמש ב־<white>/stats top <counter></white>.</red>
+  unknown-player: '<prefix><red>שחקן לא מוכר: <white><player></white>.</red>'
+  wiped: <prefix><green>הסטטיסטיקות של <white><player></white> נמחקו (<white><scope></white>).</green>
+  counters-list: <prefix><green>מונים ידועים (<white><count></white>):</green>
+  counter-entry: <prefix><gray>- <white><counter></white></gray>
+  no-counters: <prefix><yellow>אין עדיין מונים רשומים.</yellow>
+  reloaded: <prefix><green>MaliksStats נטען מחדש.</green>
