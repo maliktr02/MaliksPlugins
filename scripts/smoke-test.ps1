@@ -4,7 +4,7 @@
 
 .DESCRIPTION
     Boots a real Paper server in a temporary directory, loads the MaliksCore,
-    MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit,
+    MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab,
     MaliksModeration, MaliksOpt and MaliksAC jars, runs a
     few commands over RCON and checks the console log for errors.
 
@@ -22,6 +22,7 @@ param(
     [string]$TeleportJar = (Join-Path $PSScriptRoot '..\maliks-teleport\build\libs\MaliksTeleport-1.1.0-SNAPSHOT.jar'),
     [string]$KitsJar = (Join-Path $PSScriptRoot '..\maliks-kits\build\libs\MaliksKits-1.1.0-SNAPSHOT.jar'),
     [string]$AuditJar = (Join-Path $PSScriptRoot '..\maliks-audit\build\libs\MaliksAudit-1.1.0-SNAPSHOT.jar'),
+    [string]$TabJar = (Join-Path $PSScriptRoot '..\maliks-tab\build\libs\MaliksTab-1.1.0-SNAPSHOT.jar'),
     [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.1.0-SNAPSHOT.jar'),
     [string]$OptJar = (Join-Path $PSScriptRoot '..\maliks-opt\build\libs\MaliksOpt-1.1.0-SNAPSHOT.jar'),
     [string]$AcJar = (Join-Path $PSScriptRoot '..\maliks-ac\build\libs\MaliksAC-1.1.0-SNAPSHOT.jar'),
@@ -114,6 +115,9 @@ if (-not (Test-Path $KitsJar)) {
 if (-not (Test-Path $AuditJar)) {
     throw "MaliksAudit jar not found: $AuditJar (run ./gradlew build first)"
 }
+if (-not (Test-Path $TabJar)) {
+    throw "MaliksTab jar not found: $TabJar (run ./gradlew build first)"
+}
 if (-not (Test-Path $ModerationJar)) {
     throw "MaliksModeration jar not found: $ModerationJar (run ./gradlew build first)"
 }
@@ -153,6 +157,7 @@ try {
     Copy-Item $TeleportJar (Join-Path $workDir 'plugins\MaliksTeleport.jar') -Force
     Copy-Item $KitsJar (Join-Path $workDir 'plugins\MaliksKits.jar') -Force
     Copy-Item $AuditJar (Join-Path $workDir 'plugins\MaliksAudit.jar') -Force
+    Copy-Item $TabJar (Join-Path $workDir 'plugins\MaliksTab.jar') -Force
     Copy-Item $ModerationJar (Join-Path $workDir 'plugins\MaliksModeration.jar') -Force
     Copy-Item $OptJar (Join-Path $workDir 'plugins\MaliksOpt.jar') -Force
     Copy-Item $AcJar (Join-Path $workDir 'plugins\MaliksAC.jar') -Force
@@ -219,6 +224,7 @@ broadcast-rcon-to-ops=false
         'kitadmin',
         'audit',
         'auditadmin',
+        'tab',
         'mod',
         'opt',
         'opt status',
@@ -255,7 +261,7 @@ Write-Step 'Checking the log'
 $log = Get-Content $logFile -Raw
 $problems = @()
 
-foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksKits', 'MaliksAudit', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
+foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksKits', 'MaliksAudit', 'MaliksTab', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
     if ($log -notmatch "$plugin .* enabled") {
         $problems += "$plugin was not enabled."
     }
@@ -307,6 +313,9 @@ if ($joined -notmatch 'MaliksKits') {
 if ($joined -notmatch 'MaliksAudit') {
     $problems += 'RCON: /maliks modules did not list MaliksAudit.'
 }
+if ($joined -notmatch 'MaliksTab') {
+    $problems += 'RCON: /maliks modules did not list MaliksTab.'
+}
 if ($joined -notmatch 'MaliksModeration') {
     $problems += 'RCON: /maliks modules did not list MaliksModeration.'
 }
@@ -327,6 +336,9 @@ if ($joined -notmatch '/kitadmin <reload\|reset <player> \[kit\]>') {
 }
 if ($joined -notmatch '/auditadmin reload\|purge') {
     $problems += 'RCON: /auditadmin did not print its usage.'
+}
+if ($joined -notmatch '/tab reload') {
+    $problems += 'RCON: /tab did not print its usage.'
 }
 if ($joined -notmatch '/opt <status\|chunks\|reload>') {
     $problems += 'RCON: /opt did not print its usage.'
@@ -352,4 +364,4 @@ if ($problems.Count -gt 0) {
 }
 
 Write-Host ''
-Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green
+Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green

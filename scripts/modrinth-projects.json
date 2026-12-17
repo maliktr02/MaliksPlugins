@@ -50,6 +50,15 @@
       "dependencies": [{ "slug": "maliks-core", "type": "required" }]
     },
     {
+      "module": "MaliksTab",
+      "slug": "maliks-tab",
+      "jar": "maliks-tab/build/libs/MaliksTab-{version}.jar",
+      "dependencies": [
+        { "slug": "maliks-core", "type": "required" },
+        { "slug": "maliks-perms", "type": "optional" }
+      ]
+    },
+    {
       "module": "MaliksModeration",
       "slug": "maliks-moderation",
       "jar": "maliks-moderation/build/libs/MaliksModeration-{version}.jar",
