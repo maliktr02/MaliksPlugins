@@ -116,6 +116,26 @@ notes which module changed.
 - No storage: everything is rebuilt from `config.yml`; bundled message files in
   all 31 locales; docs in `docs/modules/tab.md`.
 
+**MaliksShop**
+
+- Chest-menu shop on Core's `MenuService`: category overview, per-category buy menus (click buys
+  one, shift-click buys sixteen) and a sell menu that only lists sellable materials actually in
+  the viewer's inventory (left-click sells all, right-click one).
+- Vault-backed money (works with MaliksEco or any provider) with a no-op fallback that keeps the
+  shop politely closed when no economy is installed.
+- Dynamic pricing: each price moves with the item's net traded amount (bought minus sold) within
+  `min-multiplier`/`max-multiplier` clamps and decays toward the base price every
+  `decay-interval-hours`; `dynamic-step: 0` keeps an item static.
+- Per-player purchase limits per `daily`, `hourly` or `none` period with a `reset-hour`, counters
+  cached in memory, preloaded on join and written through to `shop_purchases` asynchronously.
+- `/shop [category|sell]` and `/shopadmin reload`, `/shopadmin reset <player> [item]` and
+  `/shopadmin prices reset [item]`.
+- Trades recorded through the Core `AuditService` contract (`shop-buy`/`shop-sell`); the main
+  thread never waits on the database.
+- Shop schema migration (`shop_market`, `shop_purchases`) for SQLite, MySQL/MariaDB and
+  PostgreSQL.
+- Bundled message files in all 31 locales; docs in `docs/modules/shop.md`.
+
 **MaliksCore (permissions API)**
 
 - `PermsService` read-only API contract in `dev.maliks.api.perms`, with `PermissionContext`,

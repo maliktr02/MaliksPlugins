@@ -27,6 +27,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | [MaliksKits](docs/modules/kits.md) | Configurable kits with shared cooldowns, permission tiers, one-time rewards and a preview menu | 🚧 1.2.0 wave |
 | [MaliksAudit](docs/modules/audit.md) | Block, chat, command, container and session history with `/audit` queries and retention purge | 🚧 1.2.0 wave |
 | [MaliksTab](docs/modules/tab.md) | Animated tab header/footer and group prefixes/suffixes via scoreboard teams, public APIs only | 🚧 1.2.0 wave |
+| [MaliksShop](docs/modules/shop.md) | Menu-driven buy/sell with dynamic market prices and per-player purchase limits | 🚧 1.2.0 wave |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
 | [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | ✅ v1.1 |
@@ -120,6 +121,18 @@ other at compile time; optional integrations are discovered at runtime through t
 - `/tab reload` refreshes config, messages and every open tab; teams are cleaned up on quit and
   on disable.
 
+### MaliksShop — a market you can watch move
+
+- Chest-menu shop on Core's `MenuService`: categories, per-item menus, buy one or shift-buy
+  sixteen, and a sell menu that only lists what is actually in your inventory.
+- Dynamic pricing moves each price with the net traded amount within configured multiplier
+  clamps and pulls back toward the base price on a decay timer; per-item `dynamic-step: 0`
+  keeps it static.
+- Per-player purchase limits per daily, hourly or never-resetting period, counters cached in
+  memory and persisted to `shop_purchases`; `/shopadmin reset <player> [item]` clears them.
+- Money flows through Vault (pair it with MaliksEco), trades are written to the audit log
+  through Core's `AuditService` contract, and the main thread never waits on the database.
+
 ### MaliksModeration — clear rules, recorded actions
 
 - Permanent and temporary bans, mutes and warnings, recorded kicks, revocation by name or id and
@@ -177,7 +190,7 @@ other at compile time; optional integrations are discovered at runtime through t
 
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
 2. Add the modules you want: `MaliksEco.jar`, `MaliksRewards.jar`, `MaliksPerms.jar`,
-   `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksAudit.jar`, `MaliksTab.jar`,
+   `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksAudit.jar`, `MaliksTab.jar`, `MaliksShop.jar`,
    `MaliksModeration.jar`, `MaliksOpt.jar` and/or `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
@@ -204,6 +217,7 @@ managed through `/perms`.
 | `/kit`, `/kits`, `/kitadmin` | Kits | Claim kits, preview the kit menu and manage cooldowns |
 | `/audit <player> [type] [limit]`, `/audit block <x> <y> <z>`, `/auditadmin ...` | Audit | Search audit and block history, reload, purge |
 | `/tab reload` | Tab | Reload tab configuration and refresh every player list |
+| `/shop [category|sell]`, `/shopadmin ...` | Shop | Browse, buy and sell; reload and reset counters |
 | `/ban`, `/mute`, `/warn`, `/history`, `/mod ...` | Moderation | Punishments and chat moderation |
 | `/opt status`, `/opt chunks`, `/opt reload` | Opt | Lag diagnostics and entity caps |
 | `/ac status`, `/ac violations`, `/ac alerts`, `/ac reload` | AC | Anti-cheat checks and staff alerts |
@@ -254,6 +268,7 @@ maliks-teleport/build/libs/MaliksTeleport-<version>.jar
 maliks-kits/build/libs/MaliksKits-<version>.jar
 maliks-audit/build/libs/MaliksAudit-<version>.jar
 maliks-tab/build/libs/MaliksTab-<version>.jar
+maliks-shop/build/libs/MaliksShop-<version>.jar
 maliks-moderation/build/libs/MaliksModeration-<version>.jar
 maliks-opt/build/libs/MaliksOpt-<version>.jar
 maliks-ac/build/libs/MaliksAC-<version>.jar

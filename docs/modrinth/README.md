@@ -15,6 +15,7 @@ text is versioned with the code instead of living in a browser tab.
 | `maliks-kits.md` | [MaliksKits](https://modrinth.com/plugin/maliks-kits) | MaliksCore | — |
 | `maliks-audit.md` | [MaliksAudit](https://modrinth.com/plugin/maliks-audit) | MaliksCore | — |
 | `maliks-tab.md` | [MaliksTab](https://modrinth.com/plugin/maliks-tab) | MaliksCore | MaliksPerms (primary-group matching) |
+| `maliks-shop.md` | [MaliksShop](https://modrinth.com/plugin/maliks-shop) | MaliksCore | Vault/MaliksEco, MaliksAudit (trade log) |
 | `maliks-moderation.md` | [MaliksModeration](https://modrinth.com/plugin/maliks-moderation) | MaliksCore | — |
 | `maliks-opt.md` | [MaliksOpt](https://modrinth.com/plugin/maliks-opt) | MaliksCore | — |
 | `maliks-ac.md` | [MaliksAC](https://modrinth.com/plugin/maliks-ac) | MaliksCore | MaliksModeration (auto-punish) |
