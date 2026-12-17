@@ -21,15 +21,15 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | --- | --- | --- |
 | [MaliksCore](docs/modules/core.md) | Storage, schema migrations, messages, event bus, scheduler, service registry, claim ledger, menus, permissions API, `/maliks` command | ✅ v1.0 |
 | [MaliksEco](docs/modules/eco.md) | Auditable player economy with Vault and PlaceholderAPI integration | ✅ v1.0 |
-| [MaliksRewards](docs/modules/rewards.md) | Daily streaks, condition rewards, quest objectives, `/redeem` codes and rewards menu | 🚧 1.2.0 wave |
-| [MaliksPerms](docs/modules/perms.md) | Standalone permissions: groups, inheritance, contexts, tracks, Vault, PlaceholderAPI, LuckPerms import | 🚧 1.2.0 wave |
-| [MaliksTeleport](docs/modules/teleport.md) | Homes, warps, TPA, spawn, safe random teleport with warmups, cooldowns and chest menus | 🚧 1.2.0 wave |
-| [MaliksKits](docs/modules/kits.md) | Configurable kits with shared cooldowns, permission tiers, one-time rewards and a preview menu | 🚧 1.2.0 wave |
-| [MaliksAudit](docs/modules/audit.md) | Block, chat, command, container and session history with `/audit` queries and retention purge | 🚧 1.2.0 wave |
-| [MaliksTab](docs/modules/tab.md) | Animated tab header/footer and group prefixes/suffixes via scoreboard teams, public APIs only | 🚧 1.2.0 wave |
-| [MaliksShop](docs/modules/shop.md) | Menu-driven buy/sell with dynamic market prices and per-player purchase limits | 🚧 1.2.0 wave |
-| [MaliksNpc](docs/modules/npc.md) | Armour-stand NPCs with player-head skins and click actions, public APIs only | 🚧 1.2.0 wave |
-| [MaliksBridge](docs/modules/bridge.md) | DiscordSRV-soft punishment and chat feeds; no bot token of its own | 🚧 1.2.0 wave |
+| [MaliksRewards](docs/modules/rewards.md) | Daily streaks, condition rewards, quest objectives, `/redeem` codes and rewards menu | ✅ v1.2 |
+| [MaliksPerms](docs/modules/perms.md) | Standalone permissions: groups, inheritance, contexts, tracks, Vault, PlaceholderAPI, LuckPerms import | ✅ v1.2 |
+| [MaliksTeleport](docs/modules/teleport.md) | Homes, warps, TPA, spawn, safe random teleport with warmups, cooldowns and chest menus | ✅ v1.2 |
+| [MaliksKits](docs/modules/kits.md) | Configurable kits with shared cooldowns, permission tiers, one-time rewards and a preview menu | ✅ v1.2 |
+| [MaliksAudit](docs/modules/audit.md) | Block, chat, command, container and session history with `/audit` queries and retention purge | ✅ v1.2 |
+| [MaliksTab](docs/modules/tab.md) | Animated tab header/footer and group prefixes/suffixes via scoreboard teams, public APIs only | ✅ v1.2 |
+| [MaliksShop](docs/modules/shop.md) | Menu-driven buy/sell with dynamic market prices and per-player purchase limits | ✅ v1.2 |
+| [MaliksNpc](docs/modules/npc.md) | Armour-stand NPCs with player-head skins and click actions, public APIs only | ✅ v1.2 |
+| [MaliksBridge](docs/modules/bridge.md) | DiscordSRV-soft punishment and chat feeds; no bot token of its own | ✅ v1.2 |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
 | [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | ✅ v1.1 |

@@ -44,15 +44,15 @@ it touches chat and moderation at the same time.
 | MaliksModeration | shipped | Punishments, filter, history, punishment API |
 | MaliksOpt | shipped | Entity caps, hopper throttle, diagnostics |
 | MaliksAC | shipped | Event-based reach, attack rate, killaura, speed |
-| MaliksRewards | in development (1.2.0 wave, unreleased) | Daily streaks, condition rewards, quests, codes |
-| MaliksPerms | in development (1.2.0 wave, unreleased) | Standalone groups, inheritance, tracks, contexts, Vault provider, LuckPerms import |
-| MaliksTeleport | in development (1.2.0 wave, unreleased) | Homes, warps, tpa, spawn, rtp |
-| MaliksKits | in development (1.2.0 wave, unreleased) | Shared cooldowns, permission tiers, one-time kits, preview menu |
-| MaliksAudit | in development (1.2.0 wave, unreleased) | Block/command/chat/session history, `/audit` queries, retention purge |
-| MaliksTab | planned (1.2.0 wave) | Tab header/footer, group sorting, prefix/suffix, ping |
-| MaliksShop | planned (1.2.0 wave) | Menu-driven buy/sell, dynamic prices, purchase limits |
-| MaliksNpc | planned (1.2.0 wave) | Static NPCs on public API only, click actions, menu entry points |
-| MaliksBridge | planned (1.2.0 wave) | DiscordSRV-soft chat and punishment bridge; no bot token of its own |
+| MaliksRewards | shipped (1.2.0) | Daily streaks, condition rewards, quests, codes |
+| MaliksPerms | shipped (1.2.0) | Standalone groups, inheritance, tracks, contexts, Vault provider, LuckPerms import |
+| MaliksTeleport | shipped (1.2.0) | Homes, warps, tpa, spawn, rtp |
+| MaliksKits | shipped (1.2.0) | Shared cooldowns, permission tiers, one-time kits, preview menu |
+| MaliksAudit | shipped (1.2.0) | Block/command/chat/session history, `/audit` queries, retention purge |
+| MaliksTab | shipped (1.2.0) | Tab header/footer, group sorting, prefix/suffix, ping |
+| MaliksShop | shipped (1.2.0) | Menu-driven buy/sell, dynamic prices, purchase limits |
+| MaliksNpc | shipped (1.2.0) | Static NPCs on public API only, click actions, menu entry points |
+| MaliksBridge | shipped (1.2.0) | DiscordSRV-soft chat and punishment bridge; no bot token of its own |
 | MaliksStats | planned 1.3.0 | Counters, leaderboards, placeholders |
 | MaliksChat | planned 1.3.0 | Format, channels, mentions; filtering stays in Moderation |
 | MaliksPack | planned 2.0.0 | Custom items through item model definitions and resource pack handling |

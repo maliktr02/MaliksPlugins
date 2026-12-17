@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     MaliksPlugins smoke test.
 
@@ -15,20 +15,20 @@
 param(
     [string]$PaperVersion = '1.21.11',
     [int]$Build = 132,
-    [string]$CoreJar = (Join-Path $PSScriptRoot '..\maliks-core\plugin\build\libs\MaliksCore-1.1.0-SNAPSHOT.jar'),
-    [string]$EcoJar = (Join-Path $PSScriptRoot '..\maliks-eco\build\libs\MaliksEco-1.1.0-SNAPSHOT.jar'),
-    [string]$RewardsJar = (Join-Path $PSScriptRoot '..\maliks-rewards\build\libs\MaliksRewards-1.1.0-SNAPSHOT.jar'),
-    [string]$PermsJar = (Join-Path $PSScriptRoot '..\maliks-perms\build\libs\MaliksPerms-1.1.0-SNAPSHOT.jar'),
-    [string]$TeleportJar = (Join-Path $PSScriptRoot '..\maliks-teleport\build\libs\MaliksTeleport-1.1.0-SNAPSHOT.jar'),
-    [string]$KitsJar = (Join-Path $PSScriptRoot '..\maliks-kits\build\libs\MaliksKits-1.1.0-SNAPSHOT.jar'),
-    [string]$AuditJar = (Join-Path $PSScriptRoot '..\maliks-audit\build\libs\MaliksAudit-1.1.0-SNAPSHOT.jar'),
-    [string]$TabJar = (Join-Path $PSScriptRoot '..\maliks-tab\build\libs\MaliksTab-1.1.0-SNAPSHOT.jar'),
-    [string]$ShopJar = (Join-Path $PSScriptRoot '..\maliks-shop\build\libs\MaliksShop-1.1.0-SNAPSHOT.jar'),
-    [string]$NpcJar = (Join-Path $PSScriptRoot '..\maliks-npc\build\libs\MaliksNpc-1.1.0-SNAPSHOT.jar'),
-    [string]$BridgeJar = (Join-Path $PSScriptRoot '..\maliks-bridge\build\libs\MaliksBridge-1.1.0-SNAPSHOT.jar'),
-    [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.1.0-SNAPSHOT.jar'),
-    [string]$OptJar = (Join-Path $PSScriptRoot '..\maliks-opt\build\libs\MaliksOpt-1.1.0-SNAPSHOT.jar'),
-    [string]$AcJar = (Join-Path $PSScriptRoot '..\maliks-ac\build\libs\MaliksAC-1.1.0-SNAPSHOT.jar'),
+    [string]$CoreJar = (Join-Path $PSScriptRoot '..\maliks-core\plugin\build\libs\MaliksCore-1.2.0.jar'),
+    [string]$EcoJar = (Join-Path $PSScriptRoot '..\maliks-eco\build\libs\MaliksEco-1.2.0.jar'),
+    [string]$RewardsJar = (Join-Path $PSScriptRoot '..\maliks-rewards\build\libs\MaliksRewards-1.2.0.jar'),
+    [string]$PermsJar = (Join-Path $PSScriptRoot '..\maliks-perms\build\libs\MaliksPerms-1.2.0.jar'),
+    [string]$TeleportJar = (Join-Path $PSScriptRoot '..\maliks-teleport\build\libs\MaliksTeleport-1.2.0.jar'),
+    [string]$KitsJar = (Join-Path $PSScriptRoot '..\maliks-kits\build\libs\MaliksKits-1.2.0.jar'),
+    [string]$AuditJar = (Join-Path $PSScriptRoot '..\maliks-audit\build\libs\MaliksAudit-1.2.0.jar'),
+    [string]$TabJar = (Join-Path $PSScriptRoot '..\maliks-tab\build\libs\MaliksTab-1.2.0.jar'),
+    [string]$ShopJar = (Join-Path $PSScriptRoot '..\maliks-shop\build\libs\MaliksShop-1.2.0.jar'),
+    [string]$NpcJar = (Join-Path $PSScriptRoot '..\maliks-npc\build\libs\MaliksNpc-1.2.0.jar'),
+    [string]$BridgeJar = (Join-Path $PSScriptRoot '..\maliks-bridge\build\libs\MaliksBridge-1.2.0.jar'),
+    [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.2.0.jar'),
+    [string]$OptJar = (Join-Path $PSScriptRoot '..\maliks-opt\build\libs\MaliksOpt-1.2.0.jar'),
+    [string]$AcJar = (Join-Path $PSScriptRoot '..\maliks-ac\build\libs\MaliksAC-1.2.0.jar'),
     [int]$RconPort = 25575,
     [string]$RconPassword = 'maliks-smoke',
     [int]$StartupTimeoutSeconds = 300
@@ -395,7 +395,7 @@ if ($joined -notmatch '/ac <status\|violations\|reset\|alerts\|reload>') {
 if ($joined -notmatch 'sqlite') {
     $problems += 'RCON: /maliks doctor did not report sqlite.'
 }
-if ($joined -notmatch '1\.1\.0-SNAPSHOT') {
+if ($joined -notmatch '1\.2\.0') {
     $problems += 'RCON: the version could not be read.'
 }
 

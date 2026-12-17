@@ -11,8 +11,8 @@ fixes. All modules share one suite version, so a fix ships for every module toge
 
 | Version | Supported |
 | --- | --- |
-| Latest published release (`v1.1.x` line) | ✅ Security fixes |
-| `main` (`1.1.0-SNAPSHOT` development builds) | ✅ Best effort, fix first |
+| Latest published release (`v1.2.x` line) | ✅ Security fixes |
+| `main` (`1.2.0` development builds) | ✅ Best effort, fix first |
 | Older releases and unversioned forks | ❌ |
 
 Because modules share one database schema and version number, do not mix module JARs from

@@ -60,8 +60,8 @@ gets confused after editing `build-logic`, run `./gradlew --stop` and remove `bu
 
 ## Versioning policy
 
-- The whole suite shares one version in `gradle.properties` (`version=1.1.0-SNAPSHOT` while the
-  current wave is in development). **Do not bump the version in feature or fix pull requests** —
+- The whole suite shares one version in `gradle.properties` (`version=1.2.0` for the current
+  released wave). **Do not bump the version in feature or fix pull requests** —
   maintainers decide registration and tagging after a wave is complete.
 - A feature is a minor release, a bug/security fix is a patch, and a breaking change (`2.0.0`) is
   reserved for a major release. Docs, CI, locale and refactor changes bump nothing.

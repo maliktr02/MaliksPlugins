@@ -48,7 +48,7 @@ Modrinth description editor; the metadata block is for project settings and is m
 - **Dependencies** in the metadata block are informational; set the real required/optional
   dependencies on each Modrinth project page from `scripts/modrinth-projects.json`.
 - **Version numbers** match the suite version and the release tag (`v1.2.0` → `1.2.0` on every
-  project). While the suite version is frozen at `1.1.0-SNAPSHOT`, do not publish snapshot versions.
+  project). Publish tagged releases only; never publish snapshot or in-development builds.
 - **No unverifiable claims.** If a feature is experimental, Folia-limited or in-memory only (for
   example MaliksAC violation history), say so plainly.
 
