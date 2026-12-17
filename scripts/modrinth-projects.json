@@ -78,6 +78,15 @@
       ]
     },
     {
+      "module": "MaliksStats",
+      "slug": "maliks-stats",
+      "jar": "maliks-stats/build/libs/MaliksStats-{version}.jar",
+      "dependencies": [
+        { "slug": "maliks-core", "type": "required" },
+        { "slug": "placeholderapi", "type": "optional" }
+      ]
+    },
+    {
       "module": "MaliksBridge",
       "slug": "maliks-bridge",
       "jar": "maliks-bridge/build/libs/MaliksBridge-{version}.jar",

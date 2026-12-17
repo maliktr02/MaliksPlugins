@@ -90,6 +90,14 @@ granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
 | `/npc create <id> \| remove <id> \| move <id> \| setname <id> ...` | NPC management · `maliks.npc.admin` |
 | `/npc skin <id> [player] \| action <id> ... \| list \| reload` | Skins, click actions, listing |
 
+## MaliksStats ([docs](modules/stats.md))
+
+| Command | Description |
+| --- | --- |
+| `/stats [player] [period]` | Own (or other) counter overview · `maliks.stats.other` |
+| `/stats top <counter> [period] [limit]` | Leaderboard for one counter |
+| `/statsadmin reload \| wipe <player> [counter\|all] \| counters` | Admin tools · `maliks.stats.admin` |
+
 ## MaliksBridge ([docs](modules/bridge.md))
 
 | Command | Description |

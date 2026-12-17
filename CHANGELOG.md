@@ -11,6 +11,16 @@ notes which module changed.
 
 ### Added
 
+**Modules**
+
+- **MaliksStats** — the suite's single activity listener: `block.*`, `place.*`, `kill.*`, `death`,
+  `fish.*`, `craft.*`, `join` and a pausable `playtime-seconds` clock, stored per
+  `(player, counter, period, bucket)` with lifetime/day/ISO-week/month windows. Increments buffer
+  in memory and flush as batched transactions; leaderboards are one indexed query and period
+  rotation needs no job. The Core API gains the `StatsService`/`StatsPeriod` contract with the
+  findOrNoop pattern, `/stats` and `/statsadmin` serve overviews, leaderboards and wipes, and
+  `%maliksstats_*%` answers from an async cache.
+
 **Documentation**
 
 - `docs/commands.md` collects every suite command on one page; `docs/development.md` collects the

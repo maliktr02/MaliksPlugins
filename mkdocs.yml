@@ -60,6 +60,7 @@ nav:
       - MaliksTab: modules/tab.md
       - MaliksShop: modules/shop.md
       - MaliksNpc: modules/npc.md
+      - MaliksStats: modules/stats.md
       - MaliksBridge: modules/bridge.md
       - MaliksModeration: modules/moderation.md
       - MaliksOpt: modules/opt.md
@@ -76,6 +77,7 @@ nav:
       - maliks-tab.md: modrinth/maliks-tab.md
       - maliks-shop.md: modrinth/maliks-shop.md
       - maliks-npc.md: modrinth/maliks-npc.md
+      - maliks-stats.md: modrinth/maliks-stats.md
       - maliks-bridge.md: modrinth/maliks-bridge.md
       - maliks-moderation.md: modrinth/maliks-moderation.md
       - maliks-opt.md: modrinth/maliks-opt.md
