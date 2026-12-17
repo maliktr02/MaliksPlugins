@@ -1,0 +1,90 @@
+name: API compatibility
+
+# japicmp of the Core public API against the latest release tag. A binary
+# incompatible change to dev.maliks.api.* means external modules break on the
+# next release, so it must be an explicit, deliberate decision (a major bump).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'maliks-core/api/**'
+      - 'build-logic/**'
+      - '.github/workflows/api-compat.yml'
+  pull_request:
+    paths:
+      - 'maliks-core/api/**'
+      - 'build-logic/**'
+      - '.github/workflows/api-compat.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: api-compat-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  JAPICMP_VERSION: 0.28.0
+
+jobs:
+  japicmp:
+    name: Core API vs latest tag
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - name: Install JDK 21
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Cache Gradle
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+
+      - name: Resolve the previous release tag
+        id: tag
+        run: |
+          git fetch --tags --quiet
+          tag="$(git tag --list 'v*' --sort=-creatordate | head -n 1)"
+          echo "tag=${tag}" >> "$GITHUB_OUTPUT"
+          echo "baseline tag: ${tag:-none}"
+
+      - name: Build the current API jar
+        run: |
+          chmod +x gradlew
+          ./gradlew :maliks-core:api:jar --no-daemon
+
+      - name: Build the baseline API jar from the tag
+        if: steps.tag.outputs.tag != ''
+        run: |
+          git worktree add "$RUNNER_TEMP/base" "${{ steps.tag.outputs.tag }}"
+          (cd "$RUNNER_TEMP/base" && ./gradlew :maliks-core:api:jar --no-daemon)
+
+      - name: Run japicmp
+        if: steps.tag.outputs.tag != ''
+        run: |
+          curl -sfLo "$RUNNER_TEMP/japicmp.jar" \
+            "https://repo1.maven.org/maven2/com/github/siom79/japicmp/japicmp/${JAPICMP_VERSION}/japicmp-${JAPICMP_VERSION}-jar-with-dependencies.jar"
+          old_jar="$(find "$RUNNER_TEMP/base/maliks-core/api/build/libs" -maxdepth 1 -name 'MaliksCore-API-*.jar' ! -name '*-sources.jar' ! -name '*-javadoc.jar' | head -n 1)"
+          new_jar="$(find maliks-core/api/build/libs -maxdepth 1 -name 'MaliksCore-API-*.jar' ! -name '*-sources.jar' ! -name '*-javadoc.jar' | head -n 1)"
+          test -n "$old_jar" && test -n "$new_jar"
+          echo "old: $old_jar"
+          echo "new: $new_jar"
+          java -jar "$RUNNER_TEMP/japicmp.jar" \
+            -o "$old_jar" -n "$new_jar" \
+            --only-incompatible --error-on-binary-incompatibility
+
+      - name: Explain a failure
+        if: failure()
+        run: |
+          echo "::error::The Core public API (dev.maliks.api.*) changed in a binary-incompatible way since ${{ steps.tag.outputs.tag }}."
+          echo "External modules compile against this artifact only. Add the new member alongside the old one (default method, overload or a new contract) or schedule the break for the next major version."
