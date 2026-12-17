@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>שימוש: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>ה־NPC <white><id></white> נוצר כאן.</green>
+  removed: <prefix><green>ה־NPC <white><id></white> הוסר.</green>
+  moved: <prefix><green>ה־NPC <white><id></white> הועבר אליך.</green>
+  name-set: <prefix><green>שם ה־NPC עודכן.</green>
+  skin-set: <prefix><green>סקין הראש של ה־NPC הוגדר ל־<white><skin></white>.</green>
+  skin-cleared: <prefix><green>סקין הראש של ה־NPC הוסר.</green>
+  action-set: <prefix><green>פעולת ה־NPC הוגדרה ל־<white><action></white>.</green>
+  unknown-action: '<prefix><red>סוג פעולה לא מוכר: <white><action></white>. השתמש ב־none, player, console או message.</red>'
+  exists: <prefix><red>כבר קיים NPC בשם <white><id></white>.</red>
+  not-found: <prefix><red>אין NPC בשם <white><id></white>.</red>
+  invalid-id: '<prefix><red>id לא חוקי: <white><id></white>. השתמש ב־<white>a-z 0-9 _ -</white> עד 32 תווים.</red>'
+  list: <prefix><green>NPCים (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>אין עדיין NPCים. השתמש ב־<white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>רק שחקנים יכולים ליצור או להעביר NPCים.</red>
+  world-missing: <prefix><red>עולם ה־NPC לא נטען; <white><id></white> נשאר בקובץ.</red>
+  reloaded: <prefix><green>MaliksNpc נטען מחדש.</green>

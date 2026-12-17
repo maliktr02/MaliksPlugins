@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Folosire: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> creat aici.</green>
+  removed: <prefix><green>NPC <white><id></white> eliminat.</green>
+  moved: <prefix><green>NPC <white><id></white> mutat la tine.</green>
+  name-set: <prefix><green>Numele NPC-ului a fost actualizat.</green>
+  skin-set: <prefix><green>Skinul capului NPC-ului setat pe <white><skin></white>.</green>
+  skin-cleared: <prefix><green>Skinul capului NPC-ului a fost șters.</green>
+  action-set: <prefix><green>Acțiunea NPC-ului setată pe <white><action></white>.</green>
+  unknown-action: '<prefix><red>Tip de acțiune necunoscut: <white><action></white>. Folosește none, player, console sau message.</red>'
+  exists: <prefix><red>Există deja un NPC numit <white><id></white>.</red>
+  not-found: <prefix><red>Niciun NPC numit <white><id></white>.</red>
+  invalid-id: '<prefix><red>Id invalid: <white><id></white>. Folosește <white>a-z 0-9 _ -</white> până la 32 de caractere.</red>'
+  list: <prefix><green>NPC-uri (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Încă nu există NPC-uri. Folosește <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>Doar jucătorii pot crea sau muta NPC-uri.</red>
+  world-missing: <prefix><red>Lumea NPC-ului nu a putut fi încărcată; <white><id></white> rămâne în fișier.</red>
+  reloaded: <prefix><green>MaliksNpc a fost reîncărcat.</green>

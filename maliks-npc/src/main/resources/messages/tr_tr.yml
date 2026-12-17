@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Kullanım: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> buraya oluşturuldu.</green>
+  removed: <prefix><green>NPC <white><id></white> kaldırıldı.</green>
+  moved: <prefix><green>NPC <white><id></white> yanına taşındı.</green>
+  name-set: <prefix><green>NPC adı güncellendi.</green>
+  skin-set: <prefix><green>NPC kafa görünümü <white><skin></white> olarak ayarlandı.</green>
+  skin-cleared: <prefix><green>NPC kafa görünümü temizlendi.</green>
+  action-set: <prefix><green>NPC eylemi <white><action></white> olarak ayarlandı.</green>
+  unknown-action: '<prefix><red>Bilinmeyen eylem türü: <white><action></white>. none, player, console veya message kullan.</red>'
+  exists: <prefix><red><white><id></white> adında bir NPC zaten var.</red>
+  not-found: <prefix><red><white><id></white> adında bir NPC yok.</red>
+  invalid-id: '<prefix><red>Geçersiz kimlik: <white><id></white>. En fazla 32 karakter <white>a-z 0-9 _ -</white> kullan.</red>'
+  list: <prefix><green>NPC'ler (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Henüz NPC yok. <white>/npc create <id></white> komutunu kullan.</yellow>
+  player-only: <prefix><red>NPC'leri yalnızca oyuncular oluşturabilir veya taşıyabilir.</red>
+  world-missing: <prefix><red>NPC dünyası yüklenemedi; <white><id></white> dosyada duruyor.</red>
+  reloaded: <prefix><green>MaliksNpc yeniden yüklendi.</green>

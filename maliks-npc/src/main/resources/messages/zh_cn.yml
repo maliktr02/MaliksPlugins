@@ -1,0 +1,19 @@
+npc:
+  usage: <prefix><gray>用法：<white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>
+  created: <prefix><green>NPC <white><id></white> 已在当前位置创建。</green>
+  removed: <prefix><green>NPC <white><id></white> 已删除。</green>
+  moved: <prefix><green>NPC <white><id></white> 已移动到你身边。</green>
+  name-set: <prefix><green>NPC 名称已更新。</green>
+  skin-set: <prefix><green>NPC 头部皮肤已设为 <white><skin></white>。</green>
+  skin-cleared: <prefix><green>NPC 头部皮肤已清除。</green>
+  action-set: <prefix><green>NPC 动作已设为 <white><action></white>。</green>
+  unknown-action: <prefix><red>未知动作类型：<white><action></white>。请使用 none、player、console 或 message。</red>
+  exists: <prefix><red>已存在名为 <white><id></white> 的 NPC。</red>
+  not-found: <prefix><red>没有名为 <white><id></white> 的 NPC。</red>
+  invalid-id: <prefix><red>无效 id：<white><id></white>。请使用最多 32 个字符的 <white>a-z 0-9 _ -</white>。</red>
+  list: <prefix><green>NPC（<white><count></white>）：</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>还没有 NPC。使用 <white>/npc create <id></white>。</yellow>
+  player-only: <prefix><red>只有玩家可以创建或移动 NPC。</red>
+  world-missing: <prefix><red>NPC 所在世界无法加载；<white><id></white> 仍保留在文件中。</red>
+  reloaded: <prefix><green>MaliksNpc 已重新加载。</green>

@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Käyttö: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> luotu tähän.</green>
+  removed: <prefix><green>NPC <white><id></white> poistettu.</green>
+  moved: <prefix><green>NPC <white><id></white> siirretty luoksesi.</green>
+  name-set: <prefix><green>NPC:n nimi päivitetty.</green>
+  skin-set: '<prefix><green>NPC:n pään iho asetettu: <white><skin></white>.</green>'
+  skin-cleared: <prefix><green>NPC:n pään iho poistettu.</green>
+  action-set: '<prefix><green>NPC:n toiminto asetettu: <white><action></white>.</green>'
+  unknown-action: '<prefix><red>Tuntematon toimintotyyppi: <white><action></white>. Käytä none, player, console tai message.</red>'
+  exists: <prefix><red>NPC nimeltä <white><id></white> on jo olemassa.</red>
+  not-found: <prefix><red>NPC:tä nimeltä <white><id></white> ei ole.</red>
+  invalid-id: '<prefix><red>Virheellinen id: <white><id></white>. Käytä enintään 32 merkkiä <white>a-z 0-9 _ -</white>.</red>'
+  list: <prefix><green>NPC:t (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>NPC:itä ei ole vielä. Käytä <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>Vain pelaajat voivat luoda tai siirtää NPC:itä.</red>
+  world-missing: <prefix><red>NPC:n maailmaa ei voitu ladata; <white><id></white> pysyy tiedostossa.</red>
+  reloaded: <prefix><green>MaliksNpc ladattu uudelleen.</green>

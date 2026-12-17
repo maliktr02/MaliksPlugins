@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Utilisation : <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> créé ici.</green>
+  removed: <prefix><green>NPC <white><id></white> supprimé.</green>
+  moved: <prefix><green>NPC <white><id></white> déplacé vers vous.</green>
+  name-set: <prefix><green>Nom du NPC mis à jour.</green>
+  skin-set: <prefix><green>Skin de tête du NPC défini sur <white><skin></white>.</green>
+  skin-cleared: <prefix><green>Skin de tête du NPC retiré.</green>
+  action-set: <prefix><green>Action du NPC définie sur <white><action></white>.</green>
+  unknown-action: '<prefix><red>Type d''action inconnu : <white><action></white>. Utilisez none, player, console ou message.</red>'
+  exists: <prefix><red>Un NPC nommé <white><id></white> existe déjà.</red>
+  not-found: <prefix><red>Aucun NPC nommé <white><id></white>.</red>
+  invalid-id: '<prefix><red>Identifiant invalide : <white><id></white>. Utilisez <white>a-z 0-9 _ -</white> jusqu''à 32 caractères.</red>'
+  list: <prefix><green>NPC (<white><count></white>) :</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Il n'y a pas encore de NPC. Utilisez <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>Seuls les joueurs peuvent créer ou déplacer des NPC.</red>
+  world-missing: <prefix><red>Le monde du NPC n'a pas pu être chargé ; <white><id></white> reste dans le fichier.</red>
+  reloaded: <prefix><green>MaliksNpc rechargé.</green>

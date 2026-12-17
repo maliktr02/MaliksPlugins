@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Penggunaan: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> dibuat di sini.</green>
+  removed: <prefix><green>NPC <white><id></white> dihapus.</green>
+  moved: <prefix><green>NPC <white><id></white> dipindahkan ke kamu.</green>
+  name-set: <prefix><green>Nama NPC diperbarui.</green>
+  skin-set: <prefix><green>Skin kepala NPC diatur ke <white><skin></white>.</green>
+  skin-cleared: <prefix><green>Skin kepala NPC dihapus.</green>
+  action-set: <prefix><green>Aksi NPC diatur ke <white><action></white>.</green>
+  unknown-action: '<prefix><red>Jenis aksi tidak dikenal: <white><action></white>. Gunakan none, player, console, atau message.</red>'
+  exists: <prefix><red>Sudah ada NPC bernama <white><id></white>.</red>
+  not-found: <prefix><red>Tidak ada NPC bernama <white><id></white>.</red>
+  invalid-id: '<prefix><red>Id tidak valid: <white><id></white>. Gunakan <white>a-z 0-9 _ -</white> maksimal 32 karakter.</red>'
+  list: <prefix><green>NPC (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Belum ada NPC. Gunakan <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>Hanya pemain yang dapat membuat atau memindahkan NPC.</red>
+  world-missing: <prefix><red>Dunia NPC tidak dapat dimuat; <white><id></white> tetap tersimpan di berkas.</red>
+  reloaded: <prefix><green>MaliksNpc dimuat ulang.</green>

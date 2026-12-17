@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>การใช้งาน: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>สร้าง NPC <white><id></white> ที่นີแล้ว</green>
+  removed: <prefix><green>ลบ NPC <white><id></white> แล้ว</green>
+  moved: <prefix><green>ย้าย NPC <white><id></white> มาทีก่่านแล้ว</green>
+  name-set: <prefix><green>อัปเดตชืือ NPC แล้ว</green>
+  skin-set: <prefix><green>ตัังสกินหัว NPC เป็น <white><skin></white> แล้ว</green>
+  skin-cleared: <prefix><green>ลบสกินหัว NPC แล้ว</green>
+  action-set: <prefix><green>ตัังการกระทำ NPC เป็น <white><action></white> แล้ว</green>
+  unknown-action: '<prefix><red>ไม่พบประเภทการกระทำ: <white><action></white> ใช้อย่างใดอย่างหนึึ่ง none, player, console, message</red>'
+  exists: <prefix><red>มี NPC ชืือ <white><id></white> อยู่แล้ว</red>
+  not-found: <prefix><red>ไม่มີ NPC ชืือ <white><id></white></red>
+  invalid-id: '<prefix><red>id ไม่ถุกต้อง: <white><id></white> ใช้อย่างน้อย <white>a-z 0-9 _ -</white> ไม่เกืน 32 ตััวอักษร</red>'
+  list: <prefix><green>NPC (<white><count></white>ทียู่):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>ยังไม่มີ NPC ใช้อย่างหนึึ่ง <white>/npc create <id></white></yellow>
+  player-only: <prefix><red>เฉพาะผู้เล่นเท่านัันทีสรา้งหรือย้าย NPC ได้</red>
+  world-missing: <prefix><red>โหลดโลกของ NPC ไม่ได້ <white><id></white> ยังอยู่ในไฟลข์อมูล</red>
+  reloaded: <prefix><green>โหลด MaliksNpc ใหม้แล้ว</green>

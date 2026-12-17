@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Korištenje: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> stvoren ovdje.</green>
+  removed: <prefix><green>NPC <white><id></white> uklonjen.</green>
+  moved: <prefix><green>NPC <white><id></white> premješten k tebi.</green>
+  name-set: <prefix><green>Naziv NPC-a ažuriran.</green>
+  skin-set: <prefix><green>Skin glave NPC-a postavljen na <white><skin></white>.</green>
+  skin-cleared: <prefix><green>Skin glave NPC-a uklonjen.</green>
+  action-set: <prefix><green>Akcija NPC-a postavljena na <white><action></white>.</green>
+  unknown-action: '<prefix><red>Nepoznata vrsta akcije: <white><action></white>. Koristi none, player, console ili message.</red>'
+  exists: <prefix><red>Već postoji NPC pod imenom <white><id></white>.</red>
+  not-found: <prefix><red>Ne postoji NPC pod imenom <white><id></white>.</red>
+  invalid-id: '<prefix><red>Nevaljan id: <white><id></white>. Koristi <white>a-z 0-9 _ -</white> do 32 znaka.</red>'
+  list: <prefix><green>NPC-ovi (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Još nema NPC-ova. Koristi <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>Samo igrači mogu stvarati ili premještati NPC-ove.</red>
+  world-missing: <prefix><red>Svijet NPC-a se nije mogao učitati; <white><id></white> ostaje u datoteci.</red>
+  reloaded: <prefix><green>MaliksNpc je ponovno učitan.</green>

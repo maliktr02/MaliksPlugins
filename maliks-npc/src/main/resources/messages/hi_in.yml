@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>उपयोग: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> यहाँ बनای़ा गय़ा।</green>
+  removed: <prefix><green>NPC <white><id></white> हटाय़ा गय़ा।</green>
+  moved: <prefix><green>NPC <white><id></white> आपकें पास ले जय़ा गय़ा।</green>
+  name-set: <prefix><green>NPC नाम अपडेट हुआ।</green>
+  skin-set: <prefix><green>NPC सिर स्किन <white><skin></white> पर सेट हई।</green>
+  skin-cleared: <prefix><green>NPC सिर स्किन हटायी गई।</green>
+  action-set: <prefix><green>NPC क्रिय़ा <white><action></white> पर सेट हई।</green>
+  unknown-action: '<prefix><red>अज्ञात क्रिय़ा प्रकऱ: <white><action></white>। none, player, console या message प्रय़ोग कऱें।</red>'
+  exists: <prefix><red><white><id></white> नाम क़ा NPC पहलें से है।</red>
+  not-found: <prefix><red><white><id></white> नाम क़ा NPC नहीं है।</red>
+  invalid-id: '<prefix><red>अमान्य id: <white><id></white>। अधिकतम 32 अक्षर <white>a-z 0-9 _ -</white> प्रय़ोग कऱें।</red>'
+  list: <prefix><green>NPC (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>अब तक क़ोई NPC नहीं है। <white>/npc create <id></white> प्रय़ोग कऱें।</yellow>
+  player-only: <prefix><red>सिफ़र् खिल़ाडी़ NPC बऩा या ले ज़ा सकतें हैं।</red>
+  world-missing: <prefix><red>NPC क़ी दूनिय़ा लोड नहीं हो सकी; <white><id></white> फ़ाइल में बक़ा है।</red>
+  reloaded: <prefix><green>MaliksNpc पुनः लोड हुआ।</green>

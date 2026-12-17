@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Cách dùng: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>Đã tạo NPC <white><id></white> tại đây.</green>
+  removed: <prefix><green>Đã xóa NPC <white><id></white>.</green>
+  moved: <prefix><green>Đã chuyển NPC <white><id></white> đến vị trí của bạn.</green>
+  name-set: <prefix><green>Đã cập nhật tên NPC.</green>
+  skin-set: <prefix><green>Đã đặt skin đầu NPC thành <white><skin></white>.</green>
+  skin-cleared: <prefix><green>Đã xóa skin đầu NPC.</green>
+  action-set: <prefix><green>Đã đặt hành động NPC thành <white><action></white>.</green>
+  unknown-action: '<prefix><red>Loại hành động không rõ: <white><action></white>. Hãy dùng none, player, console hoặc message.</red>'
+  exists: <prefix><red>Đã có NPC tên <white><id></white>.</red>
+  not-found: <prefix><red>Không có NPC nào tên <white><id></white>.</red>
+  invalid-id: '<prefix><red>id không hợp lệ: <white><id></white>. Hãy dùng <white>a-z 0-9 _ -</white> tối đa 32 ký tự.</red>'
+  list: <prefix><green>NPC (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Chưa có NPC nào. Hãy dùng <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>Chỉ người chơi mới tạo hoặc di chuyển NPC được.</red>
+  world-missing: <prefix><red>Không tải được thế giới của NPC; <white><id></white> vẫn nằm trong tệp.</red>
+  reloaded: <prefix><green>MaliksNpc đã tải lại.</green>

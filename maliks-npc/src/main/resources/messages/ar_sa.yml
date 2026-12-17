@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>الاستخدام: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>تم إنشاء الـ NPC <white><id></white> هنا.</green>
+  removed: <prefix><green>تمت إزالة الـ NPC <white><id></white>.</green>
+  moved: <prefix><green>تم نقل الـ NPC <white><id></white> إليك.</green>
+  name-set: <prefix><green>تم تحديث اسم الـ NPC.</green>
+  skin-set: <prefix><green>تم ضبط شكل رأس الـ NPC على <white><skin></white>.</green>
+  skin-cleared: <prefix><green>تم مسح شكل رأس الـ NPC.</green>
+  action-set: <prefix><green>تم ضبط إجراء الـ NPC على <white><action></white>.</green>
+  unknown-action: '<prefix><red>نوع إجراء غير معروف: <white><action></white>. استخدم none أو player أو console أو message.</red>'
+  exists: <prefix><red>يوجد بالفعل NPC باسم <white><id></white>.</red>
+  not-found: <prefix><red>لا يوجد NPC باسم <white><id></white>.</red>
+  invalid-id: '<prefix><red>معرف غير صالح: <white><id></white>. استخدم <white>a-z 0-9 _ -</white> حتى 32 حرفاً.</red>'
+  list: <prefix><green>الـ NPC (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>لا يوجد NPC بعد. استخدم <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>اللاعبون فقط يمكنهم إنشاء أو نقل الـ NPC.</red>
+  world-missing: <prefix><red>تعذر تحميل عالم الـ NPC؛ <white><id></white> باقٍ في الملف.</red>
+  reloaded: <prefix><green>تمت إعادة تحميل MaliksNpc.</green>

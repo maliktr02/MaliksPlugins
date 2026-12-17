@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Použití: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> vytvořen zde.</green>
+  removed: <prefix><green>NPC <white><id></white> odstraněn.</green>
+  moved: <prefix><green>NPC <white><id></white> přesunut k tobě.</green>
+  name-set: <prefix><green>Název NPC aktualizován.</green>
+  skin-set: <prefix><green>Skin hlavy NPC nastaven na <white><skin></white>.</green>
+  skin-cleared: <prefix><green>Skin hlavy NPC odebrán.</green>
+  action-set: <prefix><green>Akce NPC nastavena na <white><action></white>.</green>
+  unknown-action: '<prefix><red>Neznámý typ akce: <white><action></white>. Použij none, player, console nebo message.</red>'
+  exists: <prefix><red>NPC jménem <white><id></white> už existuje.</red>
+  not-found: <prefix><red>Žádný NPC jménem <white><id></white>.</red>
+  invalid-id: '<prefix><red>Neplatné id: <white><id></white>. Použij <white>a-z 0-9 _ -</white> až 32 znaků.</red>'
+  list: <prefix><green>NPC (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Zatím žádné NPC. Použij <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>NPC mohou vytvářet a přesouvat pouze hráči.</red>
+  world-missing: <prefix><red>Svět NPC se nepodařilo načíst; <white><id></white> zůstává v souboru.</red>
+  reloaded: <prefix><green>MaliksNpc znovu načten.</green>

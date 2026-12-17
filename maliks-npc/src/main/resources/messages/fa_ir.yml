@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>استفاده: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> اینجا ساخته شد.</green>
+  removed: <prefix><green>NPC <white><id></white> حذف شد.</green>
+  moved: <prefix><green>NPC <white><id></white> کنار شما منتقل شد.</green>
+  name-set: <prefix><green>نام NPC بروزرسانی شد.</green>
+  skin-set: <prefix><green>اسکین سر NPC روی <white><skin></white> قرار گرفت.</green>
+  skin-cleared: <prefix><green>اسکین سر NPC پاک شد.</green>
+  action-set: <prefix><green>عملکرد NPC روی <white><action></white> قرار گرفت.</green>
+  unknown-action: '<prefix><red>نوع عملکرد ناشناخته: <white><action></white>. از none، player، console یا message استفاده کنید.</red>'
+  exists: <prefix><red>NPCای با نام <white><id></white> از قبل وجود دارد.</red>
+  not-found: <prefix><red>NPCای با نام <white><id></white> وجود ندارد.</red>
+  invalid-id: '<prefix><red>شناسه نامعتبر: <white><id></white>. حداکثر ۳۲ نویسه از <white>a-z 0-9 _ -</white> استفاده کنید.</red>'
+  list: <prefix><green>NPCها (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>هنوز NPC وجود ندارد. از <white>/npc create <id></white> استفاده کنید.</yellow>
+  player-only: <prefix><red>فقط بازیکنان می‌توانند NPC بسازند یا جابه‌جا کنند.</red>
+  world-missing: <prefix><red>جهان NPC بارگذاری نشد؛ <white><id></white> در فایل باقی می‌ماند.</red>
+  reloaded: <prefix><green>MaliksNpc دوباره بارگذاری شد.</green>

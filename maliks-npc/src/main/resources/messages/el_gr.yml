@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Χρήση: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>Ο NPC <white><id></white> δημιουργήθηκε εδώ.</green>
+  removed: <prefix><green>Ο NPC <white><id></white> διαγράφηκε.</green>
+  moved: <prefix><green>Ο NPC <white><id></white> μετακινήθηκε σε εσένα.</green>
+  name-set: <prefix><green>Το όνομα του NPC ενημερώθηκε.</green>
+  skin-set: <prefix><green>Το skin κεφαλής του NPC ορίστηκε σε <white><skin></white>.</green>
+  skin-cleared: <prefix><green>Το skin κεφαλής του NPC αφαιρέθηκε.</green>
+  action-set: <prefix><green>Η ενέργεια του NPC ορίστηκε σε <white><action></white>.</green>
+  unknown-action: '<prefix><red>Άγνωστος τύπος ενέργειας: <white><action></white>. Χρησιμοποίησε none, player, console ή message.</red>'
+  exists: <prefix><red>Υπάρχει ήδη NPC με όνομα <white><id></white>.</red>
+  not-found: <prefix><red>Δεν υπάρχει NPC με όνομα <white><id></white>.</red>
+  invalid-id: '<prefix><red>Μη έγκυρο id: <white><id></white>. Χρησιμοποίησε <white>a-z 0-9 _ -</white> έως 32 χαρακτήρες.</red>'
+  list: <prefix><green>NPC (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Δεν υπάρχουν NPC ακόμα. Χρησιμοποίησε <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>Μόνο οι παίκτες μπορούν να δημιουργήσουν ή να μετακινήσουν NPC.</red>
+  world-missing: <prefix><red>Ο κόσμος του NPC δεν φορτώθηκε· το <white><id></white> παραμένει στο αρχείο.</red>
+  reloaded: <prefix><green>Το MaliksNpc επαναφορτώθηκε.</green>

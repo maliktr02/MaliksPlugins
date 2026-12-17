@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>使い方: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> をここに作成しました。</green>
+  removed: <prefix><green>NPC <white><id></white> を削除しました。</green>
+  moved: <prefix><green>NPC <white><id></white> をあなたの場所へ移動しました。</green>
+  name-set: <prefix><green>NPC名を更新しました。</green>
+  skin-set: <prefix><green>NPCの頭のスキンを <white><skin></white> に設定しました。</green>
+  skin-cleared: <prefix><green>NPCの頭のスキンを解除しました。</green>
+  action-set: <prefix><green>NPCのアクションを <white><action></white> に設定しました。</green>
+  unknown-action: '<prefix><red>不明なアクション種類: <white><action></white>。none、player、console、message のいずれかを使用してください。</red>'
+  exists: <prefix><red><white><id></white> というNPCは既に存在します。</red>
+  not-found: <prefix><red><white><id></white> というNPCはありません。</red>
+  invalid-id: '<prefix><red>無効なid: <white><id></white>。最大32文字の <white>a-z 0-9 _ -</white> を使用してください。</red>'
+  list: <prefix><green>NPC (<white><count></white>件):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>まだNPCがありません。<white>/npc create <id></white> を使ってください。</yellow>
+  player-only: <prefix><red>NPCの作成や移動はプレイヤーのみ可能です。</red>
+  world-missing: <prefix><red>NPCのワールドを読み込めませんでした。<white><id></white> はファイルに残っています。</red>
+  reloaded: <prefix><green>MaliksNpc を再読み込みしました。</green>

@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>사용법: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white>이(가) 여기에 생성되었습니다.</green>
+  removed: <prefix><green>NPC <white><id></white>이(가) 삭제되었습니다.</green>
+  moved: <prefix><green>NPC <white><id></white>이(가) 당신 옆으로 이동했습니다.</green>
+  name-set: <prefix><green>NPC 이름이 업데이트되었습니다.</green>
+  skin-set: <prefix><green>NPC 머리 스킨을 <white><skin></white>(으)로 설정했습니다.</green>
+  skin-cleared: <prefix><green>NPC 머리 스킨을 제거했습니다.</green>
+  action-set: <prefix><green>NPC 동작을 <white><action></white>(으)로 설정했습니다.</green>
+  unknown-action: '<prefix><red>알 수 없는 동작 유형: <white><action></white>. none, player, console, message 중 하나를 사용하세요.</red>'
+  exists: <prefix><red><white><id></white>이라는 NPC가 이미 있습니다.</red>
+  not-found: <prefix><red><white><id></white>이라는 NPC가 없습니다.</red>
+  invalid-id: '<prefix><red>잘못된 id: <white><id></white>. 최대 32자의 <white>a-z 0-9 _ -</white>를 사용하세요.</red>'
+  list: <prefix><green>NPC (<white><count></white>개):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>아직 NPC가 없습니다. <white>/npc create <id></white>를 사용하세요.</yellow>
+  player-only: <prefix><red>NPC는 플레이어만 생성하거나 이동할 수 있습니다.</red>
+  world-missing: <prefix><red>NPC 월드를 불러올 수 없습니다; <white><id></white>는 파일에 그대로 있습니다.</red>
+  reloaded: <prefix><green>MaliksNpc를 다시 불러왔습니다.</green>

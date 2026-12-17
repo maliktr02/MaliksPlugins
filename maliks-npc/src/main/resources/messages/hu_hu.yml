@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Használat: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green><white><id></white> NPC létrehozva ide.</green>
+  removed: <prefix><green><white><id></white> NPC eltávolítva.</green>
+  moved: <prefix><green><white><id></white> NPC hozzád helyezve.</green>
+  name-set: <prefix><green>NPC név frissítve.</green>
+  skin-set: '<prefix><green>NPC fej skin beállítva: <white><skin></white>.</green>'
+  skin-cleared: <prefix><green>NPC fej skin törölve.</green>
+  action-set: '<prefix><green>NPC akció beállítva: <white><action></white>.</green>'
+  unknown-action: '<prefix><red>Ismeretlen akciótípus: <white><action></white>. Használd: none, player, console vagy message.</red>'
+  exists: <prefix><red>Már létezik <white><id></white> nevű NPC.</red>
+  not-found: <prefix><red>Nincs <white><id></white> nevű NPC.</red>
+  invalid-id: '<prefix><red>Érvénytelen id: <white><id></white>. Legfeljebb 32 karakter <white>a-z 0-9 _ -</white>.</red>'
+  list: <prefix><green>NPC-k (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Még nincs NPC. Használd a <white>/npc create <id></white> parancsot.</yellow>
+  player-only: <prefix><red>csak játékosok hozhatnak létre vagy helyezhetnek át NPC-ket.</red>
+  world-missing: <prefix><red>Az NPC világ nem tölthető be; <white><id></white> megmaradt a fájlban.</red>
+  reloaded: <prefix><green>MaliksNpc újratöltve.</green>

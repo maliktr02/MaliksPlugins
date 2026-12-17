@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Використання: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> створено тут.</green>
+  removed: <prefix><green>NPC <white><id></white> видалено.</green>
+  moved: <prefix><green>NPC <white><id></white> переміщено до вас.</green>
+  name-set: <prefix><green>Ім'я NPC оновлено.</green>
+  skin-set: '<prefix><green>Скін голови NPC встановлено: <white><skin></white>.</green>'
+  skin-cleared: <prefix><green>Скін голови NPC скинуто.</green>
+  action-set: '<prefix><green>Дію NPC встановлено: <white><action></white>.</green>'
+  unknown-action: '<prefix><red>Невідомий тип дії: <white><action></white>. Використовуйте none, player, console або message.</red>'
+  exists: <prefix><red>NPC з іменем <white><id></white> вже існує.</red>
+  not-found: <prefix><red>NPC з іменем <white><id></white> не знайдено.</red>
+  invalid-id: '<prefix><red>Некоректний id: <white><id></white>. Використовуйте <white>a-z 0-9 _ -</white> до 32 символів.</red>'
+  list: <prefix><green>NPC (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>NPC поки немає. Використовуйте <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>Створювати та переміщувати NPC можуть лише гравці.</red>
+  world-missing: <prefix><red>Світ NPC не завантажено; <white><id></white> залишився у файлі.</red>
+  reloaded: <prefix><green>MaliksNpc перезавантажено.</green>

@@ -1,0 +1,19 @@
+npc:
+  usage: '<prefix><gray>Användning: <white>/npc create <id></white> · <white>/npc remove <id></white> · <white>/npc move <id></white> · <white>/npc setname <id> <name></white> · <white>/npc skin <id> [player]</white> · <white>/npc action <id> <none|player|console|message> [data]</white> · <white>/npc list</white> · <white>/npc reload</white></gray>'
+  created: <prefix><green>NPC <white><id></white> skapad här.</green>
+  removed: <prefix><green>NPC <white><id></white> borttagen.</green>
+  moved: <prefix><green>NPC <white><id></white> flyttad till dig.</green>
+  name-set: <prefix><green>NPC-namn uppdaterat.</green>
+  skin-set: <prefix><green>NPC:ns huvudskin inställd på <white><skin></white>.</green>
+  skin-cleared: <prefix><green>NPC:ns huvudskin borttagen.</green>
+  action-set: <prefix><green>NPC:ns åtgärd inställd på <white><action></white>.</green>
+  unknown-action: '<prefix><red>Okänd åtgärdstyp: <white><action></white>. Använd none, player, console eller message.</red>'
+  exists: <prefix><red>Det finns redan en NPC som heter <white><id></white>.</red>
+  not-found: <prefix><red>Det finns ingen NPC som heter <white><id></white>.</red>
+  invalid-id: '<prefix><red>Ogiltigt id: <white><id></white>. Använd <white>a-z 0-9 _ -</white> upp till 32 tecken.</red>'
+  list: <prefix><green>NPC:er (<white><count></white>):</green>
+  list-entry: <prefix><gray>- <white><id></white> · <white><world></white> · <gray><action></gray>
+  no-npcs: <prefix><yellow>Det finns inga NPC:er än. Använd <white>/npc create <id></white>.</yellow>
+  player-only: <prefix><red>Endast spelare kan skapa eller flytta NPC:er.</red>
+  world-missing: <prefix><red>NPC-världen kunde inte laddas; <white><id></white> finns kvar i filen.</red>
+  reloaded: <prefix><green>MaliksNpc har laddats om.</green>
