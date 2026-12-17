@@ -10,10 +10,11 @@ shop:
   inventory-full: '<prefix><yellow>Your inventory was full; the leftovers were dropped at your feet.</yellow>'
   limit-reached: '<prefix><red>Limit reached for <white><item></white>: <white><used></white>/<white><limit></white> this period.</red>'
   no-sellables: '<prefix><yellow>You have nothing to sell from this shop.</yellow>'
+  sell-locked: '<prefix><red>You may not sell items.</red>'
   admin:
     usage: '<prefix><gray>Usage: <white>/shopadmin reload</white> · <white>/shopadmin reset <player> [item]</white> · <white>/shopadmin prices reset [item]</white></gray>'
     reloaded: '<prefix><green>MaliksShop reloaded.</green>'
     unknown-item: '<prefix><red>Unknown item: <white><item></white>.</red>'
-    player-only: '<prefix><red>Only a single matching player can be resolved.</red>'
+    player-offline: '<prefix><red><white><player></white> must be online.</red>'
     purchases-reset: '<prefix><green>Reset purchase counters for <white><player></white>.</green>'
     prices-reset: '<prefix><green>The market counters are reset.</green>'
