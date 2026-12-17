@@ -25,11 +25,15 @@ Status: living document. Update it when a decision changes, not when a commit la
 | Version | Contents | Why together |
 | --- | --- | --- |
 | 1.1.0 | Moderation, Opt, AC, 31 locales | Released |
-| 1.2.0 | Core claim + menu services, **MaliksRewards** | The services are only proven by a real consumer |
-| 1.3.0 | **MaliksPerms** | The most invasive module; it deserves a version alone |
-| 1.4.0 | **MaliksTeleport**, **MaliksKits** | Both reuse the menu and claim services |
-| 1.5.0 | **MaliksStats**, **MaliksChat** | Stats feeds Rewards objectives; Chat renders Perms prefixes |
-| 2.0.0 | Shop, Crates, and the Auth decision | Breaking changes collect here |
+| 1.2.0 | Core claim + menu services, **MaliksRewards**, **MaliksPerms**, **MaliksTeleport**, **MaliksKits**, **MaliksAudit**, **MaliksTab**, **MaliksShop**, **MaliksNpc**, **MaliksBridge** | Everything built between releases joins one public wave; modules do not each take a minor of their own |
+| 1.3.0 | **MaliksStats**, **MaliksChat** | Stats feeds Rewards objectives; Chat renders Perms prefixes |
+| 2.0.0 | MaliksPack (custom items), Crates, and the Auth decision | Breaking changes collect here |
+
+Nothing inside a wave takes a version of its own; the wave ships once, when all its modules are
+green. The build order inside 1.2.0 is a work order, not a release order: Audit → Tab → Shop →
+Npc → Bridge. Audit goes first because later modules log through it; Tab is the most independent;
+Shop reuses Eco and the menu service; Npc builds on Shop/Rewards menus; Bridge lands last because
+it touches chat and moderation at the same time.
 
 ## Modules
 
@@ -41,11 +45,17 @@ Status: living document. Update it when a decision changes, not when a commit la
 | MaliksOpt | shipped | Entity caps, hopper throttle, diagnostics |
 | MaliksAC | shipped | Event-based reach, attack rate, killaura, speed |
 | MaliksRewards | in development (1.2.0 wave, unreleased) | Daily streaks, condition rewards, quests, codes |
-| MaliksPerms | in development (1.3.0 wave, unreleased) | Standalone groups, inheritance, tracks, contexts, Vault provider, LuckPerms import |
-| MaliksTeleport | in development (1.4.0 wave, unreleased) | Homes, warps, tpa, spawn, rtp |
-| MaliksKits | in development (1.4.0 wave, unreleased) | Shared cooldowns, permission tiers, one-time kits, preview menu |
-| MaliksStats | planned 1.5.0 | Counters, leaderboards, placeholders |
-| MaliksChat | planned 1.5.0 | Format, channels, mentions; filtering stays in Moderation |
+| MaliksPerms | in development (1.2.0 wave, unreleased) | Standalone groups, inheritance, tracks, contexts, Vault provider, LuckPerms import |
+| MaliksTeleport | in development (1.2.0 wave, unreleased) | Homes, warps, tpa, spawn, rtp |
+| MaliksKits | in development (1.2.0 wave, unreleased) | Shared cooldowns, permission tiers, one-time kits, preview menu |
+| MaliksAudit | in development (1.2.0 wave, unreleased) | Block/command/chat/session history, `/audit` queries, retention purge |
+| MaliksTab | planned (1.2.0 wave) | Tab header/footer, group sorting, prefix/suffix, ping |
+| MaliksShop | planned (1.2.0 wave) | Menu-driven buy/sell, dynamic prices, purchase limits |
+| MaliksNpc | planned (1.2.0 wave) | Static NPCs on public API only, click actions, menu entry points |
+| MaliksBridge | planned (1.2.0 wave) | DiscordSRV-soft chat and punishment bridge; no bot token of its own |
+| MaliksStats | planned 1.3.0 | Counters, leaderboards, placeholders |
+| MaliksChat | planned 1.3.0 | Format, channels, mentions; filtering stays in Moderation |
+| MaliksPack | planned 2.0.0 | Custom items through item model definitions and resource pack handling |
 | MaliksAuth | undecided | Separate security surface; see below |
 
 ## Decisions
@@ -59,6 +69,18 @@ Status: living document. Update it when a decision changes, not when a commit la
 - **Auth is a separate security surface.** Storing credentials means Argon2id, rate limits, session
   binding and a disclosure process. If it ships, it ships late and with its own review, not inside a
   feature wave.
+- **Audit is the suite's single log target.** The `AuditService` contract lives in the Core API;
+  MaliksAudit implements it. Shop, Npc and Bridge record through the contract and fall back to a
+  no-op when Audit is absent, so no module ever hard-depends on Audit.
+- **MaliksNpc stays on the public API.** NPCs are armour stands with player heads; no NMS and no
+  fake-player packets. That keeps MaliksAC free of spoofed-player false positives and keeps the
+  1.21 → 26.x compatibility promise intact.
+- **MaliksBridge does not own a bot.** Discord access goes through DiscordSRV as a soft dependency:
+  chat is bridged both ways, punishments sync through `PunishmentService`, and account linking stays
+  in DiscordSRV. Without DiscordSRV the module reports itself disabled and changes nothing.
+- **MaliksPack is deferred to 2.0.0.** Full custom items need item model definitions, a resource
+  pack pipeline and a client-side asset story; none of that fits the "small jar, no shaded
+  dependencies" rule without its own design round.
 
 ## Rewards design notes
 
@@ -75,6 +97,6 @@ Status: living document. Update it when a decision changes, not when a commit la
 Each new jar widens CI: the integration matrix boots four Paper versions, the smoke test loads every
 jar, the release bundle grows and every module carries 31 locale files.
 
-- From the sixth module on, only `1.21.11` and `26.3` boot the full suite.
-- `1.21.8` and `26.2` boot Core plus the module under test.
+- Every pull request boots `Core + the module under review` on all four Paper versions.
+- The full suite boots on `1.21.11` and `26.3` weekly and on every release candidate.
 - A pull request must stay under 30 minutes of CI.
