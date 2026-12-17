@@ -5,7 +5,7 @@
 .DESCRIPTION
     Boots a real Paper server in a temporary directory, loads the MaliksCore,
     MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab,
-    MaliksShop, MaliksNpc, MaliksModeration, MaliksOpt and MaliksAC jars, runs a
+    MaliksShop, MaliksNpc, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC jars, runs a
     few commands over RCON and checks the console log for errors.
 
 .EXAMPLE
@@ -25,6 +25,7 @@ param(
     [string]$TabJar = (Join-Path $PSScriptRoot '..\maliks-tab\build\libs\MaliksTab-1.1.0-SNAPSHOT.jar'),
     [string]$ShopJar = (Join-Path $PSScriptRoot '..\maliks-shop\build\libs\MaliksShop-1.1.0-SNAPSHOT.jar'),
     [string]$NpcJar = (Join-Path $PSScriptRoot '..\maliks-npc\build\libs\MaliksNpc-1.1.0-SNAPSHOT.jar'),
+    [string]$BridgeJar = (Join-Path $PSScriptRoot '..\maliks-bridge\build\libs\MaliksBridge-1.1.0-SNAPSHOT.jar'),
     [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.1.0-SNAPSHOT.jar'),
     [string]$OptJar = (Join-Path $PSScriptRoot '..\maliks-opt\build\libs\MaliksOpt-1.1.0-SNAPSHOT.jar'),
     [string]$AcJar = (Join-Path $PSScriptRoot '..\maliks-ac\build\libs\MaliksAC-1.1.0-SNAPSHOT.jar'),
@@ -126,6 +127,9 @@ if (-not (Test-Path $ShopJar)) {
 if (-not (Test-Path $NpcJar)) {
     throw "MaliksNpc jar not found: $NpcJar (run ./gradlew build first)"
 }
+if (-not (Test-Path $BridgeJar)) {
+    throw "MaliksBridge jar not found: $BridgeJar (run ./gradlew build first)"
+}
 if (-not (Test-Path $ModerationJar)) {
     throw "MaliksModeration jar not found: $ModerationJar (run ./gradlew build first)"
 }
@@ -168,6 +172,7 @@ try {
     Copy-Item $TabJar (Join-Path $workDir 'plugins\MaliksTab.jar') -Force
     Copy-Item $ShopJar (Join-Path $workDir 'plugins\MaliksShop.jar') -Force
     Copy-Item $NpcJar (Join-Path $workDir 'plugins\MaliksNpc.jar') -Force
+    Copy-Item $BridgeJar (Join-Path $workDir 'plugins\MaliksBridge.jar') -Force
     Copy-Item $ModerationJar (Join-Path $workDir 'plugins\MaliksModeration.jar') -Force
     Copy-Item $OptJar (Join-Path $workDir 'plugins\MaliksOpt.jar') -Force
     Copy-Item $AcJar (Join-Path $workDir 'plugins\MaliksAC.jar') -Force
@@ -238,6 +243,7 @@ broadcast-rcon-to-ops=false
         'shop',
         'shopadmin',
         'npc',
+        'bridge',
         'mod',
         'opt',
         'opt status',
@@ -274,7 +280,7 @@ Write-Step 'Checking the log'
 $log = Get-Content $logFile -Raw
 $problems = @()
 
-foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksKits', 'MaliksAudit', 'MaliksTab', 'MaliksShop', 'MaliksNpc', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
+foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksKits', 'MaliksAudit', 'MaliksTab', 'MaliksShop', 'MaliksNpc', 'MaliksBridge', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
     if ($log -notmatch "$plugin .* enabled") {
         $problems += "$plugin was not enabled."
     }
@@ -341,6 +347,9 @@ if ($joined -notmatch 'MaliksShop') {
 if ($joined -notmatch 'MaliksNpc') {
     $problems += 'RCON: /maliks modules did not list MaliksNpc.'
 }
+if ($joined -notmatch 'MaliksBridge') {
+    $problems += 'RCON: /maliks modules did not list MaliksBridge.'
+}
 if ($joined -notmatch 'MaliksModeration') {
     $problems += 'RCON: /maliks modules did not list MaliksModeration.'
 }
@@ -374,6 +383,9 @@ if ($joined -notmatch 'shopadmin reload') {
 if ($joined -notmatch '/npc create') {
     $problems += 'RCON: /npc did not print its usage.'
 }
+if ($joined -notmatch '/bridge status') {
+    $problems += 'RCON: /bridge did not print its usage.'
+}
 if ($joined -notmatch '/opt <status\|chunks\|reload>') {
     $problems += 'RCON: /opt did not print its usage.'
 }
@@ -398,4 +410,4 @@ if ($problems.Count -gt 0) {
 }
 
 Write-Host ''
-Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab, MaliksShop, MaliksNpc, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green
+Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab, MaliksShop, MaliksNpc, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green

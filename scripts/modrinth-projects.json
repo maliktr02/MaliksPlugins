@@ -78,6 +78,16 @@
       ]
     },
     {
+      "module": "MaliksBridge",
+      "slug": "maliks-bridge",
+      "jar": "maliks-bridge/build/libs/MaliksBridge-{version}.jar",
+      "dependencies": [
+        { "slug": "maliks-core", "type": "required" },
+        { "slug": "discordsrv", "type": "optional" },
+        { "slug": "maliks-moderation", "type": "optional" }
+      ]
+    },
+    {
       "module": "MaliksModeration",
       "slug": "maliks-moderation",
       "jar": "maliks-moderation/build/libs/MaliksModeration-{version}.jar",
