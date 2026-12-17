@@ -1,0 +1,34 @@
+name: MaliksShop
+version: '@version@'
+main: dev.maliks.shop.MaliksShopPlugin
+api-version: '1.21'
+description: Menu-driven buy and sell with dynamic prices and purchase limits for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [Vault]
+folia-supported: true
+
+commands:
+  shop:
+    description: Opens the shop menus.
+    usage: /shop [category|sell]
+    permission: maliks.shop.use
+  shopadmin:
+    description: MaliksShop administration command.
+    usage: /shopadmin <reload|reset <player> [item]|prices reset [item]>
+    permission: maliks.shop.admin
+
+permissions:
+  maliks.shop.use:
+    description: Open the shop and buy items.
+    default: true
+  maliks.shop.sell:
+    description: Sell items through the sell menu.
+    default: true
+  maliks.shop.limits.bypass:
+    description: Ignore per-player purchase limits.
+    default: op
+  maliks.shop.admin:
+    description: Access to /shopadmin.
+    default: op

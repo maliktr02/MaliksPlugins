@@ -1,0 +1,79 @@
+# MaliksShop configuration
+
+config-version: 1
+
+# Buy and sell prices are Vault money. Without an economy provider the shop
+# explains that on every click instead of trading.
+currency:
+  # Display-only prefix used in menus and messages.
+  symbol: "$"
+
+# Per-player purchase limits reset on a period boundary.
+limits:
+  # daily = every day at reset-hour, hourly = every hour at minute 0.
+  period: daily
+  reset-hour: 3
+
+# Dynamic pricing moves each price with the net traded amount
+# (bought units minus sold units) so flooding the shop lowers sell prices and
+# scarcity raises buy prices.
+pricing:
+  dynamic:
+    enabled: true
+    # Clamp: effective price stays within base * min..max.
+    min-multiplier: 0.25
+    max-multiplier: 4.0
+    # Every decay interval the net position is multiplied by the factor,
+    # pulling prices back toward their base. 0 resets the market.
+    decay-interval-hours: 24
+    decay-multiplier: 0.5
+
+menus:
+  # MiniMessage titles; <category> is replaced in item menus.
+  categories-title: '<dark_gray>Shop'
+  items-title: '<dark_gray>Shop · <white><category></white>'
+  sell-title: '<dark_gray>Sell items'
+  filler: BLACK_STAINED_GLASS_PANE
+
+# categories.<id>.items.<id>:
+#   material         required, traded material
+#   display-name     optional MiniMessage name (defaults to the material)
+#   lore             optional extra MiniMessage lines under the prices
+#   buy-price        money per unit; omit or negative = cannot be bought
+#   sell-price       money per unit; omit or negative = cannot be sold
+#   purchase-limit   units per player per period; 0 = unlimited
+#   dynamic-step     price movement per net traded unit; 0 = static price
+# Item ids become <category>.<item>. Menu clicks: buy one, shift-click buys
+# sixteen; sell menu: left sells every matching item, right sells one.
+categories:
+  blocks:
+    display-name: '<green>Blocks'
+    icon: GRASS_BLOCK
+    items:
+      stone:
+        material: STONE
+        buy-price: 1.0
+        sell-price: 0.5
+        purchase-limit: 2000
+        dynamic-step: 0.0005
+      dirt:
+        material: DIRT
+        buy-price: 0.5
+        sell-price: 0.2
+        purchase-limit: 5000
+        dynamic-step: 0.0002
+  farming:
+    display-name: '<gold>Farming'
+    icon: WHEAT
+    items:
+      wheat:
+        material: WHEAT
+        buy-price: 2.0
+        sell-price: 1.2
+        purchase-limit: 1000
+        dynamic-step: 0.001
+      carrot:
+        material: CARROT
+        buy-price: 1.5
+        sell-price: 0.9
+        dynamic-step: 0.0008
