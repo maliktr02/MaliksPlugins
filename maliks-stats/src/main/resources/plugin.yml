@@ -1,0 +1,31 @@
+name: MaliksStats
+version: '@version@'
+main: dev.maliks.stats.MaliksStatsPlugin
+api-version: '1.21'
+description: Activity counters, leaderboards and placeholders for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [PlaceholderAPI]
+folia-supported: true
+
+commands:
+  stats:
+    description: View activity statistics and leaderboards.
+    usage: /stats [player|top <counter> [period]]
+    aliases: [statistic]
+  statsadmin:
+    description: MaliksStats administration command.
+    usage: /statsadmin <reload|wipe|counters>
+    permission: maliks.stats.admin
+
+permissions:
+  maliks.stats.use:
+    description: View own statistics and leaderboards.
+    default: true
+  maliks.stats.other:
+    description: View other players' statistics.
+    default: op
+  maliks.stats.admin:
+    description: Access to /statsadmin.
+    default: op

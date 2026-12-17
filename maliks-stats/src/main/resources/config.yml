@@ -1,0 +1,35 @@
+# MaliksStats — activity counters, leaderboards and placeholders.
+# Counters are keyed (player, counter, period, bucket); MaliksStats is the
+# suite's single activity listener and everything else reads through the
+# StatsService contract in the Core API.
+
+tracking:
+  # block.<MATERIAL> per broken block (player-broken only).
+  blocks: true
+  # place.<MATERIAL> per placed block.
+  places: true
+  # kill.<ENTITY> per mob the player killed (player kills only).
+  kills: true
+  # death per player death.
+  deaths: true
+  # fish.<MATERIAL> per caught item.
+  fishing: true
+  # craft.<MATERIAL> per crafted item.
+  crafting: true
+  # playtime-seconds, ticked while online and not AFK-paused.
+  playtime: true
+
+# Seconds between in-memory increments and the database. Larger values cut
+# write load; reads always include the pending increments.
+flush-seconds: 10
+
+# Seconds added to playtime-seconds per tick for every online, unpaused player.
+playtime-tick-seconds: 60
+
+# Counters shown on /stats [player] and rows in /stats top by default.
+overview-counters: 10
+leaderboard-limit: 10
+
+# Expired day/week/month buckets older than this many days are purged nightly.
+# 0 keeps every window. The lifetime counter is never purged.
+retention-days: 90
