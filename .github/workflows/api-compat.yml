@@ -67,6 +67,7 @@ jobs:
         if: steps.tag.outputs.tag != ''
         run: |
           git worktree add "$RUNNER_TEMP/base" "${{ steps.tag.outputs.tag }}"
+          chmod +x "$RUNNER_TEMP/base/gradlew"
           (cd "$RUNNER_TEMP/base" && ./gradlew :maliks-core:api:jar --no-daemon)
 
       - name: Run japicmp
