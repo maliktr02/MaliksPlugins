@@ -53,10 +53,16 @@ it touches chat and moderation at the same time.
 | MaliksShop | shipped (1.2.0) | Menu-driven buy/sell, dynamic prices, purchase limits |
 | MaliksNpc | shipped (1.2.0) | Static NPCs on public API only, click actions, menu entry points |
 | MaliksBridge | shipped (1.2.0) | DiscordSRV-soft chat and punishment bridge; no bot token of its own |
-| MaliksStats | planned 1.3.0 | Counters, leaderboards, placeholders |
-| MaliksChat | planned 1.3.0 | Format, channels, mentions; filtering stays in Moderation |
+| MaliksStats | planned (1.3.0 wave) | Counters per period, leaderboards, placeholders; `StatsService` contract in Core API |
+| MaliksChat | planned (1.3.0 wave) | Channels, group formats, mentions; filtering stays in Moderation |
+| MaliksScoreboard | planned (1.3.0 wave) | Animated sidebar via scoreboard objectives, per-group layouts, config-only |
+| MaliksJobs | planned (1.3.0 wave) | Job XP fed by Stats counters, Vault income, level bonuses through Perms |
+| MaliksAFK | planned (1.3.0 wave) | Idle detection, anons through Chat formats, pauses the Stats playtime clock |
+| MaliksMail | planned (1.3.0 wave) | Offline messages and money attachments, once-claimable through the Core ledger |
+| MaliksAuction | planned (1.3.0 wave) | Player-to-player market with escrowed Vault money, items stored in the database |
 | MaliksPack | planned 2.0.0 | Custom items through item model definitions and resource pack handling |
 | MaliksAuth | undecided | Separate security surface; see below |
+| MaliksBoosters / Broadcast / Backpack | undecided | 1.4.0 candidates after the 1.3.0 wave settles |
 
 ## Decisions
 
@@ -81,6 +87,16 @@ it touches chat and moderation at the same time.
 - **MaliksPack is deferred to 2.0.0.** Full custom items need item model definitions, a resource
   pack pipeline and a client-side asset story; none of that fits the "small jar, no shaded
   dependencies" rule without its own design round.
+- **The 1.3.0 wave is Stats, Chat, Scoreboard, Jobs, AFK, Mail and Auction, in that order.**
+  Stats first because it is the counter and playtime clock the others read; Jobs scores XP from
+  Stats counters instead of registering its own block and entity listeners; AFK pauses the Stats
+  clock; Chat carries the formatting, mentions and anons that Mail and AFK reuse.
+- **Stats and Mail money flows are ledger-backed.** The `StatsService` read contract lives in the
+  Core API like `AuditService`, and Mail attachments plus Auction escrow go through the Core claim
+  ledger so a payout, refund or collect happens at most once per row.
+- **Auction stores items in the database, never as entities.** Serialized item stacks, plain
+  stacks only — the same serialization discipline MaliksShop's sell side uses — with expiry
+  handled by a scheduler sweep instead of dropped-item physics.
 
 ## Rewards design notes
 
