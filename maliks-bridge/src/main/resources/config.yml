@@ -1,0 +1,23 @@
+# MaliksBridge configuration
+
+config-version: 1
+
+discord:
+  # Feed punishments that are applied and revoked to Discord.
+  punishments: true
+  # Relay in-game chat to Discord. DiscordSRV already bridges chat by itself
+  # by default; only enable this for setups where that bridge is turned off,
+  # otherwise every message appears twice.
+  chat: false
+  # Name of a DiscordSRV channel to write to. Leave empty for DiscordSRV's
+  # main channel. Unknown names fall back to the main channel.
+  channel: ''
+
+# Discord-side formats. Markdown shows up as Discord writes it.
+# Placeholders: applied: {actor} {verb} {target} {reason} {duration} {type}
+#               revoked: {actor} {target} {reason} {type}
+#               chat:    {player} {message}
+formats:
+  punishment-applied: ':gavel: **{actor}** {verb} **{target}**: {reason} [{duration}]'
+  punishment-revoked: ':white_check_mark: **{actor}** revoked the {type} of **{target}**: {reason}'
+  chat: '**{player}:** {message}'

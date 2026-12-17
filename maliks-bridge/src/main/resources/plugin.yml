@@ -1,0 +1,21 @@
+name: MaliksBridge
+version: '@version@'
+main: dev.maliks.bridge.MaliksBridgePlugin
+api-version: '1.21'
+description: DiscordSRV-soft punishment and chat feeds for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [DiscordSRV, MaliksModeration]
+folia-supported: true
+
+commands:
+  bridge:
+    description: MaliksBridge administration command.
+    usage: /bridge <status|test [text]|reload>
+    permission: maliks.bridge.admin
+
+permissions:
+  maliks.bridge.admin:
+    description: Access to /bridge.
+    default: op
