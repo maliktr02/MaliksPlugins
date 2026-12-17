@@ -208,7 +208,7 @@ public final class ShopSettings {
 			return null;
 		}
 		Material material = material(section.getString("material", null), null);
-		if (material == null || material == Material.AIR || !material.isItem()) {
+		if (material == null || material == Material.AIR) {
 			return null;
 		}
 		String itemKey = key.toLowerCase(Locale.ROOT);
