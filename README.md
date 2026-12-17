@@ -29,6 +29,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | [MaliksTab](docs/modules/tab.md) | Animated tab header/footer and group prefixes/suffixes via scoreboard teams, public APIs only | 🚧 1.2.0 wave |
 | [MaliksShop](docs/modules/shop.md) | Menu-driven buy/sell with dynamic market prices and per-player purchase limits | 🚧 1.2.0 wave |
 | [MaliksNpc](docs/modules/npc.md) | Armour-stand NPCs with player-head skins and click actions, public APIs only | 🚧 1.2.0 wave |
+| [MaliksBridge](docs/modules/bridge.md) | DiscordSRV-soft punishment and chat feeds; no bot token of its own | 🚧 1.2.0 wave |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
 | [MaliksOpt](docs/modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
 | [MaliksAC](docs/modules/ac.md) | Reach, attack-rate, killaura and speed checks with optional auto-punish | ✅ v1.1 |
@@ -144,6 +145,16 @@ other at compile time; optional integrations are discovered at runtime through t
   cleanup plugins; stands are invulnerable and cannot be equipped.
 - `/npc create/remove/move/setname/skin/action/list/reload`; admin actions land in MaliksAudit.
 
+### MaliksBridge — Discord feeds, one bridge only
+
+- DiscordSRV owns the bot connection; this module only formats punishment and chat lines and hands
+  them to a DiscordSRV channel — the suite never holds a Discord token of its own.
+- Punishment feeds ride the Core event bus, so anything publishing the punishment events shows up
+  in Discord without any module coupling.
+- Optional chat relay for setups with DiscordSRV's own bridge off; without DiscordSRV installed
+  every feed stays silently idle, so the jar is safe in the default set.
+- `/bridge status/test/reload`; markdown-first Discord formats with simple `{placeholder}` tokens.
+
 ### MaliksModeration — clear rules, recorded actions
 
 - Permanent and temporary bans, mutes and warnings, recorded kicks, revocation by name or id and
@@ -202,7 +213,7 @@ other at compile time; optional integrations are discovered at runtime through t
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
 2. Add the modules you want: `MaliksEco.jar`, `MaliksRewards.jar`, `MaliksPerms.jar`,
    `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksAudit.jar`, `MaliksTab.jar`, `MaliksShop.jar`,
-   `MaliksNpc.jar`, `MaliksModeration.jar`, `MaliksOpt.jar` and/or `MaliksAC.jar`.
+   `MaliksNpc.jar`, `MaliksBridge.jar`, `MaliksModeration.jar`, `MaliksOpt.jar` and/or `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.
 5. Run `/maliks modules` to see which modules loaded and registered their services.
@@ -230,6 +241,7 @@ managed through `/perms`.
 | `/tab reload` | Tab | Reload tab configuration and refresh every player list |
 | `/shop [category|sell]`, `/shopadmin ...` | Shop | Browse, buy and sell; reload and reset counters |
 | `/npc <create|remove|move|setname|skin|action|list|reload>` | Npc | Manage armour-stand NPCs and their click actions |
+| `/bridge <status|test|reload>` | Bridge | Inspect the Discord wiring, send a test line, reload |
 | `/ban`, `/mute`, `/warn`, `/history`, `/mod ...` | Moderation | Punishments and chat moderation |
 | `/opt status`, `/opt chunks`, `/opt reload` | Opt | Lag diagnostics and entity caps |
 | `/ac status`, `/ac violations`, `/ac alerts`, `/ac reload` | AC | Anti-cheat checks and staff alerts |
@@ -282,6 +294,7 @@ maliks-audit/build/libs/MaliksAudit-<version>.jar
 maliks-tab/build/libs/MaliksTab-<version>.jar
 maliks-shop/build/libs/MaliksShop-<version>.jar
 maliks-npc/build/libs/MaliksNpc-<version>.jar
+maliks-bridge/build/libs/MaliksBridge-<version>.jar
 maliks-moderation/build/libs/MaliksModeration-<version>.jar
 maliks-opt/build/libs/MaliksOpt-<version>.jar
 maliks-ac/build/libs/MaliksAC-<version>.jar

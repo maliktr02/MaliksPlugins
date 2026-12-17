@@ -150,6 +150,19 @@ notes which module changed.
 - Npc schema migration (`npc_npcs`) for SQLite, MySQL/MariaDB and PostgreSQL.
 - Bundled message files in all 31 locales; docs in `docs/modules/npc.md`.
 
+**MaliksBridge**
+
+- DiscordSRV-soft feeds: punishment applied/revoked events from the Core event bus and an
+  optional plain-text chat relay forwarded to a DiscordSRV channel — the suite never holds a
+  Discord bot token of its own.
+- The only class touching DiscordSRV and its relocated JDA types is constructed behind an
+  installed-plugin check; without DiscordSRV a no-op sink answers every call and the classes are
+  never loaded, so the jar is safe in the default set.
+- Discord-native markdown formats with `{placeholder}` substitution, channel selection via
+  DiscordSRV's main or optional channels, and delivery failures logged, never thrown.
+- `/bridge status|test|reload`; reload re-picks the forwarder and rebuilds subscriptions.
+- Bundled message files in all 31 locales; docs in `docs/modules/bridge.md`.
+
 **MaliksCore (permissions API)**
 
 - `PermsService` read-only API contract in `dev.maliks.api.perms`, with `PermissionContext`,
