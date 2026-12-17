@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Korištenje: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Bočna traka je sada skrivena.</yellow>
+  shown: <prefix><green>Bočna traka je sada vidljiva.</green>
+  player-only: <prefix><red>Samo igrači mogu uključiti bočnu traku; reload radi iz konzole.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard je onemogućen u konfiguraciji.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard je ponovno učitan.</green>

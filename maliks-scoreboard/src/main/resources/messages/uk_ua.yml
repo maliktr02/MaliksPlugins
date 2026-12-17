@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Використання: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Бічна панель тепер прихована.</yellow>
+  shown: <prefix><green>Бічна панель тепер видима.</green>
+  player-only: <prefix><red>Лише гравці можуть перемикати панель; reload працює з консолі.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard вимкнено в конфігурації.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard перезавантажено.</green>

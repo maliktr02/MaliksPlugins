@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Verwendung: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Die Seitenleiste ist jetzt ausgeblendet.</yellow>
+  shown: <prefix><green>Die Seitenleiste ist jetzt sichtbar.</green>
+  player-only: <prefix><red>Nur Spieler können die Seitenleiste umschalten; reload funktioniert in der Konsole.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard ist in der Konfiguration deaktiviert.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard neu geladen.</green>

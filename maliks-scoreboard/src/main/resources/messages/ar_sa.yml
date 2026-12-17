@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>الاستخدام: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>الشريط الجانبي أصبح مخفيًا الآن.</yellow>
+  shown: <prefix><green>الشريط الجانبي أصبح ظاهرًا الآن.</green>
+  player-only: <prefix><red>اللاعبون فقط يمكنهم تبديل الشريط الجانبي؛ reload يعمل من الطرفية.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard معطّل في الإعدادات.</yellow>
+  reloaded: <prefix><green>تمت إعادة تحميل MaliksScoreboard.</green>

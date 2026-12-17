@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Χρήση: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Η πλευρική μπάρα είναι τώρα κρυφή.</yellow>
+  shown: <prefix><green>Η πλευρική μπάρα είναι τώρα ορατή.</green>
+  player-only: <prefix><red>Μόνο οι παίκτες μπορούν να εναλλάσσουν την μπάρα; το reload δουλεύει από την κονσόλα.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>Το MaliksScoreboard είναι απενεργοποιημένο στις ρυθμίσεις.</yellow>
+  reloaded: <prefix><green>Το MaliksScoreboard επαναφορτώθηκε.</green>

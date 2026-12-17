@@ -1,0 +1,25 @@
+name: MaliksScoreboard
+version: '@version@'
+main: dev.maliks.scoreboard.MaliksScoreboardPlugin
+api-version: '1.21'
+description: Animated sidebar scoreboards with per-group layouts for MaliksPlugins.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [Vault, MaliksPerms, MaliksEco, MaliksStats]
+folia-supported: true
+
+commands:
+  scoreboard:
+    description: Toggle the sidebar or inspect the active layout.
+    usage: /scoreboard <toggle|slots|reload>
+    aliases: [sb, side]
+    permission: maliks.scoreboard.use
+
+permissions:
+  maliks.scoreboard.use:
+    description: See the sidebar and toggle it.
+    default: true
+  maliks.scoreboard.admin:
+    description: Reload MaliksScoreboard.
+    default: op

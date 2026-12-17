@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Použití: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Boční panel je nyní skrytý.</yellow>
+  shown: <prefix><green>Boční panel je nyní zobrazen.</green>
+  player-only: <prefix><red>Boční panel mohou přepínat pouze hráči; reload funguje z konzole.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard je v konfiguraci vypnutý.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard znovu načten.</green>

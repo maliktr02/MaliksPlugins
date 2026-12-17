@@ -1,0 +1,34 @@
+# MaliksScoreboard — animated sidebar, config-only.
+# Sidebars are per-player Bukkit scoreboards (public API, no packets); MaliksTab
+# team prefixes keep working because sidebar entries live on a detached board.
+
+# Set to false to keep the module loaded but render nothing.
+enabled: true
+
+# Sidebar title; MiniMessage.
+title: '<gradient:#5e4fa2:#f79459>Maliks</gradient> <gray>Server</gray>'
+
+# Ticks between refreshes (10–600). Placeholder values and animation frames
+# both advance on this timer.
+refresh-ticks: 40
+
+# Built-in placeholders: %players% %max_players% %ping% %world% %tps% %time%
+# %date% %group% %balance% (MaliksEco) and %maliksstats_<counter>[_<period>]%
+# (MaliksStats). Values arrive from async sources, so a fresh placeholder may
+# show '-' for one refresh cycle.
+layouts:
+  default:
+    - '<gray>Online: <white>%players%<gray>/<white>%max_players%'
+    - '<gray>Your ping: <white>%ping% ms'
+    - '<gray>TPS: <green>%tps%'
+    - '<gray>World: <white>%world%'
+    # A line may also hold several frames that rotate on refresh-ticks.
+    -
+      - '<aqua>Visit <white>play.example.org</white>'
+      - '<gradient>Join our Discord!</gradient>'
+  groups:
+    # Matched against the MaliksPerms primary group, "default" without it.
+    vip:
+      - '<gold>★ VIP ★'
+      - '<gray>TPS: <green>%tps%'
+      - '<gray>Playtime: <white>%maliksstats_playtime-seconds%'

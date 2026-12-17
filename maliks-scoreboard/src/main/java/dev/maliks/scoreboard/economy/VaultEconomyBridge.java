@@ -1,0 +1,41 @@
+package dev.maliks.scoreboard.economy;
+
+import java.math.BigDecimal;
+import java.util.UUID;
+import net.milkbowl.vault.economy.Economy;
+import org.bukkit.Bukkit;
+import org.bukkit.OfflinePlayer;
+import org.bukkit.plugin.RegisteredServiceProvider;
+
+/**
+ * Vault-backed economy bridge. The provider is looked up on each call, so
+ * MaliksEco may register its Vault service before or after this module.
+ */
+public final class VaultEconomyBridge implements EconomyBridge {
+
+	private Economy economy() {
+		RegisteredServiceProvider<Economy> registration = Bukkit.getServicesManager().getRegistration(Economy.class);
+		return registration == null ? null : registration.getProvider();
+	}
+
+	@Override
+	public boolean available() {
+		return economy() != null;
+	}
+
+	@Override
+	public BigDecimal balance(UUID player) {
+		Economy economy = economy();
+		if (economy == null) {
+			return BigDecimal.ZERO;
+		}
+		OfflinePlayer offline = Bukkit.getOfflinePlayer(player);
+		return BigDecimal.valueOf(economy.getBalance(offline));
+	}
+
+	@Override
+	public String format(BigDecimal amount) {
+		Economy economy = economy();
+		return economy == null || amount == null ? "" : economy.format(amount.doubleValue());
+	}
+}

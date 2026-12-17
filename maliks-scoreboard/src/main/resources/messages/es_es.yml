@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Uso: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>La barra lateral ahora está oculta.</yellow>
+  shown: <prefix><green>La barra lateral ahora es visible.</green>
+  player-only: <prefix><red>Solo los jugadores pueden alternar la barra lateral; reload funciona desde la consola.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard está desactivado en la configuración.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard recargado.</green>

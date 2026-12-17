@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Usage: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: '<prefix><yellow>The sidebar is now hidden.</yellow>'
+  shown: '<prefix><green>The sidebar is now visible.</green>'
+  player-only: '<prefix><red>Only players can toggle a sidebar; reload works from the console.</red>'
+  slots: '<prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>'
+  disabled: '<prefix><yellow>MaliksScoreboard is disabled in the configuration.</yellow>'
+  reloaded: '<prefix><green>MaliksScoreboard reloaded.</green>'

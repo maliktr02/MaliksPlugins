@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>使い方: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>サイドバーを非表示にしました。</yellow>
+  shown: <prefix><green>サイドバーを表示しました。</green>
+  player-only: <prefix><red>サイドバーを切り替えられるのはプレイヤーのみ; reload はコンソールから実行できます。</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard は設定で無効になっています。</yellow>
+  reloaded: <prefix><green>MaliksScoreboard を再読み込みしました。</green>

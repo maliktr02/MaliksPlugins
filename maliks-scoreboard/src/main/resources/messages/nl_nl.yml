@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Gebruik: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>De zijbalk is nu verborgen.</yellow>
+  shown: <prefix><green>De zijbalk is nu zichtbaar.</green>
+  player-only: <prefix><red>Alleen spelers kunnen de zijbalk schakelen; reload werkt vanaf de console.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard is uitgeschakeld in de configuratie.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard herladen.</green>

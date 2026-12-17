@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Cách dùng: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Thanh bên đã bị ẩn.</yellow>
+  shown: <prefix><green>Thanh bên đã hiển thị.</green>
+  player-only: <prefix><red>Chỉ người chơi mới bật tắt thanh bên; reload chạy từ console.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard đã bị tắt trong cấu hình.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard đã tải lại.</green>

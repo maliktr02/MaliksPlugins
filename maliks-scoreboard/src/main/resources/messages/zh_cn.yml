@@ -1,0 +1,8 @@
+scoreboard:
+  usage: <prefix><gray>用法： <white>/scoreboard <toggle|slots|reload></white></gray>
+  hidden: <prefix><yellow>侧边栏现已隐藏。</yellow>
+  shown: <prefix><green>侧边栏现已显示。</green>
+  player-only: <prefix><red>只有玩家可以切换侧边栏；reload 可在控制台使用。</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard 已在配置中禁用。</yellow>
+  reloaded: <prefix><green>MaliksScoreboard 已重新加载。</green>

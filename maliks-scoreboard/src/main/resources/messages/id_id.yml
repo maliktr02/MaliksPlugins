@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Penggunaan: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Bilah sisi sekarang tersembunyi.</yellow>
+  shown: <prefix><green>Bilah sisi sekarang terlihat.</green>
+  player-only: <prefix><red>Hanya pemain yang dapat memasang surut bilah sisi; reload berfungsi dari konsol.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard dinonaktifkan dalam konfigurasi.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard dimuat ulang.</green>

@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Brug: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Sidepanelet er nu skjult.</yellow>
+  shown: <prefix><green>Sidepanelet er nu synligt.</green>
+  player-only: <prefix><red>Kun spillere kan skifte sidepanelet; reload virker fra konsollen.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard er deaktiveret i konfigurationen.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard er genindlæst.</green>

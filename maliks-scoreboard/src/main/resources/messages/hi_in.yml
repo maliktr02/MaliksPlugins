@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>उपयोग: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>साइडबार अब छिपा है।</yellow>
+  shown: <prefix><green>साइडबार अब दिस रहा है।</green>
+  player-only: <prefix><red>केवल खिलड़ी साइडबार बदल सकत हैँ; reload कंसोल से काम करत है।</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard विन्यास में बंद है।</yellow>
+  reloaded: <prefix><green>MaliksScoreboard पুনः लोड हुआ।</green>

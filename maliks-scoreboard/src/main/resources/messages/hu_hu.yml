@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Használat: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>A oldalsáv most rejtett.</yellow>
+  shown: <prefix><green>A oldalsáv most látható.</green>
+  player-only: <prefix><red>Csak játékosok kapcsolhatják az oldalsávot; a reload konzolról működik.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>A MaliksScoreboard ki van kapcsolva a konfigurációban.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard újratöltve.</green>

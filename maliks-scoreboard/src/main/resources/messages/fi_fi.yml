@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Käyttö: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Sivupalkki on nyt piilotettu.</yellow>
+  shown: <prefix><green>Sivupalkki on nyt näkyvissä.</green>
+  player-only: <prefix><red>Vain pelaajat voivat vaihtaa sivupalkkia; reload toimii konsolista.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard on poistettu käytöstä asetuksissa.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard ladattu uudelleen.</green>

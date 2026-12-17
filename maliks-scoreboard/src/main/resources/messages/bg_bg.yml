@@ -1,0 +1,8 @@
+scoreboard:
+  usage: '<prefix><gray>Употреба: <white>/scoreboard <toggle|slots|reload></white></gray>'
+  hidden: <prefix><yellow>Страничната лента сега е скрита.</yellow>
+  shown: <prefix><green>Страничната лента сега е видима.</green>
+  player-only: <prefix><red>Само играчите могат да превключват лентата; reload работи от конзолата.</red>
+  slots: <prefix><green>Layout <white><layout></white> with <white><lines></white> lines · refresh <white><ticks></white> ticks.</green>
+  disabled: <prefix><yellow>MaliksScoreboard е изключен в конфигурацията.</yellow>
+  reloaded: <prefix><green>MaliksScoreboard е презареден.</green>
