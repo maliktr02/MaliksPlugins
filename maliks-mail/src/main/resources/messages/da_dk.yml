@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>Brug: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>Kun spillere kan sende og læse post.</red>
+  no-permission: <prefix><red>Det kan du ikke gøre.</red>
+  unknown-player: <prefix><red>Spilleren <white><player></white> har aldrig joinet.</red>
+  empty-text: <prefix><red>Skriv noget først.</red>
+  too-long: <prefix><red>Beskeden er for lang (maks <white><max></white> tegn).</red>
+  not-enough-money: <prefix><red>Du har ikke <white><money></white> at sende.</red>
+  money-unavailable: <prefix><red>Ingen økonomi til pengepost.</red>
+  sent: <prefix><green>Besked sendt til <white><player></white>.</green>
+  money-sent: <prefix><green>Sendte <white><money></white> til <white><player></white>.</green>
+  inbox-header: <prefix><green>Du har <white><unread></white> ulæste beskeder. Brug <white>/mail read</white>.</green>
+  read-header: <prefix><green>Post <white><page></white>/<white><pages></white>:</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>Din postkasse er tom.</yellow>
+  read-from: <prefix><gray>Fra <white><sender></white> <dark_gray>(<date>)</dark_gray>:</gray>
+  read-money: <prefix><gold>Denne besked bærer <white><money></white> — nu er den din.</gold>
+  not-found: <prefix><red>Du har ingen besked med id <white><id></white>.</red>
+  failed: <prefix><red>Postkontoret afviste dit brev; prøv igen.</red>
+  deleted: <prefix><green>Besked <white><id></white> slettet.</green>
+  cleared: <prefix><green><white><count></white> beskeder slettet.</green>
+  reloaded: <prefix><green>MaliksMail genindlæst.</green>

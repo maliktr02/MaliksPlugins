@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>用法: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>只有玩家可以发送和阅读邮件。</red>
+  no-permission: <prefix><red>你不能这样做。</red>
+  unknown-player: <prefix><red>从未有叫 <white><player></white> 的玩家加入过。</red>
+  empty-text: <prefix><red>先写点内容。</red>
+  too-long: <prefix><red>消息太长（最多 <white><max></white> 个字符）。</red>
+  not-enough-money: <prefix><red>你没有 <white><money></white> 可以发送。</red>
+  money-unavailable: <prefix><red>没有可用的经济系统来寄金钱邮件。</red>
+  sent: <prefix><green>消息已发送给 <white><player></white>。</green>
+  money-sent: <prefix><green>已向 <white><player></white> 发送 <white><money></white>。</green>
+  inbox-header: <prefix><green>你有 <white><unread></white> 封未读消息。使用 <white>/mail read</white>。</green>
+  read-header: <prefix><green>邮件 <white><page></white>/<white><pages></white>：</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>你的信箱是空的。</yellow>
+  read-from: <prefix><gray>来自 <white><sender></white> <dark_gray>(<date>)</dark_gray>：</gray>
+  read-money: <prefix><gold>这封信附带 <white><money></white> — 现在是你的了。</gold>
+  not-found: <prefix><red>你没有 id 为 <white><id></white> 的消息。</red>
+  failed: <prefix><red>邮局拒绝了你的信件；再试一次。</red>
+  deleted: <prefix><green>消息 <white><id></white> 已删除。</green>
+  cleared: <prefix><green>已删除 <white><count></white> 条消息。</green>
+  reloaded: <prefix><green>MaliksMail 已重新加载。</green>

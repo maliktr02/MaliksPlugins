@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>Használat: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>Csak játékosok küldhetnek és olvashatnak levelet.</red>
+  no-permission: <prefix><red>Ezt nem teheted meg.</red>
+  unknown-player: <prefix><red><white><player></white> nevű játékos soha nem csatlakozott.</red>
+  empty-text: <prefix><red>Először írj valamit.</red>
+  too-long: <prefix><red>Az üzenet túl hosszú (max <white><max></white> karakter).</red>
+  not-enough-money: <prefix><red>Nincs <white><money></white> a küldésre.</red>
+  money-unavailable: <prefix><red>Nincs elérhető gazdaság pénzes levélhez.</red>
+  sent: '<prefix><green>Üzenet elküldve neki: <white><player></white>.</green>'
+  money-sent: '<prefix><green><white><money></white> elküldve neki: <white><player></white>.</green>'
+  inbox-header: '<prefix><green><white><unread></white> olvasatlan üzeneted van. Használd: <white>/mail read</white>.</green>'
+  read-header: <prefix><green>Levelek <white><page></white>/<white><pages></white>:</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>Az postaládád üres.</yellow>
+  read-from: '<prefix><gray>Feladó: <white><sender></white> <dark_gray>(<date>)</dark_gray>:</gray>'
+  read-money: <prefix><gold>Ez az üzenet <white><money></white> értéket tartalmaz — most a tiéd.</gold>
+  not-found: <prefix><red>Nincs üzeneted <white><id></white> azonosítóval.</red>
+  failed: <prefix><red>A posta elutasította a leveled; próbáld újra.</red>
+  deleted: <prefix><green><white><id></white>. üzenet törölve.</green>
+  cleared: <prefix><green><white><count></white> üzenet törölve.</green>
+  reloaded: <prefix><green>MaliksMail újratöltve.</green>

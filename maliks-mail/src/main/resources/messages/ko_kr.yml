@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>사용법: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>플레이어만 우편을 보내고 읽을 수 있습니다.</red>
+  no-permission: <prefix><red>그것을 할 수 없습니다.</red>
+  unknown-player: <prefix><red><white><player></white>라는 플레이어가 참여한 적이 없습니다.</red>
+  empty-text: <prefix><red>먼저 무언가를 입력하세요.</red>
+  too-long: <prefix><red>메시지가 너무 깁니다 (최대 <white><max></white>자).</red>
+  not-enough-money: <prefix><red>보낼 <white><money></white>이 없습니다.</red>
+  money-unavailable: <prefix><red>금이 첨부된 우편을 사용할 경제가 없습니다.</red>
+  sent: <prefix><green><white><player></white>에게 메시지를 보냈습니다.</green>
+  money-sent: <prefix><green><white><player></white>에게 <white><money></white>을 보냈습니다.</green>
+  inbox-header: <prefix><green>읽지 않은 메시지가 <white><unread></white>개 있습니다. <white>/mail read</white>를 사용하세요.</green>
+  read-header: <prefix><green>우편 <white><page></white>/<white><pages></white>:</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>우편함이 비어 있습니다.</yellow>
+  read-from: <prefix><gray>보낸 사람 <white><sender></white> <dark_gray>(<date>)</dark_gray>:</gray>
+  read-money: <prefix><gold>이 메시지에는 <white><money></white>이 들어 있습니다 — 이제 당신의 것입니다.</gold>
+  not-found: <prefix><red>id가 <white><id></white>인 메시지가 없습니다.</red>
+  failed: <prefix><red>우체국이 당신의 편지를 거부했습니다; 다시 시도하세요.</red>
+  deleted: <prefix><green>메시지 <white><id></white>이 삭제되었습니다.</green>
+  cleared: <prefix><green><white><count></white>개의 메시지가 삭제되었습니다.</green>
+  reloaded: <prefix><green>MaliksMail을 다시 불러왔습니다.</green>

@@ -1,0 +1,25 @@
+name: MaliksMail
+version: '@version@'
+main: dev.maliks.mail.MaliksMailPlugin
+api-version: '1.21'
+description: Offline messaging with money attachments for the MaliksPlugins suite.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [Vault, MaliksEco]
+folia-supported: true
+
+commands:
+  mail:
+    description: Send and read messages with money attachments.
+    usage: /mail <send|money|read|open <id>|delete <id>|clear|reload>
+    aliases: [msgmail, letter]
+    permission: maliks.mail.use
+
+permissions:
+  maliks.mail.use:
+    description: Send, read and delete mail.
+    default: true
+  maliks.mail.admin:
+    description: Reload MaliksMail.
+    default: op

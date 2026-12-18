@@ -1,0 +1,14 @@
+# MaliksMail — offline messaging with money attachments, database-backed.
+# Money sent is withdrawn immediately through Vault (MaliksEco registers a
+# provider) and rides the message row; the recipient's first read claims it
+# exactly once (an atomic claimed flag), so a double read or a crash between
+# the flag and the payout cannot pay twice in the common path.
+
+# Maximum body length accepted from players (10–1000).
+max-body-length: 256
+
+# Messages per page in /mail read (1–50).
+page-size: 8
+
+# Announce unread mail once, shortly after join.
+notify-on-join: true

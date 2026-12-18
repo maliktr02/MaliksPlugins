@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>प्रयोग: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>केवल खिलाड़ी डाक भेज और पढ़ सकते हैं।</red>
+  no-permission: <prefix><red>तुम यह नहीं कर सकते।</red>
+  unknown-player: <prefix><red><white><player></white> नाम का कोई खिलाड़ी कभी नहीं आया।</red>
+  empty-text: <prefix><red>पहले कुछ लिखो।</red>
+  too-long: <prefix><red>संदेश बहुत लंबा है (अधिकतम <white><max></white> अक्षर)।</red>
+  not-enough-money: <prefix><red>भेजने के लिए तुम्हारे पास <white><money></white> नहीं है।</red>
+  money-unavailable: <prefix><red>पैसे वाले पत्र के लिए अर्थव्यवस्था उपलब्ध नहीं है।</red>
+  sent: <prefix><green><white><player></white> को संदेश भेजा गया।</green>
+  money-sent: <prefix><green><white><player></white> को <white><money></white> भेजा।</green>
+  inbox-header: <prefix><green>तुम्हारे पास <white><unread></white> अपठित संदेश हैं। <white>/mail read</white> उपयोग करो।</green>
+  read-header: <prefix><green>डाक <white><page></white>/<white><pages></white>:</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>तुम्हारी डाक पेटी खाली है।</yellow>
+  read-from: <prefix><gray>प्रेषक <white><sender></white> <dark_gray>(<date>)</dark_gray>:</gray>
+  read-money: <prefix><gold>इस संदेश में <white><money></white> है — अब यह तुम्हारा है।</gold>
+  not-found: <prefix><red>तुम्हारे पास id <white><id></white> का कोई संदेश नहीं है।</red>
+  failed: <prefix><red>डाक घर ने तुम्हारा पत्र अस्वीकार किया; फिर कोशिश करो।</red>
+  deleted: <prefix><green>संदेश <white><id></white> हटाया गया।</green>
+  cleared: <prefix><green><white><count></white> संदेश हटाए गए।</green>
+  reloaded: <prefix><green>MaliksMail पुनः लोड हुआ।</green>

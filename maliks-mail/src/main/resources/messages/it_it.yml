@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>Uso: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>Solo i giocatori possono inviare e leggere posta.</red>
+  no-permission: <prefix><red>Non puoi farlo.</red>
+  unknown-player: <prefix><red>Nessun giocatore chiamato <white><player></white> è mai entrato.</red>
+  empty-text: <prefix><red>Scrivi prima qualcosa.</red>
+  too-long: <prefix><red>Il messaggio è troppo lungo (max <white><max></white> caratteri).</red>
+  not-enough-money: <prefix><red>Non hai <white><money></white> da inviare.</red>
+  money-unavailable: <prefix><red>Nessuna economia disponibile per la posta con denaro.</red>
+  sent: <prefix><green>Messaggio inviato a <white><player></white>.</green>
+  money-sent: <prefix><green>Inviate <white><money></white> a <white><player></white>.</green>
+  inbox-header: <prefix><green>Hai <white><unread></white> messaggi non letti. Usa <white>/mail read</white>.</green>
+  read-header: <prefix><green>Posta <white><page></white>/<white><pages></white>:</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>La tua casella è vuota.</yellow>
+  read-from: <prefix><gray>Da <white><sender></white> <dark_gray>(<date>)</dark_gray>:</gray>
+  read-money: <prefix><gold>Questo messaggio porta <white><money></white> — ora è tuo.</gold>
+  not-found: <prefix><red>Non hai messaggi con id <white><id></white>.</red>
+  failed: <prefix><red>L'ufficio postale ha rifiutato la tua lettera; riprova.</red>
+  deleted: <prefix><green>Messaggio <white><id></white> eliminato.</green>
+  cleared: <prefix><green>Eliminati <white><count></white> messaggi.</green>
+  reloaded: <prefix><green>MaliksMail ricaricato.</green>

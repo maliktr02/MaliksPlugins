@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>การใช้งาน: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>มีเพียงผู้เล่นเท่านั้นที่ส่งและอ่านจดหมายได้</red>
+  no-permission: <prefix><red>คุณทำแบบนั้นไม่ได้</red>
+  unknown-player: <prefix><red>ไม่มีผู้เล่นชื่อ <white><player></white> เคยเข้าร่วม</red>
+  empty-text: <prefix><red>เขียนอะไรสักอย่างก่อน</red>
+  too-long: <prefix><red>ข้อความยาวเกินไป (สูงสุด <white><max></white> ตัวอักษร)</red>
+  not-enough-money: <prefix><red>คุณไม่มี <white><money></white> จะส่ง</red>
+  money-unavailable: <prefix><red>ไม่มีระบบเศรษฐกิจสำหรับจดหมายแนบเงิน</red>
+  sent: <prefix><green>ส่งข้อความถึง <white><player></white> แล้ว</green>
+  money-sent: <prefix><green>ส่ง <white><money></white> ให้ <white><player></white> แล้ว</green>
+  inbox-header: <prefix><green>คุณมี <white><unread></white> ข้อความยังไม่อ่าน ใช้ <white>/mail read</white></green>
+  read-header: <prefix><green>จดหมาย <white><page></white>/<white><pages></white>:</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>กล่องจดหมายของคุณว่างเปล่า</yellow>
+  read-from: <prefix><gray>จาก <white><sender></white> <dark_gray>(<date>)</dark_gray>:</gray>
+  read-money: <prefix><gold>ข้อความนี้แนบ <white><money></white> — ตอนนี้มันเป็นของคุณแล้ว</gold>
+  not-found: <prefix><red>คุณไม่มีข้อความ id <white><id></white></red>
+  failed: <prefix><red>ไปรษณีย์ปฏิเสธจดหมายของคุณ ลองอีกครั้ง</red>
+  deleted: <prefix><green>ลบข้อความ <white><id></white> แล้ว</green>
+  cleared: <prefix><green>ลบ <white><count></white> ข้อความแล้ว</green>
+  reloaded: <prefix><green>โหลด MaliksMail ใหม่แล้ว</green>

@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>使い方: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>メールを送受信・閲覧できるのはプレイヤーのみです。</red>
+  no-permission: <prefix><red>その操作はできません。</red>
+  unknown-player: <prefix><red><white><player></white>というプレイヤーは参加したことがありません。</red>
+  empty-text: <prefix><red>まず何か入力してください。</red>
+  too-long: <prefix><red>メッセージが長すぎます（最大 <white><max></white> 文字）。</red>
+  not-enough-money: <prefix><red>送れる <white><money></white> がありません。</red>
+  money-unavailable: <prefix><red>金一封付きのメールを利用できる経済がありません。</red>
+  sent: <prefix><green><white><player></white>にメッセージを送りました。</green>
+  money-sent: <prefix><green><white><player></white>に <white><money></white> を送りました。</green>
+  inbox-header: <prefix><green>未読メッセージが <white><unread></white> 件あります。<white>/mail read</white> を使ってください。</green>
+  read-header: <prefix><green>メール <white><page></white>/<white><pages></white>:</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>受信箱は空です。</yellow>
+  read-from: <prefix><gray>差出人 <white><sender></white> <dark_gray>(<date>)</dark_gray>:</gray>
+  read-money: <prefix><gold>このメールには <white><money></white> が添えられています — あなたのものです。</gold>
+  not-found: <prefix><red>id <white><id></white> のメッセージはありません。</red>
+  failed: <prefix><red>郵便局が手紙を却下しました。もう一度お試しください。</red>
+  deleted: <prefix><green>メッセージ <white><id></white> を削除しました。</green>
+  cleared: <prefix><green><white><count></white> 件のメッセージを削除しました。</green>
+  reloaded: <prefix><green>MaliksMail を再読み込みしました。</green>

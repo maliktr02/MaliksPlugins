@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>Kullanım: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>Mektupları yalnızca oyuncular gönderebilir ve okuyabilir.</red>
+  no-permission: <prefix><red>Bunu yapamazsın.</red>
+  unknown-player: <prefix><red><white><player></white> adında bir oyuncu hiç girmedi.</red>
+  empty-text: <prefix><red>Önce bir şey yaz.</red>
+  too-long: <prefix><red>Mesaj çok uzun (en fazla <white><max></white> karakter).</red>
+  not-enough-money: <prefix><red>Göndermek için <white><money></white> paran yok.</red>
+  money-unavailable: <prefix><red>Paralı mektup için kullanılabilecek bir ekonomi yok.</red>
+  sent: <prefix><green>Mesaj <white><player></white> adlı oyuncuya gönderildi.</green>
+  money-sent: <prefix><green><white><player></white> adlı oyuncuya <white><money></white> gönderdin.</green>
+  inbox-header: <prefix><green><white><unread></white> okunmamış mesajın var. <white>/mail read</white> yaz.</green>
+  read-header: <prefix><green>Posta <white><page></white>/<white><pages></white>:</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>Posta kutun boş.</yellow>
+  read-from: <prefix><gray>Gönderen <white><sender></white> <dark_gray>(<date>)</dark_gray>:</gray>
+  read-money: <prefix><gold>Bu mesaj <white><money></white> taşıyor — artık senin.</gold>
+  not-found: <prefix><red><white><id></white> numaralı mesajın yok.</red>
+  failed: <prefix><red>Postane mektubunu reddetti; tekrar dene.</red>
+  deleted: <prefix><green>Mesaj <white><id></white> silindi.</green>
+  cleared: <prefix><green><white><count></white> mesaj silindi.</green>
+  reloaded: <prefix><green>MaliksMail yeniden yüklendi.</green>

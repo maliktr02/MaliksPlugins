@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>Використання: <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>Лише гравці можуть надсилати та читати пошту.</red>
+  no-permission: <prefix><red>Ти не можеш цього зробити.</red>
+  unknown-player: <prefix><red>Гравець на ім'я <white><player></white> ніколи не заходив.</red>
+  empty-text: <prefix><red>Спочатку напиши щось.</red>
+  too-long: <prefix><red>Повідомлення завелике (макс. <white><max></white> символів).</red>
+  not-enough-money: <prefix><red>У тебе немає <white><money></white> для надсилання.</red>
+  money-unavailable: <prefix><red>Економіка недоступна для листів із грошима.</red>
+  sent: <prefix><green>Повідомлення надіслано гравцю <white><player></white>.</green>
+  money-sent: <prefix><green>Надіслано <white><money></white> гравцю <white><player></white>.</green>
+  inbox-header: <prefix><green>У тебе <white><unread></white> непрочитаних повідомлень. Напиши <white>/mail read</white>.</green>
+  read-header: <prefix><green>Пошта <white><page></white>/<white><pages></white>:</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>Твоя поштова скринька порожня.</yellow>
+  read-from: <prefix><gray>Від <white><sender></white> <dark_gray>(<date>)</dark_gray>:</gray>
+  read-money: <prefix><gold>Цей лист несе <white><money></white> — тепер воно твоє.</gold>
+  not-found: <prefix><red>У тебе немає повідомлення з id <white><id></white>.</red>
+  failed: <prefix><red>Поштамп відхилив твого листа; спробуй ще раз.</red>
+  deleted: <prefix><green>Повідомлення <white><id></white> видалено.</green>
+  cleared: '<prefix><green>Видалено повідомлень: <white><count></white>.</green>'
+  reloaded: <prefix><green>MaliksMail перезавантажено.</green>

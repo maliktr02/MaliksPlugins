@@ -1,0 +1,22 @@
+mail:
+  usage: '<prefix><gray>Utilisation : <white>/mail <send|money|read|open <id>|delete <id>|clear|reload></white></gray>'
+  player-only: <prefix><red>Seuls les joueurs peuvent envoyer et lire du courrier.</red>
+  no-permission: <prefix><red>Tu ne peux pas faire ça.</red>
+  unknown-player: <prefix><red>Aucun joueur nommé <white><player></white> n'a jamais rejoint.</red>
+  empty-text: <prefix><red>Écris quelque chose d'abord.</red>
+  too-long: <prefix><red>Le message est trop long (max <white><max></white> caractères).</red>
+  not-enough-money: <prefix><red>Tu n'as pas <white><money></white> à envoyer.</red>
+  money-unavailable: <prefix><red>Aucune économie disponible pour le courrier payant.</red>
+  sent: <prefix><green>Message envoyé à <white><player></white>.</green>
+  money-sent: <prefix><green>Tu as envoyé <white><money></white> à <white><player></white>.</green>
+  inbox-header: <prefix><green>Tu as <white><unread></white> message(s) non lu(s). Utilise <white>/mail read</white>.</green>
+  read-header: <prefix><green>Courrier <white><page></white>/<white><pages></white> :</green>
+  read-entry: <prefix><gray>[<white><id></white>] <yellow><sender></yellow> <dark_gray><date></dark_gray> <aqua><money></aqua> <white><preview></white></gray>
+  read-empty: <prefix><yellow>Ta boîte mail est vide.</yellow>
+  read-from: <prefix><gray>De <white><sender></white> <dark_gray>(<date>)</dark_gray> :</gray>
+  read-money: <prefix><gold>Ce message contient <white><money></white> — il est maintenant à toi.</gold>
+  not-found: <prefix><red>Tu n'as aucun message avec l'id <white><id></white>.</red>
+  failed: <prefix><red>Le bureau de poste a rejeté ta lettre ; réessaie.</red>
+  deleted: <prefix><green>Message <white><id></white> supprimé.</green>
+  cleared: <prefix><green><white><count></white> message(s) supprimé(s).</green>
+  reloaded: <prefix><green>MaliksMail rechargé.</green>
