@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>使い方: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>オークションハウスを利用できるのはプレイヤーのみです。</red>
+  no-permission: <prefix><red>その操作はできません。</red>
+  no-item: <prefix><red>売りたいアイテムを利き手に持ってください。</red>
+  bad-price: <prefix><red>その価格は有効ではありません。</red>
+  bad-duration: <prefix><red><white>10m</white>、<white>2h</white>、<white>3d</white> などの形式で期間を指定してください（または <white>bin</white>）。</red>
+  money-unavailable: <prefix><red>オークションハウスで利用できる経済がありません。</red>
+  listing-limit: <prefix><red>すでに <white><limit></white> 件の出品中です。</red>
+  listed: <prefix><green><white><item></white> を市場に出品しました（ID <white><id></white>）。</green>
+  not-found: <prefix><red>操作できる出品 <white><id></white> はありません。</red>
+  self-action: <prefix><red>自分の出品を購入したり入札したりはできません。</red>
+  bought: <prefix><green><white><money></white> で <white><item></white> を購入しました。<white>/ah collect</white> で受け取ってください。</green>
+  sold-to: <prefix><gold><white><item></white> が <white><buyer></white> に <white><money></white> で売却されました。</gold>
+  bid-placed: <prefix><green><white><item></white> に <white><money></white> を入札しました。</green>
+  not-enough-money: <prefix><red>そのための <white><money></white> がありません。</red>
+  outbid: <prefix><yellow><white><item></white> で入札を超えられました。<white><money></white> は返金されました。</yellow>
+  cancelled: <prefix><green>出品 <white><id></white> をキャンセルしました。アイテムを受け取ってください。</green>
+  expired-sold: <prefix><gold><white><item></white> のオークションは <white><money></white> で終了しました。</gold>
+  expired-nobid: <prefix><yellow><white><item></white> のオークションは入札なしで終了しました。受け取ってください。</yellow>
+  collect-empty: <prefix><yellow>受け取り可能なものはありません。</yellow>
+  collect-done: <prefix><green><white><count></white> 件のアイテムを受け取りました。</green>
+  inventory-full: <prefix><red>インベントリがいっぱいです。何も取り出されませんでした。</red>
+  collect-notice: <prefix><green>オークションの受け取りアイテムが <white><count></white> 件あります。<white>/ah collect</white> を使ってください。</green>
+  browse-title: <dark_green>オークションハウス</dark_green>
+  confirm-title: <dark_green>出品 <id></dark_green>
+  lore-seller: '<gray>出品者: <white><seller></white>'
+  lore-bin: '<gray>即購入: <aqua><money></aqua>'
+  lore-auction: '<gray>入札額: <aqua><money></aqua> <gray>終了まで <white><time></white></gray>'
+  lore-nobid: '<gray>開始入札額: <aqua><money></aqua> <gray>終了まで <white><time></white></gray>'
+  lore-status: '<gray>状態: <white><status></white>'
+  buy-button: <green><money> で即購入</green>
+  bid-button: <green><money> を入札</green>
+  cancel-button: <red>この出品をキャンセル</red>
+  reloaded: <prefix><green>MaliksAuction を再読み込みしました。</green>

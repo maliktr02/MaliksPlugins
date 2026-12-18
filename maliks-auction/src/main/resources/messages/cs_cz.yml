@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Použití: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Aukční síň mohou používat pouze hráči.</red>
+  no-permission: <prefix><red>Tohle nemůžeš udělat.</red>
+  no-item: <prefix><red>Drž v hlavní ruce předmět, který chceš prodat.</red>
+  bad-price: <prefix><red>To není platná cena.</red>
+  bad-duration: <prefix><red>Použij dobu jako <white>10m</white>, <white>2h</white> nebo <white>3d</white> (nebo <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Pro aukční síň není dostupná ekonomika.</red>
+  listing-limit: <prefix><red>Už máš <white><limit></white> aktivních inzerátů.</red>
+  listed: <prefix><green>Tvůj <white><item></white> je na trhu (id <white><id></white>).</green>
+  not-found: <prefix><red>Neexistuje inzerát <white><id></white>, se kterým bys něco mohl.</red>
+  self-action: <prefix><red>Svůj vlastní inzerát nemůžeš koupit ani do něj přírazit.</red>
+  bought: <prefix><green>Koupil jsi <white><item></white> za <white><money></white>. Vyzvedni přes <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Tvůj <white><item></white> byl prodán hráči <white><buyer></white> za <white><money></white>.</gold>
+  bid-placed: <prefix><green>Přihodil jsi <white><money></white> k <white><item></white>.</green>
+  not-enough-money: <prefix><red>Nemáš na to <white><money></white>.</red>
+  outbid: <prefix><yellow>Někdo tě přebil u <white><item></white>; <white><money></white> byla vrácena.</yellow>
+  cancelled: <prefix><green>Inzerát <white><id></white> zrušen; vyzvedni si předmět.</green>
+  expired-sold: <prefix><gold>Aukce tvého <white><item></white> skončila na <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Aukce tvého <white><item></white> skončila bez příhozů; vyzvedni si ji.</yellow>
+  collect-empty: <prefix><yellow>Nic na tebe nečeká.</yellow>
+  collect-done: <prefix><green>Vyzvednuto <white><count></white> předmětů.</green>
+  inventory-full: <prefix><red>Inventář je plný; nic nebylo vyndáno.</red>
+  collect-notice: <prefix><green>Máš <white><count></white> předmětů z aukce k vyzvednutí. Použij <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Aukční síň</dark_green>
+  confirm-title: <dark_green>Inzerát <id></dark_green>
+  lore-seller: '<gray>Prodejce: <white><seller></white>'
+  lore-bin: '<gray>Koupit hned: <aqua><money></aqua>'
+  lore-auction: '<gray>Příhoz: <aqua><money></aqua> <gray>končí za <white><time></white></gray>'
+  lore-nobid: '<gray>Výslední příhoz: <aqua><money></aqua> <gray>končí za <white><time></white></gray>'
+  lore-status: '<gray>Stav: <white><status></white>'
+  buy-button: <green>Koupit hned za <money></green>
+  bid-button: <green>Přihodit <money></green>
+  cancel-button: <red>Zrušit tento inzerát</red>
+  reloaded: <prefix><green>MaliksAuction znovu načten.</green>

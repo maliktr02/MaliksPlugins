@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Utilisation : <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Seuls les joueurs peuvent utiliser les enchères.</red>
+  no-permission: <prefix><red>Tu ne peux pas faire ça.</red>
+  no-item: <prefix><red>Tiens dans la main principale l'objet à vendre.</red>
+  bad-price: <prefix><red>Ce n'est pas un prix valide.</red>
+  bad-duration: <prefix><red>Utilise une durée comme <white>10m</white>, <white>2h</white> ou <white>3d</white> (ou <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Aucune économie disponible pour les enchères.</red>
+  listing-limit: <prefix><red>Tu as déjà <white><limit></white> annonces en cours.</red>
+  listed: <prefix><green>Ton <white><item></white> est sur le marché (id <white><id></white>).</green>
+  not-found: <prefix><red>Aucune annonce <white><id></white> sur laquelle agir.</red>
+  self-action: <prefix><red>Tu ne peux pas acheter ni enchérir sur ta propre annonce.</red>
+  bought: <prefix><green>Tu as acheté <white><item></white> pour <white><money></white>. Récupère-le avec <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Ton <white><item></white> a été vendu à <white><buyer></white> pour <white><money></white>.</gold>
+  bid-placed: <prefix><green>Tu as enchéri <white><money></white> sur <white><item></white>.</green>
+  not-enough-money: <prefix><red>Tu n'as pas <white><money></white> pour ça.</red>
+  outbid: <prefix><yellow>Quelqu'un t'a surenchéri sur <white><item></white> ; <white><money></white> t'a été rendu.</yellow>
+  cancelled: <prefix><green>Annonce <white><id></white> annulée ; récupère ton objet.</green>
+  expired-sold: <prefix><gold>La vente de ton <white><item></white> s'est terminée à <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>La vente de ton <white><item></white> s'est terminée sans enchère ; récupère-le.</yellow>
+  collect-empty: <prefix><yellow>Rien ne t'attend.</yellow>
+  collect-done: <prefix><green><white><count></white> objet(s) récupéré(s).</green>
+  inventory-full: <prefix><red>Inventaire plein ; rien n'a été sorti.</red>
+  collect-notice: <prefix><green>Tu as <white><count></white> objet(s) d'enchères à récupérer. Utilise <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Maison des enchères</dark_green>
+  confirm-title: <dark_green>Annonce <id></dark_green>
+  lore-seller: '<gray>Vendeur : <white><seller></white>'
+  lore-bin: '<gray>Achat immédiat : <aqua><money></aqua>'
+  lore-auction: '<gray>Enchère : <aqua><money></aqua> <gray>fin dans <white><time></white></gray>'
+  lore-nobid: '<gray>Enchère initiale : <aqua><money></aqua> <gray>fin dans <white><time></white></gray>'
+  lore-status: '<gray>Statut : <white><status></white>'
+  buy-button: <green>Acheter pour <money></green>
+  bid-button: <green>Enchérir <money></green>
+  cancel-button: <red>Annuler cette annonce</red>
+  reloaded: <prefix><green>MaliksAuction rechargé.</green>

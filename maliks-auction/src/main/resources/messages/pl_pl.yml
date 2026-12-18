@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Użycie: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Tylko gracze mogą korzystać z aukcji.</red>
+  no-permission: <prefix><red>Nie możesz tego zrobić.</red>
+  no-item: <prefix><red>Trzymaj w ręce przedmiot, który chcesz sprzedać.</red>
+  bad-price: <prefix><red>To nie jest poprawna cena.</red>
+  bad-duration: <prefix><red>Użyj czasu jak <white>10m</white>, <white>2h</white> albo <white>3d</white> (albo <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Brak ekonomii dla domu aukcyjnego.</red>
+  listing-limit: <prefix><red>Masz już <white><limit></white> otwartych ogłoszeń.</red>
+  listed: <prefix><green>Twój <white><item></white> jest na rynku (id <white><id></white>).</green>
+  not-found: <prefix><red>Nie ma ogłoszenia <white><id></white>, na którym mógłbyś coś zrobić.</red>
+  self-action: <prefix><red>Nie możesz kupić ani licytować własnego ogłoszenia.</red>
+  bought: <prefix><green>Kupiłeś <white><item></white> za <white><money></white>. Odbierz przez <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Twój <white><item></white> sprzedano graczowi <white><buyer></white> za <white><money></white>.</gold>
+  bid-placed: <prefix><green>Zalicytowałeś <white><money></white> na <white><item></white>.</green>
+  not-enough-money: <prefix><red>Nie masz <white><money></white> na to.</red>
+  outbid: <prefix><yellow>Ktoś przebił twoją licytację <white><item></white>; <white><money></white> zwrócono.</yellow>
+  cancelled: <prefix><green>Ogłoszenie <white><id></white> anulowane; odbierz przedmiot.</green>
+  expired-sold: <prefix><gold>Aukcja twojego <white><item></white> skończyła się za <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Aukcja twojego <white><item></white> skończyła się bez licytacji; odbierz go.</yellow>
+  collect-empty: <prefix><yellow>Nic na ciebie nie czeka.</yellow>
+  collect-done: <prefix><green>Odebrano <white><count></white> przedmiot(y).</green>
+  inventory-full: <prefix><red>Ekwipunek pełny; nic nie wyjęto.</red>
+  collect-notice: <prefix><green>Masz <white><count></white> przedmiot(y) z aukcji do odbioru. Użyj <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Dom aukcyjny</dark_green>
+  confirm-title: <dark_green>Ogłoszenie <id></dark_green>
+  lore-seller: '<gray>Sprzedawca: <white><seller></white>'
+  lore-bin: '<gray>Kup teraz: <aqua><money></aqua>'
+  lore-auction: '<gray>Licytacja: <aqua><money></aqua> <gray>koniec za <white><time></white></gray>'
+  lore-nobid: '<gray>Licytacja startowa: <aqua><money></aqua> <gray>koniec za <white><time></white></gray>'
+  lore-status: '<gray>Stan: <white><status></white>'
+  buy-button: <green>Kup teraz za <money></green>
+  bid-button: <green>Licytuj <money></green>
+  cancel-button: <red>Anuluj to ogłoszenie</red>
+  reloaded: <prefix><green>MaliksAuction przeładowany.</green>

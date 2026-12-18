@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Uso: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Solo i giocatori possono usare il mercato.</red>
+  no-permission: <prefix><red>Non puoi farlo.</red>
+  no-item: <prefix><red>Tieni in mano principale l'oggetto da vendere.</red>
+  bad-price: <prefix><red>Questo non è un prezzo valido.</red>
+  bad-duration: <prefix><red>Usa una durata come <white>10m</white>, <white>2h</white> o <white>3d</white> (o <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Nessuna economia disponibile per il mercato.</red>
+  listing-limit: <prefix><red>Hai già <white><limit></white> annunci aperti.</red>
+  listed: <prefix><green>Il tuo <white><item></white> è sul mercato (id <white><id></white>).</green>
+  not-found: <prefix><red>Nessun annuncio <white><id></white> su cui puoi agire.</red>
+  self-action: <prefix><red>Non puoi comprare o fare offerte sul tuo stesso annuncio.</red>
+  bought: <prefix><green>Hai comprato <white><item></white> per <white><money></white>. Ritiralo con <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Il tuo <white><item></white> è stato venduto a <white><buyer></white> per <white><money></white>.</gold>
+  bid-placed: <prefix><green>Hai offerto <white><money></white> per <white><item></white>.</green>
+  not-enough-money: <prefix><red>Non hai <white><money></white> per questo.</red>
+  outbid: <prefix><yellow>Qualcuno ha superato la tua offerta su <white><item></white>; <white><money></white> restituita.</yellow>
+  cancelled: <prefix><green>Annuncio <white><id></white> annullato; ritira l'oggetto.</green>
+  expired-sold: <prefix><gold>L'asta del tuo <white><item></white> è terminata a <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>L'asta del tuo <white><item></white> è terminata senza offerte; ritiralo.</yellow>
+  collect-empty: <prefix><yellow>Niente ti aspetta.</yellow>
+  collect-done: <prefix><green>Ritirati <white><count></white> oggetto/i.</green>
+  inventory-full: <prefix><red>Inventario pieno; nulla è stato ritirato.</red>
+  collect-notice: <prefix><green>Hai <white><count></white> oggetto/i d'asta da ritirare. Usa <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Casa d'aste</dark_green>
+  confirm-title: <dark_green>Annuncio <id></dark_green>
+  lore-seller: '<gray>Venditore: <white><seller></white>'
+  lore-bin: '<gray>Compra subito: <aqua><money></aqua>'
+  lore-auction: '<gray>Offerta: <aqua><money></aqua> <gray>finisce tra <white><time></white></gray>'
+  lore-nobid: '<gray>Offerta iniziale: <aqua><money></aqua> <gray>finisce tra <white><time></white></gray>'
+  lore-status: '<gray>Stato: <white><status></white>'
+  buy-button: <green>Compra subito per <money></green>
+  bid-button: <green>Offri <money></green>
+  cancel-button: <red>Annulla questo annuncio</red>
+  reloaded: <prefix><green>MaliksAuction ricaricato.</green>

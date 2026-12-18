@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>การใช้งาน: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>มมีเพิี่ยงผู้เล่่นที่ใช้้ห้้องประเมูุลได้้</red>
+  no-permission: <prefix><red>คุุณทำแบบนั้่นไมุ่ได้้</red>
+  no-item: <prefix><red>ถือสิิ่่งของที่ตองการขายในมอหลัก</red>
+  bad-price: <prefix><red>นั้่นไมุ้ใชุ่ราคาถููกลอง</red>
+  bad-duration: <prefix><red>ใชุ้ระยะเวลาเชุ่่น <white>10m</white>, <white>2h</white> หรอ <white>3d</white> (หรอ <white>bin</white>)</red>
+  money-unavailable: <prefix><red>ไมุมีระบบเศรษฐกิจสำหรบั ห้องประเมูุล</red>
+  listing-limit: <prefix><red>คุุณมีประกาศเปิิดอยูุ่ <white><limit></white> รายการแลว</red>
+  listed: <prefix><green><white><item></white> ของคุุณขึ้้่นตลาดแลว (รหสั <white><id></white>)</green>
+  not-found: <prefix><red>ไมุมีประกาศ <white><id></white> ที่คุุณปฏิบตัได</red>
+  self-action: <prefix><red>คุุณไมุสามารถซื้้ือหรอประเมูุลประกาศของตวั เอง</red>
+  bought: <prefix><green>คุุณซื้้ือ <white><item></white> ดวย <white><money></white> รบั ไดด้วย <white>/ah collect</white></green>
+  sold-to: <prefix><gold><white><item></white> ของคุุณขายให่ <white><buyer></white> ได่้ท่ี <white><money></white></gold>
+  bid-placed: <prefix><green>คุุณประเมูุล <white><money></white> สำหรบั <white><item></white></green>
+  not-enough-money: <prefix><red>คุุณไมุมี <white><money></white> จะทำแบบนั้่น</red>
+  outbid: <prefix><yellow>มีุคนประเมูุลเกิินคุุณบน <white><item></white>; คืน <white><money></white> แลว</yellow>
+  cancelled: <prefix><green>ยกเลิิกประกาศ <white><id></white> แลว; รบั สิิ่่งของกลบั ไป</green>
+  expired-sold: <prefix><gold>การประเมูุล <white><item></white> ของคุุณสนิุ้ดท่ี <white><money></white></gold>
+  expired-nobid: <prefix><yellow>การประเมูุล <white><item></white> ของคุุณสนิุ้ดโดยไมุมีุคนประเมูุล; รบั กลบั ไป</yellow>
+  collect-empty: <prefix><yellow>ไมุมีุอะไรรองคุุณอยูุ่</yellow>
+  collect-done: <prefix><green>รบั <white><count></white> สิิ่่งของแลว</green>
+  inventory-full: <prefix><red>กระเป๋่าเตม; ไมุมีุอะไรถููกนำออก</red>
+  collect-notice: <prefix><green>คุุณมีุสิิ่่งของประเมูุลรองรบั <white><count></white> รายการ ใชุ้ <white>/ah collect</white></green>
+  browse-title: <dark_green>ห้องประเมูุล</dark_green>
+  confirm-title: <dark_green>ประกาศ <id></dark_green>
+  lore-seller: '<gray>ผู้ขาย: <white><seller></white>'
+  lore-bin: '<gray>ซื้้ือเลย: <aqua><money></aqua>'
+  lore-auction: '<gray>ประเมูุล: <aqua><money></aqua> <gray>จบใน <white><time></white></gray>'
+  lore-nobid: '<gray>ประเมูุลเริ่้ม: <aqua><money></aqua> <gray>จบใน <white><time></white></gray>'
+  lore-status: '<gray>สถานะ: <white><status></white>'
+  buy-button: <green>ซื้้ือเลยท่ี <money></green>
+  bid-button: <green>ประเมูุล <money></green>
+  cancel-button: <red>ยกเลิิกประกาศนี้้</red>
+  reloaded: <prefix><green>โหลด MaliksAuction ใหมุ่แลว</green>

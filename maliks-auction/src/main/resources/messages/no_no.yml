@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Bruk: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Bare spillere kan bruke auksjonshuset.</red>
+  no-permission: <prefix><red>Det kan du ikke gjøre.</red>
+  no-item: <prefix><red>Hold gjenstanden du vil selge i hovedhånden.</red>
+  bad-price: <prefix><red>Det er ikke en gyldig pris.</red>
+  bad-duration: <prefix><red>Bruk en varighet som <white>10m</white>, <white>2h</white> eller <white>3d</white> (eller <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Ingen økonomi tilgjengelig for auksjonshuset.</red>
+  listing-limit: <prefix><red>Du har allerede <white><limit></white> åpne annonser.</red>
+  listed: <prefix><green>Din <white><item></white> er på markedet (id <white><id></white>).</green>
+  not-found: <prefix><red>Det finnes ingen annonse <white><id></white> du kan handle på.</red>
+  self-action: <prefix><red>Du kan ikke kjøpe eller by på dine egne annonser.</red>
+  bought: <prefix><green>Du kjøpte <white><item></white> for <white><money></white>. Hent med <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Din <white><item></white> ble solgt til <white><buyer></white> for <white><money></white>.</gold>
+  bid-placed: <prefix><green>Du bød <white><money></white> på <white><item></white>.</green>
+  not-enough-money: <prefix><red>Du har ikke <white><money></white> til det.</red>
+  outbid: <prefix><yellow>Noen overbød deg på <white><item></white>; <white><money></white> ble refundert.</yellow>
+  cancelled: <prefix><green>Annonse <white><id></white> kansellert; hent gjenstanden.</green>
+  expired-sold: <prefix><gold>Auksjonen på din <white><item></white> endte på <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Auksjonen på din <white><item></white> endte uten bud; hent den.</yellow>
+  collect-empty: <prefix><yellow>Ingenting venter på deg.</yellow>
+  collect-done: <prefix><green>Hentet <white><count></white> gjenstand(er).</green>
+  inventory-full: <prefix><red>Full i inventaret; ingenting ble tatt ut.</red>
+  collect-notice: <prefix><green>Du har <white><count></white> auksjonsgjenstander å hente. Bruk <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Auksjonshus</dark_green>
+  confirm-title: <dark_green>Annonse <id></dark_green>
+  lore-seller: '<gray>Selger: <white><seller></white>'
+  lore-bin: '<gray>Kjøp nå: <aqua><money></aqua>'
+  lore-auction: '<gray>Bud: <aqua><money></aqua> <gray>slutter om <white><time></white></gray>'
+  lore-nobid: '<gray>Åpningstilbud: <aqua><money></aqua> <gray>slutter om <white><time></white></gray>'
+  lore-status: '<gray>Status: <white><status></white>'
+  buy-button: <green>Kjøp nå for <money></green>
+  bid-button: <green>Bud <money></green>
+  cancel-button: <red>Kansellér denne annonsen</red>
+  reloaded: <prefix><green>MaliksAuction lastet inn igjen.</green>

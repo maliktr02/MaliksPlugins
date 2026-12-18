@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Kullanım: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Auction house'u yalnızca oyuncular kullanabilir.</red>
+  no-permission: <prefix><red>Bunu yapamazsın.</red>
+  no-item: <prefix><red>Satmak istediğin eşyayı ana elinde tut.</red>
+  bad-price: <prefix><red>Bu geçerli bir fiyat değil.</red>
+  bad-duration: <prefix><red><white>10m</white>, <white>2h</white> veya <white>3d</white> gibi bir süre yaz (ya da <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Auction house için ekonomi yok.</red>
+  listing-limit: <prefix><red>Zaten <white><limit></white> açık ilanın var.</red>
+  listed: <prefix><green><white><item></white> pazarda (id <white><id></white>).</green>
+  not-found: <prefix><red><white><id></white> üzerinde işlem yapabileceğin bir ilan yok.</red>
+  self-action: <prefix><red>Kendi ilanın alamaz veya ona teklif veremezsin.</red>
+  bought: '<prefix><green><white><item></white> satın aldın: <white><money></white>. <white>/ah collect</white> ile al.</green>'
+  sold-to: <prefix><gold><white><item></white> eşyan <white><buyer></white> adlı oyuncuya <white><money></white> karşılığı satıldı.</gold>
+  bid-placed: <prefix><green><white><item></white> için <white><money></white> teklif verdin.</green>
+  not-enough-money: <prefix><red>Bunu yapacak <white><money></white> paran yok.</red>
+  outbid: <prefix><yellow><white><item></white> ilanında teklifin geçildi; <white><money></white> iade edildi.</yellow>
+  cancelled: <prefix><green>İlan <white><id></white> iptal edildi; eşyanı alabilirsin.</green>
+  expired-sold: <prefix><gold><white><item></white> açık artırman <white><money></white> ile bitti.</gold>
+  expired-nobid: <prefix><yellow><white><item></white> açık artırman teklif almadan bitti; eşyanı al.</yellow>
+  collect-empty: <prefix><yellow>Seni bekleyen bir şey yok.</yellow>
+  collect-done: <prefix><green><white><count></white> eşya alındı.</green>
+  inventory-full: <prefix><red>Envanterin dolu; hiçbir şey çıkarılmadı.</red>
+  collect-notice: <prefix><green>Toplanacak <white><count></white> auction eşyası var. <white>/ah collect</white> yaz.</green>
+  browse-title: <dark_green>Auction House</dark_green>
+  confirm-title: <dark_green>İlan <id></dark_green>
+  lore-seller: '<gray>Satıcı: <white><seller></white>'
+  lore-bin: '<gray>Hemen al: <aqua><money></aqua>'
+  lore-auction: '<gray>Teklif: <aqua><money></aqua> <gray>bitiş <white><time></white></gray>'
+  lore-nobid: '<gray>İlk teklif: <aqua><money></aqua> <gray>bitiş <white><time></white></gray>'
+  lore-status: '<gray>Durum: <white><status></white>'
+  buy-button: <green><money> karşılığı hemen al</green>
+  bid-button: '<green>Teklif: <money></green>'
+  cancel-button: <red>Bu ilanı iptal et</red>
+  reloaded: <prefix><green>MaliksAuction yeniden yüklendi.</green>

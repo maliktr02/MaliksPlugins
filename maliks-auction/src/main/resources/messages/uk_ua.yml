@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Використання: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Лише гравці можуть використовувати аукціон.</red>
+  no-permission: <prefix><red>Ти не можеш цього зробити.</red>
+  no-item: <prefix><red>Тримай у основній руці предмет, який хочеш продати.</red>
+  bad-price: <prefix><red>Це не чинна ціна.</red>
+  bad-duration: <prefix><red>Вкажи строк як <white>10m</white>, <white>2h</white> або <white>3d</white> (або <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Економіка для аукціону недоступна.</red>
+  listing-limit: <prefix><red>У тебе вже <white><limit></white> активних лотів.</red>
+  listed: <prefix><green>Твій <white><item></white> на ринку (лот <white><id></white>).</green>
+  not-found: <prefix><red>Немає лота <white><id></white>, з яким ти можеш щось зробити.</red>
+  self-action: <prefix><red>Не можна купувати чи робити ставки на власний лот.</red>
+  bought: <prefix><green>Ти купив <white><item></white> за <white><money></white>. Забери через <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Твій <white><item></white> продано <white><buyer></white> за <white><money></white>.</gold>
+  bid-placed: <prefix><green>Твоя ставка <white><money></white> на <white><item></white>.</green>
+  not-enough-money: <prefix><red>У тебе немає <white><money></white> на це.</red>
+  outbid: <prefix><yellow>Тебе перебили на <white><item></white>; <white><money></white> повернуто.</yellow>
+  cancelled: <prefix><green>Лот <white><id></white> скасовано; забери предмет.</green>
+  expired-sold: <prefix><gold>Аукціон твого <white><item></white> завершився за <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Аукціон твого <white><item></white> завершився без ставок; забери предмет.</yellow>
+  collect-empty: <prefix><yellow>На тебе нічого не чекає.</yellow>
+  collect-done: '<prefix><green>Забрано предметів: <white><count></white>.</green>'
+  inventory-full: <prefix><red>Інвентар повний; нічого не вилучено.</red>
+  collect-notice: <prefix><green>У тебе <white><count></white> предмет(ів) з аукціону. Напиши <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Аукціон</dark_green>
+  confirm-title: <dark_green>Лот <id></dark_green>
+  lore-seller: '<gray>Продавець: <white><seller></white>'
+  lore-bin: '<gray>Купити одразу: <aqua><money></aqua>'
+  lore-auction: '<gray>Ставка: <aqua><money></aqua> <gray>кінець через <white><time></white></gray>'
+  lore-nobid: '<gray>Початкова ставка: <aqua><money></aqua> <gray>кінець через <white><time></white></gray>'
+  lore-status: '<gray>Статус: <white><status></white>'
+  buy-button: <green>Купити одразу за <money></green>
+  bid-button: '<green>Ставка: <money></green>'
+  cancel-button: <red>Скасувати цей лот</red>
+  reloaded: <prefix><green>MaliksAuction перезавантажено.</green>

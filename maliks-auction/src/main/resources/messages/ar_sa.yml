@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>الاستخدام: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>اللاعبون فقط يمكنهم استخدام دار المزاد.</red>
+  no-permission: <prefix><red>لا يمكنك فعل ذلك.</red>
+  no-item: <prefix><red>أمسك الغرض الذي تريد بيعه في يدك الرئيسية.</red>
+  bad-price: <prefix><red>هذا ليس سعرًا صالحًا.</red>
+  bad-duration: <prefix><red>استخدم مدة مثل <white>10m</white> أو <white>2h</white> أو <white>3d</white> (أو <white>bin</white>).</red>
+  money-unavailable: <prefix><red>لا يوجد اقتصاد متاح لدار المزاد.</red>
+  listing-limit: <prefix><red>لديك بالفعل <white><limit></white> إعلانات مفتوحة.</red>
+  listed: <prefix><green>غرضك <white><item></white> صار في السوق (رقم <white><id></white>).</green>
+  not-found: <prefix><red>لا يوجد إعلان <white><id></white> يمكنك التصرف عليه.</red>
+  self-action: <prefix><red>لا يمكنك شراء إعلانك ولا المزايدة عليه.</red>
+  bought: <prefix><green>اشتريت <white><item></white> مقابل <white><money></white>. استلمه بـ<white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>بيع غرضك <white><item></white> إلى <white><buyer></white> مقابل <white><money></white>.</gold>
+  bid-placed: <prefix><green>زايدت بمبلغ <white><money></white> على <white><item></white>.</green>
+  not-enough-money: <prefix><red>ليس لديك <white><money></white> للقيام بذلك.</red>
+  outbid: <prefix><yellow>تجاوز أحدهم مزايدتك على <white><item></white>; تم إرجاع <white><money></white>.</yellow>
+  cancelled: <prefix><green>تم إلغاء الإعلان <white><id></white>; استلم غرضك.</green>
+  expired-sold: <prefix><gold>انتهى مزاد <white><item></white> عند <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>انتهى مزاد <white><item></white> دون مزايدات؛ استلمه.</yellow>
+  collect-empty: <prefix><yellow>لا شيء بانتظارك.</yellow>
+  collect-done: <prefix><green>تم استلام <white><count></white> غرضًا.</green>
+  inventory-full: <prefix><red>مخزونك ممتلئ؛ لم يُخرج شيء.</red>
+  collect-notice: <prefix><green>لديك <white><count></white> غرض مزاد للاستلام. استخدم <white>/ah collect</white>.</green>
+  browse-title: <dark_green>دار المزاد</dark_green>
+  confirm-title: <dark_green>إعلان <id></dark_green>
+  lore-seller: '<gray>البائع: <white><seller></white>'
+  lore-bin: '<gray>شراء فوري: <aqua><money></aqua>'
+  lore-auction: '<gray>المزايدة: <aqua><money></aqua> <gray>تنتهي خلال <white><time></white></gray>'
+  lore-nobid: '<gray>مزايدة البداية: <aqua><money></aqua> <gray>تنتهي خلال <white><time></white></gray>'
+  lore-status: '<gray>الحالة: <white><status></white>'
+  buy-button: <green>شراء فوري مقابل <money></green>
+  bid-button: <green>زايد بـ <money></green>
+  cancel-button: <red>إلغاء هذا الإعلان</red>
+  reloaded: <prefix><green>تمت إعادة تحميل MaliksAuction.</green>

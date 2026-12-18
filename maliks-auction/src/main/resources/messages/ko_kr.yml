@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>사용법: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>오직 플레이어만 경매장을 사용할 수 있습니다.</red>
+  no-permission: <prefix><red>그것을 할 수 없습니다.</red>
+  no-item: <prefix><red>판매할 아이템을 주 손에 들고 계세요.</red>
+  bad-price: <prefix><red>유효한 가격이 아닙니다.</red>
+  bad-duration: <prefix><red><white>10m</white>, <white>2h</white>, <white>3d</white> 같은 형식의 시간을 사용하세요 (또는 <white>bin</white>).</red>
+  money-unavailable: <prefix><red>경매장을 사용할 경제가 없습니다.</red>
+  listing-limit: <prefix><red>이미 <white><limit></white>개의 올린 목록이 있습니다.</red>
+  listed: <prefix><green><white><item></white>이 시장에 올라갔습니다 (번호 <white><id></white>).</green>
+  not-found: <prefix><red>조작할 수 있는 목록 <white><id></white>이 없습니다.</red>
+  self-action: <prefix><red>자기 자신의 목록은 구매하거나 입찰할 수 없습니다.</red>
+  bought: <prefix><green><white><money></white>에 <white><item></white>을 구매했습니다. <white>/ah collect</white>로 수령하세요.</green>
+  sold-to: <prefix><gold><white><item></white>이 <white><buyer></white>에게 <white><money></white>에 판매되었습니다.</gold>
+  bid-placed: <prefix><green><white><item></white>에 <white><money></white>을 입찰했습니다.</green>
+  not-enough-money: <prefix><red>그렇게 할 <white><money></white>이 없습니다.</red>
+  outbid: <prefix><yellow><white><item></white>에서 다른 사람이 더 높은 입찰을 했습니다; <white><money></white>이 환불되었습니다.</yellow>
+  cancelled: <prefix><green>목록 <white><id></white>이 취소되었습니다; 아이템을 수령하세요.</green>
+  expired-sold: <prefix><gold><white><item></white> 경매가 <white><money></white>에 종료되었습니다.</gold>
+  expired-nobid: <prefix><yellow><white><item></white> 경매가 입찰 없이 종료되었습니다; 수령하세요.</yellow>
+  collect-empty: <prefix><yellow>기다리는 것이 없습니다.</yellow>
+  collect-done: <prefix><green><white><count></white>개의 아이템을 수령했습니다.</green>
+  inventory-full: <prefix><red>인벤토리가 가득 찼습니다; 아무것도 나오지 않았습니다.</red>
+  collect-notice: <prefix><green>수령할 경매 아이템이 <white><count></white>개 있습니다. <white>/ah collect</white>를 사용하세요.</green>
+  browse-title: <dark_green>경매장</dark_green>
+  confirm-title: <dark_green>목록 <id></dark_green>
+  lore-seller: '<gray>판매자: <white><seller></white>'
+  lore-bin: '<gray>바로 구매: <aqua><money></aqua>'
+  lore-auction: '<gray>입찰: <aqua><money></aqua> <gray><white><time></white> 후 종료</gray>'
+  lore-nobid: '<gray>시작 입찰: <aqua><money></aqua> <gray><white><time></white> 후 종료</gray>'
+  lore-status: '<gray>상태: <white><status></white>'
+  buy-button: <green><money>에 바로 구매</green>
+  bid-button: <green><money> 입찰</green>
+  cancel-button: <red>이 목록 취소</red>
+  reloaded: <prefix><green>MaliksAuction을 다시 불러왔습니다.</green>

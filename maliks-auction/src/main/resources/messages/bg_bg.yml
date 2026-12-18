@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Употреба: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Само играчи могат да използват аукциона.</red>
+  no-permission: <prefix><red>Не може да правиш това.</red>
+  no-item: <prefix><red>Дръж в основната ръка предмета, който искаш да продадеш.</red>
+  bad-price: <prefix><red>Това не е валидна цена.</red>
+  bad-duration: <prefix><red>Използвай време като <white>10m</white>, <white>2h</white> или <white>3d</white> (или <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Няма икономика за аукциона.</red>
+  listing-limit: <prefix><red>Вече имаш <white><limit></white> активни обяви.</red>
+  listed: <prefix><green>Твоят <white><item></white> е на пазара (id <white><id></white>).</green>
+  not-found: <prefix><red>Няма обява <white><id></white>, върху която да действаш.</red>
+  self-action: <prefix><red>Не може да купуваш или наддаваш на своя собствена обява.</red>
+  bought: <prefix><green>Купи <white><item></white> за <white><money></white>. Вземи с <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Твоят <white><item></white> беше продаден на <white><buyer></white> за <white><money></white>.</gold>
+  bid-placed: <prefix><green>Наддаде <white><money></white> за <white><item></white>.</green>
+  not-enough-money: <prefix><red>Нямаш <white><money></white> за това.</red>
+  outbid: <prefix><yellow>Някой те наддаде в <white><item></white>; <white><money></white> е върната.</yellow>
+  cancelled: <prefix><green>Обява <white><id></white> отменена; вземи предмета си.</green>
+  expired-sold: <prefix><gold>Аукционът на твоя <white><item></white> приключи на <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Аукционът на твоя <white><item></white> приключи без наддавания; вземи го.</yellow>
+  collect-empty: <prefix><yellow>Нищо не те чака.</yellow>
+  collect-done: <prefix><green>Взети <white><count></white> предмет(а).</green>
+  inventory-full: <prefix><red>Инвентарът е пълен; нищо не е извадено.</red>
+  collect-notice: <prefix><green>Имаш <white><count></white> аукционни предмет(а) за взимане. Използвай <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Аукционна къща</dark_green>
+  confirm-title: <dark_green>Обява <id></dark_green>
+  lore-seller: '<gray>Продавач: <white><seller></white>'
+  lore-bin: '<gray>Купи сега: <aqua><money></aqua>'
+  lore-auction: '<gray>Наддаване: <aqua><money></aqua> <gray>приключва след <white><time></white></gray>'
+  lore-nobid: '<gray>Начално наддаване: <aqua><money></aqua> <gray>приключва след <white><time></white></gray>'
+  lore-status: '<gray>Статус: <white><status></white>'
+  buy-button: <green>Купи сега за <money></green>
+  bid-button: <green>Наддай <money></green>
+  cancel-button: <red>Отмени тази обява</red>
+  reloaded: <prefix><green>MaliksAuction презареден.</green>

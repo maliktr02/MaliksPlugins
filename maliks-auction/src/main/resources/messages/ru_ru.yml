@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Использование: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Только игроки могут использовать аукцион.</red>
+  no-permission: <prefix><red>Ты не можешь этого сделать.</red>
+  no-item: <prefix><red>Держи в основной руке предмет, который хочешь продать.</red>
+  bad-price: <prefix><red>Это не действительная цена.</red>
+  bad-duration: <prefix><red>Укажи срок как <white>10m</white>, <white>2h</white> или <white>3d</white> (или <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Экономика для аукциона недоступна.</red>
+  listing-limit: <prefix><red>У тебя уже <white><limit></white> активных лотов.</red>
+  listed: <prefix><green>Твой <white><item></white> на рынке (лот <white><id></white>).</green>
+  not-found: <prefix><red>Нет лота <white><id></white>, с которым ты можешь что-то сделать.</red>
+  self-action: <prefix><red>Нельзя покупать и делать ставки на свой собственный лот.</red>
+  bought: <prefix><green>Ты купил <white><item></white> за <white><money></white>. Забери через <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Твой <white><item></white> продан <white><buyer></white> за <white><money></white>.</gold>
+  bid-placed: <prefix><green>Твоя ставка <white><money></white> на <white><item></white>.</green>
+  not-enough-money: <prefix><red>У тебя нет <white><money></white> на это.</red>
+  outbid: <prefix><yellow>Тебя перебили на <white><item></white>; <white><money></white> возвращено.</yellow>
+  cancelled: <prefix><green>Лот <white><id></white> отменён; забери предмет.</green>
+  expired-sold: <prefix><gold>Аукцион твоего <white><item></white> завершился по <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Аукцион твоего <white><item></white> закончился без ставок; забери предмет.</yellow>
+  collect-empty: <prefix><yellow>Тебя ничего не ждёт.</yellow>
+  collect-done: '<prefix><green>Забрано предметов: <white><count></white>.</green>'
+  inventory-full: <prefix><red>Инвентарь полон; ничего не изъято.</red>
+  collect-notice: <prefix><green>У тебя <white><count></white> предмет(ов) с аукциона. Напиши <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Аукцион</dark_green>
+  confirm-title: <dark_green>Лот <id></dark_green>
+  lore-seller: '<gray>Продавец: <white><seller></white>'
+  lore-bin: '<gray>Купить сразу: <aqua><money></aqua>'
+  lore-auction: '<gray>Ставка: <aqua><money></aqua> <gray>конец через <white><time></white></gray>'
+  lore-nobid: '<gray>Начальная ставка: <aqua><money></aqua> <gray>конец через <white><time></white></gray>'
+  lore-status: '<gray>Статус: <white><status></white>'
+  buy-button: <green>Купить сразу за <money></green>
+  bid-button: '<green>Ставка: <money></green>'
+  cancel-button: <red>Отменить этот лот</red>
+  reloaded: <prefix><green>MaliksAuction перезагружен.</green>

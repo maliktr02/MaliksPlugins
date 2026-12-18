@@ -1,0 +1,25 @@
+name: MaliksAuction
+version: '@version@'
+main: dev.maliks.auction.MaliksAuctionPlugin
+api-version: '1.21'
+description: Player-to-player market with escrow payouts for the MaliksPlugins suite.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [Vault, MaliksEco]
+folia-supported: true
+
+commands:
+  ah:
+    description: Player-to-player auction house.
+    usage: /ah <browse|sell <price> [bin|duration]|collect|cancel <id>|reload>
+    aliases: [auction, market]
+    permission: maliks.auction.use
+
+permissions:
+  maliks.auction.use:
+    description: Browse, list, buy, bid and collect on the auction house.
+    default: true
+  maliks.auction.admin:
+    description: Reload MaliksAuction.
+    default: op

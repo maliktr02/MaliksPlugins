@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Användning: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Endast spelare kan använda auktionshuset.</red>
+  no-permission: <prefix><red>Du kan inte göra det.</red>
+  no-item: <prefix><red>Håll föremålet du vill sälja i huvudhanden.</red>
+  bad-price: <prefix><red>Det är inte ett giltigt pris.</red>
+  bad-duration: <prefix><red>Använd en tid som <white>10m</white>, <white>2h</white> eller <white>3d</white> (eller <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Ingen ekonomi tillgänglig för auktionshuset.</red>
+  listing-limit: <prefix><red>Du har redan <white><limit></white> öppna annonser.</red>
+  listed: <prefix><green>Ditt <white><item></white> är på marknaden (id <white><id></white>).</green>
+  not-found: <prefix><red>Det finns ingen annons <white><id></white> du kan agera på.</red>
+  self-action: <prefix><red>Du kan inte köpa eller buda på dina egna annonser.</red>
+  bought: <prefix><green>Du köpte <white><item></white> för <white><money></white>. Hämta med <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Ditt <white><item></white> såldes till <white><buyer></white> för <white><money></white>.</gold>
+  bid-placed: <prefix><green>Du bjöd <white><money></white> på <white><item></white>.</green>
+  not-enough-money: <prefix><red>Du har inte <white><money></white> för det.</red>
+  outbid: <prefix><yellow>Någon överbjöd dig på <white><item></white>; <white><money></white> returnederad.</yellow>
+  cancelled: <prefix><green>Annonsering <white><id></white> avbruten; hämta ditt föremål.</green>
+  expired-sold: <prefix><gold>Auktionen på ditt <white><item></white> slutade på <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Auktionen på ditt <white><item></white> slutade utan bud; hämta det.</yellow>
+  collect-empty: <prefix><yellow>Inget väntar på dig.</yellow>
+  collect-done: <prefix><green>Hämtade <white><count></white> föremål.</green>
+  inventory-full: <prefix><red>Fullt i inventeringen; inget togs ut.</red>
+  collect-notice: <prefix><green>Du har <white><count></white> auktionsföremål att hämta. Använd <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Auktionshus</dark_green>
+  confirm-title: <dark_green>Annonsering <id></dark_green>
+  lore-seller: '<gray>Säljare: <white><seller></white>'
+  lore-bin: '<gray>Köp nu: <aqua><money></aqua>'
+  lore-auction: '<gray>Bud: <aqua><money></aqua> <gray>slutar om <white><time></white></gray>'
+  lore-nobid: '<gray>Startbud: <aqua><money></aqua> <gray>slutar om <white><time></white></gray>'
+  lore-status: '<gray>Status: <white><status></white>'
+  buy-button: <green>Köp nu för <money></green>
+  bid-button: <green>Bud <money></green>
+  cancel-button: <red>Avbryt denna annonsering</red>
+  reloaded: <prefix><green>MaliksAuction omladdad.</green>

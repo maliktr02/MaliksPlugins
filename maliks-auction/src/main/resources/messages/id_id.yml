@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Penggunaan: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Hanya pemain yang bisa menggunakan rumah lelang.</red>
+  no-permission: <prefix><red>Kamu tidak bisa melakukan itu.</red>
+  no-item: <prefix><red>Pegang item yang mau dijual di tangan utama.</red>
+  bad-price: <prefix><red>Itu bukan harga yang sah.</red>
+  bad-duration: <prefix><red>Gunakan durasi seperti <white>10m</white>, <white>2h</white> atau <white>3d</white> (atau <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Tidak ada ekonomi untuk rumah lelang.</red>
+  listing-limit: <prefix><red>Kamu sudah punya <white><limit></white> iklan aktif.</red>
+  listed: <prefix><green><white><item></white> kamu ada di pasar (id <white><id></white>).</green>
+  not-found: <prefix><red>Tidak ada iklan <white><id></white> yang bisa kamu tindak.</red>
+  self-action: <prefix><red>Kamu tidak bisa membeli atau menawar iklanmu sendiri.</red>
+  bought: <prefix><green>Kamu membeli <white><item></white> seharga <white><money></white>. Ambil dengan <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold><white><item></white> kamu terjual ke <white><buyer></white> seharga <white><money></white>.</gold>
+  bid-placed: <prefix><green>Kamu menawar <white><money></white> untuk <white><item></white>.</green>
+  not-enough-money: <prefix><red>Kamu tidak punya <white><money></white> untuk itu.</red>
+  outbid: <prefix><yellow>Tawaranmu di <white><item></white> dilampaui; <white><money></white> dikembalikan.</yellow>
+  cancelled: <prefix><green>Iklan <white><id></white> dibatalkan; ambil itemmu.</green>
+  expired-sold: <prefix><gold>Lelang <white><item></white> kamu berakhir di <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Lelang <white><item></white> kamu berakhir tanpa tawaran; ambil itemnya.</yellow>
+  collect-empty: <prefix><yellow>Tidak ada yang menunggumu.</yellow>
+  collect-done: <prefix><green><white><count></white> item diambil.</green>
+  inventory-full: <prefix><red>Inventarimu penuh; tidak ada yang diambil.</red>
+  collect-notice: <prefix><green>Kamu punya <white><count></white> item lelang menunggu. Gunakan <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Rumah Lelang</dark_green>
+  confirm-title: <dark_green>Iklan <id></dark_green>
+  lore-seller: '<gray>Penjual: <white><seller></white>'
+  lore-bin: '<gray>Beli sekarang: <aqua><money></aqua>'
+  lore-auction: '<gray>Tawaran: <aqua><money></aqua> <gray>berakhir dalam <white><time></white></gray>'
+  lore-nobid: '<gray>Tawaran awal: <aqua><money></aqua> <gray>berakhir dalam <white><time></white></gray>'
+  lore-status: '<gray>Status: <white><status></white>'
+  buy-button: <green>Beli sekarang <money></green>
+  bid-button: <green>Tawar <money></green>
+  cancel-button: <red>Batalkan iklan ini</red>
+  reloaded: <prefix><green>MaliksAuction dimuat ulang.</green>

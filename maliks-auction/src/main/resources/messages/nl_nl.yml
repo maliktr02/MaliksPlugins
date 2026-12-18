@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Gebruik: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Alleen spelers mogen de veilingsite gebruiken.</red>
+  no-permission: <prefix><red>Dat kun je niet doen.</red>
+  no-item: <prefix><red>Houd het item dat je wilt verkopen in je hoofdhelfd vast.</red>
+  bad-price: <prefix><red>Dat is geen geldige prijs.</red>
+  bad-duration: <prefix><red>Gebruik een duur als <white>10m</white>, <white>2h</white> of <white>3d</white> (of <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Geen economie beschikbaar voor de veilingsite.</red>
+  listing-limit: <prefix><red>Je hebt al <white><limit></white> openstaande advertenties.</red>
+  listed: <prefix><green>Je <white><item></white> staat op de markt (id <white><id></white>).</green>
+  not-found: <prefix><red>Er is geen advertentie <white><id></white> waar je iets mee kunt.</red>
+  self-action: <prefix><red>Je eigen advertenties kun je niet kopen of bebieden.</red>
+  bought: <prefix><green>Je kocht <white><item></white> voor <white><money></white>. Haal het op met <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Je <white><item></white> is verkocht aan <white><buyer></white> voor <white><money></white>.</gold>
+  bid-placed: <prefix><green>Je bood <white><money></white> op <white><item></white>.</green>
+  not-enough-money: <prefix><red>Je hebt niet <white><money></white> daarvoor.</red>
+  outbid: <prefix><yellow>Iemand overbod je op <white><item></white>; <white><money></white> teruggegeven.</yellow>
+  cancelled: <prefix><green>Advertentie <white><id></white> geannuleerd; haal je item op.</green>
+  expired-sold: <prefix><gold>De veiling van je <white><item></white> eindigde op <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>De veiling van je <white><item></white> eindigde zonder biedingen; haal het op.</yellow>
+  collect-empty: <prefix><yellow>Er wacht niets op je.</yellow>
+  collect-done: <prefix><green><white><count></white> item(s) opgehaald.</green>
+  inventory-full: <prefix><red>Inventaris vol; niets opgehaald.</red>
+  collect-notice: <prefix><green>Je hebt <white><count></white> veilingsitem(s) te goed. Gebruik <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Veilingsite</dark_green>
+  confirm-title: <dark_green>Advertentie <id></dark_green>
+  lore-seller: '<gray>Verkoper: <white><seller></white>'
+  lore-bin: '<gray>Koop nu: <aqua><money></aqua>'
+  lore-auction: '<gray>Bod: <aqua><money></aqua> <gray>eindigt over <white><time></white></gray>'
+  lore-nobid: '<gray>Startbod: <aqua><money></aqua> <gray>eindigt over <white><time></white></gray>'
+  lore-status: '<gray>Status: <white><status></white>'
+  buy-button: <green>Koop nu voor <money></green>
+  bid-button: <green>Bieden <money></green>
+  cancel-button: <red>Deze advertentie annuleren</red>
+  reloaded: <prefix><green>MaliksAuction herladen.</green>

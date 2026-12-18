@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>שימוש: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>רק שחקנים יכולים להשתמש בבית המכירות הפומביות.</red>
+  no-permission: <prefix><red>אי אפשר לעשות את זה.</red>
+  no-item: <prefix><red>החזק ביד הראשית את הפריט שברצונך למכור.</red>
+  bad-price: <prefix><red>זו לא מחיר חוקי.</red>
+  bad-duration: <prefix><red>השתמש במשך כמו <white>10m</white>, <white>2h</white> או <white>3d</white> (או <white>bin</white>).</red>
+  money-unavailable: <prefix><red>אין כלכלה זמינה לבית המכירות הפומביות.</red>
+  listing-limit: <prefix><red>כבר יש לך <white><limit></white> מודעות פתוחות.</red>
+  listed: <prefix><green>הפריט <white><item></white> שלך בשוק (מספר <white><id></white>).</green>
+  not-found: <prefix><red>אין מודעת <white><id></white> שבה אתה יכול לפעול.</red>
+  self-action: <prefix><red>אי אפשר לקנות או להציע מחיר על המודעה שלך.</red>
+  bought: <prefix><green>קנית את <white><item></white> תמורת <white><money></white>. אסוף בעזרת <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>הפריט <white><item></white> שלך נמכר ל­<white><buyer></white> תמורת <white><money></white>.</gold>
+  bid-placed: <prefix><green>הצעת <white><money></white> על <white><item></white>.</green>
+  not-enough-money: <prefix><red>אין לך <white><money></white> לזה.</red>
+  outbid: <prefix><yellow>מישהו הגביה אותך על <white><item></white>; <white><money></white> הוחזר.</yellow>
+  cancelled: <prefix><green>מודעה <white><id></white> בוטלה; אסוף את הפריט.</green>
+  expired-sold: <prefix><gold>המכירה הפומבית של <white><item></white> הסתיימה ב­<white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>המכירה הפומבית של <white><item></white> הסתיימה ללא הצעות; אסוף אותו.</yellow>
+  collect-empty: <prefix><yellow>שום דבר לא מחכה לך.</yellow>
+  collect-done: <prefix><green>נאספו <white><count></white> פריטים.</green>
+  inventory-full: <prefix><red>התיק מלא; שום דבר לא יצא.</red>
+  collect-notice: <prefix><green>יש לך <white><count></white> פריטי מכירה פומבית לאיסוף. השתמש בפקודת <white>/ah collect</white>.</green>
+  browse-title: <dark_green>בית המכירות הפומביות</dark_green>
+  confirm-title: <dark_green>מודעה <id></dark_green>
+  lore-seller: '<gray>מוכר: <white><seller></white>'
+  lore-bin: '<gray>קנה עכשיו: <aqua><money></aqua>'
+  lore-auction: '<gray>הצעה: <aqua><money></aqua> <gray>מסתיים בעוד <white><time></white></gray>'
+  lore-nobid: '<gray>הצעת פתיחה: <aqua><money></aqua> <gray>מסתיים בעוד <white><time></white></gray>'
+  lore-status: '<gray>סטטוס: <white><status></white>'
+  buy-button: <green>קנה עכשיו תמורת <money></green>
+  bid-button: <green>הצע <money></green>
+  cancel-button: <red>בטל מודעה זו</red>
+  reloaded: <prefix><green>MaliksAuction נטען מחדש.</green>

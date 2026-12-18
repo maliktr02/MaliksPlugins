@@ -1,0 +1,27 @@
+# MaliksAuction — player-to-player market with database-backed escrow.
+# Items are serialized into the listing row, never dropped as entities.
+# Money is held in escrow while a listing is open: BIN purchases and bids are
+# withdrawn immediately, outbid players are refunded in the same operation,
+# and every status change is an atomic compare-and-set so no transition can
+# pay twice.
+
+# Longest time a listing may run (1–10080 minutes, default 7 days).
+max-duration-minutes: 10080
+
+# Shortest timed auction (1–1440 minutes).
+min-duration-minutes: 10
+
+# How much a bid must exceed the current one (0.01–0.50 = 1%–50%).
+bid-increment: 0.10
+
+# Tax burned from the payout when a sale completes (0.0–0.50).
+tax-rate: 0.05
+
+# Concurrent active listings per player (0–100, 0 disables the limit).
+listing-limit: 10
+
+# How often expired auctions are swept, in seconds (5–600).
+sweep-seconds: 30
+
+# Remind players about collectable items shortly after join.
+notify-on-join: true

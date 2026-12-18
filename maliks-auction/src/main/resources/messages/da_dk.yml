@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Brug: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Kun spillere kan bruge auktionssitet.</red>
+  no-permission: <prefix><red>Det kan du ikke gøre.</red>
+  no-item: <prefix><red>Hold genstanden du vil sælge i hovedhånden.</red>
+  bad-price: <prefix><red>Det er ikke en gyldig pris.</red>
+  bad-duration: <prefix><red>Brug en varighed som <white>10m</white>, <white>2h</white> eller <white>3d</white> (eller <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Ingen økonomi tilgængelig for auktionssitet.</red>
+  listing-limit: <prefix><red>Du har allerede <white><limit></white> opslåede opslag.</red>
+  listed: <prefix><green>Dit <white><item></white> er på markedet (id <white><id></white>).</green>
+  not-found: <prefix><red>Der er intet opslag <white><id></white> du kan handle på.</red>
+  self-action: <prefix><red>Du kan ikke købe eller budgive på dine egne opslag.</red>
+  bought: <prefix><green>Du købte <white><item></white> for <white><money></white>. hent den med <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Dit <white><item></white> blev solgt til <white><buyer></white> for <white><money></white>.</gold>
+  bid-placed: <prefix><green>Du bød <white><money></white> på <white><item></white>.</green>
+  not-enough-money: <prefix><red>Du har ikke <white><money></white> til det.</red>
+  outbid: <prefix><yellow>Nogen overbød dig på <white><item></white>; <white><money></white> blev refunderet.</yellow>
+  cancelled: <prefix><green>Opslag <white><id></white> annulleret; hent din genstand.</green>
+  expired-sold: <prefix><gold>Auktionen på dit <white><item></white> sluttede på <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Auktionen på dit <white><item></white> sluttede uden bud; hent den.</yellow>
+  collect-empty: <prefix><yellow>Intet venter på dig.</yellow>
+  collect-done: <prefix><green>Hentede <white><count></white> genstand(e).</green>
+  inventory-full: <prefix><red>Inventory fuld; intet blev taget ud.</red>
+  collect-notice: <prefix><green>Du har <white><count></white> auktionsgenstande til gode. Brug <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Auktionssite</dark_green>
+  confirm-title: <dark_green>Opslag <id></dark_green>
+  lore-seller: '<gray>Sælger: <white><seller></white>'
+  lore-bin: '<gray>Køb nu: <aqua><money></aqua>'
+  lore-auction: '<gray>Bud: <aqua><money></aqua> <gray>slutter om <white><time></white></gray>'
+  lore-nobid: '<gray>Startbud: <aqua><money></aqua> <gray>slutter om <white><time></white></gray>'
+  lore-status: '<gray>Status: <white><status></white>'
+  buy-button: <green>Køb nu for <money></green>
+  bid-button: <green>Bud <money></green>
+  cancel-button: <red>Annullér dette opslag</red>
+  reloaded: <prefix><green>MaliksAuction genindlæst.</green>

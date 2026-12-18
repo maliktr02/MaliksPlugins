@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>用法: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>只有玩家可以使用拍卖行。</red>
+  no-permission: <prefix><red>你不能这样做。</red>
+  no-item: <prefix><red>请主手拿着要出售的物品。</red>
+  bad-price: <prefix><red>这不是有效的价格。</red>
+  bad-duration: <prefix><red>请使用 <white>10m</white>、<white>2h</white> 或 <white>3d</white> 这样的时长（或 <white>bin</white>）。</red>
+  money-unavailable: <prefix><red>拍卖行没有可用的经济系统。</red>
+  listing-limit: <prefix><red>你已经有 <white><limit></white> 个上架中的物品了。</red>
+  listed: <prefix><green>你的 <white><item></white> 已上架（编号 <white><id></white>）。</green>
+  not-found: <prefix><red>没有你能操作的编号 <white><id></white> 的挂单。</red>
+  self-action: <prefix><red>不能购买或出价自己的挂单。</red>
+  bought: <prefix><green>你以 <white><money></white> 买下了 <white><item></white>。用 <white>/ah collect</white> 领取。</green>
+  sold-to: <prefix><gold>你的 <white><item></white> 以 <white><money></white> 卖给了 <white><buyer></white>。</gold>
+  bid-placed: <prefix><green>你对 <white><item></white> 出价 <white><money></white>。</green>
+  not-enough-money: <prefix><red>你没有 <white><money></white> 来这样做。</red>
+  outbid: <prefix><yellow>你在 <white><item></white> 上的出价被超过；<white><money></white> 已退回。</yellow>
+  cancelled: <prefix><green>挂单 <white><id></white> 已取消；请领取物品。</green>
+  expired-sold: <prefix><gold>你的 <white><item></white> 拍卖以 <white><money></white> 成交。</gold>
+  expired-nobid: <prefix><yellow>你的 <white><item></white> 拍卖无人出价；请领取物品。</yellow>
+  collect-empty: <prefix><yellow>没有等待领取的物品。</yellow>
+  collect-done: <prefix><green>已领取 <white><count></white> 件物品。</green>
+  inventory-full: <prefix><red>背包已满；没有取出任何物品。</red>
+  collect-notice: <prefix><green>你有 <white><count></white> 件拍卖物品待领取。使用 <white>/ah collect</white>。</green>
+  browse-title: <dark_green>拍卖行</dark_green>
+  confirm-title: <dark_green>挂单 <id></dark_green>
+  lore-seller: <gray>卖家：<white><seller></white>
+  lore-bin: <gray>立即购买：<aqua><money></aqua>
+  lore-auction: <gray>出价：<aqua><money></aqua> <gray><white><time></white> 后结束</gray>
+  lore-nobid: <gray>起拍价：<aqua><money></aqua> <gray><white><time></white> 后结束</gray>
+  lore-status: <gray>状态：<white><status></white>
+  buy-button: <green>以 <money> 立即购买</green>
+  bid-button: <green>出价 <money></green>
+  cancel-button: <red>取消此挂单</red>
+  reloaded: <prefix><green>MaliksAuction 已重新加载。</green>

@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Cách dùng: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Chỉ người chơi mới dùng được nhà đấu giá.</red>
+  no-permission: <prefix><red>Bạn không thể làm vậy.</red>
+  no-item: <prefix><red>Cầm vật phẩm muốn bán ở tay chính.</red>
+  bad-price: <prefix><red>Đó không phải giá hợp lệ.</red>
+  bad-duration: <prefix><red>Dùng thời lượng như <white>10m</white>, <white>2h</white> hay <white>3d</white> (hoặc <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Không có nền kinh tế cho nhà đấu giá.</red>
+  listing-limit: <prefix><red>Bạn đã có <white><limit></white> tin đang mở.</red>
+  listed: <prefix><green><white><item></white> của bạn đã lên sàn (id <white><id></white>).</green>
+  not-found: <prefix><red>Không có tin <white><id></white> để bạn thao tác.</red>
+  self-action: <prefix><red>Bạn không thể mua hay đấu giá tin của mình.</red>
+  bought: <prefix><green>Bạn đã mua <white><item></white> với <white><money></white>. Nhận bằng <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold><white><item></white> của bạn đã bán cho <white><buyer></white> với <white><money></white>.</gold>
+  bid-placed: <prefix><green>Bạn đã đặt <white><money></white> cho <white><item></white>.</green>
+  not-enough-money: <prefix><red>Bạn không có <white><money></white> để làm việc đó.</red>
+  outbid: <prefix><yellow>Ai đó đã trả cao hơn bạn ở <white><item></white>; <white><money></white> đã được hoàn.</yellow>
+  cancelled: <prefix><green>Tin <white><id></white> đã hủy; hãy nhận lại vật phẩm.</green>
+  expired-sold: <prefix><gold>Phiên đấu giá <white><item></white> của bạn kết thúc ở <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Phiên đấu giá <white><item></white> kết thúc không có giá nào; hãy nhận lại.</yellow>
+  collect-empty: <prefix><yellow>Không có gì đang chờ bạn.</yellow>
+  collect-done: <prefix><green>Đã nhận <white><count></white> vật phẩm.</green>
+  inventory-full: <prefix><red>Túi đồ đầy; không có gì được lấy ra.</red>
+  collect-notice: <prefix><green>Bạn có <white><count></white> vật phẩm đấu giá chờ nhận. Dùng <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Nhà Đấu Giá</dark_green>
+  confirm-title: <dark_green>Tin <id></dark_green>
+  lore-seller: '<gray>Người bán: <white><seller></white>'
+  lore-bin: '<gray>Mua ngay: <aqua><money></aqua>'
+  lore-auction: '<gray>Giá: <aqua><money></aqua> <gray>kết thúc sau <white><time></white></gray>'
+  lore-nobid: '<gray>Giá khởi điểm: <aqua><money></aqua> <gray>kết thúc sau <white><time></white></gray>'
+  lore-status: '<gray>Trạng thái: <white><status></white>'
+  buy-button: <green>Mua ngay <money></green>
+  bid-button: <green>Đấu <money></green>
+  cancel-button: <red>Hủy tin này</red>
+  reloaded: <prefix><green>MaliksAuction đã tải lại.</green>

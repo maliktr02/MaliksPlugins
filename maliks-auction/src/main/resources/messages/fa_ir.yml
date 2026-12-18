@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>استفاده: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>فقط بازیکنان می‌توانند از خانه حراج استفاده کنند.</red>
+  no-permission: <prefix><red>نمی‌توانی این کار را بکنی.</red>
+  no-item: <prefix><red>آیتمی را که می‌خواهی بفروشی در دست اصلی بگیر.</red>
+  bad-price: <prefix><red>این قیمت معتبر نیست.</red>
+  bad-duration: <prefix><red>از مدتی مثل <white>10m</white>، <white>2h</white> یا <white>3d</white> استفاده کن (یا <white>bin</white>).</red>
+  money-unavailable: <prefix><red>اقتصادی برای خانه حراج در دسترس نیست.</red>
+  listing-limit: <prefix><red>از قبل <white><limit></white> آگهی باز داری.</red>
+  listed: <prefix><green><white><item></white> تو در بازار است (شناسه <white><id></white>).</green>
+  not-found: <prefix><red>هیچ آگهی <white><id></white> که بتوانی رویش عمل کنی نیست.</red>
+  self-action: <prefix><red>نمی‌توانی آگهی خودت را بخردی یا رویش پیشنهاد بدهی.</red>
+  bought: <prefix><green><white><item></white> را به <white><money></white> خریدی. با <white>/ah collect</white> بگیر.</green>
+  sold-to: <prefix><gold><white><item></white> تو به <white><buyer></white> به <white><money></white> فروش رفت.</gold>
+  bid-placed: <prefix><green>برای <white><item></white> به مبلغ <white><money></white> پیشنهاد دادی.</green>
+  not-enough-money: <prefix><red><white><money></white> برای این کار نداری.</red>
+  outbid: <prefix><yellow>کسی روی <white><item></white> پیشنهاد تو را رد کرد؛ <white><money></white> برگشت.</yellow>
+  cancelled: <prefix><green>آگهی <white><id></white> لغو شد؛ آیتمت را بگیر.</green>
+  expired-sold: <prefix><gold>حراج <white><item></white> تو با <white><money></white> تمام شد.</gold>
+  expired-nobid: <prefix><yellow>حراج <white><item></white> بدون پیشنهاد تمام شد؛ بگیرش.</yellow>
+  collect-empty: <prefix><yellow>چیزی منتظرت نیست.</yellow>
+  collect-done: <prefix><green><white><count></white> آیتم گرفته شد.</green>
+  inventory-full: <prefix><red>کوله پشتی پر است؛ چیزی بیرون نیامد.</red>
+  collect-notice: <prefix><green><white><count></white> آیتم حراج در انتظار داری. از <white>/ah collect</white> استفاده کن.</green>
+  browse-title: <dark_green>خانه حراج</dark_green>
+  confirm-title: <dark_green>آگهی <id></dark_green>
+  lore-seller: '<gray>فروشنده: <white><seller></white>'
+  lore-bin: '<gray>خرید فوری: <aqua><money></aqua>'
+  lore-auction: '<gray>پیشنهاد: <aqua><money></aqua> <gray>پایان تا <white><time></white></gray>'
+  lore-nobid: '<gray>پیشنهاد شروع: <aqua><money></aqua> <gray>پایان تا <white><time></white></gray>'
+  lore-status: '<gray>وضعیت: <white><status></white>'
+  buy-button: <green>خرید فوری با <money></green>
+  bid-button: <green>پیشنهاد <money></green>
+  cancel-button: <red>لغو این آگهی</red>
+  reloaded: <prefix><green>MaliksAuction بارگذاری مجدد شد.</green>

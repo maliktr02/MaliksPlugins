@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Uso: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Apenas jogadores podem usar o mercado.</red>
+  no-permission: <prefix><red>Você não pode fazer isso.</red>
+  no-item: <prefix><red>Segure na mão principal o item que deseja vender.</red>
+  bad-price: <prefix><red>Esse não é um preço válido.</red>
+  bad-duration: <prefix><red>Use uma duração como <white>10m</white>, <white>2h</white> ou <white>3d</white> (ou <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Não há economia disponível para o mercado.</red>
+  listing-limit: <prefix><red>Você já tem <white><limit></white> anúncios abertos.</red>
+  listed: <prefix><green>Seu <white><item></white> está no mercado (id <white><id></white>).</green>
+  not-found: <prefix><red>Não há anúncio <white><id></white> que você possa usar.</red>
+  self-action: <prefix><red>Você não pode comprar nem dar lance no próprio anúncio.</red>
+  bought: <prefix><green>Comprou <white><item></white> por <white><money></white>. Retire com <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Seu <white><item></white> foi vendido a <white><buyer></white> por <white><money></white>.</gold>
+  bid-placed: <prefix><green>Você deu um lance de <white><money></white> em <white><item></white>.</green>
+  not-enough-money: <prefix><red>Você não tem <white><money></white> para isso.</red>
+  outbid: <prefix><yellow>Superaram seu lance em <white><item></white>; <white><money></white> foi devolvido.</yellow>
+  cancelled: <prefix><green>Anúncio <white><id></white> cancelado; retire seu item.</green>
+  expired-sold: <prefix><gold>O leilão do seu <white><item></white> terminou em <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>O leilão do seu <white><item></white> terminou sem lances; retire-o.</yellow>
+  collect-empty: <prefix><yellow>Nada está esperando por você.</yellow>
+  collect-done: <prefix><green><white><count></white> item(ns) retirado(s).</green>
+  inventory-full: <prefix><red>Inventário cheio; nada foi retirado.</red>
+  collect-notice: <prefix><green>Você tem <white><count></white> item(ns) de leilão para retirar. Use <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Casa de Leilões</dark_green>
+  confirm-title: <dark_green>Anúncio <id></dark_green>
+  lore-seller: '<gray>Vendedor: <white><seller></white>'
+  lore-bin: '<gray>Comprar já: <aqua><money></aqua>'
+  lore-auction: '<gray>Lance: <aqua><money></aqua> <gray>termina em <white><time></white></gray>'
+  lore-nobid: '<gray>Lance inicial: <aqua><money></aqua> <gray>termina em <white><time></white></gray>'
+  lore-status: '<gray>Status: <white><status></white>'
+  buy-button: <green>Comprar já por <money></green>
+  bid-button: '<green>Lance: <money></green>'
+  cancel-button: <red>Cancelar este anúncio</red>
+  reloaded: <prefix><green>MaliksAuction recarregado.</green>

@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Uporaba: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Samo igrači mogu koristiti dražbu.</red>
+  no-permission: <prefix><red>To ne možeš učiniti.</red>
+  no-item: <prefix><red>Drži u glavnoj ruci predmet koji želiš prodati.</red>
+  bad-price: <prefix><red>To nije valjana cijena.</red>
+  bad-duration: <prefix><red>Koristi trajanje poput <white>10m</white>, <white>2h</white> ili <white>3d</white> (ili <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Nema dostupnog gospodarstva za dražbu.</red>
+  listing-limit: <prefix><red>Već imaš <white><limit></white> otvorenih oglasa.</red>
+  listed: <prefix><green>Tvoj <white><item></white> je na tržištu (id <white><id></white>).</green>
+  not-found: <prefix><red>Ne postoji oglas <white><id></white> na kojem možeš djelovati.</red>
+  self-action: <prefix><red>Ne možeš kupiti niti licitirati na vlastitom oglasu.</red>
+  bought: <prefix><green>Kupio si <white><item></white> za <white><money></white>. Preuzmi s <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Tvoj <white><item></white> prodan je igraču <white><buyer></white> za <white><money></white>.</gold>
+  bid-placed: <prefix><green>Licitirao si <white><money></white> za <white><item></white>.</green>
+  not-enough-money: <prefix><red>Nemaš <white><money></white> za to.</red>
+  outbid: <prefix><yellow>Nitko te je nadlicitirao na <white><item></white>; <white><money></white> je vraćena.</yellow>
+  cancelled: <prefix><green>Oglas <white><id></white> poništen; preuzmi predmet.</green>
+  expired-sold: <prefix><gold>Dražba tvog <white><item></white> završila je na <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Dražba tvog <white><item></white> završila je bez licitacija; preuzmi ga.</yellow>
+  collect-empty: <prefix><yellow>Ništa te ne čeka.</yellow>
+  collect-done: <prefix><green>Preuzeto <white><count></white> predmeta.</green>
+  inventory-full: <prefix><red>inventar je pun; ništa nije izvađeno.</red>
+  collect-notice: <prefix><green>Imaš <white><count></white> predmeta s dražbe za preuzeti. Koristi <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Dražba</dark_green>
+  confirm-title: <dark_green>Oglas <id></dark_green>
+  lore-seller: '<gray>Prodavač: <white><seller></white>'
+  lore-bin: '<gray>Kupi odmah: <aqua><money></aqua>'
+  lore-auction: '<gray>Licitacija: <aqua><money></aqua> <gray>završava za <white><time></white></gray>'
+  lore-nobid: '<gray>Početna licitacija: <aqua><money></aqua> <gray>završava za <white><time></white></gray>'
+  lore-status: '<gray>Status: <white><status></white>'
+  buy-button: <green>Kupi odmah za <money></green>
+  bid-button: <green>Licitiraj <money></green>
+  cancel-button: <red>Poništi ovaj oglas</red>
+  reloaded: <prefix><green>MaliksAuction ponovno učitan.</green>

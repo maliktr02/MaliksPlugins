@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Használat: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Csak játékosok használhatják az aukciós házat.</red>
+  no-permission: <prefix><red>Ezt nem teheted meg.</red>
+  no-item: <prefix><red>A fő kezedben tartsd az eladni kívánt tárgyat.</red>
+  bad-price: <prefix><red>Ez nem érvényes ár.</red>
+  bad-duration: <prefix><red>Használj időtartamot mint <white>10m</white>, <white>2h</white> or <white>3d</white> (vagy <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Nincs elérhető gazdaság az aukciós házhoz.</red>
+  listing-limit: <prefix><red>Mar <white><limit></white> nyílt hirdetésed van.</red>
+  listed: <prefix><green>A(z) <white><item></white> fent van a piacon (id <white><id></white>).</green>
+  not-found: <prefix><red>Nincs <white><id></white> hirdetés, amin açãozhatsz.</red>
+  self-action: <prefix><red>A saját hirdetésedet nem veheted meg és nem licitálhatsz rá.</red>
+  bought: '<prefix><green>Megvetted: <white><item></white>, ár: <white><money></white>. Felvétel: <white>/ah collect</white>.</green>'
+  sold-to: <prefix><gold>A(z) <white><item></white> elkel <white><buyer></white> játékosnak <white><money></white> árán.</gold>
+  bid-placed: '<prefix><green><white><money></white>-t licitáltál: <white><item></white>.</green>'
+  not-enough-money: <prefix><red>Nincs <white><money></white> erre.</red>
+  outbid: '<prefix><yellow>Így felüllicitáltak: <white><item></white>; <white><money></white> visszautalva.</yellow>'
+  cancelled: <prefix><green><white><id></white> hirdetés törölve; vedd fel a tárgyad.</green>
+  expired-sold: <prefix><gold>A(z) <white><item></white> aukciója <white><money></white>-ban végződött.</gold>
+  expired-nobid: <prefix><yellow>A(z) <white><item></white> aukciója licit nélkül végződött; vedd fel.</yellow>
+  collect-empty: <prefix><yellow>Semmi nem vár rád.</yellow>
+  collect-done: <prefix><green><white><count></white> tárgy felvéve.</green>
+  inventory-full: <prefix><red>Az inventoryd tele; semmi nem került ki.</red>
+  collect-notice: '<prefix><green><white><count></white> aukciós tárgyád vár felvételre. Használd: <white>/ah collect</white>.</green>'
+  browse-title: <dark_green>Aukciós ház</dark_green>
+  confirm-title: <dark_green>Hirdetés <id></dark_green>
+  lore-seller: '<gray>Eladó: <white><seller></white>'
+  lore-bin: '<gray>Vétel most: <aqua><money></aqua>'
+  lore-auction: '<gray>Licit: <aqua><money></aqua> <gray>vége: <white><time></white></gray>'
+  lore-nobid: '<gray>Nyitólícit: <aqua><money></aqua> <gray>vége: <white><time></white></gray>'
+  lore-status: '<gray>Állapot: <white><status></white>'
+  buy-button: '<green>Vétel most: <money></green>'
+  bid-button: '<green>Licit: <money></green>'
+  cancel-button: <red>Hirdetés törlése</red>
+  reloaded: <prefix><green>MaliksAuction újratöltve.</green>

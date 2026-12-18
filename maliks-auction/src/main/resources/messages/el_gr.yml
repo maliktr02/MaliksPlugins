@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Χρήση: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Μόνο οι παίκτες μπορούν να χρησιμοποιούν το οίκου δημοπρασιών.</red>
+  no-permission: <prefix><red>Δεν μπορείς να το κάνεις αυτό.</red>
+  no-item: <prefix><red>Κράτα στο κύριο χέρι το αντικείμενο που θέλεις να πουλήσεις.</red>
+  bad-price: <prefix><red>Αυτή δεν είναι έγκυρη τιμή.</red>
+  bad-duration: <prefix><red>Χρησιμοποίησε διάρκεια όπως <white>10m</white>, <white>2h</white> ή <white>3d</white> (ή <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Δεν υπάρχει οικονομία για τον οίκου δημοπρασιών.</red>
+  listing-limit: <prefix><red>Έχεις ήδη <white><limit></white> ενεργές αγγελίες.</red>
+  listed: <prefix><green>Το <white><item></white> σου είναι στην αγορά (id <white><id></white>).</green>
+  not-found: <prefix><red>Δεν υπάρχει αγγελία <white><id></white> που να μπορείς να χειριστείς.</red>
+  self-action: <prefix><red>Δεν μπορείς να αγοράσεις ή να κάνεις προσφορά στη δική σου αγγελία.</red>
+  bought: <prefix><green>Αγόρασες <white><item></white> με <white><money></white>. Παρέλαβε το με <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Το <white><item></white> σου πουλήθηκε σε <white><buyer></white> με <white><money></white>.</gold>
+  bid-placed: <prefix><green>Έκανες προσφορά <white><money></white> για <white><item></white>.</green>
+  not-enough-money: <prefix><red>Δεν έχεις <white><money></white> για αυτό.</red>
+  outbid: <prefix><yellow>Κάποιος ξεπέρασε την προσφορά σου στο <white><item></white>; τα <white><money></white> επέστρεψαν.</yellow>
+  cancelled: <prefix><green>Η αγγελία <white><id></white> ακυρώθηκε; παρέλαβε το αντικείμενό σου.</green>
+  expired-sold: <prefix><gold>Η δημοπρασία του <white><item></white> σου έκλεισε στα <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Η δημοπρασία του <white><item></white> σου έκλεισε χωρίς προσφορές; παρέλαβε το.</yellow>
+  collect-empty: <prefix><yellow>Τίποτα δεν σε περιμένει.</yellow>
+  collect-done: <prefix><green>Παρελήφθησαν <white><count></white> αντικείμενα.</green>
+  inventory-full: <prefix><red>Η τσάντα είναι γεμάτη· δεν βγήκε τίποτα.</red>
+  collect-notice: <prefix><green>Έχεις <white><count></white> αντικείμενα δημοπρασίας για παραλαβή. Χρησιμοποίησε <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Οίκος Δημοπρασιών</dark_green>
+  confirm-title: <dark_green>Αγγελία <id></dark_green>
+  lore-seller: '<gray>Πωλητής: <white><seller></white>'
+  lore-bin: '<gray>Αγορά τώρα: <aqua><money></aqua>'
+  lore-auction: '<gray>Προσφορά: <aqua><money></aqua> <gray>κλείνει σε <white><time></white></gray>'
+  lore-nobid: '<gray>Αρχική προσφορά: <aqua><money></aqua> <gray>κλείνει σε <white><time></white></gray>'
+  lore-status: '<gray>Κατάσταση: <white><status></white>'
+  buy-button: <green>Αγορά τώρα με <money></green>
+  bid-button: <green>Προσφορά <money></green>
+  cancel-button: <red>Ακύρωση αυτής της αγγελίας</red>
+  reloaded: <prefix><green>Το MaliksAuction επαναφορτώθηκε.</green>

@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>प्रयोग: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>केवल खिलारी नीलामी घर प्रयोग कर सकतें हैं।</red>
+  no-permission: <prefix><red>तुम यह नहीं कर सकतें।</red>
+  no-item: <prefix><red>बेचने वारी वसतु मुखय हथेली में पकड़ो।</red>
+  bad-price: <prefix><red>यह मान्य कीमत नहीं है।</red>
+  bad-duration: <prefix><red>अवधि जैसों <white>10m</white>, <white>2h</white> या <white>3d</white> प्रयोग करो (या <white>bin</white>)।</red>
+  money-unavailable: <prefix><red>नीलामी घर केलिए अर्थव्यवसथा उपलब्ध नहीं है।</red>
+  listing-limit: <prefix><red>तुम्हारें पास पहलों से <white><limit></white> सुची खुली हैं।</red>
+  listed: <prefix><green>तुम्हारें <white><item></white> बाजार में है (id <white><id></white>)।</green>
+  not-found: <prefix><red>कोई सूची <white><id></white> नहीं जिस पर तुम कार्रवाई कर सकों।</red>
+  self-action: <prefix><red>अपनी ही सूची खरीदने या बोली लगाने से मना है।</red>
+  bought: <prefix><green>तुमने <white><item></white> <white><money></white> में खरीदा। <white>/ah collect</white> से लो।</green>
+  sold-to: <prefix><gold>तुम्हारें <white><item></white> <white><buyer></white> को <white><money></white> में बिका।</gold>
+  bid-placed: <prefix><green>तुमने <white><item></white> पर <white><money></white> बोली लगाई।</green>
+  not-enough-money: <prefix><red>तुम्हारें पास उसके केलिए <white><money></white> नहीं है।</red>
+  outbid: <prefix><yellow>किसीने <white><item></white> पर तुम्हारी बोली बढ़ा दी; <white><money></white> वापस मिली।</yellow>
+  cancelled: <prefix><green>सूची <white><id></white> रद्द; अपनी वसतु ले लो।</green>
+  expired-sold: <prefix><gold>तुम्हारें <white><item></white> नीलामी <white><money></white> पर समाप्त हुई।</gold>
+  expired-nobid: <prefix><yellow>तुम्हारें <white><item></white> नीलामी बिना बोली समाप्त हुई; ले लो।</yellow>
+  collect-empty: <prefix><yellow>तुम्हारारी प्रतीक्षा में कुछ नहीं।</yellow>
+  collect-done: <prefix><green><white><count></white> वसतुएं ली गईं।</green>
+  inventory-full: <prefix><red>थैला भरा है; कुछ नहीं निकला।</red>
+  collect-notice: <prefix><green>तुम्हारारे पास <white><count></white> नीलामी वसतुएं लेने को हैं। <white>/ah collect</white> प्रयोग करो।</green>
+  browse-title: <dark_green>नीलामी घर</dark_green>
+  confirm-title: <dark_green>सूची <id></dark_green>
+  lore-seller: '<gray>विक्रेता: <white><seller></white>'
+  lore-bin: '<gray>अभी खरीदें: <aqua><money></aqua>'
+  lore-auction: '<gray>बोली: <aqua><money></aqua> <gray>समाप्ति <white><time></white></gray>'
+  lore-nobid: '<gray>आरंभिक बोली: <aqua><money></aqua> <gray>समाप्ति <white><time></white></gray>'
+  lore-status: '<gray>स्थिति: <white><status></white>'
+  buy-button: <green><money> में अभी खरीदें</green>
+  bid-button: <green><money> बोली</green>
+  cancel-button: <red>यह सूची रद्द करें</red>
+  reloaded: <prefix><green>MaliksAuction पुनः लोड हुआ।</green>

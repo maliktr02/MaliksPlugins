@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Uso: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Solo los jugadores pueden usar el mercado.</red>
+  no-permission: <prefix><red>No puedes hacer eso.</red>
+  no-item: <prefix><red>Sostén en la mano principal el objeto que quieras vender.</red>
+  bad-price: <prefix><red>Ese no es un precio válido.</red>
+  bad-duration: <prefix><red>Usa una duración como <white>10m</white>, <white>2h</white> o <white>3d</white> (o <white>bin</white>).</red>
+  money-unavailable: <prefix><red>No hay economía disponible para el mercado.</red>
+  listing-limit: <prefix><red>Ya tienes <white><limit></white> anuncios abiertos.</red>
+  listed: <prefix><green>Tu <white><item></white> está en el mercado (id <white><id></white>).</green>
+  not-found: <prefix><red>No hay ningún anuncio <white><id></white> sobre el que puedas actuar.</red>
+  self-action: <prefix><red>No puedes comprar ni pujar en tu propio anuncio.</red>
+  bought: <prefix><green>Compraste <white><item></white> por <white><money></white>. Recógelo con <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Tu <white><item></white> se vendió a <white><buyer></white> por <white><money></white>.</gold>
+  bid-placed: <prefix><green>Pujaste <white><money></white> por <white><item></white>.</green>
+  not-enough-money: <prefix><red>No tienes <white><money></white> para hacer eso.</red>
+  outbid: <prefix><yellow>Alguien superó tu puja en <white><item></white>; te devolvimos <white><money></white>.</yellow>
+  cancelled: <prefix><green>Anuncio <white><id></white> cancelado; recoge tu objeto.</green>
+  expired-sold: <prefix><gold>La subasta de tu <white><item></white> terminó en <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>La subasta de tu <white><item></white> terminó sin pujas; recógelo.</yellow>
+  collect-empty: <prefix><yellow>Nada te está esperando.</yellow>
+  collect-done: <prefix><green>Recogidos <white><count></white> objeto(s).</green>
+  inventory-full: <prefix><red>Inventario lleno; no se sacó nada.</red>
+  collect-notice: <prefix><green>Tienes <white><count></white> objeto(s) de subasta por recoger. Usa <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Mercado</dark_green>
+  confirm-title: <dark_green>Anuncio <id></dark_green>
+  lore-seller: '<gray>Vendedor: <white><seller></white>'
+  lore-bin: '<gray>Comprar ya: <aqua><money></aqua>'
+  lore-auction: '<gray>Puja: <aqua><money></aqua> <gray>termina en <white><time></white></gray>'
+  lore-nobid: '<gray>Puja inicial: <aqua><money></aqua> <gray>termina en <white><time></white></gray>'
+  lore-status: '<gray>Estado: <white><status></white>'
+  buy-button: <green>Comprar ya por <money></green>
+  bid-button: <green>Pujar <money></green>
+  cancel-button: <red>Cancelar este anuncio</red>
+  reloaded: <prefix><green>MaliksAuction recargado.</green>

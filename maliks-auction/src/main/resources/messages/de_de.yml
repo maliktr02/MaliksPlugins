@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Verwendung: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Nur Spieler dürfen das Auktionshaus nutzen.</red>
+  no-permission: <prefix><red>Das kannst du nicht tun.</red>
+  no-item: <prefix><red>Halte den Gegenstand in der HauptHand, den du verkaufen willst.</red>
+  bad-price: <prefix><red>Das ist kein gültiger Preis.</red>
+  bad-duration: <prefix><red>Nutze eine Dauer wie <white>10m</white>, <white>2h</white> oder <white>3d</white> (oder <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Keine Wirtschaft für das Auktionshaus verfügbar.</red>
+  listing-limit: <prefix><red>Du hast bereits <white><limit></white> offene Angebote.</red>
+  listed: <prefix><green>Dein <white><item></white> ist im Markt (Id <white><id></white>).</green>
+  not-found: <prefix><red>Es gibt kein Angebot <white><id></white>, das du nutzen kannst.</red>
+  self-action: <prefix><red>Eigene Angebote kannst du nicht kaufen oder überbieten.</red>
+  bought: <prefix><green>Du hast <white><item></white> für <white><money></white> gekauft. Abholen mit <white>/ah collect</white>.</green>
+  sold-to: <prefix><gold>Dein <white><item></white> wurde an <white><buyer></white> für <white><money></white> verkauft.</gold>
+  bid-placed: <prefix><green>Du hast <white><money></white> auf <white><item></white> geboten.</green>
+  not-enough-money: <prefix><red>Du hast nicht <white><money></white> dafür.</red>
+  outbid: <prefix><yellow>Du wurdest bei <white><item></white> überboten; <white><money></white> wurde erstattet.</yellow>
+  cancelled: <prefix><green>Angebot <white><id></white> storniert; hole deinen Gegenstand ab.</green>
+  expired-sold: <prefix><gold>Die Auktion deines <white><item></white> endete bei <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Die Auktion deines <white><item></white> endete ohne Gebote; hole ihn ab.</yellow>
+  collect-empty: <prefix><yellow>Nichts wartet auf dich.</yellow>
+  collect-done: <prefix><green><white><count></white> Gegenstand(aben) abgeholt.</green>
+  inventory-full: <prefix><red>Inventar voll; nichts wurde herausgeholt.</red>
+  collect-notice: <prefix><green>Du hast <white><count></white> Auktionsgegenstände zum Abholen. Nutze <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Auktionshaus</dark_green>
+  confirm-title: <dark_green>Angebot <id></dark_green>
+  lore-seller: '<gray>Verkäufer: <white><seller></white>'
+  lore-bin: '<gray>Sofortkauf: <aqua><money></aqua>'
+  lore-auction: '<gray>Gebot: <aqua><money></aqua> <gray>endet in <white><time></white></gray>'
+  lore-nobid: '<gray>Startgebot: <aqua><money></aqua> <gray>endet in <white><time></white></gray>'
+  lore-status: '<gray>Status: <white><status></white>'
+  buy-button: <green>Sofort kaufen für <money></green>
+  bid-button: '<green>Bieten: <money></green>'
+  cancel-button: <red>Dieses Angebot stornieren</red>
+  reloaded: <prefix><green>MaliksAuction neu geladen.</green>

@@ -1,0 +1,35 @@
+ah:
+  usage: '<prefix><gray>Käyttö: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  player-only: <prefix><red>Vain pelaajat voivat käyttää huutokauppaa.</red>
+  no-permission: <prefix><red>Et voi tehdä sitä.</red>
+  no-item: <prefix><red>Pidä myytävää esinettä pääkädessä.</red>
+  bad-price: <prefix><red>Tuo ei ole kelvollinen hinta.</red>
+  bad-duration: <prefix><red>Käytä kestoa kuten <white>10m</white>, <white>2h</white> tai <white>3d</white> (tai <white>bin</white>).</red>
+  money-unavailable: <prefix><red>Huutokaupalle ei ole taloutta käytettävissä.</red>
+  listing-limit: <prefix><red>Sinulla on jo <white><limit></white> avointa ilmoitusta.</red>
+  listed: <prefix><green><white><item></white> on markkinoilla (id <white><id></white>).</green>
+  not-found: <prefix><red>Ei ilmoitusta <white><id></white> johon voisit toimia.</red>
+  self-action: <prefix><red>Et voi ostaa tai tarjota omaan ilmoitukseesi.</red>
+  bought: '<prefix><green>Ostit <white><item></white> hintaan <white><money></white>. Nouda: <white>/ah collect</white>.</green>'
+  sold-to: <prefix><gold><white><item></white> myytiin pelaajalle <white><buyer></white> hintaan <white><money></white>.</gold>
+  bid-placed: <prefix><green>Tarjosit <white><money></white> kohteesta <white><item></white>.</green>
+  not-enough-money: <prefix><red>Sinulla ei ole <white><money></white> siihen.</red>
+  outbid: <prefix><yellow>Joku alitti tarjouksesi kohteessa <white><item></white>; <white><money></white> palautettu.</yellow>
+  cancelled: <prefix><green>Ilmoitus <white><id></white> peruttu; nouda tavarasi.</green>
+  expired-sold: <prefix><gold>Kohteen <white><item></white> huutokauppa päättyi hintaan <white><money></white>.</gold>
+  expired-nobid: <prefix><yellow>Kohteen <white><item></white> huutokauppa päättyi ilman tarjouksia; nouda se.</yellow>
+  collect-empty: <prefix><yellow>Mikään ei odota sinua.</yellow>
+  collect-done: <prefix><green>Noudettu <white><count></white> esinettä.</green>
+  inventory-full: <prefix><red>Reppu täynnä; mitään ei otettu ulos.</red>
+  collect-notice: <prefix><green>Sinulla on <white><count></white> huutokauppatavaraa noudettavana. Käytä <white>/ah collect</white>.</green>
+  browse-title: <dark_green>Huutokauppa</dark_green>
+  confirm-title: <dark_green>Ilmoitus <id></dark_green>
+  lore-seller: '<gray>Myyjä: <white><seller></white>'
+  lore-bin: '<gray>Osta heti: <aqua><money></aqua>'
+  lore-auction: '<gray>Tarjous: <aqua><money></aqua> <gray>päättyy <white><time></white></gray>'
+  lore-nobid: '<gray>Avaava tarjous: <aqua><money></aqua> <gray>päättyy <white><time></white></gray>'
+  lore-status: '<gray>Tila: <white><status></white>'
+  buy-button: <green>Osta heti <money></green>
+  bid-button: <green>Tarjoudu <money></green>
+  cancel-button: <red>Peruuta tämä ilmoitus</red>
+  reloaded: <prefix><green>MaliksAuction ladattu uudelleen.</green>
