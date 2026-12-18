@@ -117,6 +117,12 @@
       "dependencies": [{ "slug": "maliks-core", "type": "required" }]
     },
     {
+      "module": "MaliksAuction",
+      "slug": "maliks-auction",
+      "jar": "maliks-auction/build/libs/MaliksAuction-{version}.jar",
+      "dependencies": [{ "slug": "maliks-core", "type": "required" }]
+    },
+    {
       "module": "MaliksBridge",
       "slug": "maliks-bridge",
       "jar": "maliks-bridge/build/libs/MaliksBridge-{version}.jar",

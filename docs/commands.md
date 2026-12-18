@@ -145,6 +145,16 @@ granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
 | `/mail clear` | Delete the whole inbox |
 | `/mail reload` | Reload config and messages · `maliks.mail.admin` |
 
+## MaliksAuction ([docs](modules/auction.md))
+
+| Command | Description |
+| --- | --- |
+| `/ah browse [page]` | Open the market menu with the listed items |
+| `/ah sell <price> [bin\|10m\|2h\|3d]` | List the held item for buy-now or a timed auction |
+| `/ah collect` | Take out purchased, cancelled and unsold items |
+| `/ah cancel <id>` | Cancel your own listing; escrowed bids are refunded |
+| `/ah reload` | Reload config and messages · `maliks.auction.admin` |
+
 ## MaliksBridge ([docs](modules/bridge.md))
 
 | Command | Description |

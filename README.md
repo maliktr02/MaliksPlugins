@@ -35,6 +35,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 | [MaliksAFK](docs/modules/afk.md) | Idle detection that pauses the Stats playtime clock and announces away/return, bypass-perm aware | ✅ v1.3 |
 | [MaliksJobs](docs/modules/jobs.md) | XP jobs fed by Stats activity with Vault pay, per-level bonuses and leaderboards | ✅ v1.3 |
 | [MaliksMail](docs/modules/mail.md) | Offline messaging with money attachments; payouts are claimed exactly once, 31 locales | ✅ v1.3 |
+| [MaliksAuction](docs/modules/auction.md) | Escrowed player market: buy-now and timed auctions, items stored in database rows, 31 locales | ✅ v1.3 |
 | [MaliksChat](docs/modules/chat.md) | Permission-gated channels, per-group formats, radius chat and @mentions on the vanilla event | ✅ v1.3 |
 | [MaliksBridge](docs/modules/bridge.md) | DiscordSRV-soft punishment and chat feeds; no bot token of its own | ✅ v1.2 |
 | [MaliksModeration](docs/modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
@@ -70,7 +71,7 @@ configuration keys, placeholders and API. All commands are also on one page:
 1. Drop `MaliksCore.jar` into your server's `plugins/` directory.
 2. Add the modules you want: `MaliksEco.jar`, `MaliksRewards.jar`, `MaliksPerms.jar`,
    `MaliksTeleport.jar`, `MaliksKits.jar`, `MaliksAudit.jar`, `MaliksTab.jar`, `MaliksShop.jar`,
-   `MaliksNpc.jar`, `MaliksStats.jar`, `MaliksChat.jar`, `MaliksScoreboard.jar`, `MaliksAFK.jar`, `MaliksJobs.jar`, `MaliksMail.jar`, `MaliksBridge.jar`, `MaliksModeration.jar`,
+   `MaliksNpc.jar`, `MaliksStats.jar`, `MaliksChat.jar`, `MaliksScoreboard.jar`, `MaliksAFK.jar`, `MaliksJobs.jar`, `MaliksMail.jar`, `MaliksAuction.jar`, `MaliksBridge.jar`, `MaliksModeration.jar`,
    `MaliksOpt.jar` and/or `MaliksAC.jar`.
 3. Restart the server.
 4. Run `/maliks doctor` to confirm storage, Java, Folia and TPS status.

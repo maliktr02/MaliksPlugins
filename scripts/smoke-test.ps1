@@ -5,7 +5,7 @@
 .DESCRIPTION
     Boots a real Paper server in a temporary directory, loads the MaliksCore,
     MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab,
-    MaliksShop, MaliksNpc, MaliksStats, MaliksChat, MaliksScoreboard, MaliksAFK, MaliksJobs, MaliksMail, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC jars, runs a
+    MaliksShop, MaliksNpc, MaliksStats, MaliksChat, MaliksScoreboard, MaliksAFK, MaliksJobs, MaliksMail, MaliksAuction, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC jars, runs a
     few commands over RCON and checks the console log for errors.
 
 .EXAMPLE
@@ -31,6 +31,7 @@ param(
     [string]$AfkJar = (Join-Path $PSScriptRoot '..\maliks-afk\build\libs\MaliksAFK-1.2.0.jar'),
     [string]$JobsJar = (Join-Path $PSScriptRoot '..\maliks-jobs\build\libs\MaliksJobs-1.2.0.jar'),
     [string]$MailJar = (Join-Path $PSScriptRoot '..\maliks-mail\build\libs\MaliksMail-1.2.0.jar'),
+    [string]$AuctionJar = (Join-Path $PSScriptRoot '..\maliks-auction\build\libs\MaliksAuction-1.2.0.jar'),
     [string]$BridgeJar = (Join-Path $PSScriptRoot '..\maliks-bridge\build\libs\MaliksBridge-1.2.0.jar'),
     [string]$ModerationJar = (Join-Path $PSScriptRoot '..\maliks-moderation\build\libs\MaliksModeration-1.2.0.jar'),
     [string]$OptJar = (Join-Path $PSScriptRoot '..\maliks-opt\build\libs\MaliksOpt-1.2.0.jar'),
@@ -151,6 +152,9 @@ if (-not (Test-Path $JobsJar)) {
 if (-not (Test-Path $MailJar)) {
     throw "MaliksMail jar not found: $MailJar (run ./gradlew build first)"
 }
+if (-not (Test-Path $AuctionJar)) {
+    throw "MaliksAuction jar not found: $AuctionJar (run ./gradlew build first)"
+}
 if (-not (Test-Path $BridgeJar)) {
     throw "MaliksBridge jar not found: $BridgeJar (run ./gradlew build first)"
 }
@@ -202,6 +206,7 @@ try {
     Copy-Item $AfkJar (Join-Path $workDir 'plugins\MaliksAFK.jar') -Force
     Copy-Item $JobsJar (Join-Path $workDir 'plugins\MaliksJobs.jar') -Force
     Copy-Item $MailJar (Join-Path $workDir 'plugins\MaliksMail.jar') -Force
+    Copy-Item $AuctionJar (Join-Path $workDir 'plugins\MaliksAuction.jar') -Force
     Copy-Item $BridgeJar (Join-Path $workDir 'plugins\MaliksBridge.jar') -Force
     Copy-Item $ModerationJar (Join-Path $workDir 'plugins\MaliksModeration.jar') -Force
     Copy-Item $OptJar (Join-Path $workDir 'plugins\MaliksOpt.jar') -Force
@@ -280,6 +285,7 @@ broadcast-rcon-to-ops=false
         'afk',
         'jobs',
         'mail',
+        'ah',
         'bridge',
         'mod',
         'opt',
@@ -317,7 +323,7 @@ Write-Step 'Checking the log'
 $log = Get-Content $logFile -Raw
 $problems = @()
 
-foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksKits', 'MaliksAudit', 'MaliksTab', 'MaliksShop', 'MaliksNpc', 'MaliksStats', 'MaliksChat', 'MaliksScoreboard', 'MaliksAFK', 'MaliksJobs', 'MaliksMail', 'MaliksBridge', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
+foreach ($plugin in @('MaliksCore', 'MaliksEco', 'MaliksRewards', 'MaliksPerms', 'MaliksTeleport', 'MaliksKits', 'MaliksAudit', 'MaliksTab', 'MaliksShop', 'MaliksNpc', 'MaliksStats', 'MaliksChat', 'MaliksScoreboard', 'MaliksAFK', 'MaliksJobs', 'MaliksMail', 'MaliksAuction', 'MaliksBridge', 'MaliksModeration', 'MaliksOpt', 'MaliksAC')) {
     if ($log -notmatch "$plugin .* enabled") {
         $problems += "$plugin was not enabled."
     }
@@ -408,6 +414,9 @@ if ($joined -notmatch 'MaliksJobs') {
 if ($joined -notmatch 'MaliksMail') {
     $problems += 'RCON: /maliks modules did not list MaliksMail.'
 }
+if ($joined -notmatch 'MaliksAuction') {
+    $problems += 'RCON: /maliks modules did not list MaliksAuction.'
+}
 if ($joined -notmatch 'MaliksBridge') {
     $problems += 'RCON: /maliks modules did not list MaliksBridge.'
 }
@@ -465,6 +474,9 @@ if ($joined -notmatch '/jobs <browse') {
 if ($joined -notmatch '/mail <send') {
     $problems += 'RCON: /mail did not print its usage.'
 }
+if ($joined -notmatch '/ah <browse') {
+    $problems += 'RCON: /ah did not print its usage.'
+}
 if ($joined -notmatch '/bridge status') {
     $problems += 'RCON: /bridge did not print its usage.'
 }
@@ -492,4 +504,4 @@ if ($problems.Count -gt 0) {
 }
 
 Write-Host ''
-Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab, MaliksShop, MaliksNpc, MaliksStats, MaliksChat, MaliksScoreboard, MaliksAFK, MaliksJobs, MaliksMail, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green
+Write-Host 'Smoke test passed: MaliksCore, MaliksEco, MaliksRewards, MaliksPerms, MaliksTeleport, MaliksKits, MaliksAudit, MaliksTab, MaliksShop, MaliksNpc, MaliksStats, MaliksChat, MaliksScoreboard, MaliksAFK, MaliksJobs, MaliksMail, MaliksAuction, MaliksBridge, MaliksModeration, MaliksOpt and MaliksAC loaded cleanly.' -ForegroundColor Green

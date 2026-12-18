@@ -60,6 +60,7 @@ jobs:
             maliks-afk/build/libs/MaliksAFK-*.jar
             maliks-jobs/build/libs/MaliksJobs-*.jar
             maliks-mail/build/libs/MaliksMail-*.jar
+            maliks-auction/build/libs/MaliksAuction-*.jar
             maliks-bridge/build/libs/MaliksBridge-*.jar
             maliks-moderation/build/libs/MaliksModeration-*.jar
             maliks-opt/build/libs/MaliksOpt-*.jar
