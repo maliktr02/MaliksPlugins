@@ -33,6 +33,7 @@ notes which module changed.
   asynchronously and painted from the last completed snapshot. `/scoreboard <toggle|slots|reload>`
   controls the sidebar without any database.
 - **MaliksAFK** — idle detection from movement (distance-thresholded), commands, chat, interaction and damage; transitions broadcast, ping the player with a configurable sound and pause/resume the MaliksStats playtime clock through `StatsService.setPlaytimePaused`. The Core API gains the `AfkService` contract (findOrNoop) so teleport and mail consumers can ask who is away; `/afk` toggles manually, `maliks.afk.bypass` exempts, and the module is config-only with in-memory state.
+- **MaliksJobs** — config-driven XP jobs fed by the Stats activity feed: counter patterns (exact ids or one wildcard) map Stats counters to XP and Vault money per action, a linear curve levels players up, and level-up rewards pay through the Core claim ledger so neither a crash nor a duplicated event pays twice. Only the selected job earns; progress buffers in memory, flushes on a timer, and per-level bonus permissions ride Bukkit attachments that the MaliksPerms permissible honours. `/jobs browse|info|select|leave|top|cheat|reload` with chest menus, mirrored `jobs-xp.<job>` counters so `/jobs top` is a plain Stats leaderboard, and all 31 locales ship. The Core API gains the `CounterIncrementedEvent` record (additive), published by MaliksStats on every buffered increment, and MaliksStats now feeds that activity bus.
 
 **Documentation**
 

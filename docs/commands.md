@@ -121,6 +121,18 @@ granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
 | `/afk` | Toggle your away state |
 | `/afk reload` | Reload config and messages · `maliks.afk.admin` |
 
+## MaliksJobs ([docs](modules/jobs.md))
+
+| Command | Description |
+| --- | --- |
+| `/jobs` / `/jobs browse` | Open the job browser menu |
+| `/jobs info [job]` | Job details menu for your job or the given one |
+| `/jobs select <job>` | Join a job |
+| `/jobs leave` | Leave your current job |
+| `/jobs top <job> [limit]` | Leaderboard for a job |
+| `/jobs cheat <player> <job> <xp>` | Set job XP · `maliks.jobs.admin` |
+| `/jobs reload` | Reload config and messages · `maliks.jobs.admin` |
+
 ## MaliksBridge ([docs](modules/bridge.md))
 
 | Command | Description |

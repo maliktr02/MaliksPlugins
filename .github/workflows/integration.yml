@@ -18,6 +18,7 @@ on:
       - 'maliks-chat/**'
       - 'maliks-scoreboard/**'
       - 'maliks-afk/**'
+      - 'maliks-jobs/**'
       - 'maliks-bridge/**'
       - 'maliks-moderation/**'
       - 'maliks-opt/**'
@@ -98,11 +99,12 @@ jobs:
           chat_jar=$(find maliks-chat/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           scoreboard_jar=$(find maliks-scoreboard/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           afk_jar=$(find maliks-afk/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
+          jobs_jar=$(find maliks-jobs/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           bridge_jar=$(find maliks-bridge/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           moderation_jar=$(find maliks-moderation/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           opt_jar=$(find maliks-opt/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           ac_jar=$(find maliks-ac/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
-          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$perms_jar" && test -n "$teleport_jar" && test -n "$kits_jar" && test -n "$audit_jar" && test -n "$tab_jar" && test -n "$shop_jar" && test -n "$npc_jar" && test -n "$stats_jar" && test -n "$chat_jar" && test -n "$scoreboard_jar" && test -n "$afk_jar" && test -n "$bridge_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
+          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$perms_jar" && test -n "$teleport_jar" && test -n "$kits_jar" && test -n "$audit_jar" && test -n "$tab_jar" && test -n "$shop_jar" && test -n "$npc_jar" && test -n "$stats_jar" && test -n "$chat_jar" && test -n "$scoreboard_jar" && test -n "$afk_jar" && test -n "$jobs_jar" && test -n "$bridge_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
           cp "$core_jar" smoke/plugins/MaliksCore.jar
           cp "$eco_jar" smoke/plugins/MaliksEco.jar
           cp "$rewards_jar" smoke/plugins/MaliksRewards.jar
@@ -117,6 +119,7 @@ jobs:
           cp "$chat_jar" smoke/plugins/MaliksChat.jar
           cp "$scoreboard_jar" smoke/plugins/MaliksScoreboard.jar
           cp "$afk_jar" smoke/plugins/MaliksAFK.jar
+          cp "$jobs_jar" smoke/plugins/MaliksJobs.jar
           cp "$bridge_jar" smoke/plugins/MaliksBridge.jar
           cp "$moderation_jar" smoke/plugins/MaliksModeration.jar
           cp "$opt_jar" smoke/plugins/MaliksOpt.jar
@@ -181,6 +184,7 @@ jobs:
           docker exec "$CONTAINER" rcon-cli chat list | tee out-chat-list.txt
           docker exec "$CONTAINER" rcon-cli scoreboard slots | tee out-scoreboard.txt
           docker exec "$CONTAINER" rcon-cli afk | tee out-afk.txt
+          docker exec "$CONTAINER" rcon-cli jobs | tee out-jobs.txt
           docker exec "$CONTAINER" rcon-cli bridge | tee out-bridge.txt
           docker exec "$CONTAINER" rcon-cli mod | tee out-mod.txt
           docker exec "$CONTAINER" rcon-cli opt | tee out-opt.txt
@@ -201,6 +205,7 @@ jobs:
           grep -q 'MaliksChat' out-modules.txt
           grep -q 'MaliksScoreboard' out-modules.txt
           grep -q 'MaliksAFK' out-modules.txt
+          grep -q 'MaliksJobs' out-modules.txt
           grep -q 'MaliksBridge' out-modules.txt
           grep -q 'MaliksModeration' out-modules.txt
           grep -q 'MaliksOpt' out-modules.txt
@@ -223,6 +228,7 @@ jobs:
           grep -qi 'Chat channels' out-chat-list.txt
           grep -qi 'Layout' out-scoreboard.txt
           grep -qi '/afk <reload>' out-afk.txt
+          grep -qi '/jobs <browse' out-jobs.txt
           grep -qi '/bridge status' out-bridge.txt
           grep -qi 'Usage' out-mod.txt
           grep -qi 'Usage' out-opt.txt
@@ -246,6 +252,7 @@ jobs:
           grep -q 'MaliksChat .*enabled' server.log
           grep -q 'MaliksScoreboard .*enabled' server.log
           grep -q 'MaliksAFK .*enabled' server.log
+          grep -q 'MaliksJobs .*enabled' server.log
           grep -q 'MaliksBridge .*enabled' server.log
           grep -q 'MaliksModeration .*enabled' server.log
           grep -q 'MaliksOpt .*enabled' server.log
