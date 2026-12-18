@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Употреба: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Няма професия на име <white><job></white>. Виж <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Играчът <white><player></white> никога не е влизал.</red>
+  locked: <prefix><red>Все още не можете да станете <white><job></white>.</red>
+  selected: <prefix><green>Станахте <white><job></white>. Работата вече носи XP.</green>
+  left: <prefix><yellow>Напуснахте професията; няма XP, докато не изберете нова.</yellow>
+  none: <prefix><yellow>Все още нямате професия. Изберете с <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Като <white><job></white> достигнахте <white>ниво <level></white>!</gold>
+  browse-title: <dark_green>Професии</dark_green>
+  info-title: <dark_green>Професия:</dark_green> <job>
+  progress: <gray>Ниво <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> до следващото)</gray>
+  progress-max: <gray>Ниво <white><level></white><gray> · <white><xp></white> XP <gray>(макс. ниво)</gray>
+  select-button: <green>Стани този занаят
+  selected-button: <yellow>Сте в тази професия
+  top-header: <prefix><green>Класация <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Никой още не е спечелил XP в тази професия.</yellow>
+  no-permission: <prefix><red>Не можете да направите това.</red>
+  player-only: <prefix><red>Само играчите могат да разглеждат професии; reload и cheat работят от конзолата.</red>
+  cheat-done: <prefix><green><white><player></white> сега има <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs е презареден.</green>

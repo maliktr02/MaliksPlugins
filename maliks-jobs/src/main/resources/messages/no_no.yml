@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Bruk: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Det finnes ikke yrket <white><job></white>. Se <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Spilleren <white><player></white> har aldri vært innom.</red>
+  locked: <prefix><red>Du kan ikke bli med i <white><job></white> ennå.</red>
+  selected: <prefix><green>Du ble med i <white><job></white>. Arbeid gir nå XP.</green>
+  left: <prefix><yellow>Du forlot yrket; ingen XP før du velger et nytt.</yellow>
+  none: <prefix><yellow>Du har ikke yrke ennå. Velg ett med <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Som <white><job></white> nådde du <white>nivå <level></white>!</gold>
+  browse-title: <dark_green>Yrker</dark_green>
+  info-title: <dark_green>Yrke:</dark_green> <job>
+  progress: <gray>Nivå <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> til neste)</gray>
+  progress-max: <gray>Nivå <white><level></white><gray> · <white><xp></white> XP <gray>(maks nivå)</gray>
+  select-button: <green>Bli med i yrket
+  selected-button: <yellow>Du er i dette yrket
+  top-header: <prefix><green><job> toppliste:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Ingen har tjent XP i dette yrket ennå.</yellow>
+  no-permission: <prefix><red>Det kan du ikke.</red>
+  player-only: <prefix><red>Bare spillere kan bla i yrker; reload og cheat fungerer fra konsollen.</red>
+  cheat-done: <prefix><green><white><player></white> har nå <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs er lastet inn på nytt.</green>

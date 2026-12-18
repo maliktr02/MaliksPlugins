@@ -1,0 +1,61 @@
+# MaliksJobs — XP jobs fed by MaliksStats activity.
+# XP arrives from CounterIncrementedEvent (Stats is the suite's single activity
+# listener); money flows through Vault (MaliksEco registers a provider) and
+# level-up rewards are idempotent through the Core claim ledger, so restarts
+# and double events never pay twice.
+
+# Seconds between in-memory XP flushes to the database.
+flush-seconds: 30
+
+# Mirrored XP counters make /jobs top a plain Stats leaderboard query.
+# Consumers must ignore events whose counter starts with this prefix.
+mirror-prefix: 'jobs-xp.'
+
+# XP from level N to N+1 is base-xp + growth-xp * N. Jobs may override all
+# three curve keys.
+default-curve:
+  base-xp: 100
+  growth-xp: 50
+  max-level: 50
+
+jobs:
+  miner:
+    display: '<aqua>Miner</aqua>'
+    icon: DIAMOND_PICKAXE
+    level-up-money: 100.0
+    pay-multiplier-per-level: 0.02
+    sources:
+      # Counter patterns: exact ids or one trailing wildcard.
+      - counter: 'block.*'
+        xp: 2
+        money: 0.5
+    bonus-permissions:
+      10:
+        - 'essentials.heal'
+  hunter:
+    display: '<red>Hunter</red>'
+    icon: BOW
+    level-up-money: 120.0
+    pay-multiplier-per-level: 0.02
+    sources:
+      - counter: 'kill.*'
+        xp: 4
+        money: 1.0
+  fisherman:
+    display: '<blue>Fisherman</blue>'
+    icon: FISHING_ROD
+    level-up-money: 90.0
+    pay-multiplier-per-level: 0.03
+    sources:
+      - counter: 'fish.*'
+        xp: 6
+        money: 1.5
+  artisan:
+    display: '<light_purple>Artisan</light_purple>'
+    icon: CRAFTING_TABLE
+    level-up-money: 150.0
+    pay-multiplier-per-level: 0.02
+    sources:
+      - counter: 'craft.*'
+        xp: 5
+        money: 0.8

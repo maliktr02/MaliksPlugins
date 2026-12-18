@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Χρήση: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Δεν υπάρχει επάγγελμα <white><job></white>. Δες <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Ο παίκτης <white><player></white> δεν έχει μπει ποτέ.</red>
+  locked: <prefix><red>Δεν μπορείς ακόμα να μπεις στο <white><job></white>.</red>
+  selected: <prefix><green>Μπήκες στο <white><job></white>. Η δουλειά τώρα δίνει XP.</green>
+  left: <prefix><yellow>Έφυγες από το επάγγελμά σου· χωρίς επάγγελμα δεν κερδίζεις XP.</yellow>
+  none: <prefix><yellow>Δεν έχεις επάγγελμα ακόμα. Διάλεξε με <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Ως <white><job></white> έφτασες στο <white>επίπεδο <level></white>!</gold>
+  browse-title: <dark_green>Επαγγέλματα</dark_green>
+  info-title: <dark_green>Επάγγελμα:</dark_green> <job>
+  progress: <gray>Επίπεδο <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> για το επόμενο)</gray>
+  progress-max: <gray>Επίπεδο <white><level></white><gray> · <white><xp></white> XP <gray>(μέγ. επίπεδο)</gray>
+  select-button: <green>Μπες στο επάγγελμα
+  selected-button: <yellow>Είσαι σε αυτό το επάγγελμα
+  top-header: <prefix><green>Κατάταξη <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Κανείς δεν κέρδισε XP σε αυτό το επάγγελμα ακόμα.</yellow>
+  no-permission: <prefix><red>Δεν μπορείς να το κάνεις αυτό.</red>
+  player-only: <prefix><red>Μόνο οι παίκτες βλέπουν επαγγέλματα· το reload και το cheat δουλεύουν από την κονσόλα.</red>
+  cheat-done: <prefix><green><white><player></white> τώρα έχει <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>Το MaliksJobs επαναφορτώθηκε.</green>

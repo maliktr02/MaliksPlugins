@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Użycie: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Brak zawodu o nazwie <white><job></white>. Zobacz <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Gracz <white><player></white> nigdy nie dołączył.</red>
+  locked: <prefix><red>Nie możesz jeszcze dołączyć do <white><job></white>.</red>
+  selected: <prefix><green>Dołączyłeś do <white><job></white>. Praca teraz daje Ci XP.</green>
+  left: <prefix><yellow>Opuszczono zawód; brak XP, dopóki nie wybierzesz nowego.</yellow>
+  none: <prefix><yellow>Nie masz jeszcze zawodu. Wybierz go za pomocą <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Osiągnąłeś <white>poziom <level></white> jako <white><job></white>!</gold>
+  browse-title: <dark_green>Zawody</dark_green>
+  info-title: <dark_green>Zawód:</dark_green> <job>
+  progress: <gray>Poziom <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> do następnego)</gray>
+  progress-max: <gray>Poziom <white><level></white><gray> · <white><xp></white> XP <gray>(maks. poziom)</gray>
+  select-button: <green>Dołącz do tego zawodu
+  selected-button: <yellow>Jesteś w tym zawodzie
+  top-header: <prefix><green>Ranking <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Nikt jeszcze nie zdobył XP w tym zawodzie.</yellow>
+  no-permission: <prefix><red>Nie możesz tego zrobić.</red>
+  player-only: <prefix><red>Tylko gracze mogą przeglądać zawody; reload i cheat działają z konsoli.</red>
+  cheat-done: <prefix><green><white><player></white> ma teraz <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs przeładowany.</green>

@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>استفاده: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>شغلی به نام <white><job></white> وجود ندارد. <white>/jobs browse</white> را ببینید.</red>
+  unknown-player: <prefix><red>بازیکن <white><player></white> هرگز وارد نشده است.</red>
+  locked: <prefix><red>هنوز نمی‌توانید به <white><job></white> بپیوندید.</red>
+  selected: <prefix><green>به <white><job></white> پیوستید. کار اکنون برایتان XP می‌آورد.</green>
+  left: <prefix><yellow>شغل خود را ترک کردید؛ تا انتخاب شغل جدید XP نمی‌گیرید.</yellow>
+  none: <prefix><yellow>هنوز شغلی ندارید. با <white>/jobs browse</white> انتخاب کنید.</yellow>
+  level-up: <prefix><gold>به عنوان <white><job></white> به <white>سطح <level></white> رسیدید!</gold>
+  browse-title: <dark_green>شغل‌ها</dark_green>
+  info-title: <dark_green>شغل:</dark_green> <job>
+  progress: <gray>سطح <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> تا بعدی)</gray>
+  progress-max: <gray>سطح <white><level></white><gray> · <white><xp></white> XP <gray>(حداکثر سطح)</gray>
+  select-button: <green>پیوستن به این شغل
+  selected-button: <yellow>در این شغل هستید
+  top-header: <prefix><green>جدول <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>هنوز کسی در این شغل XP نگرفته است.</yellow>
+  no-permission: <prefix><red>نمی‌توانید این کار را بکنید.</red>
+  player-only: <prefix><red>فقط بازیکنان می‌توانند شغل‌ها را ببینند؛ reload و cheat از کنسول کار می‌کنند.</red>
+  cheat-done: <prefix><green><white><player></white> اکنون دارد <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs دوباره بارگذاری شد.</green>

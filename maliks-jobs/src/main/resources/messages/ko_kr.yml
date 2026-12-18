@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>사용법: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red><white><job></white>(으)로 된 직업이 없습니다. <white>/jobs browse</white>를 보세요.</red>
+  unknown-player: <prefix><red><white><player></white> 닌 한 번도 접속한 적 없습니다.</red>
+  locked: <prefix><red>아직 <white><job></white> 에 가입할 수 없습니다.</red>
+  selected: <prefix><green><white><job></white> 에 가입했습니다. 이제 일한 만큼 XP를 받습니다.</green>
+  left: <prefix><yellow>직업을 떠났습니다. 새 직업을 고르기 전까진 XP를 못 받습니다.</yellow>
+  none: <prefix><yellow>아직 직업이 없습니다. <white>/jobs browse</white>로 고르세요.</yellow>
+  level-up: <prefix><gold><white><job></white>으로 <white><level>레벨</white>을 달성했습니다!</gold>
+  browse-title: <dark_green>직업</dark_green>
+  info-title: <dark_green>직업:</dark_green> <job>
+  progress: <gray>레벨 <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white>까지)</gray>
+  progress-max: <gray>레벨 <white><level></white><gray> · <white><xp></white> XP <gray>(최대 레벨)</gray>
+  select-button: <green>이 직업에 가입
+  selected-button: <yellow>이 직업에 있습니다
+  top-header: <prefix><green><job> 순위:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>아직 이 직업에서 XP를 번 사람이 없습니다.</yellow>
+  no-permission: <prefix><red>그렇게 할 수 없습니다.</red>
+  player-only: <prefix><red>플레이어만 직업을 볼 수 있고, reload와 cheat은 콘솔에서 동작합니다.</red>
+  cheat-done: <prefix><green><white><player></white> 님은 현재 <white><xp></white> XP 보유,<white><job></white>。</green>
+  reloaded: <prefix><green>MaliksJobs를 다시 불러왔습니다.</green>

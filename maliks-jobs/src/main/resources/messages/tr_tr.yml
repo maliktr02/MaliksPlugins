@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Kullanım: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red><white><job></white> adında bir iş yok. <white>/jobs browse</white> komutuna bak.</red>
+  unknown-player: <prefix><red><white><player></white> adında bir oyuncu hiç girmedi.</red>
+  locked: <prefix><red>Şimdilik <white><job></white> işine katılamazsın.</red>
+  selected: <prefix><green><white><job></white> işine katıldın. Artık emeğin XP kazandırıyor.</green>
+  left: <prefix><yellow>İşinden ayrıldın; bir iş seçene kadar XP kazanamazsın.</yellow>
+  none: <prefix><yellow>Henüz bir işin yok. <white>/jobs browse</white> ile seç.</yellow>
+  level-up: <prefix><gold><white><job></white> olarak <white>seviye <level></white> oldun!</gold>
+  browse-title: <dark_green>İşler</dark_green>
+  info-title: <dark_green>İş:</dark_green> <job>
+  progress: <gray>Seviye <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> sonraki)</gray>
+  progress-max: <gray>Seviye <white><level></white><gray> · <white><xp></white> XP <gray>(maks seviye)</gray>
+  select-button: <green>Bu işe katıl
+  selected-button: <yellow>Bu iştesin
+  top-header: <prefix><green><job> sıralaması:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Bu işte henüz kimse XP kazanmadı.</yellow>
+  no-permission: <prefix><red>Bunu yapamazsın.</red>
+  player-only: <prefix><red>İşlere yalnızca oyuncular bakabilir; reload ve cheat konsoldan çalışır.</red>
+  cheat-done: <prefix><green><white><player></white> şu an <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs yeniden yüklendi.</green>

@@ -1,5 +1,6 @@
 package dev.maliks.stats;
 
+import dev.maliks.api.stats.CounterIncrementedEvent;
 import dev.maliks.api.stats.CounterValue;
 import dev.maliks.api.stats.StatEntry;
 import dev.maliks.api.stats.StatsPeriod;
@@ -40,13 +41,27 @@ public final class StatsEngine implements StatsService {
 	private final StatsRepository repository;
 	private final Supplier<LocalDate> today;
 	private final Consumer<Throwable> failureLogger;
+	private final Consumer<CounterIncrementedEvent> listener;
 	private final ConcurrentHashMap<Key, LongAdder> buffer = new ConcurrentHashMap<>();
 	private final Set<UUID> pausedPlayers = ConcurrentHashMap.newKeySet();
 
 	public StatsEngine(StatsRepository repository, Supplier<LocalDate> today, Consumer<Throwable> failureLogger) {
+		this(repository, today, failureLogger, event -> {
+			// No activity feed by default.
+		});
+	}
+
+	/**
+	 * @param listener
+	 *            fed with every buffered increment; the plugin forwards these to
+	 *            the Core event bus as {@link CounterIncrementedEvent}s
+	 */
+	public StatsEngine(StatsRepository repository, Supplier<LocalDate> today, Consumer<Throwable> failureLogger,
+			Consumer<CounterIncrementedEvent> listener) {
 		this.repository = repository;
 		this.today = today;
 		this.failureLogger = failureLogger;
+		this.listener = listener;
 	}
 
 	// ---------------------------------------------------------------- write
@@ -57,6 +72,11 @@ public final class StatsEngine implements StatsService {
 			return CompletableFuture.completedFuture(null);
 		}
 		buffer.computeIfAbsent(new Key(player, counter), ignored -> new LongAdder()).add(delta);
+		try {
+			listener.accept(new CounterIncrementedEvent(player, counter, delta));
+		} catch (RuntimeException failure) {
+			failureLogger.accept(failure);
+		}
 		return CompletableFuture.completedFuture(null);
 	}
 

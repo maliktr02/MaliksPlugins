@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Использование: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Нет работы <white><job></white>. Смотрите <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Игрок <white><player></white> никогда не заходил.</red>
+  locked: <prefix><red>Вы пока не можете стать <white><job></white>.</red>
+  selected: <prefix><green>Вы стали <white><job></white>. Теперь работа приносит XP.</green>
+  left: <prefix><yellow>Вы покинули профессию; без неё XP не начисляется.</yellow>
+  none: <prefix><yellow>У вас пока нет профессии. Выберите в <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Вы достигли <white>уровня <level></white> как <white><job></white>!</gold>
+  browse-title: <dark_green>Профессии</dark_green>
+  info-title: <dark_green>Профессия:</dark_green> <job>
+  progress: <gray>Уровень <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> до следующего)</gray>
+  progress-max: <gray>Уровень <white><level></white><gray> · <white><xp></white> XP <gray>(макс. уровень)</gray>
+  select-button: <green>Выбрать эту профессию
+  selected-button: <yellow>Вы в этой профессии
+  top-header: <prefix><green>Лидеры <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>В этой профессии ещё никто не заработал XP.</yellow>
+  no-permission: <prefix><red>Вы не можете этого сделать.</red>
+  player-only: <prefix><red>Только игроки могут смотреть профессии; reload и cheat работают из консоли.</red>
+  cheat-done: <prefix><green><white><player></white> теперь имеет <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs перезагружен.</green>

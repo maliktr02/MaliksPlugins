@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Folosire: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Nu există meseria <white><job></white>. Vezi <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Jucătorul <white><player></white> nu a intrat niciodată.</red>
+  locked: <prefix><red>Nu te poți alătura încă lui <white><job></white>.</red>
+  selected: <prefix><green>Ti-ai început meseria <white><job></white>. Munca îți aduce acum XP.</green>
+  left: <prefix><yellow>Ți-ai părăsit meseria; fără XP până alegi alta.</yellow>
+  none: <prefix><yellow>Nu ai încă o meserie. Alege una cu <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Ai atins <white>nivelul <level></white> ca <white><job></white>!</gold>
+  browse-title: <dark_green>Meserii</dark_green>
+  info-title: <dark_green>Meserie:</dark_green> <job>
+  progress: <gray>Nivel <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> la următorul)</gray>
+  progress-max: <gray>Nivel <white><level></white><gray> · <white><xp></white> XP <gray>(nivel max)</gray>
+  select-button: <green>Alătură-te meseriei
+  selected-button: <yellow>Ești în această meserie
+  top-header: <prefix><green>Clasament <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Nimeni nu a câștigat XP în această meserie încă.</yellow>
+  no-permission: <prefix><red>Nu poți face asta.</red>
+  player-only: <prefix><red>Doar jucătorii pot răsfoi meseriile; reload și cheat merg din consolă.</red>
+  cheat-done: <prefix><green><white><player></white> are acum <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs a fost reîncărcat.</green>

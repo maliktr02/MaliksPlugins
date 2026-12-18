@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Gebruik: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Geen beroep genaamd <white><job></white>. Zie <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Speler <white><player></white> is nooit bijgekomen.</red>
+  locked: <prefix><red>Je kunt <white><job></white> nog niet joinsen.</red>
+  selected: <prefix><green>Je bent <white><job></white> joinsen. Het werk levert nu XP op.</green>
+  left: <prefix><yellow>Je hebt je beroep verlaten; geen XP totdat je er een kiest.</yellow>
+  none: <prefix><yellow>Je hebt nog geen beroep. Kies er een met <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Je bereikte <white>niveau <level></white> als <white><job></white>!</gold>
+  browse-title: <dark_green>Beroepen</dark_green>
+  info-title: <dark_green>Beroep:</dark_green> <job>
+  progress: <gray>Niveau <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> tot volgende)</gray>
+  progress-max: <gray>Niveau <white><level></white><gray> · <white><xp></white> XP <gray>(max niveau)</gray>
+  select-button: <green>Join dit beroep
+  selected-button: <yellow>Je zit in dit beroep
+  top-header: <prefix><green><job> ranglijst:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Niemand heeft nog XP verdiend in dit beroep.</yellow>
+  no-permission: <prefix><red>Dat kun je niet.</red>
+  player-only: <prefix><red>Alleen spelers kunnen beroepen bekijken; reload en cheat werken via de console.</red>
+  cheat-done: <prefix><green><white><player></white> heeft nu <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs herladen.</green>

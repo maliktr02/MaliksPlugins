@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Penggunaan: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Tidak ada pekerjaan bernama <white><job></white>. Lihat <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Pemain <white><player></white> belum pernah bergabung.</red>
+  locked: <prefix><red>Kamu belum dapat bergabung dengan <white><job></white>.</red>
+  selected: <prefix><green>Kamu bergabung dengan <white><job></white>. Kerja kini memberi XP.</green>
+  left: <prefix><yellow>Kamu keluar dari pekerjaan; tidak ada XP sampai kamu memilih lagi.</yellow>
+  none: <prefix><yellow>Kamu belum punya pekerjaan. Pilih dengan <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Kamu mencapai <white>level <level></white> sebagai <white><job></white>!</gold>
+  browse-title: <dark_green>Pekerjaan</dark_green>
+  info-title: <dark_green>Pekerjaan:</dark_green> <job>
+  progress: <gray>Level <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> ke berikutnya)</gray>
+  progress-max: <gray>Level <white><level></white><gray> · <white><xp></white> XP <gray>(level maks)</gray>
+  select-button: <green>Gabung pekerjaan ini
+  selected-button: <yellow>Kamu di pekerjaan ini
+  top-header: <prefix><green>Papan peringkat <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Belum ada yang mendapat XP di pekerjaan ini.</yellow>
+  no-permission: <prefix><red>Kamu tidak dapat melakukan itu.</red>
+  player-only: <prefix><red>Hanya pemain yang dapat melihat pekerjaan; reload dan cheat berjalan dari konsol.</red>
+  cheat-done: <prefix><green><white><player></white> kini punya <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs dimuat ulang.</green>

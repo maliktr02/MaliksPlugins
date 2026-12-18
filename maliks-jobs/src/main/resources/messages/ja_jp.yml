@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>使い方: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red><white><job></white> という仕事はありません。<white>/jobs browse</white> を見てください。</red>
+  unknown-player: <prefix><red><white><player></white> は一度も参加していません。</red>
+  locked: <prefix><red>今は <white><job></white> に就けません。</red>
+  selected: <prefix><green><white><job></white> に就きました。これからの作業で XP が貯まります。</green>
+  left: <prefix><yellow>仕事を辞めました。仕事を選ぶまで XP は入りません。</yellow>
+  none: <prefix><yellow>まだ仕事がありません。<white>/jobs browse</white> で選んでください。</yellow>
+  level-up: <prefix><gold><white><job></white> で <white>レベル <level></white> に到達しました!</gold>
+  browse-title: <dark_green>仕事</dark_green>
+  info-title: <dark_green>仕事:</dark_green> <job>
+  progress: <gray>レベル <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> 次まで)</gray>
+  progress-max: <gray>レベル <white><level></white><gray> · <white><xp></white> XP <gray>(最大レベル)</gray>
+  select-button: <green>この仕事に就く
+  selected-button: <yellow>この仕事に就いています
+  top-header: <prefix><green><job> リーダーボード:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>この仕事で XP を得たプレイヤーはまだいません。</yellow>
+  no-permission: <prefix><red>それはできません。</red>
+  player-only: <prefix><red>仕事の閲覧はプレイヤーのみ。reload と cheat はコンソールから使えます。</red>
+  cheat-done: <prefix><green><white><player></white> は現在 <white><xp></white> XP<white><job></white>。
+  reloaded: <prefix><green>MaliksJobs を再読み込みしました。</green>

@@ -1,0 +1,28 @@
+name: MaliksJobs
+version: '@version@'
+main: dev.maliks.jobs.MaliksJobsPlugin
+api-version: '1.21'
+description: XP jobs fed by MaliksStats activity, with Vault pay and per-level bonuses.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+softdepend: [Vault, MaliksEco, MaliksStats, MaliksPerms]
+folia-supported: true
+
+commands:
+  jobs:
+    description: Browse jobs, select one and check your progress.
+    usage: /jobs <browse|info|select|leave|top|cheat|reload>
+    aliases: [job, j]
+    permission: maliks.jobs.use
+
+permissions:
+  maliks.jobs.use:
+    description: Browse, select and level jobs.
+    default: true
+  maliks.jobs.top:
+    description: View job leaderboards.
+    default: true
+  maliks.jobs.admin:
+    description: Cheat progress and reload MaliksJobs.
+    default: op

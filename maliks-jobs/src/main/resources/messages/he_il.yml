@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>שימוש: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>אין מקצוע בשם <white><job></white>. ראה את <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>השחקן <white><player></white> מעולם לא הצטרף.</red>
+  locked: <prefix><red>אי אפשר עדיין להצטרף ל<white><job></white>.</red>
+  selected: <prefix><green>הצטרפת ל<white><job></white>. העבודה עכשיו מרוויחה XP.</green>
+  left: <prefix><yellow>עזבת את המקצוע; אין XP עד שתבחר אחד.</yellow>
+  none: <prefix><yellow>אין לך מקצוע עדיין. בחר עם <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>כ<white><job></white> הגעת ל<white>רמה <level></white>!</gold>
+  browse-title: <dark_green>מקצועות</dark_green>
+  info-title: <dark_green>מקצוע:</dark_green> <job>
+  progress: <gray>רמה <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> לרמה הבאה)</gray>
+  progress-max: <gray>רמה <white><level></white><gray> · <white><xp></white> XP <gray>(רמה מקסימלית)</gray>
+  select-button: <green>הצטרף למקצוע הזה
+  selected-button: <yellow>אתה במקצוע הזה
+  top-header: <prefix><green>טבלת <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>אף אחד עוד לא הרוויח XP במקצוע הזה.</yellow>
+  no-permission: <prefix><red>אי אפשר לעשות את זה.</red>
+  player-only: <prefix><red>רק שחקנים יכולים לעיין במקצועות; reload ו­cheat עובדים מהקונסולה.</red>
+  cheat-done: <prefix><green><white><player></white> עכשיו יש לו <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs נטען מחדש.</green>

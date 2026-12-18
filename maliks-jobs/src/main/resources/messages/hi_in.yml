@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>उपयोग: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red><white><job></white> नाम क कोई काम नहं। <white>/jobs browse</white> दखें।</red>
+  unknown-player: <prefix><red>खिलाड़ी <white><player></white> कभी जुड़ा नहं।</red>
+  locked: <prefix><red>आप अभी <white><job></white> में शामल नहं हो सकत।</red>
+  selected: <prefix><green>आप <white><job></white> में शामल हो। अब काम से XP मिलेगा।</green>
+  left: <prefix><yellow>आप नौकरी छोड़ कर आ गय; नया काम चुनन तक XP नहं मिलगा।</yellow>
+  none: <prefix><yellow>आपक कोई काम नहं। <white>/jobs browse</white> से चुन।</yellow>
+  level-up: <prefix><gold>आप <white><job></white> क होकर <white><level> स्तर</white> पर पहुंच!</gold>
+  browse-title: <dark_green>काम</dark_green>
+  info-title: <dark_green>काम:</dark_green> <job>
+  progress: <gray>स्तर <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> अगल तक)</gray>
+  progress-max: <gray>स्तर <white><level></white><gray> · <white><xp></white> XP <gray>(अधकतम स्तर)</gray>
+  select-button: <green>स काम में शामल हो
+  selected-button: <yellow>आप स काम में ह
+  top-header: <prefix><green><job> लड़रबोड:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>इ काम म अब तक किसीन XP नहं कमा।</yellow>
+  no-permission: <prefix><red>आप य नहं कर सकत।</red>
+  player-only: <prefix><red>काम कल सप बल खलाड़ी कर सकत ह; reload और cheat कंसोल स चलत ह।</red>
+  cheat-done: <prefix><green><white><player></white> अब क पास <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs पूनः लोड हआ।</green>

@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Használat: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Nincs <white><job></white> nevű szakma. Nézd a <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red><white><player></white> soha nem csatlakozott.</red>
+  locked: <prefix><red>Még nem csatlakozhatsz a(z) <white><job></white> szakmához.</red>
+  selected: <prefix><green>Csatlakoztál a(z) <white><job></white> szakmához. A munka mostantól XP-t ad.</green>
+  left: <prefix><yellow>Kiléptél a szakmádból; választásig nincs XP.</yellow>
+  none: <prefix><yellow>Még nincs szakmád. Válassz a <white>/jobs browse</white> paranccsal.</yellow>
+  level-up: <prefix><gold><white><job></white> szakmában elérted a <white><level>. szintet</white>!</gold>
+  browse-title: <dark_green>Szakmák</dark_green>
+  info-title: <dark_green>Szakma:</dark_green> <job>
+  progress: <gray>Szint <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> a következőig)</gray>
+  progress-max: <gray>Szint <white><level></white><gray> · <white><xp></white> XP <gray>(max szint)</gray>
+  select-button: <green>Csatlakozás a szakmához
+  selected-button: <yellow>Ebben a szakmában vagy
+  top-header: <prefix><green><job> ranglista:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Ebben a szakmában még senki nem szerzett XP-t.</yellow>
+  no-permission: <prefix><red>Ezt nem teheted meg.</red>
+  player-only: <prefix><red>Csak játékosok böngészhetik a szakmákat; a reload és a cheat konzolból működik.</red>
+  cheat-done: <prefix><green><white><player></white> mostantól <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs újratöltve.</green>

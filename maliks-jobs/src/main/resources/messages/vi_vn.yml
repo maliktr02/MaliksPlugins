@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Cách dùng: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Không có nghề <white><job></white>. Xem <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Người chơi <white><player></white> chưa từng tham gia.</red>
+  locked: <prefix><red>Bạn chưa thể tham gia <white><job></white>.</red>
+  selected: <prefix><green>Bạn đã vào nghề <white><job></white>. Làm việc giờ sẽ cho XP.</green>
+  left: <prefix><yellow>Bạn đã bỏ nghề; không nhận XP cho đến khi chọn nghề mới.</yellow>
+  none: <prefix><yellow>Bạn chưa có nghề. Chọn bằng <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Bạn đã đạt <white>cấp độ <level></white> với nghề <white><job></white>!</gold>
+  browse-title: <dark_green>Nghề nghiệp</dark_green>
+  info-title: <dark_green>Nghề:</dark_green> <job>
+  progress: <gray>Cấp <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> lên cấp)</gray>
+  progress-max: <gray>Cấp <white><level></white><gray> · <white><xp></white> XP <gray>(cấp tối đa)</gray>
+  select-button: <green>Tham gia nghề này
+  selected-button: <yellow>Bạn đang ở nghề này
+  top-header: <prefix><green>Bảng xếp hạng <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Chưa ai kiếm XP với nghề này.</yellow>
+  no-permission: <prefix><red>Bạn không thể làm vậy.</red>
+  player-only: <prefix><red>Chỉ người chơi mới xem được nghề; reload và cheat chạy từ console.</red>
+  cheat-done: <prefix><green><white><player></white> bây giờ có <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs đã tải lại.</green>

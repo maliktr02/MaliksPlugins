@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Korištenje: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Ne postoji posao pod imenom <white><job></white>. Pogledaj <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Igrač <white><player></white> nikada nije ušao.</red>
+  locked: <prefix><red>Još ne možete ući u <white><job></white>.</red>
+  selected: <prefix><green>Pridružili ste se poslu <white><job></white>. Rad sada donosi XP.</green>
+  left: <prefix><yellow>Napustili ste posao; nema XP-a dok ne odaberete novi.</yellow>
+  none: <prefix><yellow>Još nemate posao. Odaberite ga putem <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Kao <white><job></white> dosegli ste <white>razinu <level></white>!</gold>
+  browse-title: <dark_green>Poslovi</dark_green>
+  info-title: <dark_green>Posao:</dark_green> <job>
+  progress: <gray>Razina <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> do sljedeće)</gray>
+  progress-max: <gray>Razina <white><level></white><gray> · <white><xp></white> XP <gray>(maks. razina)</gray>
+  select-button: <green>Uđi u ovaj posao
+  selected-button: <yellow>U ovom ste poslu
+  top-header: <prefix><green>Ljestvica <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Nitko još nije zaradio XP u ovom poslu.</yellow>
+  no-permission: <prefix><red>To ne možete učiniti.</red>
+  player-only: <prefix><red>Samo igrači mogu pregledavati poslove; reload i cheat rade iz konzole.</red>
+  cheat-done: <prefix><green><white><player></white> sada ima <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs je ponovno učitan.</green>

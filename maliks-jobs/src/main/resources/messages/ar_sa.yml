@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>الاستخدام: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>لا توجد مهنة باسم <white><job></white>. انظر <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>اللاعب <white><player></white> لم ينضم من قبل.</red>
+  locked: <prefix><red>لا يمكنك الانضمام إلى <white><job></white> بعد.</red>
+  selected: <prefix><green>انضممت إلى <white><job></white>. العمل الآن يمنحك XP.</green>
+  left: <prefix><yellow>غادرت مهنتك؛ لا XP حتى تختار مهنة.</yellow>
+  none: <prefix><yellow>ليس لديك مهنة بعد. اختر واحدة بـ<white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>وصلت إلى <white>المستوى <level></white> كمهنة <white><job></white>!</gold>
+  browse-title: <dark_green>المهن</dark_green>
+  info-title: <dark_green>المهنة:</dark_green> <job>
+  progress: <gray>المستوى <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> للتالي)</gray>
+  progress-max: <gray>المستوى <white><level></white><gray> · <white><xp></white> XP <gray>(أقصى مستوى)</gray>
+  select-button: <green>انضم إلى هذه المهنة
+  selected-button: <yellow>أنت في هذه المهنة
+  top-header: <prefix><green>لوحة صدارة <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>لم يكسب أحد XP في هذه المهنة بعد.</yellow>
+  no-permission: <prefix><red>لا يمكنك فعل ذلك.</red>
+  player-only: <prefix><red>اللاعبون فقط يتصفحون المهن؛ reload وcheat يعملان من الوحدة.</red>
+  cheat-done: <prefix><green><white><player></white> أصبح لديه <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>تمت إعادة تحميل MaliksJobs.</green>

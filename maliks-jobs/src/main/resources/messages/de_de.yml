@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Verwendung: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Kein Beruf namens <white><job></white>. Siehe <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Ein Spieler namens <white><player></white> ist nie beigetreten.</red>
+  locked: <prefix><red>Du kannst <white><job></white> noch nicht beitreten.</red>
+  selected: <prefix><green>Du bist <white><job></white> beigetreten. Seine Arbeit bringt dir jetzt XP.</green>
+  left: <prefix><yellow>Du hast deinen Beruf verlassen; ohne Beruf gibt es kein XP.</yellow>
+  none: <prefix><yellow>Du hast noch keinen Beruf. Wähle einen mit <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Du hast in <white><job></white> <white>Stufe <level></white> erreicht!</gold>
+  browse-title: <dark_green>Berufe</dark_green>
+  info-title: <dark_green>Beruf:</dark_green> <job>
+  progress: <gray>Stufe <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> bis zur nächsten)</gray>
+  progress-max: <gray>Stufe <white><level></white><gray> · <white><xp></white> XP <gray>(max. Stufe)</gray>
+  select-button: <green>Beruf beitreten
+  selected-button: <yellow>Du bist in diesem Beruf
+  top-header: <prefix><green><job> Bestenliste:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Noch hat niemand XP in diesem Beruf verdient.</yellow>
+  no-permission: <prefix><red>Du kannst das nicht.</red>
+  player-only: <prefix><red>Nur Spieler können Berufe ansehen; reload und cheat funktionieren per Konsole.</red>
+  cheat-done: <prefix><green><white><player></white> hat jetzt <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs neu geladen.</green>

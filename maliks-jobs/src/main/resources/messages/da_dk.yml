@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Brug: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Der er ikke erhvervet <white><job></white>. Se <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Spilleren <white><player></white> har aldrig været her.</red>
+  locked: <prefix><red>Du kan ikke gå ind i <white><job></white> endnu.</red>
+  selected: <prefix><green>Du blev <white><job></white>. Arbejdet giver nu XP.</green>
+  left: <prefix><yellow>Du forlod dit erhverv; intet XP før du vælger et nyt.</yellow>
+  none: <prefix><yellow>Du har intet erhverv endnu. Vælg et med <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Som <white><job></white> nåede du <white>niveau <level></white>!</gold>
+  browse-title: <dark_green>Erhverver</dark_green>
+  info-title: <dark_green>Erhverv:</dark_green> <job>
+  progress: <gray>Niveau <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> til næste)</gray>
+  progress-max: <gray>Niveau <white><level></white><gray> · <white><xp></white> XP <gray>(maks niveau)</gray>
+  select-button: <green>Gå ind i erhvervet
+  selected-button: <yellow>Du er i dette erhverv
+  top-header: <prefix><green><job> rangliste:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Ingen har tjent XP i dette erhverv endnu.</yellow>
+  no-permission: <prefix><red>Det kan du ikke.</red>
+  player-only: <prefix><red>Kun spillere kan se erhverver; reload og cheat virker fra konsollen.</red>
+  cheat-done: <prefix><green><white><player></white> har nu <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs er genindlæst.</green>

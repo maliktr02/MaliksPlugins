@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Uso: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>No existe el trabajo <white><job></white>. Mira <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>El jugador <white><player></white> nunca ha entrado.</red>
+  locked: <prefix><red>Aún no puedes unirte a <white><job></white>.</red>
+  selected: <prefix><green>Te uniste a <white><job></white>. Su trabajo ahora te da XP.</green>
+  left: <prefix><yellow>Dejaste tu trabajo; no ganarás XP hasta que elijas uno.</yellow>
+  none: <prefix><yellow>Aún no tienes trabajo. Elige uno con <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>¡Alcanzaste el <white>nivel <level></white> como <white><job></white>!</gold>
+  browse-title: <dark_green>Trabajos</dark_green>
+  info-title: <dark_green>Trabajo:</dark_green> <job>
+  progress: <gray>Nivel <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> al siguiente)</gray>
+  progress-max: <gray>Nivel <white><level></white><gray> · <white><xp></white> XP <gray>(nivel máx.)</gray>
+  select-button: <green>Unirse a este trabajo
+  selected-button: <yellow>Ya estás en este trabajo
+  top-header: <prefix><green>Clasificación de <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Nadie ha ganado XP en este trabajo todavía.</yellow>
+  no-permission: <prefix><red>No puedes hacer eso.</red>
+  player-only: <prefix><red>Solo los jugadores pueden ver trabajos; reload y cheat funcionan desde la consola.</red>
+  cheat-done: <prefix><green><white><player></white> ahora tiene <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs recargado.</green>

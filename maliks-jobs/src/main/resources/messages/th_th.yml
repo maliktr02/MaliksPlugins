@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>การใช้งาน: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>ไมมีงานชอ <white><job></white> ดู <white>/jobs browse</white></red>
+  unknown-player: <prefix><red>ผเลน <white><player></white> ไม่เคาเขามาเลย</red>
+  locked: <prefix><red>ยงเขางาน <white><job></white> ไมได</red>
+  selected: <prefix><green>เขางาน <white><job></white> แลว ทางานแลวได XP</green>
+  left: <prefix><yellow>ออกงานแลว จะไมได XP จนกวาจะเลอกงานใหม</yellow>
+  none: <prefix><yellow>ยังไมมีงาน เลอกไดท <white>/jobs browse</white></yellow>
+  level-up: <prefix><gold>ถง <white>ระดับ <level></white> ในงาน <white><job></white>!</gold>
+  browse-title: <dark_green>งาน</dark_green>
+  info-title: <dark_green>งาน:</dark_green> <job>
+  progress: <gray>ระดับ <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> จนขึนระดับ)</gray>
+  progress-max: <gray>ระดับ <white><level></white><gray> · <white><xp></white> XP <gray>(ระดับสงสุด)</gray>
+  select-button: <green>เขางานนี้
+  selected-button: <yellow>คณอยูในงานนี้
+  top-header: <prefix><green>อันดบ <job>:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>ยังไมมีใครได XP จากงานนี้</yellow>
+  no-permission: <prefix><red>คณทาแบบนนไมได</red>
+  player-only: <prefix><red>เฉพาะผเลนเทาหนนทจะดูงานได reload และ cheat ใชไดจากคอนโซล</red>
+  cheat-done: <prefix><green><white><player></white> ตอนนม <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>โหลด MaliksJobs ใหมแลว</green>

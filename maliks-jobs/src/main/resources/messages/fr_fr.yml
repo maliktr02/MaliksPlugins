@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Utilisation : <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Pas de métier nommé <white><job></white>. Voir <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Le joueur <white><player></white> n'a jamais rejoint le serveur.</red>
+  locked: <prefix><red>Vous ne pouvez pas encore rejoindre <white><job></white>.</red>
+  selected: <prefix><green>Vous avez rejoint <white><job></white>. Son travail vous rapporte désormais de l'XP.</green>
+  left: <prefix><yellow>Vous avez quitté votre métier ; plus d'XP tant que vous n'en choisissez pas un.</yellow>
+  none: <prefix><yellow>Vous n'avez pas encore de métier. Choisissez-en un avec <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Vous avez atteint le <white>niveau <level></white> en tant que <white><job></white> !</gold>
+  browse-title: <dark_green>Métiers</dark_green>
+  info-title: <dark_green>Métier :</dark_green> <job>
+  progress: <gray>Niveau <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> pour le suivant)</gray>
+  progress-max: <gray>Niveau <white><level></white><gray> · <white><xp></white> XP <gray>(niveau max)</gray>
+  select-button: <green>Rejoindre ce métier
+  selected-button: <yellow>Vous êtes dans ce métier
+  top-header: <prefix><green>Classement <job> :</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Personne n'a encore gagné d'XP dans ce métier.</yellow>
+  no-permission: <prefix><red>Vous ne pouvez pas faire ça.</red>
+  player-only: <prefix><red>Seuls les joueurs peuvent parcourir les métiers ; reload et cheat marchent depuis la console.</red>
+  cheat-done: <prefix><green><white><player></white> a désormais <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs rechargé.</green>

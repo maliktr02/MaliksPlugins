@@ -63,7 +63,8 @@ public final class MaliksStatsPlugin extends JavaPlugin {
 
 		this.repository = new StatsRepository(api.storage());
 		this.engine = new StatsEngine(repository, LocalDate::now,
-				failure -> getLogger().log(Level.WARNING, "Stats storage failed", failure));
+				failure -> getLogger().log(Level.WARNING, "Stats storage failed", failure),
+				event -> api.events().publish(event));
 		api.services().register(StatsService.class, engine);
 
 		getServer().getPluginManager().registerEvents(new StatsListener(this), this);

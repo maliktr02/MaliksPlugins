@@ -1,0 +1,22 @@
+jobs:
+  usage: '<prefix><gray>Käyttö: <white>/jobs <browse|info <job>|select <job>|leave|top <job>|cheat|reload></white></gray>'
+  unknown: <prefix><red>Ammattia nimeltä <white><job></white> ei ole. Katso <white>/jobs browse</white>.</red>
+  unknown-player: <prefix><red>Pelaaja <white><player></white> ei ole koskaan liittynyt.</red>
+  locked: <prefix><red>Et voi vielä liittyä ammattiin <white><job></white>.</red>
+  selected: <prefix><green>Liityit ammattiin <white><job></white>. Työ tuottaa nyt XP:tä.</green>
+  left: <prefix><yellow>Poistuit ammatistasi; XP:tä ei kerry ennen uuden valintaa.</yellow>
+  none: <prefix><yellow>Sinulla ei vielä ole ammattia. Valitse <white>/jobs browse</white>.</yellow>
+  level-up: <prefix><gold>Saavutit ammatisa <white><job></white> <white>tason <level></white>!</gold>
+  browse-title: <dark_green>Ammatit</dark_green>
+  info-title: <dark_green>Ammatti:</dark_green> <job>
+  progress: <gray>Taso <white><level></white><gray> · <white><xp></white> XP <gray>(<white><needed></white> seuraavaan)</gray>
+  progress-max: <gray>Taso <white><level></white><gray> · <white><xp></white> XP <gray>(maksimitaso)</gray>
+  select-button: <green>Liity tähän ammattiin
+  selected-button: <yellow>Olet tässä ammatissa
+  top-header: <prefix><green><job> tulostaulu:</green>
+  top-entry: <prefix><gray>#<white><rank></white> <white><player></white> — <aqua><xp> XP</aqua></gray>
+  no-progress: <prefix><yellow>Kukaan ei ole vielä ansainnut XP:tä tässä ammatissa.</yellow>
+  no-permission: <prefix><red>Et voi tehdä tuota.</red>
+  player-only: <prefix><red>Vain pelaajat voivat selata ammatteja; reload ja cheat toimivat konsolista.</red>
+  cheat-done: <prefix><green><white><player></white> on nyt <white><xp></white> XP in <white><job></white>.</green>
+  reloaded: <prefix><green>MaliksJobs ladattu uudelleen.</green>
