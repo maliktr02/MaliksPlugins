@@ -133,6 +133,18 @@ granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
 | `/jobs cheat <player> <job> <xp>` | Set job XP · `maliks.jobs.admin` |
 | `/jobs reload` | Reload config and messages · `maliks.jobs.admin` |
 
+## MaliksMail ([docs](modules/mail.md))
+
+| Command | Description |
+| --- | --- |
+| `/mail send <player> <text>` | Send a message to any player, online or not |
+| `/mail money <player> <amount>` | Send money that the recipient claims on first read |
+| `/mail read [page]` | List your inbox |
+| `/mail open <id>` | Open one message and claim any money it carries |
+| `/mail delete <id>` | Delete one message |
+| `/mail clear` | Delete the whole inbox |
+| `/mail reload` | Reload config and messages · `maliks.mail.admin` |
+
 ## MaliksBridge ([docs](modules/bridge.md))
 
 | Command | Description |
