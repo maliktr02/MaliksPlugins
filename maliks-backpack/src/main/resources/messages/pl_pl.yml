@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Użycie: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Tylko gracze mogą nosić plecaki.</red>
+  no-permission: <prefix><red>Nie możesz otworzyć tego plecaka.</red>
+  unknown: <prefix><red>Nie ma plecaka o nazwie <white><name></white>.</red>
+  busy: <prefix><yellow>Najpierw zamknij otwarte okno.</yellow>
+  list-header: '<dark_green>Twoje plecaki: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> miejsc)</dark_gray>
+  save-failed: <prefix><red>Nie udało się zapisać plecaka. Zostań online i spróbuj ponownie.</red>
+  reloaded: <prefix><green>MaliksBackpack przeładowany.</green>

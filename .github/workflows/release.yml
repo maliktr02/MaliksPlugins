@@ -60,6 +60,7 @@ jobs:
           cp maliks-jobs/build/libs/MaliksJobs-*.jar dist/
           cp maliks-mail/build/libs/MaliksMail-*.jar dist/
           cp maliks-auction/build/libs/MaliksAuction-*.jar dist/
+          cp maliks-backpack/build/libs/MaliksBackpack-*.jar dist/
           cp maliks-bridge/build/libs/MaliksBridge-*.jar dist/
           cp maliks-moderation/build/libs/MaliksModeration-*.jar dist/
           cp maliks-opt/build/libs/MaliksOpt-*.jar dist/
@@ -92,6 +93,7 @@ jobs:
             dist/MaliksJobs-*.jar
             dist/MaliksMail-*.jar
             dist/MaliksAuction-*.jar
+            dist/MaliksBackpack-*.jar
             dist/MaliksBridge-*.jar
             dist/MaliksModeration-*.jar
             dist/MaliksOpt-*.jar

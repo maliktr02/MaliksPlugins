@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Användning: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Endast spelare kan bära ryggsäckar.</red>
+  no-permission: <prefix><red>Du kan inte öppna den ryggsäcken.</red>
+  unknown: <prefix><red>Det finns ingen ryggsäck som heter <white><name></white>.</red>
+  busy: <prefix><yellow>Stäng fönstret du har öppet först.</yellow>
+  list-header: '<dark_green>Dina ryggsäckar: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> platser)</dark_gray>
+  save-failed: <prefix><red>Din ryggsäck kunde inte sparas. Håll dig online och försök igen.</red>
+  reloaded: <prefix><green>MaliksBackpack omladdad.</green>

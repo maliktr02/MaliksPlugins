@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>الاستخدام: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>اللاعبون فقط يستطيعون حمل الحقائب.</red>
+  no-permission: <prefix><red>لا يمكنك فتح تلك الحقيبة.</red>
+  unknown: <prefix><red>لا توجد حقيبة باسم <white><name></white>.</red>
+  busy: <prefix><yellow>أغلق النافذة المفتوحة أولاً.</yellow>
+  list-header: '<dark_green>حقائبك: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> خانة)</dark_gray>
+  save-failed: <prefix><red>تعذر حفظ حقيبتك. ابقَ متصلًا وحاول مجددًا.</red>
+  reloaded: <prefix><green>تمت إعادة تحميل MaliksBackpack.</green>

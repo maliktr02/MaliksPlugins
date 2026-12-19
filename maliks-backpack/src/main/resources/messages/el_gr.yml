@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Χρήση: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Μόνο οι παίκτες μπορούν να κουβαλούν σακίδια.</red>
+  no-permission: <prefix><red>Δεν μπορείς να ανοίξεις αυτό το σακίδιο.</red>
+  unknown: <prefix><red>Δεν υπάρχει σακίδιο με όνομα <white><name></white>.</red>
+  busy: <prefix><yellow>Κλείσε πρώτα το ανοιχτό παράθυρο.</yellow>
+  list-header: '<dark_green>Τα σακίδια σου: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> θέσεις)</dark_gray>
+  save-failed: <prefix><red>Το σακίδιό σου δεν μπόρεσε να αποθηκευτεί. Μείνε συνδεδεμένος και δοκίμασε ξανά.</red>
+  reloaded: <prefix><green>Το MaliksBackpack επαναφορτώθηκε.</green>

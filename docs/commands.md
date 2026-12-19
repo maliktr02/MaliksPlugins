@@ -157,6 +157,16 @@ granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
 | `/ah inspect <id>` | Show seller, mode, prices, leader and status of any listing |
 | `/ah reload` | Reload config and messages · `maliks.auction.admin` |
 
+## MaliksBackpack ([docs](modules/backpack.md))
+
+| Command | Description |
+| --- | --- |
+| `/backpack` | Open the `default` backpack |
+| `/backpack list` | List the backpacks you can open |
+| `/backpack <name>` | Open one specific backpack |
+| `/backpack ender` | Open the vanilla ender chest |
+| `/backpack reload` | Reload config and messages · `maliks.backpack.admin` |
+
 ## MaliksBridge ([docs](modules/bridge.md))
 
 | Command | Description |

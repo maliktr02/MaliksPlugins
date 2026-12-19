@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Использование: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Только игроки могут носить рюкзаки.</red>
+  no-permission: <prefix><red>Ты не можешь открыть этот рюкзак.</red>
+  unknown: <prefix><red>Нет рюкзака с названием <white><name></white>.</red>
+  busy: <prefix><yellow>Сначала закрой открытое окно.</yellow>
+  list-header: '<dark_green>Твои рюкзаки: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> слотов)</dark_gray>
+  save-failed: <prefix><red>Рюкзак не удалось сохранить. Оставайся в сети и попробуй снова.</red>
+  reloaded: <prefix><green>MaliksBackpack перезагружен.</green>

@@ -60,9 +60,10 @@ it touches chat and moderation at the same time.
 | MaliksAFK | planned (1.3.0 wave) | Idle detection, anons through Chat formats, pauses the Stats playtime clock |
 | MaliksMail | planned (1.3.0 wave) | Offline messages and money attachments, once-claimable through the Core ledger |
 | MaliksAuction | planned (1.3.0 wave) | Player-to-player market with escrowed Vault money, items stored in the database |
+| MaliksBackpack | planned (1.4.0) | Database-backed storage chests with free item movement through Core's `VirtualInventoryService` |
 | MaliksPack | planned 2.0.0 | Custom items through item model definitions and resource pack handling |
 | MaliksAuth | undecided | Separate security surface; see below |
-| MaliksBoosters / Broadcast / Backpack | undecided | 1.4.0 candidates after the 1.3.0 wave settles |
+| MaliksBoosters / Broadcast | undecided | 1.4.0 candidates after the 1.3.0 wave settles |
 
 ## Decisions
 

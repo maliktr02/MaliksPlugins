@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Penggunaan: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Hanya pemain yang bisa membawa ransel.</red>
+  no-permission: <prefix><red>Kamu tidak bisa membuka ransel itu.</red>
+  unknown: <prefix><red>Tidak ada ransel bernama <white><name></white>.</red>
+  busy: <prefix><yellow>Tutup dulu jendela yang sedang terbuka.</yellow>
+  list-header: '<dark_green>Ranselmu: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> slot)</dark_gray>
+  save-failed: <prefix><red>Ranselmu gagal disimpan. Tetap online dan coba lagi.</red>
+  reloaded: <prefix><green>MaliksBackpack dimuat ulang.</green>

@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>שימוש: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>רק שחקנים יכולים לשאת תיקים.</red>
+  no-permission: <prefix><red>אי אפשר לפתוח את התיק הזה.</red>
+  unknown: <prefix><red>אין תיק בשם <white><name></white>.</red>
+  busy: <prefix><yellow>סגור קודם את החלון הפתוח.</yellow>
+  list-header: '<dark_green>התיקים שלך: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> משחצים)</dark_gray>
+  save-failed: <prefix><red>אי אפשר לשמור את התיק שלך. הישאר מחובר ונסה שוב.</red>
+  reloaded: <prefix><green>MaliksBackpack נטען מחדש.</green>

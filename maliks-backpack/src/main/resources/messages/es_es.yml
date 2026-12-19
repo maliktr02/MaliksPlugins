@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Uso: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Solo los jugadores pueden llevar mochilas.</red>
+  no-permission: <prefix><red>No puedes abrir esa mochila.</red>
+  unknown: <prefix><red>No hay ninguna mochila llamada <white><name></white>.</red>
+  busy: <prefix><yellow>Cierra primero la ventana que tienes abierta.</yellow>
+  list-header: '<dark_green>Tus mochilas: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> espacios)</dark_gray>
+  save-failed: <prefix><red>Tu mochila no se pudo guardar. Mantente conectado e inténtalo otra vez.</red>
+  reloaded: <prefix><green>MaliksBackpack recargado.</green>

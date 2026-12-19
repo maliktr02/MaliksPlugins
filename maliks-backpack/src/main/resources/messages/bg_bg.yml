@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Употреба: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Само играчите могат да носят раници.</red>
+  no-permission: <prefix><red>Не можеш да отвориш тази раница.</red>
+  unknown: <prefix><red>Няма раница на име <white><name></white>.</red>
+  busy: <prefix><yellow>Първо затвори отворения прозорец.</yellow>
+  list-header: '<dark_green>Твоите раници: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> слота)</dark_gray>
+  save-failed: <prefix><red>Раницата ти не можа да бъде запазена. Остани на линия и опитай отново.</red>
+  reloaded: <prefix><green>MaliksBackpack презареден.</green>

@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Käyttö: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Vain pelaajat voivat kantaa reppuja.</red>
+  no-permission: <prefix><red>Et voi avata tuota reppua.</red>
+  unknown: <prefix><red>Reppua nimeltä <white><name></white> ei ole.</red>
+  busy: <prefix><yellow>Sulje ensin avoinna oleva ikkuna.</yellow>
+  list-header: '<dark_green>Reppusi: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> paikkaa)</dark_gray>
+  save-failed: <prefix><red>Reppua ei voitu tallentaa. Pysy paikalla ja yritä uudelleen.</red>
+  reloaded: <prefix><green>MaliksBackpack ladattu uudelleen.</green>

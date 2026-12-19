@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Використання: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Лише гравці можуть носити рюкзаки.</red>
+  no-permission: <prefix><red>Ти не можеш відкрити цей рюкзак.</red>
+  unknown: <prefix><red>Немає рюкзака на ім'я <white><name></white>.</red>
+  busy: <prefix><yellow>Спершу зачини відкрите вікно.</yellow>
+  list-header: '<dark_green>Твої рюкзаки: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> слотів)</dark_gray>
+  save-failed: <prefix><red>Рюкзак не вдалося зберегти. Залишайся онлайн і спробуй ще.</red>
+  reloaded: <prefix><green>MaliksBackpack перезавантажено.</green>

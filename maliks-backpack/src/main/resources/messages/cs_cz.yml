@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Použití: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Batohy mohou nosit pouze hráči.</red>
+  no-permission: <prefix><red>Tento batoh nemůžeš otevřít.</red>
+  unknown: <prefix><red>Neexistuje batoh jménem <white><name></white>.</red>
+  busy: <prefix><yellow>Nejprve zavři otevřené okno.</yellow>
+  list-header: '<dark_green>Tvoje batohy: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> míst)</dark_gray>
+  save-failed: <prefix><red>Tvůj batoh se nepodařilo uložit. Zůstaň online a zkus to znovu.</red>
+  reloaded: <prefix><green>MaliksBackpack znovu načten.</green>

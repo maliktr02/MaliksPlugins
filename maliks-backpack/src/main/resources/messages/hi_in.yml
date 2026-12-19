@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>उपयोग: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>केवल खिलाड़ी बैग रख सकते हैं।</red>
+  no-permission: <prefix><red>तुम वह बैग नहीं खोल सकते।</red>
+  unknown: <prefix><red><white><name></white> नाम का कोई बैग नहीं है।</red>
+  busy: <prefix><yellow>पहलै ख़ुला वींडो बंद करतै हैं।</yellow>
+  list-header: '<dark_green>तुम्हारे बैग: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> स्लॉट)</dark_gray>
+  save-failed: <prefix><red>तुम्हारा बैग सहेजा नहीं जा सका। ऑनलाइन रहो और फिर कोशिश करो।</red>
+  reloaded: <prefix><green>MaliksBackpack फिर लोड हुआ।</green>

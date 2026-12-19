@@ -68,6 +68,8 @@ never duplicated.
 | `/ah sell <price> [bin\|10m\|2h\|3d]` | List the held item |
 | `/ah collect` | Take out purchases, cancellations and unsold items |
 | `/ah cancel <id>` | Cancel your own listing |
+| `/ah remove <id>` | Admin take-down of any active listing |
+| `/ah inspect <id>` | Seller, mode, prices, leader and status |
 | `/ah reload` | Reload config and messages (admin) |
 
 ## Permissions
@@ -75,7 +77,7 @@ never duplicated.
 | Node | Default | Description |
 | --- | --- | --- |
 | `maliks.auction.use` | true | Browse, list, buy, bid and collect |
-| `maliks.auction.admin` | op | Reload |
+| `maliks.auction.admin` | op | Reload, remove and inspect |
 
 ## Configuration
 

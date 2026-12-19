@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Utilisation : <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Seuls les joueurs peuvent porter des sacs.</red>
+  no-permission: <prefix><red>Tu ne peux pas ouvrir ce sac.</red>
+  unknown: <prefix><red>Il n'y a pas de sac appelé <white><name></white>.</red>
+  busy: <prefix><yellow>Ferme d'abord la fenêtre ouverte.</yellow>
+  list-header: '<dark_green>Tes sacs : <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> emplacements)</dark_gray>
+  save-failed: <prefix><red>Ton sac n'a pas pu être sauvegardé. Reste connecté et réessaie.</red>
+  reloaded: <prefix><green>MaliksBackpack rechargé.</green>

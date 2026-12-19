@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Utilizare: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Doar jucătorii pot purta rucsacuri.</red>
+  no-permission: <prefix><red>Nu poți deschide acel rucsac.</red>
+  unknown: <prefix><red>Nu există niciun rucsac numit <white><name></white>.</red>
+  busy: <prefix><yellow>Închide mai întâi fereastra deschisă.</yellow>
+  list-header: '<dark_green>Rucsacurile tale: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> spații)</dark_gray>
+  save-failed: <prefix><red>Rucsacul tău nu a putut fi salvat. Rămâi online și încearcă din nou.</red>
+  reloaded: <prefix><green>MaliksBackpack reîncărcat.</green>

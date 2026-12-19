@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>사용법: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>플레이어만 배낭을 가질 수 있습니다.</red>
+  no-permission: <prefix><red>그 배낭을 열 수 없습니다.</red>
+  unknown: <prefix><red><white><name></white>이라는 배낭이 없습니다.</red>
+  busy: <prefix><yellow>먼저 열려 있는 창을 닫으세요.</yellow>
+  list-header: '<dark_green>배낭 목록: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots>칸)</dark_gray>
+  save-failed: <prefix><red>배낭을 저장하지 못했습니다. 접속 상태를 유지하고 다시 시도하세요.</red>
+  reloaded: <prefix><green>MaliksBackpack을 다시 불러왔습니다.</green>

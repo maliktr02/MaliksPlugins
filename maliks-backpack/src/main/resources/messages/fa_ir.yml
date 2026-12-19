@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>استفاده: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>فقط بازیکنان می‌توانند کوله بردارند.</red>
+  no-permission: <prefix><red>نمی‌توانی آن کوله را باز کنی.</red>
+  unknown: <prefix><red>کوله‌ای به نام <white><name></white> وجود ندارد.</red>
+  busy: <prefix><yellow>اول پنجره‌ی باز را ببند.</yellow>
+  list-header: '<dark_green>کوله‌های تو: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> خانه)</dark_gray>
+  save-failed: <prefix><red>کوله‌ات ذخیره نشد. آنلاین بمان و دوباره تلاش کن.</red>
+  reloaded: <prefix><green>MaliksBackpack بارگذاری مجدد شد.</green>

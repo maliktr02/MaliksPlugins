@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Kullanım: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Sırt çantası yalnızca oyuncular tarafından kullanılabilir.</red>
+  no-permission: <prefix><red>O çantayı açamazsın.</red>
+  unknown: <prefix><red><white><name></white> adında bir çanta yok.</red>
+  busy: <prefix><yellow>Önce açık pencereyi kapat.</yellow>
+  list-header: '<dark_green>Çantaların: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> slot)</dark_gray>
+  save-failed: <prefix><red>Çantan kaydedilemedi. Çevrimiçi kal ve tekrar dene.</red>
+  reloaded: <prefix><green>MaliksBackpack yeniden yüklendi.</green>

@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>使い方: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>バックパックを使えるのはプレイヤーのみです。</red>
+  no-permission: <prefix><red>そのバックパックは開けません。</red>
+  unknown: <prefix><red><white><name></white> というバックパックはありません。</red>
+  busy: <prefix><yellow>まず開いているウィンドウを閉じてください。</yellow>
+  list-header: '<dark_green>バックパック一覧: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots>スロット)</dark_gray>
+  save-failed: <prefix><red>バックパックを保存できませんでした。オンラインのまま再試行してください。</red>
+  reloaded: <prefix><green>MaliksBackpack を再読み込みしました。</green>

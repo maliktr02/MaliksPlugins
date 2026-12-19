@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Gebruik: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Alleen spelers kunnen rugzakken dragen.</red>
+  no-permission: <prefix><red>Je kunt die rugzak niet openen.</red>
+  unknown: <prefix><red>Er is geen rugzak genaamd <white><name></white>.</red>
+  busy: <prefix><yellow>Sluit eerst het geopende venster.</yellow>
+  list-header: '<dark_green>Jouw rugzakken: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> plekken)</dark_gray>
+  save-failed: <prefix><red>Je rugzak kon niet worden opgeslagen. Blijf online en probeer opnieuw.</red>
+  reloaded: <prefix><green>MaliksBackpack herladen.</green>

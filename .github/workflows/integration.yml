@@ -21,6 +21,7 @@ on:
       - 'maliks-jobs/**'
       - 'maliks-mail/**'
       - 'maliks-auction/**'
+      - 'maliks-backpack/**'
       - 'maliks-bridge/**'
       - 'maliks-moderation/**'
       - 'maliks-opt/**'
@@ -104,11 +105,12 @@ jobs:
           jobs_jar=$(find maliks-jobs/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           mail_jar=$(find maliks-mail/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           auction_jar=$(find maliks-auction/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
+          backpack_jar=$(find maliks-backpack/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           bridge_jar=$(find maliks-bridge/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           moderation_jar=$(find maliks-moderation/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           opt_jar=$(find maliks-opt/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
           ac_jar=$(find maliks-ac/build/libs -maxdepth 1 -name '*.jar' ! -name '*-plain.jar' ! -name '*-sources.jar' | head -n 1)
-          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$perms_jar" && test -n "$teleport_jar" && test -n "$kits_jar" && test -n "$audit_jar" && test -n "$tab_jar" && test -n "$shop_jar" && test -n "$npc_jar" && test -n "$stats_jar" && test -n "$chat_jar" && test -n "$scoreboard_jar" && test -n "$afk_jar" && test -n "$jobs_jar" && test -n "$mail_jar" && test -n "$auction_jar" && test -n "$bridge_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
+          test -n "$core_jar" && test -n "$eco_jar" && test -n "$rewards_jar" && test -n "$perms_jar" && test -n "$teleport_jar" && test -n "$kits_jar" && test -n "$audit_jar" && test -n "$tab_jar" && test -n "$shop_jar" && test -n "$npc_jar" && test -n "$stats_jar" && test -n "$chat_jar" && test -n "$scoreboard_jar" && test -n "$afk_jar" && test -n "$jobs_jar" && test -n "$mail_jar" && test -n "$auction_jar" && test -n "$backpack_jar" && test -n "$bridge_jar" && test -n "$moderation_jar" && test -n "$opt_jar" && test -n "$ac_jar"
           cp "$core_jar" smoke/plugins/MaliksCore.jar
           cp "$eco_jar" smoke/plugins/MaliksEco.jar
           cp "$rewards_jar" smoke/plugins/MaliksRewards.jar
@@ -126,6 +128,7 @@ jobs:
           cp "$jobs_jar" smoke/plugins/MaliksJobs.jar
           cp "$mail_jar" smoke/plugins/MaliksMail.jar
           cp "$auction_jar" smoke/plugins/MaliksAuction.jar
+          cp "$backpack_jar" smoke/plugins/MaliksBackpack.jar
           cp "$bridge_jar" smoke/plugins/MaliksBridge.jar
           cp "$moderation_jar" smoke/plugins/MaliksModeration.jar
           cp "$opt_jar" smoke/plugins/MaliksOpt.jar
@@ -193,6 +196,7 @@ jobs:
           docker exec "$CONTAINER" rcon-cli jobs | tee out-jobs.txt
           docker exec "$CONTAINER" rcon-cli mail | tee out-mail.txt
           docker exec "$CONTAINER" rcon-cli ah | tee out-ah.txt
+          docker exec "$CONTAINER" rcon-cli backpack reload | tee out-backpack.txt
           docker exec "$CONTAINER" rcon-cli bridge | tee out-bridge.txt
           docker exec "$CONTAINER" rcon-cli mod | tee out-mod.txt
           docker exec "$CONTAINER" rcon-cli opt | tee out-opt.txt
@@ -216,6 +220,7 @@ jobs:
           grep -q 'MaliksJobs' out-modules.txt
           grep -q 'MaliksMail' out-modules.txt
           grep -q 'MaliksAuction' out-modules.txt
+          grep -q 'MaliksBackpack' out-modules.txt
           grep -q 'MaliksBridge' out-modules.txt
           grep -q 'MaliksModeration' out-modules.txt
           grep -q 'MaliksOpt' out-modules.txt
@@ -241,6 +246,7 @@ jobs:
           grep -qi '/jobs <browse' out-jobs.txt
           grep -qi '/mail <send' out-mail.txt
           grep -qi '/ah <browse' out-ah.txt
+          grep -qi 'MaliksBackpack reloaded' out-backpack.txt
           grep -qi '/bridge status' out-bridge.txt
           grep -qi 'Usage' out-mod.txt
           grep -qi 'Usage' out-opt.txt
@@ -267,6 +273,7 @@ jobs:
           grep -q 'MaliksJobs .*enabled' server.log
           grep -q 'MaliksMail .*enabled' server.log
           grep -q 'MaliksAuction .*enabled' server.log
+          grep -q 'MaliksBackpack .*enabled' server.log
           grep -q 'MaliksBridge .*enabled' server.log
           grep -q 'MaliksModeration .*enabled' server.log
           grep -q 'MaliksOpt .*enabled' server.log

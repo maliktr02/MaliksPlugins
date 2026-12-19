@@ -1,0 +1,10 @@
+bp:
+  usage: <prefix><gray>用法： <white>/backpack <list|ender|<name>|reload></white></gray>
+  player-only: <prefix><red>只有玩家可以携带背包。</red>
+  no-permission: <prefix><red>你无法打开该背包。</red>
+  unknown: <prefix><red>不存在名为 <white><name></white> 的背包。</red>
+  busy: <prefix><yellow>请先关闭当前打开的窗口。</yellow>
+  list-header: <dark_green>你的背包：<white>/backpack <name></white></dark_green>
+  list-entry: <gray>- <white><name></white> <dark_gray>（<slots> 格）</dark_gray>
+  save-failed: <prefix><red>背包保存失败。请保持在线并重试。</red>
+  reloaded: <prefix><green>MaliksBackpack 已重载。</green>

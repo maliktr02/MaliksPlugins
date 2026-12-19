@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Benutzung: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Nur Spieler können Rucksäcke tragen.</red>
+  no-permission: <prefix><red>Du kannst diesen Rucksack nicht öffnen.</red>
+  unknown: <prefix><red>Ein Rucksack namens <white><name></white> existiert nicht.</red>
+  busy: <prefix><yellow>Schließe zuerst das offene Fenster.</yellow>
+  list-header: '<dark_green>Deine Rucksäcke: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> Plätze)</dark_gray>
+  save-failed: <prefix><red>Dein Rucksack konnte nicht gespeichert werden. Bleib online und versuch es erneut.</red>
+  reloaded: <prefix><green>MaliksBackpack neu geladen.</green>

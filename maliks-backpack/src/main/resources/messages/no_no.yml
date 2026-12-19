@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Bruk: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Bare spillere kan bære sekker.</red>
+  no-permission: <prefix><red>Du kan ikke åpne den sekken.</red>
+  unknown: <prefix><red>Det finnes ingen sekk som heter <white><name></white>.</red>
+  busy: <prefix><yellow>Lukk vinduet du har åpent først.</yellow>
+  list-header: '<dark_green>Sekkene dine: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> plasser)</dark_gray>
+  save-failed: <prefix><red>Sekken din kunne ikke lagres. Hold deg pålogget og prøv igjen.</red>
+  reloaded: <prefix><green>MaliksBackpack lastet inn igjen.</green>

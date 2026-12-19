@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>การใช้: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>เฉพาะผู้เล่นเท่านั้นที่พกกระเป๋าได้</red>
+  no-permission: <prefix><red>คณเปิดกระเป๋าชนั้ นไม่ได้</red>
+  unknown: <prefix><red>ไม่มีกระเป๋าชื่ <white><name></white></red>
+  busy: <prefix><yellow>ปดหน้างต่างทีเปิดอยู่ก่อน</yellow>
+  list-header: '<dark_green>กระเป๋าของคณ: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> ชอง)</dark_gray>
+  save-failed: <prefix><red>บบัรกกระเป๋าของคณไม่ได อยูออนไลนแลวลองอีกครัง</red>
+  reloaded: <prefix><green>MaliksBackpack โหลดใหมแลว</green>

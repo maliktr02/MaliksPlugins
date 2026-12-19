@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Usage: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: '<prefix><red>Only players can carry backpacks.</red>'
+  no-permission: '<prefix><red>You cannot open that backpack.</red>'
+  unknown: '<prefix><red>There is no backpack called <white><name></white>.</red>'
+  busy: '<prefix><yellow>Close the window you have open first.</yellow>'
+  list-header: '<dark_green>Your backpacks: <white>/backpack <name></white></dark_green>'
+  list-entry: '<gray>- <white><name></white> <dark_gray>(<slots> slots)</dark_gray>'
+  save-failed: '<prefix><red>Your backpack could not be saved. Stay online and try again.</red>'
+  reloaded: '<prefix><green>MaliksBackpack reloaded.</green>'

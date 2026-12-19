@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Korištenje: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Samo igrači mogu nositi ruksake.</red>
+  no-permission: <prefix><red>Ne možeš otvoriti taj ruksak.</red>
+  unknown: <prefix><red>Ne postoji ruksak pod imenom <white><name></white>.</red>
+  busy: <prefix><yellow>Prvo zatvori otvoreni prozor.</yellow>
+  list-header: '<dark_green>Tvoji ruksaci: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> mjesta)</dark_gray>
+  save-failed: <prefix><red>Tvoj ruksak nije bilo moguće spremiti. Ostani na mreži i pokušaj ponovno.</red>
+  reloaded: <prefix><green>MaliksBackpack ponovno učitan.</green>

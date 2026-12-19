@@ -1,0 +1,27 @@
+# MaliksBackpack
+#
+# Every backpack is a virtual chest (free item movement, ender-chest style)
+# whose contents live in the database, so they survive deaths, worlds and
+# restarts. Ids are lowercase and must be safe for the database; the entry
+# named "default" is the backpack every player gets with a plain /backpack.
+#
+# Per backpack:
+#   display    MiniMessage window title.
+#   rows       1-6 chest rows (9 slots each). If stored items reach beyond a
+#              shrunken window, the window opens large enough to show them all.
+#   permission optional; when set the player needs it on top of
+#              maliks.backpack.use.
+#
+# Note: items only live in the database while the window is closed. Opening a
+# second backpack closes (and saves) the current one, and closing the window
+# or logging out always triggers a save. On multi-server setups the last
+# closing server wins for the same backpack.
+
+backpacks:
+  default:
+    display: "<dark_green>Backpack</dark_green>"
+    rows: 6
+  gold:
+    display: "<gold>Golden Backpack</gold>"
+    rows: 4
+    permission: maliks.backpack.gold

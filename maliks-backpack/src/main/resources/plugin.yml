@@ -1,0 +1,24 @@
+name: MaliksBackpack
+version: '@version@'
+main: dev.maliks.backpack.MaliksBackpackPlugin
+api-version: '1.21'
+description: Config-sized storage backpacks on top of the database for the MaliksPlugins suite.
+authors: [maliks]
+website: https://github.com/maliktr02/MaliksPlugins
+depend: [MaliksCore]
+folia-supported: true
+
+commands:
+  backpack:
+    description: Open your storage backpacks or the vanilla ender chest.
+    usage: /backpack <list|ender|<name>|reload>
+    aliases: [bp, bag]
+    permission: maliks.backpack.use
+
+permissions:
+  maliks.backpack.use:
+    description: Open the backpacks the player has access to.
+    default: true
+  maliks.backpack.admin:
+    description: Reload MaliksBackpack.
+    default: op

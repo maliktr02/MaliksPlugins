@@ -67,6 +67,7 @@ nav:
       - MaliksJobs: modules/jobs.md
       - MaliksMail: modules/mail.md
       - MaliksAuction: modules/auction.md
+      - MaliksBackpack: modules/backpack.md
       - MaliksBridge: modules/bridge.md
       - MaliksModeration: modules/moderation.md
       - MaliksOpt: modules/opt.md
@@ -90,6 +91,7 @@ nav:
       - maliks-jobs.md: modrinth/maliks-jobs.md
       - maliks-mail.md: modrinth/maliks-mail.md
       - maliks-auction.md: modrinth/maliks-auction.md
+      - maliks-backpack.md: modrinth/maliks-backpack.md
       - maliks-bridge.md: modrinth/maliks-bridge.md
       - maliks-moderation.md: modrinth/maliks-moderation.md
       - maliks-opt.md: modrinth/maliks-opt.md

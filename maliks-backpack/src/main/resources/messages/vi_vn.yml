@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Cách dùng: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Chỉ người chơi mới mang được ba lô.</red>
+  no-permission: <prefix><red>Bạn không thể mở ba lô đó.</red>
+  unknown: <prefix><red>Không có ba lô nào tên <white><name></white>.</red>
+  busy: <prefix><yellow>Hãy đóng cửa sổ đang mở trước.</yellow>
+  list-header: '<dark_green>Ba lô của bạn: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> ô)</dark_gray>
+  save-failed: <prefix><red>Không lưu được ba lô của bạn. Hãy ở lại trực tuyến và thử lại.</red>
+  reloaded: <prefix><green>MaliksBackpack đã tải lại.</green>

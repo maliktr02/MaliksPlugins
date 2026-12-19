@@ -1,0 +1,10 @@
+bp:
+  usage: '<prefix><gray>Használat: <white>/backpack <list|ender|<name>|reload></white></gray>'
+  player-only: <prefix><red>Csak játékosok hordhatnak hátizsákot.</red>
+  no-permission: <prefix><red>Nem nyithatod ki ezt a hátizsákot.</red>
+  unknown: <prefix><red>Nincs <white><name></white> nevű hátizsák.</red>
+  busy: <prefix><yellow>Először csukd be a nyitott ablakot.</yellow>
+  list-header: '<dark_green>Hátizsákjaid: <white>/backpack <name></white></dark_green>'
+  list-entry: <gray>- <white><name></white> <dark_gray>(<slots> hely)</dark_gray>
+  save-failed: <prefix><red>A hátizsákod nem sikerült menteni. Maradj online és próbáld újra.</red>
+  reloaded: <prefix><green>MaliksBackpack újratöltve.</green>
