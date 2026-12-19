@@ -4,6 +4,7 @@ import com.zaxxer.hikari.HikariDataSource;
 import dev.maliks.api.MaliksAPI;
 import dev.maliks.api.Migration;
 import dev.maliks.api.claim.ClaimService;
+import dev.maliks.api.inventory.VirtualInventoryService;
 import dev.maliks.api.menu.MenuService;
 import dev.maliks.core.command.CoreCommand;
 import dev.maliks.core.common.claim.JdbcClaimService;
@@ -12,6 +13,7 @@ import dev.maliks.core.common.storage.DatabaseFactory;
 import dev.maliks.core.common.storage.DatabaseSettings;
 import dev.maliks.core.common.storage.JdbcStorage;
 import dev.maliks.core.config.CoreSettings;
+import dev.maliks.core.inventory.PaperVirtualInventoryService;
 import dev.maliks.core.menu.PaperMenuService;
 import dev.maliks.core.message.MessageService;
 import dev.maliks.core.scheduler.PaperScheduler;
@@ -47,6 +49,7 @@ public final class MaliksCorePlugin extends JavaPlugin {
 	private ServiceRegistryImpl services;
 	private MessageService messages;
 	private PaperMenuService menuService;
+	private PaperVirtualInventoryService virtualInventories;
 	private ClaimService claimService;
 	private CoreApi api;
 
@@ -94,9 +97,12 @@ public final class MaliksCorePlugin extends JavaPlugin {
 		}
 		this.claimService = new JdbcClaimService(storage);
 		this.menuService = new PaperMenuService(this, scheduler);
+		this.virtualInventories = new PaperVirtualInventoryService(scheduler);
 		services.register(ClaimService.class, claimService);
 		services.register(MenuService.class, menuService);
+		services.register(VirtualInventoryService.class, virtualInventories);
 		getServer().getPluginManager().registerEvents(menuService, this);
+		getServer().getPluginManager().registerEvents(virtualInventories, this);
 
 		this.api = new CoreApi(getPluginMeta().getVersion(), services, events, scheduler, messages, storage);
 
@@ -116,9 +122,13 @@ public final class MaliksCorePlugin extends JavaPlugin {
 	@Override
 	public void onDisable() {
 		getServer().getServicesManager().unregisterAll(this);
+		if (virtualInventories != null) {
+			virtualInventories.shutdown();
+		}
 		if (services != null) {
 			services.unregister(ClaimService.class);
 			services.unregister(MenuService.class);
+			services.unregister(VirtualInventoryService.class);
 		}
 		if (storage != null) {
 			storage.close();

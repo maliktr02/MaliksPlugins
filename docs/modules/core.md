@@ -213,12 +213,13 @@ matter.
 
 ### Shared services
 
-MaliksCore registers three reusable services that optional modules consume through the registry:
+MaliksCore registers four reusable services that optional modules consume through the registry:
 
 | Service | Contract | Purpose |
 | --- | --- | --- |
 | Claims | `dev.maliks.api.claim.ClaimService` | Idempotent claim ledger keyed by `(player, reward key, period key)`. `claim` inserts a row once and reports `CLAIMED` or `ALREADY_CLAIMED`; `isClaimed`, `history`, `revoke` and `revokeAll` support menus, audits and resets. |
 | Menus | `dev.maliks.api.menu.MenuService` | Chest menus built with a fluent `Menu` builder (items, filler, click actions), with drag/click protection, per-player back history and quit cleanup. |
+| Virtual inventories | `dev.maliks.api.inventory.VirtualInventoryService` | Free-movement windows (like an ender chest) between 9 and 54 slots; the contents snapshot returns to the caller exactly once on close, logout or shutdown, so items can never be lost in a forgotten window. |
 | Objectives | `dev.maliks.api.objective.ObjectiveTracker` | Period-scoped progress counters. The first module to register an implementation owns it; MaliksRewards ships a JDBC fallback used when no other module (such as a future MaliksStats) provides one. |
 
 The claim ledger lives in the `core_claims` table, created by the `core` migration

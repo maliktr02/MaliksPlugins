@@ -37,6 +37,14 @@ notes which module changed.
 - **MaliksMail** — database-backed offline messaging with money attachments: `/mail send` reaches any player who has ever joined, `/mail money` withdraws through Vault immediately and rides the message row in cents, and the recipient's first read flips an atomic claimed flag before the deposit so a double read or a crash pays at most once (a failed deposit unclaims for a retry). Paged inbox, unread notice shortly after join, `/mail open|delete|clear` with ownership-scoped deletes, and all 31 locales ship. Item attachments are deliberately out of scope for the first release.
 - **MaliksAuction** — a player-to-player market where items live inside listing rows (YAML blobs, never dropped entities) and money moves through Vault in escrow: purchases and bids withdraw immediately, outbid players are refunded in the same operation, and every ownership change is an atomic compare-and-set so a race or a crash can leave money claimable but never duplicated. Buy-now and timed auctions (`30m`/`2h`/`3d`), a configurable bid step and seller tax, per-player listing limits, an async expiry sweeper, and chest menus that show the real listed items. `/ah browse|sell <price> [bin|duration]|collect|cancel <id>|remove <id>|inspect <id>|reload`; collected items only leave the database when they fit the inventory, admins can take down any listing (bidder refunded, seller collects) and inspect any listing from chat or console, and all 31 locales ship.
 
+**Core API**
+
+- The Core API gains the additive `dev.maliks.api.inventory.VirtualInventoryService` contract: a
+  virtual inventory (9–54 slots) where vanilla item movement is allowed and the final contents are
+  handed back to the caller exactly once — on window close, logout or server shutdown — so
+  consumers can persist a real storage-backed container without touching an anvil-sized hack.
+  The window never exists as a world entity, so hoppers, mobs and explosions cannot reach it.
+
 **Documentation**
 
 - `docs/commands.md` collects every suite command on one page; `docs/development.md` collects the

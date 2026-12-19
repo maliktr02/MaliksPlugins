@@ -39,12 +39,14 @@ Core's service registry.
   cannot stop the others.
 - **Paper + Folia scheduler** — one abstraction that uses Paper's main thread and Folia's region
   schedulers.
-- **Service registry** — modules share `ClaimService`, `MenuService`, `ObjectiveTracker`,
-  `PermsService` and module APIs at runtime.
+- **Service registry** — modules share `ClaimService`, `MenuService`, `VirtualInventoryService`,
+  `ObjectiveTracker`, `PermsService` and module APIs at runtime.
 - **Claim ledger** — an idempotent `(player, reward key, period key)` ledger used by MaliksRewards
   and MaliksKits so a reward can never be paid twice.
 - **Chest menu service** — shared menu builder and click dispatcher used by reward, permission,
   teleport and kit menus.
+- **Virtual inventory service** — ender-chest-style windows with free item movement whose contents
+  are returned exactly once on close, logout or shutdown, ready for storage-backed backpacks.
 - **Diagnostics** — `/maliks doctor` reports server, Java, Folia, storage health, TPS, memory and
   loaded modules in one command.
 
