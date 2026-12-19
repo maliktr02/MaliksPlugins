@@ -46,10 +46,15 @@ async scheduler.
 | `/ah sell <price> [bin\|10m\|2h\|3d]` | List the held item; no duration = buy-now |
 | `/ah collect` | Take out purchased, cancelled and unsold items |
 | `/ah cancel <id>` | Cancel your own listing; escrowed bids are refunded |
+| `/ah remove <id>` | Admin take-down of any active listing (`maliks.auction.admin`) |
+| `/ah inspect <id>` | Seller, mode, prices, leader and status of any listing |
 | `/ah reload` | Reload config and messages (`maliks.auction.admin`) |
 
 Clicking a listing opens a confirm menu with exactly one action for the
-viewer: buy now, place the next bid, or cancel your own. Collectable items are
+viewer: buy now, place the next bid, or cancel your own; admins viewing
+someone else's active listing also get a remove button. A removal refunds
+the escrowed bidder immediately and moves the item into the seller's
+collect queue. Collectable items are
 announced a couple of seconds after join (`notify-on-join`).
 
 `/auction` and `/market` are aliases.
@@ -59,7 +64,7 @@ announced a couple of seconds after join (`notify-on-join`).
 | Node | Default | Description |
 | --- | --- | --- |
 | `maliks.auction.use` | true | Browse, list, buy, bid and collect |
-| `maliks.auction.admin` | op | `/ah reload` |
+| `maliks.auction.admin` | op | `/ah reload`, `/ah remove`, and the admin remove button |
 
 ## Configuration
 

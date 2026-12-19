@@ -109,6 +109,15 @@ class AuctionRepositoryTest {
 	}
 
 	@Test
+	void adminRemoveHitsActiveListingsOnly() {
+		long id = repository.insert(ALICE, "blob", AuctionRepository.MODE_BIN, 5_000, null).join();
+
+		assertThat(repository.adminRemove(id).join()).isEqualTo(1);
+		assertThat(repository.adminRemove(id).join()).isZero();
+		assertThat(repository.pendingFor(ALICE).join()).extracting(Row::id).containsExactly(id);
+	}
+
+	@Test
 	void cancelAndPendingAndClose() {
 		long id = repository.insert(ALICE, "blob", AuctionRepository.MODE_BIN, 5_000, null).join();
 

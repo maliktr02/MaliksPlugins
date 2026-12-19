@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>प्रयोग: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>प्रयोग: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>केवल खिलारी नीलामी घर प्रयोग कर सकतें हैं।</red>
   no-permission: <prefix><red>तुम यह नहीं कर सकतें।</red>
   no-item: <prefix><red>बेचने वारी वसतु मुखय हथेली में पकड़ो।</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>तुमने <white><item></white> पर <white><money></white> बोली लगाई।</green>
   not-enough-money: <prefix><red>तुम्हारें पास उसके केलिए <white><money></white> नहीं है।</red>
   outbid: <prefix><yellow>किसीने <white><item></white> पर तुम्हारी बोली बढ़ा दी; <white><money></white> वापस मिली।</yellow>
+  refunded: <prefix><yellow>सूची <white><id></white> हट गई; <white><money></white> लौटा दी गई।</yellow>
   cancelled: <prefix><green>सूची <white><id></white> रद्द; अपनी वसतु ले लो।</green>
+  removed: <prefix><green>सूची <white><id></white> हटाई गई; बोली लौटाई गई और विक्रेता वस्तु ले सकता है।</green>
+  removed-notice: <prefix><yellow>एडमिन ने तुम्हारी सूची <white><id></white> हटा दी; अपनी वस्तु लो।</yellow>
   expired-sold: <prefix><gold>तुम्हारें <white><item></white> नीलामी <white><money></white> पर समाप्त हुई।</gold>
   expired-nobid: <prefix><yellow>तुम्हारें <white><item></white> नीलामी बिना बोली समाप्त हुई; ले लो।</yellow>
   collect-empty: <prefix><yellow>तुम्हारारी प्रतीक्षा में कुछ नहीं।</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green><money> में अभी खरीदें</green>
   bid-button: <green><money> बोली</green>
   cancel-button: <red>यह सूची रद्द करें</red>
+  remove-button: <dark_red>यह सूची हटाएँ (एडमिन)</dark_red>
+  inspect-header: <dark_green>सूची <id></dark_green>
+  inspect-item: '<gray>वस्तु: <white><item></white>'
+  inspect-bin: '<gray>मोड: <white>अभी खरीदें</white> <gray>कीमत: <aqua><money></aqua>'
+  inspect-auction: '<gray>मोड: <white>नीलामी</white> <gray>बोली: <aqua><money></aqua> <gray>(आरंभ <aqua><price></aqua>) <gray>समाप्ति <white><time></white></gray>'
+  inspect-nobid: '<gray>मोड: <white>नीलामी</white> <gray>आरंभ: <aqua><price></aqua> <gray>समाप्ति <white><time></white></gray>'
+  inspect-bidder: '<gray>अग्रणी: <white><bidder></white>'
+  inspect-buyer: '<gray>खरीदार: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction पुनः लोड हुआ।</green>

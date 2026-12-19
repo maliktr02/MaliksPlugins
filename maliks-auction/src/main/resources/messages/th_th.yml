@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>การใช้งาน: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>การใช้งาน: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>มมีเพิี่ยงผู้เล่่นที่ใช้้ห้้องประเมูุลได้้</red>
   no-permission: <prefix><red>คุุณทำแบบนั้่นไมุ่ได้้</red>
   no-item: <prefix><red>ถือสิิ่่งของที่ตองการขายในมอหลัก</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>คุุณประเมูุล <white><money></white> สำหรบั <white><item></white></green>
   not-enough-money: <prefix><red>คุุณไมุมี <white><money></white> จะทำแบบนั้่น</red>
   outbid: <prefix><yellow>มีุคนประเมูุลเกิินคุุณบน <white><item></white>; คืน <white><money></white> แลว</yellow>
+  refunded: <prefix><yellow>ประกาศ <white><id></white> ถููกนำออกแล้ว; คืน <white><money></white> แล้ว</yellow>
   cancelled: <prefix><green>ยกเลิิกประกาศ <white><id></white> แลว; รบั สิิ่่งของกลบั ไป</green>
+  removed: <prefix><green>ยกเลิกประกาศ <white><id></white> แล้ว; คืนเงินประมูลแล้ว ผู้ขายรับคืนได้</green>
+  removed-notice: <prefix><yellow>admin ได้นำประกาศ <white><id></white> ของคุณออก; รับสิ่งของกลับคืน</yellow>
   expired-sold: <prefix><gold>การประเมูุล <white><item></white> ของคุุณสนิุ้ดท่ี <white><money></white></gold>
   expired-nobid: <prefix><yellow>การประเมูุล <white><item></white> ของคุุณสนิุ้ดโดยไมุมีุคนประเมูุล; รบั กลบั ไป</yellow>
   collect-empty: <prefix><yellow>ไมุมีุอะไรรองคุุณอยูุ่</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>ซื้้ือเลยท่ี <money></green>
   bid-button: <green>ประเมูุล <money></green>
   cancel-button: <red>ยกเลิิกประกาศนี้้</red>
+  remove-button: <dark_red>ยกเลิกประกาศนี้ (admin)</dark_red>
+  inspect-header: <dark_green>ประกาศ <id></dark_green>
+  inspect-item: '<gray>สิ่งของ: <white><item></white>'
+  inspect-bin: '<gray>รูปแบบ: <white>ซื้อเลย</white> <gray>ราคา: <aqua><money></aqua>'
+  inspect-auction: '<gray>รูปแบบ: <white>ประมูล</white> <gray>ประมูล: <aqua><money></aqua> <gray>(เริ่ม <aqua><price></aqua>) <gray>จบใน <white><time></white></gray>'
+  inspect-nobid: '<gray>รูปแบบ: <white>ประมูล</white> <gray>เริ่มต้น: <aqua><price></aqua> <gray>จบใน <white><time></white></gray>'
+  inspect-bidder: '<gray>ผู้ประมูลสูงสุด: <white><bidder></white>'
+  inspect-buyer: '<gray>ผู้ซื้อ: <white><buyer></white>'
   reloaded: <prefix><green>โหลด MaliksAuction ใหมุ่แลว</green>

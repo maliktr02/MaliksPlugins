@@ -87,6 +87,14 @@ public final class AuctionRepository {
 				CANCELLED, id, seller.toString(), ACTIVE);
 	}
 
+	/**
+	 * Admin take-down of any active listing; same cancelled state as a self-cancel.
+	 */
+	public CompletableFuture<Integer> adminRemove(long id) {
+		return storage.update("UPDATE auction_listings SET status = ? WHERE id = ? AND status = ?", CANCELLED, id,
+				ACTIVE);
+	}
+
 	/** Ends a timed auction with a winner; the buyer is copied from the leader. */
 	public CompletableFuture<Integer> endSold(long id, long now) {
 		return storage.update("UPDATE auction_listings SET status = ?, buyer = bidder WHERE id = ? AND status = ?"

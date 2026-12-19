@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>使い方: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>使い方: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>オークションハウスを利用できるのはプレイヤーのみです。</red>
   no-permission: <prefix><red>その操作はできません。</red>
   no-item: <prefix><red>売りたいアイテムを利き手に持ってください。</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green><white><item></white> に <white><money></white> を入札しました。</green>
   not-enough-money: <prefix><red>そのための <white><money></white> がありません。</red>
   outbid: <prefix><yellow><white><item></white> で入札を超えられました。<white><money></white> は返金されました。</yellow>
+  refunded: <prefix><yellow>出品 <white><id></white> は取り消されました。<white><money></white> は返金されました。</yellow>
   cancelled: <prefix><green>出品 <white><id></white> をキャンセルしました。アイテムを受け取ってください。</green>
+  removed: <prefix><green>出品 <white><id></white> を削除しました。入金は返金され、出品者は受け取れます。</green>
+  removed-notice: <prefix><yellow>管理者が出品 <white><id></white> を削除しました。アイテムを受け取ってください。</yellow>
   expired-sold: <prefix><gold><white><item></white> のオークションは <white><money></white> で終了しました。</gold>
   expired-nobid: <prefix><yellow><white><item></white> のオークションは入札なしで終了しました。受け取ってください。</yellow>
   collect-empty: <prefix><yellow>受け取り可能なものはありません。</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green><money> で即購入</green>
   bid-button: <green><money> を入札</green>
   cancel-button: <red>この出品をキャンセル</red>
+  remove-button: <dark_red>この出品を削除 (管理者)</dark_red>
+  inspect-header: <dark_green>出品 <id></dark_green>
+  inspect-item: '<gray>アイテム: <white><item></white>'
+  inspect-bin: '<gray>方式: <white>即購入</white> <gray>価格: <aqua><money></aqua>'
+  inspect-auction: '<gray>方式: <white>オークション</white> <gray>入札額: <aqua><money></aqua> <gray>(開始値 <aqua><price></aqua>) <gray>終了まで <white><time></white></gray>'
+  inspect-nobid: '<gray>方式: <white>オークション</white> <gray>開始値: <aqua><price></aqua> <gray>終了まで <white><time></white></gray>'
+  inspect-bidder: '<gray>最高入札者: <white><bidder></white>'
+  inspect-buyer: '<gray>購入者: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction を再読み込みしました。</green>

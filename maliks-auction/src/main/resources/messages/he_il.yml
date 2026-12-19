@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>שימוש: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>שימוש: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>רק שחקנים יכולים להשתמש בבית המכירות הפומביות.</red>
   no-permission: <prefix><red>אי אפשר לעשות את זה.</red>
   no-item: <prefix><red>החזק ביד הראשית את הפריט שברצונך למכור.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>הצעת <white><money></white> על <white><item></white>.</green>
   not-enough-money: <prefix><red>אין לך <white><money></white> לזה.</red>
   outbid: <prefix><yellow>מישהו הגביה אותך על <white><item></white>; <white><money></white> הוחזר.</yellow>
+  refunded: <prefix><yellow>המודעה <white><id></white> נעלמה; <white><money></white> הוחזר.</yellow>
   cancelled: <prefix><green>מודעה <white><id></white> בוטלה; אסוף את הפריט.</green>
+  removed: <prefix><green>מודעה <white><id></white> הוסרה; ההצעה הוחזרה והמוכר יכול לאסוף.</green>
+  removed-notice: <prefix><yellow>מנהל הסיר את המודעה שלך <white><id></white>; אסוף את הפריט.</yellow>
   expired-sold: <prefix><gold>המכירה הפומבית של <white><item></white> הסתיימה ב­<white><money></white>.</gold>
   expired-nobid: <prefix><yellow>המכירה הפומבית של <white><item></white> הסתיימה ללא הצעות; אסוף אותו.</yellow>
   collect-empty: <prefix><yellow>שום דבר לא מחכה לך.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>קנה עכשיו תמורת <money></green>
   bid-button: <green>הצע <money></green>
   cancel-button: <red>בטל מודעה זו</red>
+  remove-button: <dark_red>הסר מודעה זו (מנהל)</dark_red>
+  inspect-header: <dark_green>מודעה <id></dark_green>
+  inspect-item: '<gray>פריט: <white><item></white>'
+  inspect-bin: '<gray>מצב: <white>קנה עכשיו</white> <gray>מחיר: <aqua><money></aqua>'
+  inspect-auction: '<gray>מצב: <white>מכירה פומבית</white> <gray>הצעה: <aqua><money></aqua> <gray>(פתיחה <aqua><price></aqua>) <gray>מסתיים בעוד <white><time></white></gray>'
+  inspect-nobid: '<gray>מצב: <white>מכירה פומבית</white> <gray>פתיחה: <aqua><price></aqua> <gray>מסתיים בעוד <white><time></white></gray>'
+  inspect-bidder: '<gray>מוביל: <white><bidder></white>'
+  inspect-buyer: '<gray>קונה: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction נטען מחדש.</green>

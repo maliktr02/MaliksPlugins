@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>사용법: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>사용법: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>오직 플레이어만 경매장을 사용할 수 있습니다.</red>
   no-permission: <prefix><red>그것을 할 수 없습니다.</red>
   no-item: <prefix><red>판매할 아이템을 주 손에 들고 계세요.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green><white><item></white>에 <white><money></white>을 입찰했습니다.</green>
   not-enough-money: <prefix><red>그렇게 할 <white><money></white>이 없습니다.</red>
   outbid: <prefix><yellow><white><item></white>에서 다른 사람이 더 높은 입찰을 했습니다; <white><money></white>이 환불되었습니다.</yellow>
+  refunded: <prefix><yellow>목록 <white><id></white>이 사라졌습니다; <white><money></white>이 환불되었습니다.</yellow>
   cancelled: <prefix><green>목록 <white><id></white>이 취소되었습니다; 아이템을 수령하세요.</green>
+  removed: <prefix><green>목록 <white><id></white>이 제거되었습니다; 입찰금이 환불되었고 판매자가 수령할 수 있습니다.</green>
+  removed-notice: <prefix><yellow>관리자가 목록 <white><id></white>을 제거했습니다; 아이템을 수령하세요.</yellow>
   expired-sold: <prefix><gold><white><item></white> 경매가 <white><money></white>에 종료되었습니다.</gold>
   expired-nobid: <prefix><yellow><white><item></white> 경매가 입찰 없이 종료되었습니다; 수령하세요.</yellow>
   collect-empty: <prefix><yellow>기다리는 것이 없습니다.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green><money>에 바로 구매</green>
   bid-button: <green><money> 입찰</green>
   cancel-button: <red>이 목록 취소</red>
+  remove-button: <dark_red>이 목록 제거 (관리자)</dark_red>
+  inspect-header: <dark_green>목록 <id></dark_green>
+  inspect-item: '<gray>아이템: <white><item></white>'
+  inspect-bin: '<gray>방식: <white>바로 구매</white> <gray>가격: <aqua><money></aqua>'
+  inspect-auction: '<gray>방식: <white>경매</white> <gray>입찰: <aqua><money></aqua> <gray>(시작 <aqua><price></aqua>) <gray><white><time></white> 후 종료</gray>'
+  inspect-nobid: '<gray>방식: <white>경매</white> <gray>시작가: <aqua><price></aqua> <gray><white><time></white> 후 종료</gray>'
+  inspect-bidder: '<gray>최고 입찰자: <white><bidder></white>'
+  inspect-buyer: '<gray>구매자: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction을 다시 불러왔습니다.</green>

@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Uporaba: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Uporaba: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Samo igrači mogu koristiti dražbu.</red>
   no-permission: <prefix><red>To ne možeš učiniti.</red>
   no-item: <prefix><red>Drži u glavnoj ruci predmet koji želiš prodati.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Licitirao si <white><money></white> za <white><item></white>.</green>
   not-enough-money: <prefix><red>Nemaš <white><money></white> za to.</red>
   outbid: <prefix><yellow>Nitko te je nadlicitirao na <white><item></white>; <white><money></white> je vraćena.</yellow>
+  refunded: <prefix><yellow>Oglas <white><id></white> je nestao; <white><money></white> je vraćena.</yellow>
   cancelled: <prefix><green>Oglas <white><id></white> poništen; preuzmi predmet.</green>
+  removed: <prefix><green>Oglas <white><id></white> uklonjen; licitacija je vraćena, prodavač može preuzeti.</green>
+  removed-notice: <prefix><yellow>Administrator je uklonio tvoj oglas <white><id></white>; preuzmi predmet.</yellow>
   expired-sold: <prefix><gold>Dražba tvog <white><item></white> završila je na <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Dražba tvog <white><item></white> završila je bez licitacija; preuzmi ga.</yellow>
   collect-empty: <prefix><yellow>Ništa te ne čeka.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Kupi odmah za <money></green>
   bid-button: <green>Licitiraj <money></green>
   cancel-button: <red>Poništi ovaj oglas</red>
+  remove-button: <dark_red>Ukloni ovaj oglas (admin)</dark_red>
+  inspect-header: <dark_green>Oglas <id></dark_green>
+  inspect-item: '<gray>Predmet: <white><item></white>'
+  inspect-bin: '<gray>Način: <white>kupi odmah</white> <gray>Cijena: <aqua><money></aqua>'
+  inspect-auction: '<gray>Način: <white>dražba</white> <gray>Licitacija: <aqua><money></aqua> <gray>(početak <aqua><price></aqua>) <gray>završava za <white><time></white></gray>'
+  inspect-nobid: '<gray>Način: <white>dražba</white> <gray>Početak: <aqua><price></aqua> <gray>završava za <white><time></white></gray>'
+  inspect-bidder: '<gray>Najviši: <white><bidder></white>'
+  inspect-buyer: '<gray>Kupac: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction ponovno učitan.</green>

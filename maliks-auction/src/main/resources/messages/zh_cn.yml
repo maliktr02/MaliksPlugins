@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>用法: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>用法: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>只有玩家可以使用拍卖行。</red>
   no-permission: <prefix><red>你不能这样做。</red>
   no-item: <prefix><red>请主手拿着要出售的物品。</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>你对 <white><item></white> 出价 <white><money></white>。</green>
   not-enough-money: <prefix><red>你没有 <white><money></white> 来这样做。</red>
   outbid: <prefix><yellow>你在 <white><item></white> 上的出价被超过；<white><money></white> 已退回。</yellow>
+  refunded: <prefix><yellow>挂单 <white><id></white> 已消失；<white><money></white> 已退回。</yellow>
   cancelled: <prefix><green>挂单 <white><id></white> 已取消；请领取物品。</green>
+  removed: <prefix><green>挂单 <white><id></white> 已移除；出价已退回，卖家可领取物品。</green>
+  removed-notice: <prefix><yellow>管理员移除了你的挂单 <white><id></white>；请领取物品。</yellow>
   expired-sold: <prefix><gold>你的 <white><item></white> 拍卖以 <white><money></white> 成交。</gold>
   expired-nobid: <prefix><yellow>你的 <white><item></white> 拍卖无人出价；请领取物品。</yellow>
   collect-empty: <prefix><yellow>没有等待领取的物品。</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>以 <money> 立即购买</green>
   bid-button: <green>出价 <money></green>
   cancel-button: <red>取消此挂单</red>
+  remove-button: <dark_red>移除该挂单（管理）</dark_red>
+  inspect-header: <dark_green>挂单 <id></dark_green>
+  inspect-item: <gray>物品：<white><item></white>
+  inspect-bin: <gray>模式：<white>立即购买</white> <gray>价格：<aqua><money></aqua>
+  inspect-auction: <gray>模式：<white>拍卖</white> <gray>出价：<aqua><money></aqua> <gray>（起拍 <aqua><price></aqua>）<gray>结束于 <white><time></white> 后</gray>
+  inspect-nobid: <gray>模式：<white>拍卖</white> <gray>起拍：<aqua><price></aqua> <gray>结束于 <white><time></white> 后</gray>
+  inspect-bidder: <gray>最高出价：<white><bidder></white>
+  inspect-buyer: <gray>买家：<white><buyer></white>
   reloaded: <prefix><green>MaliksAuction 已重新加载。</green>

@@ -161,6 +161,12 @@ public final class MaliksAuctionPlugin extends JavaPlugin {
 		completeFuture(engine.cancel(seller.getUniqueId(), row.id()));
 	}
 
+	/** Removes any listing as an admin; console admins get no outcome. */
+	public void adminRemove(org.bukkit.command.CommandSender sender, Row row) {
+		UUID admin = sender instanceof Player player ? player.getUniqueId() : null;
+		completeFuture(engine.adminRemove(admin, row.id()));
+	}
+
 	private void completeFuture(CompletableFuture<List<Outcome>> future) {
 		future.thenAccept(this::deliverOutcomes).exceptionally(failure -> {
 			getLogger().log(Level.WARNING, "Auction action failed", failure);
@@ -260,6 +266,14 @@ public final class MaliksAuctionPlugin extends JavaPlugin {
 		return cached != null ? cached : "Unknown";
 	}
 
+	/**
+	 * Plain display name of a listed item; "listing &lt;id&gt;" for unknown blobs.
+	 */
+	public String itemDisplay(Row row) {
+		return ItemSerializing.fromBlob(row.item()).map(ItemSerializing::display)
+				.orElseGet(() -> "listing " + row.id());
+	}
+
 	public AuctionSettings settings() {
 		return settings;
 	}
@@ -312,8 +326,7 @@ public final class MaliksAuctionPlugin extends JavaPlugin {
 
 		@Override
 		public String displayName(Row row) {
-			return ItemSerializing.fromBlob(row.item()).map(ItemSerializing::display)
-					.orElseGet(() -> "listing " + row.id());
+			return itemDisplay(row);
 		}
 	}
 }

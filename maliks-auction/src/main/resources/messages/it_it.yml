@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Uso: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Uso: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Solo i giocatori possono usare il mercato.</red>
   no-permission: <prefix><red>Non puoi farlo.</red>
   no-item: <prefix><red>Tieni in mano principale l'oggetto da vendere.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Hai offerto <white><money></white> per <white><item></white>.</green>
   not-enough-money: <prefix><red>Non hai <white><money></white> per questo.</red>
   outbid: <prefix><yellow>Qualcuno ha superato la tua offerta su <white><item></white>; <white><money></white> restituita.</yellow>
+  refunded: <prefix><yellow>L'annuncio <white><id></white> è sparito; <white><money></white> restituita.</yellow>
   cancelled: <prefix><green>Annuncio <white><id></white> annullato; ritira l'oggetto.</green>
+  removed: <prefix><green>Annuncio <white><id></white> rimosso; l'offerta è stata restituita e il venditore può ritirare.</green>
+  removed-notice: <prefix><yellow>Un admin ha rimosso il tuo annuncio <white><id></white>; ritira l'oggetto.</yellow>
   expired-sold: <prefix><gold>L'asta del tuo <white><item></white> è terminata a <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>L'asta del tuo <white><item></white> è terminata senza offerte; ritiralo.</yellow>
   collect-empty: <prefix><yellow>Niente ti aspetta.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Compra subito per <money></green>
   bid-button: <green>Offri <money></green>
   cancel-button: <red>Annulla questo annuncio</red>
+  remove-button: <dark_red>Rimuovi questo annuncio (admin)</dark_red>
+  inspect-header: <dark_green>Annuncio <id></dark_green>
+  inspect-item: '<gray>Oggetto: <white><item></white>'
+  inspect-bin: '<gray>Modalità: <white>compra subito</white> <gray>Prezzo: <aqua><money></aqua>'
+  inspect-auction: '<gray>Modalità: <white>asta</white> <gray>Offerta: <aqua><money></aqua> <gray>(inizio <aqua><price></aqua>) <gray>finisce tra <white><time></white></gray>'
+  inspect-nobid: '<gray>Modalità: <white>asta</white> <gray>Inizio: <aqua><price></aqua> <gray>finisce tra <white><time></white></gray>'
+  inspect-bidder: '<gray>Leader: <white><bidder></white>'
+  inspect-buyer: '<gray>Compratore: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction ricaricato.</green>

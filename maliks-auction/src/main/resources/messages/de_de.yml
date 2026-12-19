@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Verwendung: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Verwendung: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Nur Spieler dürfen das Auktionshaus nutzen.</red>
   no-permission: <prefix><red>Das kannst du nicht tun.</red>
   no-item: <prefix><red>Halte den Gegenstand in der HauptHand, den du verkaufen willst.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Du hast <white><money></white> auf <white><item></white> geboten.</green>
   not-enough-money: <prefix><red>Du hast nicht <white><money></white> dafür.</red>
   outbid: <prefix><yellow>Du wurdest bei <white><item></white> überboten; <white><money></white> wurde erstattet.</yellow>
+  refunded: <prefix><yellow>Angebot <white><id></white> ist weg; <white><money></white> wurde erstattet.</yellow>
   cancelled: <prefix><green>Angebot <white><id></white> storniert; hole deinen Gegenstand ab.</green>
+  removed: <prefix><green>Angebot <white><id></white> entfernt; das Gebot wurde erstattet, der Verkäufer kann abholen.</green>
+  removed-notice: <prefix><yellow>Ein Admin entfernte dein Angebot <white><id></white>; hole deinen Gegenstand ab.</yellow>
   expired-sold: <prefix><gold>Die Auktion deines <white><item></white> endete bei <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Die Auktion deines <white><item></white> endete ohne Gebote; hole ihn ab.</yellow>
   collect-empty: <prefix><yellow>Nichts wartet auf dich.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Sofort kaufen für <money></green>
   bid-button: '<green>Bieten: <money></green>'
   cancel-button: <red>Dieses Angebot stornieren</red>
+  remove-button: <dark_red>Dieses Angebot entfernen (Admin)</dark_red>
+  inspect-header: <dark_green>Angebot <id></dark_green>
+  inspect-item: '<gray>Gegenstand: <white><item></white>'
+  inspect-bin: '<gray>Modus: <white>Sofortkauf</white> <gray>Preis: <aqua><money></aqua>'
+  inspect-auction: '<gray>Modus: <white>Auktion</white> <gray>Gebot: <aqua><money></aqua> <gray>(Start <aqua><price></aqua>) <gray>endet in <white><time></white></gray>'
+  inspect-nobid: '<gray>Modus: <white>Auktion</white> <gray>Start: <aqua><price></aqua> <gray>endet in <white><time></white></gray>'
+  inspect-bidder: '<gray>Führender: <white><bidder></white>'
+  inspect-buyer: '<gray>Käufer: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction neu geladen.</green>

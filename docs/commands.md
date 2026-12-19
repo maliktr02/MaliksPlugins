@@ -153,6 +153,8 @@ granted through [MaliksPerms](modules/perms.md) or any permissions plugin.
 | `/ah sell <price> [bin\|10m\|2h\|3d]` | List the held item for buy-now or a timed auction |
 | `/ah collect` | Take out purchased, cancelled and unsold items |
 | `/ah cancel <id>` | Cancel your own listing; escrowed bids are refunded |
+| `/ah remove <id>` | Take down any active listing (bidder refunded, seller collects) · `maliks.auction.admin` |
+| `/ah inspect <id>` | Show seller, mode, prices, leader and status of any listing |
 | `/ah reload` | Reload config and messages · `maliks.auction.admin` |
 
 ## MaliksBridge ([docs](modules/bridge.md))

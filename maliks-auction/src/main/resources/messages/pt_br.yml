@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Uso: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Uso: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Apenas jogadores podem usar o mercado.</red>
   no-permission: <prefix><red>Você não pode fazer isso.</red>
   no-item: <prefix><red>Segure na mão principal o item que deseja vender.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Você deu um lance de <white><money></white> em <white><item></white>.</green>
   not-enough-money: <prefix><red>Você não tem <white><money></white> para isso.</red>
   outbid: <prefix><yellow>Superaram seu lance em <white><item></white>; <white><money></white> foi devolvido.</yellow>
+  refunded: <prefix><yellow>O anúncio <white><id></white> sumiu; <white><money></white> foi devolvido.</yellow>
   cancelled: <prefix><green>Anúncio <white><id></white> cancelado; retire seu item.</green>
+  removed: <prefix><green>Anúncio <white><id></white> removido; o lance foi devolvido e o vendedor pode retirar.</green>
+  removed-notice: <prefix><yellow>Um admin removeu seu anúncio <white><id></white>; retire seu item.</yellow>
   expired-sold: <prefix><gold>O leilão do seu <white><item></white> terminou em <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>O leilão do seu <white><item></white> terminou sem lances; retire-o.</yellow>
   collect-empty: <prefix><yellow>Nada está esperando por você.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Comprar já por <money></green>
   bid-button: '<green>Lance: <money></green>'
   cancel-button: <red>Cancelar este anúncio</red>
+  remove-button: <dark_red>Remover este anúncio (admin)</dark_red>
+  inspect-header: <dark_green>Anúncio <id></dark_green>
+  inspect-item: '<gray>Item: <white><item></white>'
+  inspect-bin: '<gray>Modo: <white>comprar já</white> <gray>Preço: <aqua><money></aqua>'
+  inspect-auction: '<gray>Modo: <white>leilão</white> <gray>Lance: <aqua><money></aqua> <gray>(inicial <aqua><price></aqua>) <gray>termina em <white><time></white></gray>'
+  inspect-nobid: '<gray>Modo: <white>leilão</white> <gray>Inicial: <aqua><price></aqua> <gray>termina em <white><time></white></gray>'
+  inspect-bidder: '<gray>Líder: <white><bidder></white>'
+  inspect-buyer: '<gray>Comprador: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction recarregado.</green>

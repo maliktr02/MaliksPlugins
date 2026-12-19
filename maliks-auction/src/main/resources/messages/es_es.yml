@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Uso: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Uso: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Solo los jugadores pueden usar el mercado.</red>
   no-permission: <prefix><red>No puedes hacer eso.</red>
   no-item: <prefix><red>Sostén en la mano principal el objeto que quieras vender.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Pujaste <white><money></white> por <white><item></white>.</green>
   not-enough-money: <prefix><red>No tienes <white><money></white> para hacer eso.</red>
   outbid: <prefix><yellow>Alguien superó tu puja en <white><item></white>; te devolvimos <white><money></white>.</yellow>
+  refunded: <prefix><yellow>El anuncio <white><id></white> ya no está; te devolvimos <white><money></white>.</yellow>
   cancelled: <prefix><green>Anuncio <white><id></white> cancelado; recoge tu objeto.</green>
+  removed: <prefix><green>Anuncio <white><id></white> eliminado; se devolvió la puja y el vendedor puede recoger su objeto.</green>
+  removed-notice: <prefix><yellow>Un admin eliminó tu anuncio <white><id></white>; recoge tu objeto.</yellow>
   expired-sold: <prefix><gold>La subasta de tu <white><item></white> terminó en <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>La subasta de tu <white><item></white> terminó sin pujas; recógelo.</yellow>
   collect-empty: <prefix><yellow>Nada te está esperando.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Comprar ya por <money></green>
   bid-button: <green>Pujar <money></green>
   cancel-button: <red>Cancelar este anuncio</red>
+  remove-button: <dark_red>Quitar este anuncio (admin)</dark_red>
+  inspect-header: <dark_green>Anuncio <id></dark_green>
+  inspect-item: '<gray>Objeto: <white><item></white>'
+  inspect-bin: '<gray>Modo: <white>comprar ya</white> <gray>Precio: <aqua><money></aqua>'
+  inspect-auction: '<gray>Modo: <white>subasta</white> <gray>Puja: <aqua><money></aqua> <gray>(inicio <aqua><price></aqua>) <gray>termina en <white><time></white></gray>'
+  inspect-nobid: '<gray>Modo: <white>subasta</white> <gray>Inicio: <aqua><price></aqua> <gray>termina en <white><time></white></gray>'
+  inspect-bidder: '<gray>Líder: <white><bidder></white>'
+  inspect-buyer: '<gray>Comprador: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction recargado.</green>

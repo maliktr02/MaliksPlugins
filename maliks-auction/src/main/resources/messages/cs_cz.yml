@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Použití: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Použití: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Aukční síň mohou používat pouze hráči.</red>
   no-permission: <prefix><red>Tohle nemůžeš udělat.</red>
   no-item: <prefix><red>Drž v hlavní ruce předmět, který chceš prodat.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Přihodil jsi <white><money></white> k <white><item></white>.</green>
   not-enough-money: <prefix><red>Nemáš na to <white><money></white>.</red>
   outbid: <prefix><yellow>Někdo tě přebil u <white><item></white>; <white><money></white> byla vrácena.</yellow>
+  refunded: <prefix><yellow>Inzerát <white><id></white> je pryč; <white><money></white> vrácena.</yellow>
   cancelled: <prefix><green>Inzerát <white><id></white> zrušen; vyzvedni si předmět.</green>
+  removed: <prefix><green>Inzerát <white><id></white> odstraněn; příhoz vrácen a prodejce si může předmět vyzvednout.</green>
+  removed-notice: <prefix><yellow>Admin odstranil tvůj inzerát <white><id></white>; vyzvedni si předmět.</yellow>
   expired-sold: <prefix><gold>Aukce tvého <white><item></white> skončila na <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Aukce tvého <white><item></white> skončila bez příhozů; vyzvedni si ji.</yellow>
   collect-empty: <prefix><yellow>Nic na tebe nečeká.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Koupit hned za <money></green>
   bid-button: <green>Přihodit <money></green>
   cancel-button: <red>Zrušit tento inzerát</red>
+  remove-button: <dark_red>Odstranit tento inzerát (admin)</dark_red>
+  inspect-header: <dark_green>Inzerát <id></dark_green>
+  inspect-item: '<gray>Předmět: <white><item></white>'
+  inspect-bin: '<gray>Režim: <white>koupit hned</white> <gray>Cena: <aqua><money></aqua>'
+  inspect-auction: '<gray>Režim: <white>aukce</white> <gray>Příhoz: <aqua><money></aqua> <gray>(start <aqua><price></aqua>) <gray>končí za <white><time></white></gray>'
+  inspect-nobid: '<gray>Režim: <white>aukce</white> <gray>Start: <aqua><price></aqua> <gray>končí za <white><time></white></gray>'
+  inspect-bidder: '<gray>Vedoucí: <white><bidder></white>'
+  inspect-buyer: '<gray>Kupující: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction znovu načten.</green>

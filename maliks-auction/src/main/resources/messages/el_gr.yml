@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Χρήση: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Χρήση: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Μόνο οι παίκτες μπορούν να χρησιμοποιούν το οίκου δημοπρασιών.</red>
   no-permission: <prefix><red>Δεν μπορείς να το κάνεις αυτό.</red>
   no-item: <prefix><red>Κράτα στο κύριο χέρι το αντικείμενο που θέλεις να πουλήσεις.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Έκανες προσφορά <white><money></white> για <white><item></white>.</green>
   not-enough-money: <prefix><red>Δεν έχεις <white><money></white> για αυτό.</red>
   outbid: <prefix><yellow>Κάποιος ξεπέρασε την προσφορά σου στο <white><item></white>; τα <white><money></white> επέστρεψαν.</yellow>
+  refunded: <prefix><yellow>Η αγγελία <white><id></white> έφυγε· τα <white><money></white> επέστρεψαν.</yellow>
   cancelled: <prefix><green>Η αγγελία <white><id></white> ακυρώθηκε; παρέλαβε το αντικείμενό σου.</green>
+  removed: <prefix><green>Η αγγελία <white><id></white> αφαιρέθηκε· η προσφορά επιστράφηκε και ο πωλητής μπορεί να παραλάβει.</green>
+  removed-notice: <prefix><yellow>Ένας admin αφαίρεσε την αγγελία σου <white><id></white>· παρέλαβε το αντικείμενο.</yellow>
   expired-sold: <prefix><gold>Η δημοπρασία του <white><item></white> σου έκλεισε στα <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Η δημοπρασία του <white><item></white> σου έκλεισε χωρίς προσφορές; παρέλαβε το.</yellow>
   collect-empty: <prefix><yellow>Τίποτα δεν σε περιμένει.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Αγορά τώρα με <money></green>
   bid-button: <green>Προσφορά <money></green>
   cancel-button: <red>Ακύρωση αυτής της αγγελίας</red>
+  remove-button: <dark_red>Κατάργηση αυτής της αγγελίας (admin)</dark_red>
+  inspect-header: <dark_green>Αγγελία <id></dark_green>
+  inspect-item: '<gray>Αντικείμενο: <white><item></white>'
+  inspect-bin: '<gray>Λειτουργία: <white>αγορά τώρα</white> <gray>Τιμή: <aqua><money></aqua>'
+  inspect-auction: '<gray>Λειτουργία: <white>δημοπρασία</white> <gray>Προσφορά: <aqua><money></aqua> <gray>(εκκίνηση <aqua><price></aqua>) <gray>κλείνει σε <white><time></white></gray>'
+  inspect-nobid: '<gray>Λειτουργία: <white>δημοπρασία</white> <gray>Εκκίνηση: <aqua><price></aqua> <gray>κλείνει σε <white><time></white></gray>'
+  inspect-bidder: '<gray>Κορυφαίος: <white><bidder></white>'
+  inspect-buyer: '<gray>Αγοραστής: <white><buyer></white>'
   reloaded: <prefix><green>Το MaliksAuction επαναφορτώθηκε.</green>

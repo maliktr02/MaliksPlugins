@@ -187,11 +187,46 @@ public final class AuctionEngine {
 				CompletableFuture<?> bookkeeping = CompletableFuture.completedFuture(null);
 				if (row.bidder() != null) {
 					gateways.deposit(row.bidder(), BigDecimal.valueOf(row.bidCents(), 2));
-					outcomes.add(new Outcome(row.bidder(), "ah.outbid",
-							Map.of("item", display(row), "money", BigDecimal.valueOf(row.bidCents(), 2))));
+					outcomes.add(new Outcome(row.bidder(), "ah.refunded",
+							Map.of("id", id, "money", BigDecimal.valueOf(row.bidCents(), 2))));
 					bookkeeping = repository.markRefunded(id, row.bidder());
 				}
 				outcomes.add(new Outcome(seller, "ah.cancelled", Map.of("id", id)));
+				return bookkeeping.thenApply(ignored -> outcomes);
+			});
+		});
+	}
+
+	/**
+	 * Admin take-down of any active listing: escrowed bids are refunded, the item
+	 * joins the seller's collect queue. A null admin (console) gets no outcome.
+	 */
+	public CompletableFuture<List<Outcome>> adminRemove(UUID admin, long id) {
+		return repository.find(id).thenCompose(found -> {
+			if (found.isEmpty() || !AuctionRepository.ACTIVE.equals(found.get().status())) {
+				return admin == null
+						? CompletableFuture.completedFuture(List.of())
+						: done(new Outcome(admin, "ah.not-found", Map.of("id", id)));
+			}
+			Row row = found.get();
+			return repository.adminRemove(id).thenCompose(changed -> {
+				if (changed != 1) {
+					return admin == null
+							? CompletableFuture.completedFuture(List.of())
+							: done(new Outcome(admin, "ah.not-found", Map.of("id", id)));
+				}
+				List<Outcome> outcomes = new ArrayList<>();
+				CompletableFuture<?> bookkeeping = CompletableFuture.completedFuture(null);
+				if (row.bidder() != null) {
+					gateways.deposit(row.bidder(), BigDecimal.valueOf(row.bidCents(), 2));
+					outcomes.add(new Outcome(row.bidder(), "ah.refunded",
+							Map.of("id", id, "money", BigDecimal.valueOf(row.bidCents(), 2))));
+					bookkeeping = repository.markRefunded(id, row.bidder());
+				}
+				outcomes.add(new Outcome(row.seller(), "ah.removed-notice", Map.of("id", id)));
+				if (admin != null) {
+					outcomes.add(new Outcome(admin, "ah.removed", Map.of("id", id)));
+				}
 				return bookkeeping.thenApply(ignored -> outcomes);
 			});
 		});

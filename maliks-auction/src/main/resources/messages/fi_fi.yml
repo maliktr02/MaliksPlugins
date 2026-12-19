@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Käyttö: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Käyttö: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Vain pelaajat voivat käyttää huutokauppaa.</red>
   no-permission: <prefix><red>Et voi tehdä sitä.</red>
   no-item: <prefix><red>Pidä myytävää esinettä pääkädessä.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Tarjosit <white><money></white> kohteesta <white><item></white>.</green>
   not-enough-money: <prefix><red>Sinulla ei ole <white><money></white> siihen.</red>
   outbid: <prefix><yellow>Joku alitti tarjouksesi kohteessa <white><item></white>; <white><money></white> palautettu.</yellow>
+  refunded: <prefix><yellow>Ilmoitus <white><id></white> poistui; <white><money></white> palautettu.</yellow>
   cancelled: <prefix><green>Ilmoitus <white><id></white> peruttu; nouda tavarasi.</green>
+  removed: <prefix><green>Ilmoitus <white><id></white> poistettu; tarjous palautettu ja myyjä voi noudtaa sen.</green>
+  removed-notice: <prefix><yellow>Ylläpitäjä poisti ilmoituksesi <white><id></white>; nouda tavarasi.</yellow>
   expired-sold: <prefix><gold>Kohteen <white><item></white> huutokauppa päättyi hintaan <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Kohteen <white><item></white> huutokauppa päättyi ilman tarjouksia; nouda se.</yellow>
   collect-empty: <prefix><yellow>Mikään ei odota sinua.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Osta heti <money></green>
   bid-button: <green>Tarjoudu <money></green>
   cancel-button: <red>Peruuta tämä ilmoitus</red>
+  remove-button: <dark_red>Poista tämä ilmoitus (ylläpitäjä)</dark_red>
+  inspect-header: <dark_green>Ilmoitus <id></dark_green>
+  inspect-item: '<gray>Esine: <white><item></white>'
+  inspect-bin: '<gray>Tila: <white>osta heti</white> <gray>Hinta: <aqua><money></aqua>'
+  inspect-auction: '<gray>Tila: <white>huutokauppa</white> <gray>Tarjous: <aqua><money></aqua> <gray>(avaus <aqua><price></aqua>) <gray>päättyy <white><time></white> kuluttua</gray>'
+  inspect-nobid: '<gray>Tila: <white>huutokauppa</white> <gray>Avaus: <aqua><price></aqua> <gray>päättyy <white><time></white> kuluttua</gray>'
+  inspect-bidder: '<gray>Kärjessä: <white><bidder></white>'
+  inspect-buyer: '<gray>Ostaja: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction ladattu uudelleen.</green>

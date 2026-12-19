@@ -12,7 +12,7 @@ folia-supported: true
 commands:
   ah:
     description: Player-to-player auction house.
-    usage: /ah <browse|sell <price> [bin|duration]|collect|cancel <id>|reload>
+    usage: /ah <browse|sell <price> [bin|duration]|collect|cancel <id>|remove <id>|inspect <id>|reload>
     aliases: [auction, market]
     permission: maliks.auction.use
 

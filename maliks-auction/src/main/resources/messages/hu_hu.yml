@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Használat: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Használat: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Csak játékosok használhatják az aukciós házat.</red>
   no-permission: <prefix><red>Ezt nem teheted meg.</red>
   no-item: <prefix><red>A fő kezedben tartsd az eladni kívánt tárgyat.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: '<prefix><green><white><money></white>-t licitáltál: <white><item></white>.</green>'
   not-enough-money: <prefix><red>Nincs <white><money></white> erre.</red>
   outbid: '<prefix><yellow>Így felüllicitáltak: <white><item></white>; <white><money></white> visszautalva.</yellow>'
+  refunded: <prefix><yellow>A(z) <white><id></white> hirdetés megszűnt; <white><money></white> visszautalva.</yellow>
   cancelled: <prefix><green><white><id></white> hirdetés törölve; vedd fel a tárgyad.</green>
+  removed: <prefix><green>A(z) <white><id></white> hirdetés törölve; a licit visszakerült, az eladó felveheti a tárgyat.</green>
+  removed-notice: <prefix><yellow>Egy admin törölte a(z) <white><id></white> hirdetésed; vedd fel a tárgyat.</yellow>
   expired-sold: <prefix><gold>A(z) <white><item></white> aukciója <white><money></white>-ban végződött.</gold>
   expired-nobid: <prefix><yellow>A(z) <white><item></white> aukciója licit nélkül végződött; vedd fel.</yellow>
   collect-empty: <prefix><yellow>Semmi nem vár rád.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: '<green>Vétel most: <money></green>'
   bid-button: '<green>Licit: <money></green>'
   cancel-button: <red>Hirdetés törlése</red>
+  remove-button: <dark_red>Hirdetés törlése (admin)</dark_red>
+  inspect-header: <dark_green>Hirdetés <id></dark_green>
+  inspect-item: '<gray>Tárgy: <white><item></white>'
+  inspect-bin: '<gray>Mód: <white>vétel most</white> <gray>Ár: <aqua><money></aqua>'
+  inspect-auction: '<gray>Mód: <white>aukció</white> <gray>Licit: <aqua><money></aqua> <gray>(nyitó <aqua><price></aqua>) <gray>vége: <white><time></white></gray>'
+  inspect-nobid: '<gray>Mód: <white>aukció</white> <gray>Nyitóár: <aqua><price></aqua> <gray>vége: <white><time></white></gray>'
+  inspect-bidder: '<gray>Élen: <white><bidder></white>'
+  inspect-buyer: '<gray>Vevő: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction újratöltve.</green>

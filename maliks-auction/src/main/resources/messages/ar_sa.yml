@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>الاستخدام: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>الاستخدام: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>اللاعبون فقط يمكنهم استخدام دار المزاد.</red>
   no-permission: <prefix><red>لا يمكنك فعل ذلك.</red>
   no-item: <prefix><red>أمسك الغرض الذي تريد بيعه في يدك الرئيسية.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>زايدت بمبلغ <white><money></white> على <white><item></white>.</green>
   not-enough-money: <prefix><red>ليس لديك <white><money></white> للقيام بذلك.</red>
   outbid: <prefix><yellow>تجاوز أحدهم مزايدتك على <white><item></white>; تم إرجاع <white><money></white>.</yellow>
+  refunded: <prefix><yellow>الإعلان <white><id></white> اختفى؛ تم إرجاع <white><money></white>.</yellow>
   cancelled: <prefix><green>تم إلغاء الإعلان <white><id></white>; استلم غرضك.</green>
+  removed: <prefix><green>تمت إزالة الإعلان <white><id></white>؛ أُعيدت المزايدة والبائع يستطيع الاستلام.</green>
+  removed-notice: <prefix><yellow>أزال المشرف إعلانك <white><id></white>؛ استلم غرضك.</yellow>
   expired-sold: <prefix><gold>انتهى مزاد <white><item></white> عند <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>انتهى مزاد <white><item></white> دون مزايدات؛ استلمه.</yellow>
   collect-empty: <prefix><yellow>لا شيء بانتظارك.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>شراء فوري مقابل <money></green>
   bid-button: <green>زايد بـ <money></green>
   cancel-button: <red>إلغاء هذا الإعلان</red>
+  remove-button: <dark_red>إزالة هذا الإعلان (مشرف)</dark_red>
+  inspect-header: <dark_green>إعلان <id></dark_green>
+  inspect-item: '<gray>الغرض: <white><item></white>'
+  inspect-bin: '<gray>الوضع: <white>شراء فوري</white> <gray>السعر: <aqua><money></aqua>'
+  inspect-auction: '<gray>الوضع: <white>مزاد</white> <gray>المزايدة: <aqua><money></aqua> <gray>(البداية <aqua><price></aqua>) <gray>تنتهي خلال <white><time></white></gray>'
+  inspect-nobid: '<gray>الوضع: <white>مزاد</white> <gray>البداية: <aqua><price></aqua> <gray>تنتهي خلال <white><time></white></gray>'
+  inspect-bidder: '<gray>المتصدر: <white><bidder></white>'
+  inspect-buyer: '<gray>المشتري: <white><buyer></white>'
   reloaded: <prefix><green>تمت إعادة تحميل MaliksAuction.</green>

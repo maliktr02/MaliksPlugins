@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>استفاده: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>استفاده: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>فقط بازیکنان می‌توانند از خانه حراج استفاده کنند.</red>
   no-permission: <prefix><red>نمی‌توانی این کار را بکنی.</red>
   no-item: <prefix><red>آیتمی را که می‌خواهی بفروشی در دست اصلی بگیر.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>برای <white><item></white> به مبلغ <white><money></white> پیشنهاد دادی.</green>
   not-enough-money: <prefix><red><white><money></white> برای این کار نداری.</red>
   outbid: <prefix><yellow>کسی روی <white><item></white> پیشنهاد تو را رد کرد؛ <white><money></white> برگشت.</yellow>
+  refunded: <prefix><yellow>آگهی <white><id></white> برداشته شد؛ <white><money></white> برگشت.</yellow>
   cancelled: <prefix><green>آگهی <white><id></white> لغو شد؛ آیتمت را بگیر.</green>
+  removed: <prefix><green>آگهی <white><id></white> حذف شد؛ پیشنهاد برگشت و فروشنده می‌تواند بگیرد.</green>
+  removed-notice: <prefix><yellow>یک ادمین آگهی <white><id></white> شما را حذف کرد؛ آیتمت را بگیر.</yellow>
   expired-sold: <prefix><gold>حراج <white><item></white> تو با <white><money></white> تمام شد.</gold>
   expired-nobid: <prefix><yellow>حراج <white><item></white> بدون پیشنهاد تمام شد؛ بگیرش.</yellow>
   collect-empty: <prefix><yellow>چیزی منتظرت نیست.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>خرید فوری با <money></green>
   bid-button: <green>پیشنهاد <money></green>
   cancel-button: <red>لغو این آگهی</red>
+  remove-button: <dark_red>حذف این آگهی (ادمین)</dark_red>
+  inspect-header: <dark_green>آگهی <id></dark_green>
+  inspect-item: '<gray>آیتم: <white><item></white>'
+  inspect-bin: '<gray>حالت: <white>خرید فوری</white> <gray>قیمت: <aqua><money></aqua>'
+  inspect-auction: '<gray>حالت: <white>حراج</white> <gray>پیشنهاد: <aqua><money></aqua> <gray>(شروع <aqua><price></aqua>) <gray>پایان تا <white><time></white></gray>'
+  inspect-nobid: '<gray>حالت: <white>حراج</white> <gray>شروع: <aqua><price></aqua> <gray>پایان تا <white><time></white></gray>'
+  inspect-bidder: '<gray>در صدر: <white><bidder></white>'
+  inspect-buyer: '<gray>خریدار: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction بارگذاری مجدد شد.</green>

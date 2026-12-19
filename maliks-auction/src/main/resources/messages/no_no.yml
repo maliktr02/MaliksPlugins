@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Bruk: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Bruk: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Bare spillere kan bruke auksjonshuset.</red>
   no-permission: <prefix><red>Det kan du ikke gjøre.</red>
   no-item: <prefix><red>Hold gjenstanden du vil selge i hovedhånden.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Du bød <white><money></white> på <white><item></white>.</green>
   not-enough-money: <prefix><red>Du har ikke <white><money></white> til det.</red>
   outbid: <prefix><yellow>Noen overbød deg på <white><item></white>; <white><money></white> ble refundert.</yellow>
+  refunded: <prefix><yellow>Annonsen <white><id></white> er borte; <white><money></white> ble refundert.</yellow>
   cancelled: <prefix><green>Annonse <white><id></white> kansellert; hent gjenstanden.</green>
+  removed: <prefix><green>Annonsen <white><id></white> fjernet; budet ble refundert og selgeren kan hente varen.</green>
+  removed-notice: <prefix><yellow>En admin fjernet annonsen din <white><id></white>; hent gjenstanden.</yellow>
   expired-sold: <prefix><gold>Auksjonen på din <white><item></white> endte på <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Auksjonen på din <white><item></white> endte uten bud; hent den.</yellow>
   collect-empty: <prefix><yellow>Ingenting venter på deg.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Kjøp nå for <money></green>
   bid-button: <green>Bud <money></green>
   cancel-button: <red>Kansellér denne annonsen</red>
+  remove-button: <dark_red>Fjern denne annonsen (admin)</dark_red>
+  inspect-header: <dark_green>Annonse <id></dark_green>
+  inspect-item: '<gray>Gjenstand: <white><item></white>'
+  inspect-bin: '<gray>Modus: <white>kjøp nå</white> <gray>Pris: <aqua><money></aqua>'
+  inspect-auction: '<gray>Modus: <white>auksjon</white> <gray>Bud: <aqua><money></aqua> <gray>(åpning <aqua><price></aqua>) <gray>slutter om <white><time></white></gray>'
+  inspect-nobid: '<gray>Modus: <white>auksjon</white> <gray>Åpning: <aqua><price></aqua> <gray>slutter om <white><time></white></gray>'
+  inspect-bidder: '<gray>Leder: <white><bidder></white>'
+  inspect-buyer: '<gray>Kjøper: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction lastet inn igjen.</green>

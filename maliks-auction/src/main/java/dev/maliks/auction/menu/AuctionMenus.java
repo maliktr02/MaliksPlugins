@@ -28,6 +28,7 @@ public final class AuctionMenus {
 	private static final int MENU_SIZE = 54;
 	private static final int ITEM_SLOTS = 45;
 	private static final int ACTION_SLOT = 30;
+	private static final int REMOVE_SLOT = 32;
 	private static final int BACK_SLOT = 49;
 	private static final int PREV_SLOT = 45;
 	private static final int NEXT_SLOT = 53;
@@ -90,6 +91,13 @@ public final class AuctionMenus {
 					click -> {
 						click.close();
 						plugin.bid(viewer, row);
+					}));
+		}
+		if (!mine && active && viewer.hasPermission("maliks.auction.admin")) {
+			builder.item(REMOVE_SLOT,
+					MenuItem.of(button(Material.BARRIER, plugin.messages().get(viewer, "ah.remove-button")), click -> {
+						click.close();
+						plugin.adminRemove(viewer, row);
 					}));
 		}
 		builder.item(BACK_SLOT, MenuItem.of(navItem("«"), click -> plugin.openBrowse(viewer, 1)));

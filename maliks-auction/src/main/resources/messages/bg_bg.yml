@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Употреба: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Употреба: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Само играчи могат да използват аукциона.</red>
   no-permission: <prefix><red>Не може да правиш това.</red>
   no-item: <prefix><red>Дръж в основната ръка предмета, който искаш да продадеш.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Наддаде <white><money></white> за <white><item></white>.</green>
   not-enough-money: <prefix><red>Нямаш <white><money></white> за това.</red>
   outbid: <prefix><yellow>Някой те наддаде в <white><item></white>; <white><money></white> е върната.</yellow>
+  refunded: <prefix><yellow>Обявата <white><id></white> я няма; <white><money></white> е върната.</yellow>
   cancelled: <prefix><green>Обява <white><id></white> отменена; вземи предмета си.</green>
+  removed: <prefix><green>Обява <white><id></white> премахната; наддаването е върнато и продавачът може да вземе.</green>
+  removed-notice: <prefix><yellow>Админ премахна твоята обява <white><id></white>; вземи предмета.</yellow>
   expired-sold: <prefix><gold>Аукционът на твоя <white><item></white> приключи на <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Аукционът на твоя <white><item></white> приключи без наддавания; вземи го.</yellow>
   collect-empty: <prefix><yellow>Нищо не те чака.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Купи сега за <money></green>
   bid-button: <green>Наддай <money></green>
   cancel-button: <red>Отмени тази обява</red>
+  remove-button: <dark_red>Премахни тази обява (admin)</dark_red>
+  inspect-header: <dark_green>Обява <id></dark_green>
+  inspect-item: '<gray>Предмет: <white><item></white>'
+  inspect-bin: '<gray>Режим: <white>купи сега</white> <gray>Цена: <aqua><money></aqua>'
+  inspect-auction: '<gray>Режим: <white>аукцион</white> <gray>Наддаване: <aqua><money></aqua> <gray>(начало <aqua><price></aqua>) <gray>приключва след <white><time></white></gray>'
+  inspect-nobid: '<gray>Режим: <white>аукцион</white> <gray>Начало: <aqua><price></aqua> <gray>приключва след <white><time></white></gray>'
+  inspect-bidder: '<gray>Водещ: <white><bidder></white>'
+  inspect-buyer: '<gray>Купувач: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction презареден.</green>

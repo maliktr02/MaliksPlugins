@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Utilizare: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Utilizare: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Doar jucătorii pot folosi casa de licitații.</red>
   no-permission: <prefix><red>Nu poți face asta.</red>
   no-item: <prefix><red>Ține în mâna principală obiectul de vândut.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Ai licitat <white><money></white> pentru <white><item></white>.</green>
   not-enough-money: <prefix><red>Nu ai <white><money></white> pentru asta.</red>
   outbid: <prefix><yellow>Cineva te-a depășit la <white><item></white>; <white><money></white> a fost returnată.</yellow>
+  refunded: <prefix><yellow>Anunțul <white><id></white> a dispărut; <white><money></white> a fost returnată.</yellow>
   cancelled: <prefix><green>Anunț <white><id></white> anulat; ridică obiectul.</green>
+  removed: <prefix><green>Anunț <white><id></white> eliminat; licitația a fost returnată și vânzătorul poate ridica obiectul.</green>
+  removed-notice: <prefix><yellow>Un admin a eliminat anunțul tău <white><id></white>; ridică obiectul.</yellow>
   expired-sold: <prefix><gold>Licitația pentru <white><item></white> s-a încheiat la <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Licitația pentru <white><item></white> s-a încheiat fără licitații; ridică-l.</yellow>
   collect-empty: <prefix><yellow>Nimic nu te așteaptă.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Cumpără acum cu <money></green>
   bid-button: <green>Licitează <money></green>
   cancel-button: <red>Anulează acest anunț</red>
+  remove-button: <dark_red>Elimină acest anunț (admin)</dark_red>
+  inspect-header: <dark_green>Anunț <id></dark_green>
+  inspect-item: '<gray>Obiect: <white><item></white>'
+  inspect-bin: '<gray>Mod: <white>cumpără acum</white> <gray>Preț: <aqua><money></aqua>'
+  inspect-auction: '<gray>Mod: <white>licitație</white> <gray>Licitație: <aqua><money></aqua> <gray>(start <aqua><price></aqua>) <gray>se termină în <white><time></white></gray>'
+  inspect-nobid: '<gray>Mod: <white>licitație</white> <gray>Start: <aqua><price></aqua> <gray>se termină în <white><time></white></gray>'
+  inspect-bidder: '<gray>Lider: <white><bidder></white>'
+  inspect-buyer: '<gray>Cumpărător: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction reîncărcat.</green>

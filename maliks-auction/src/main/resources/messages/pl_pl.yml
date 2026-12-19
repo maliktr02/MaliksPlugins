@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Użycie: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Użycie: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Tylko gracze mogą korzystać z aukcji.</red>
   no-permission: <prefix><red>Nie możesz tego zrobić.</red>
   no-item: <prefix><red>Trzymaj w ręce przedmiot, który chcesz sprzedać.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Zalicytowałeś <white><money></white> na <white><item></white>.</green>
   not-enough-money: <prefix><red>Nie masz <white><money></white> na to.</red>
   outbid: <prefix><yellow>Ktoś przebił twoją licytację <white><item></white>; <white><money></white> zwrócono.</yellow>
+  refunded: <prefix><yellow>Ogłoszenie <white><id></white> zniknęło; <white><money></white> zwrócone.</yellow>
   cancelled: <prefix><green>Ogłoszenie <white><id></white> anulowane; odbierz przedmiot.</green>
+  removed: <prefix><green>Ogłoszenie <white><id></white> usunięte; licytacja zwrócona, sprzedawca może odebrać przedmiot.</green>
+  removed-notice: <prefix><yellow>Admin usunął twoje ogłoszenie <white><id></white>; odbierz przedmiot.</yellow>
   expired-sold: <prefix><gold>Aukcja twojego <white><item></white> skończyła się za <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Aukcja twojego <white><item></white> skończyła się bez licytacji; odbierz go.</yellow>
   collect-empty: <prefix><yellow>Nic na ciebie nie czeka.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Kup teraz za <money></green>
   bid-button: <green>Licytuj <money></green>
   cancel-button: <red>Anuluj to ogłoszenie</red>
+  remove-button: <dark_red>Usuń to ogłoszenie (admin)</dark_red>
+  inspect-header: <dark_green>Ogłoszenie <id></dark_green>
+  inspect-item: '<gray>Przedmiot: <white><item></white>'
+  inspect-bin: '<gray>Tryb: <white>kup teraz</white> <gray>Cena: <aqua><money></aqua>'
+  inspect-auction: '<gray>Tryb: <white>aukcja</white> <gray>Licytacja: <aqua><money></aqua> <gray>(start <aqua><price></aqua>) <gray>koniec za <white><time></white></gray>'
+  inspect-nobid: '<gray>Tryb: <white>aukcja</white> <gray>Start: <aqua><price></aqua> <gray>koniec za <white><time></white></gray>'
+  inspect-bidder: '<gray>Lider: <white><bidder></white>'
+  inspect-buyer: '<gray>Kupujący: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction przeładowany.</green>

@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Kullanım: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Kullanım: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Auction house'u yalnızca oyuncular kullanabilir.</red>
   no-permission: <prefix><red>Bunu yapamazsın.</red>
   no-item: <prefix><red>Satmak istediğin eşyayı ana elinde tut.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green><white><item></white> için <white><money></white> teklif verdin.</green>
   not-enough-money: <prefix><red>Bunu yapacak <white><money></white> paran yok.</red>
   outbid: <prefix><yellow><white><item></white> ilanında teklifin geçildi; <white><money></white> iade edildi.</yellow>
+  refunded: <prefix><yellow>İlan <white><id></white> kaldırıldı; <white><money></white> iade edildi.</yellow>
   cancelled: <prefix><green>İlan <white><id></white> iptal edildi; eşyanı alabilirsin.</green>
+  removed: <prefix><green>İlan <white><id></white> kaldırıldı; teklif sahibine para iade edildi, satıcı eşyasını alabilir.</green>
+  removed-notice: <prefix><yellow>Bir admin <white><id></white> ilanını kaldırdı; eşyanı al.</yellow>
   expired-sold: <prefix><gold><white><item></white> açık artırman <white><money></white> ile bitti.</gold>
   expired-nobid: <prefix><yellow><white><item></white> açık artırman teklif almadan bitti; eşyanı al.</yellow>
   collect-empty: <prefix><yellow>Seni bekleyen bir şey yok.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green><money> karşılığı hemen al</green>
   bid-button: '<green>Teklif: <money></green>'
   cancel-button: <red>Bu ilanı iptal et</red>
+  remove-button: <dark_red>Bu ilanı kaldır (admin)</dark_red>
+  inspect-header: <dark_green>İlan <id></dark_green>
+  inspect-item: '<gray>Eşya: <white><item></white>'
+  inspect-bin: '<gray>Mod: <white>hemen al</white> <gray>Fiyat: <aqua><money></aqua>'
+  inspect-auction: '<gray>Mod: <white>açık artırma</white> <gray>Teklif: <aqua><money></aqua> <gray>(başlangıç <aqua><price></aqua>) <gray>bitiş: <white><time></white></gray>'
+  inspect-nobid: '<gray>Mod: <white>açık artırma</white> <gray>Başlangıç: <aqua><price></aqua> <gray>bitiş: <white><time></white></gray>'
+  inspect-bidder: '<gray>Önde: <white><bidder></white>'
+  inspect-buyer: '<gray>Alıcı: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction yeniden yüklendi.</green>

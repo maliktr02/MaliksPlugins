@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Використання: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Використання: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Лише гравці можуть використовувати аукціон.</red>
   no-permission: <prefix><red>Ти не можеш цього зробити.</red>
   no-item: <prefix><red>Тримай у основній руці предмет, який хочеш продати.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Твоя ставка <white><money></white> на <white><item></white>.</green>
   not-enough-money: <prefix><red>У тебе немає <white><money></white> на це.</red>
   outbid: <prefix><yellow>Тебе перебили на <white><item></white>; <white><money></white> повернуто.</yellow>
+  refunded: <prefix><yellow>Лот <white><id></white> зник; твої <white><money></white> повернуто.</yellow>
   cancelled: <prefix><green>Лот <white><id></white> скасовано; забери предмет.</green>
+  removed: <prefix><green>Лот <white><id></white> видалено; ставку повернуто, продавець може забрати предмет.</green>
+  removed-notice: <prefix><yellow>Адмін видалив твій лот <white><id></white>; забери предмет.</yellow>
   expired-sold: <prefix><gold>Аукціон твого <white><item></white> завершився за <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Аукціон твого <white><item></white> завершився без ставок; забери предмет.</yellow>
   collect-empty: <prefix><yellow>На тебе нічого не чекає.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Купити одразу за <money></green>
   bid-button: '<green>Ставка: <money></green>'
   cancel-button: <red>Скасувати цей лот</red>
+  remove-button: <dark_red>Видалити цей лот (адмін)</dark_red>
+  inspect-header: <dark_green>Лот <id></dark_green>
+  inspect-item: '<gray>Предмет: <white><item></white>'
+  inspect-bin: '<gray>Режим: <white>купити одразу</white> <gray>Ціна: <aqua><money></aqua>'
+  inspect-auction: '<gray>Режим: <white>аукціон</white> <gray>Ставка: <aqua><money></aqua> <gray>(старт <aqua><price></aqua>) <gray>кінець через <white><time></white></gray>'
+  inspect-nobid: '<gray>Режим: <white>аукціон</white> <gray>Старт: <aqua><price></aqua> <gray>кінець через <white><time></white></gray>'
+  inspect-bidder: '<gray>Лідер: <white><bidder></white>'
+  inspect-buyer: '<gray>Покупець: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction перезавантажено.</green>

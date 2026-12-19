@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Utilisation : <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Utilisation : <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Seuls les joueurs peuvent utiliser les enchères.</red>
   no-permission: <prefix><red>Tu ne peux pas faire ça.</red>
   no-item: <prefix><red>Tiens dans la main principale l'objet à vendre.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Tu as enchéri <white><money></white> sur <white><item></white>.</green>
   not-enough-money: <prefix><red>Tu n'as pas <white><money></white> pour ça.</red>
   outbid: <prefix><yellow>Quelqu'un t'a surenchéri sur <white><item></white> ; <white><money></white> t'a été rendu.</yellow>
+  refunded: <prefix><yellow>L'annonce <white><id></white> a disparu ; <white><money></white> t'a été rendu.</yellow>
   cancelled: <prefix><green>Annonce <white><id></white> annulée ; récupère ton objet.</green>
+  removed: <prefix><green>Annonce <white><id></white> retirée ; l'enchère a été rendue et le vendeur peut récupérer son objet.</green>
+  removed-notice: <prefix><yellow>Un admin a retiré ton annonce <white><id></white> ; récupère ton objet.</yellow>
   expired-sold: <prefix><gold>La vente de ton <white><item></white> s'est terminée à <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>La vente de ton <white><item></white> s'est terminée sans enchère ; récupère-le.</yellow>
   collect-empty: <prefix><yellow>Rien ne t'attend.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Acheter pour <money></green>
   bid-button: <green>Enchérir <money></green>
   cancel-button: <red>Annuler cette annonce</red>
+  remove-button: <dark_red>Retirer cette annonce (admin)</dark_red>
+  inspect-header: <dark_green>Annonce <id></dark_green>
+  inspect-item: '<gray>Objet : <white><item></white>'
+  inspect-bin: '<gray>Mode : <white>achat immédiat</white> <gray>Prix : <aqua><money></aqua>'
+  inspect-auction: '<gray>Mode : <white>enchère</white> <gray>Enchère : <aqua><money></aqua> <gray>(départ <aqua><price></aqua>) <gray>fin dans <white><time></white></gray>'
+  inspect-nobid: '<gray>Mode : <white>enchère</white> <gray>Départ : <aqua><price></aqua> <gray>fin dans <white><time></white></gray>'
+  inspect-bidder: '<gray>Meneur : <white><bidder></white>'
+  inspect-buyer: '<gray>Acheteur : <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction rechargé.</green>

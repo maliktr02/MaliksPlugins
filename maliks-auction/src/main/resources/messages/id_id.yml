@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Penggunaan: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Penggunaan: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Hanya pemain yang bisa menggunakan rumah lelang.</red>
   no-permission: <prefix><red>Kamu tidak bisa melakukan itu.</red>
   no-item: <prefix><red>Pegang item yang mau dijual di tangan utama.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Kamu menawar <white><money></white> untuk <white><item></white>.</green>
   not-enough-money: <prefix><red>Kamu tidak punya <white><money></white> untuk itu.</red>
   outbid: <prefix><yellow>Tawaranmu di <white><item></white> dilampaui; <white><money></white> dikembalikan.</yellow>
+  refunded: <prefix><yellow>Iklan <white><id></white> hilang; <white><money></white> dikembalikan.</yellow>
   cancelled: <prefix><green>Iklan <white><id></white> dibatalkan; ambil itemmu.</green>
+  removed: <prefix><green>Iklan <white><id></white> dihapus; penawaran dikembalikan dan penjual bisa mengambil.</green>
+  removed-notice: <prefix><yellow>Admin menghapus iklanmu <white><id></white>; ambil itemmu.</yellow>
   expired-sold: <prefix><gold>Lelang <white><item></white> kamu berakhir di <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Lelang <white><item></white> kamu berakhir tanpa tawaran; ambil itemnya.</yellow>
   collect-empty: <prefix><yellow>Tidak ada yang menunggumu.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Beli sekarang <money></green>
   bid-button: <green>Tawar <money></green>
   cancel-button: <red>Batalkan iklan ini</red>
+  remove-button: <dark_red>Hapus iklan ini (admin)</dark_red>
+  inspect-header: <dark_green>Iklan <id></dark_green>
+  inspect-item: '<gray>Item: <white><item></white>'
+  inspect-bin: '<gray>Mode: <white>beli sekarang</white> <gray>Harga: <aqua><money></aqua>'
+  inspect-auction: '<gray>Mode: <white>lelang</white> <gray>Tawaran: <aqua><money></aqua> <gray>(awal <aqua><price></aqua>) <gray>berakhir dalam <white><time></white></gray>'
+  inspect-nobid: '<gray>Mode: <white>lelang</white> <gray>Awal: <aqua><price></aqua> <gray>berakhir dalam <white><time></white></gray>'
+  inspect-bidder: '<gray>Pemimpin: <white><bidder></white>'
+  inspect-buyer: '<gray>Pembeli: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction dimuat ulang.</green>

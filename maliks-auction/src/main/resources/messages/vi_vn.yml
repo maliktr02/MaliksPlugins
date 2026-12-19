@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Cách dùng: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Cách dùng: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Chỉ người chơi mới dùng được nhà đấu giá.</red>
   no-permission: <prefix><red>Bạn không thể làm vậy.</red>
   no-item: <prefix><red>Cầm vật phẩm muốn bán ở tay chính.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Bạn đã đặt <white><money></white> cho <white><item></white>.</green>
   not-enough-money: <prefix><red>Bạn không có <white><money></white> để làm việc đó.</red>
   outbid: <prefix><yellow>Ai đó đã trả cao hơn bạn ở <white><item></white>; <white><money></white> đã được hoàn.</yellow>
+  refunded: <prefix><yellow>Tin <white><id></white> đã bị gỡ; <white><money></white> đã được hoàn.</yellow>
   cancelled: <prefix><green>Tin <white><id></white> đã hủy; hãy nhận lại vật phẩm.</green>
+  removed: <prefix><green>Tin <white><id></white> đã xóa; tiền đấu giá đã hoàn và người bán có thể nhận lại.</green>
+  removed-notice: <prefix><yellow>Admin đã xóa tin <white><id></white> của bạn; hãy nhận lại vật phẩm.</yellow>
   expired-sold: <prefix><gold>Phiên đấu giá <white><item></white> của bạn kết thúc ở <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>Phiên đấu giá <white><item></white> kết thúc không có giá nào; hãy nhận lại.</yellow>
   collect-empty: <prefix><yellow>Không có gì đang chờ bạn.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Mua ngay <money></green>
   bid-button: <green>Đấu <money></green>
   cancel-button: <red>Hủy tin này</red>
+  remove-button: <dark_red>Xóa tin này (admin)</dark_red>
+  inspect-header: <dark_green>Tin <id></dark_green>
+  inspect-item: '<gray>Vật phẩm: <white><item></white>'
+  inspect-bin: '<gray>Chế độ: <white>mua ngay</white> <gray>Giá: <aqua><money></aqua>'
+  inspect-auction: '<gray>Chế độ: <white>đấu giá</white> <gray>Giá trả: <aqua><money></aqua> <gray>(khởi điểm <aqua><price></aqua>) <gray>kết thúc sau <white><time></white></gray>'
+  inspect-nobid: '<gray>Chế độ: <white>đấu giá</white> <gray>Khởi điểm: <aqua><price></aqua> <gray>kết thúc sau <white><time></white></gray>'
+  inspect-bidder: '<gray>Người dẫn đầu: <white><bidder></white>'
+  inspect-buyer: '<gray>Người mua: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction đã tải lại.</green>

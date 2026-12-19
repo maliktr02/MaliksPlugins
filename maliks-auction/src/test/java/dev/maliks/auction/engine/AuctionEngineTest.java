@@ -182,6 +182,30 @@ class AuctionEngineTest {
 	}
 
 	@Test
+	void adminRemoveRefundsBidderAndQueuesSeller() {
+		long id = listAuction(ALICE, "blob", 100, 60);
+		engine.bid(BOB, id).join(); // 1.00 escrowed
+
+		List<Outcome> outcomes = engine.adminRemove(CAROL, id).join();
+
+		assertThat(outcomes).extracting(Outcome::key).containsExactly("ah.refunded", "ah.removed-notice", "ah.removed");
+		assertThat(gateways.balances.get(BOB)).isEqualByComparingTo("1000.00");
+		assertThat(repository.find(id).join().orElseThrow().status()).isEqualTo(AuctionRepository.CANCELLED);
+
+		// A second removal loses the flip.
+		assertThat(engine.adminRemove(CAROL, id).join()).singleElement().extracting(Outcome::key)
+				.isEqualTo("ah.not-found");
+	}
+
+	@Test
+	void consoleRemovalReportsOnlyTheSeller() {
+		long id = listBin(ALICE, 500);
+
+		assertThat(engine.adminRemove(null, id).join()).singleElement().extracting(Outcome::key)
+				.isEqualTo("ah.removed-notice");
+	}
+
+	@Test
 	void sweepPaysTheSellerNetOfTaxAndEndsUnsoldListings() {
 		long soldId = listAuction(ALICE, "blob", 1000, 60);
 		engine.bid(BOB, soldId).join(); // escrowed 10.00

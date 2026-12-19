@@ -1,5 +1,5 @@
 ah:
-  usage: '<prefix><gray>Gebruik: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|reload></white></gray>'
+  usage: '<prefix><gray>Gebruik: <white>/ah <browse|sell <price> [bin|10m|2h|3d]|collect|cancel <id>|remove <id>|inspect <id>|reload></white></gray>'
   player-only: <prefix><red>Alleen spelers mogen de veilingsite gebruiken.</red>
   no-permission: <prefix><red>Dat kun je niet doen.</red>
   no-item: <prefix><red>Houd het item dat je wilt verkopen in je hoofdhelfd vast.</red>
@@ -15,7 +15,10 @@ ah:
   bid-placed: <prefix><green>Je bood <white><money></white> op <white><item></white>.</green>
   not-enough-money: <prefix><red>Je hebt niet <white><money></white> daarvoor.</red>
   outbid: <prefix><yellow>Iemand overbod je op <white><item></white>; <white><money></white> teruggegeven.</yellow>
+  refunded: <prefix><yellow>Advertentie <white><id></white> is weg; <white><money></white> teruggegeven.</yellow>
   cancelled: <prefix><green>Advertentie <white><id></white> geannuleerd; haal je item op.</green>
+  removed: <prefix><green>Advertentie <white><id></white> verwijderd; het bod is teruggegeven en de verkoper kan het ophalen.</green>
+  removed-notice: <prefix><yellow>Een admin verwijderde je advertentie <white><id></white>; haal je item op.</yellow>
   expired-sold: <prefix><gold>De veiling van je <white><item></white> eindigde op <white><money></white>.</gold>
   expired-nobid: <prefix><yellow>De veiling van je <white><item></white> eindigde zonder biedingen; haal het op.</yellow>
   collect-empty: <prefix><yellow>Er wacht niets op je.</yellow>
@@ -32,4 +35,12 @@ ah:
   buy-button: <green>Koop nu voor <money></green>
   bid-button: <green>Bieden <money></green>
   cancel-button: <red>Deze advertentie annuleren</red>
+  remove-button: <dark_red>Verwijder deze advertentie (admin)</dark_red>
+  inspect-header: <dark_green>Advertentie <id></dark_green>
+  inspect-item: '<gray>Item: <white><item></white>'
+  inspect-bin: '<gray>Modus: <white>koop nu</white> <gray>Prijs: <aqua><money></aqua>'
+  inspect-auction: '<gray>Modus: <white>veiling</white> <gray>Bod: <aqua><money></aqua> <gray>(start <aqua><price></aqua>) <gray>eindigt over <white><time></white></gray>'
+  inspect-nobid: '<gray>Modus: <white>veiling</white> <gray>Start: <aqua><price></aqua> <gray>eindigt over <white><time></white></gray>'
+  inspect-bidder: '<gray>Leider: <white><bidder></white>'
+  inspect-buyer: '<gray>Koper: <white><buyer></white>'
   reloaded: <prefix><green>MaliksAuction herladen.</green>
