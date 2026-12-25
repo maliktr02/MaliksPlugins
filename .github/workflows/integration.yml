@@ -242,7 +242,7 @@ jobs:
           grep -qi '/chat <channel' out-chat.txt
           grep -qi 'Chat channels' out-chat-list.txt
           grep -qi 'Layout' out-scoreboard.txt
-          grep -qi '/afk <reload>' out-afk.txt
+          grep -qi 'Only players can toggle AFK' out-afk.txt
           grep -qi '/jobs <browse' out-jobs.txt
           grep -qi '/mail <send' out-mail.txt
           grep -qi '/ah <browse' out-ah.txt

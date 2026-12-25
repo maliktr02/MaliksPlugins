@@ -473,8 +473,8 @@ if ($joined -notmatch 'Chat channels') {
 if ($joined -notmatch 'Layout') {
     $problems += 'RCON: /scoreboard slots did not report the layout.'
 }
-if ($joined -notmatch '/afk <reload>') {
-    $problems += 'RCON: /afk did not print its usage.'
+if ($joined -notmatch 'Only players can toggle AFK') {
+    $problems += 'RCON: /afk did not answer the console with its player-only notice.'
 }
 if ($joined -notmatch '/jobs <browse') {
     $problems += 'RCON: /jobs did not print its usage.'
