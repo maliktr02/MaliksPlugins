@@ -100,7 +100,7 @@ public final class BackpackCommand implements CommandExecutor, TabCompleter {
 
 	@Override
 	public List<String> onTabComplete(CommandSender sender, Command command, String label, String[] args) {
-		if (args.length != 2) {
+		if (args.length != 1) {
 			return List.of();
 		}
 		List<String> options = new ArrayList<>(List.of("list", "ender"));
@@ -114,7 +114,7 @@ public final class BackpackCommand implements CommandExecutor, TabCompleter {
 		if (sender.hasPermission("maliks.backpack.admin")) {
 			options.add("reload");
 		}
-		String prefix = args[1].toLowerCase(java.util.Locale.ROOT);
+		String prefix = args[0].toLowerCase(java.util.Locale.ROOT);
 		return options.stream().filter(option -> option.startsWith(prefix)).toList();
 	}
 }

@@ -29,8 +29,12 @@ public final class AfkCommand implements CommandExecutor, TabCompleter {
 			plugin.messages().send(sender, "afk.reloaded");
 			return true;
 		}
-		if (!(sender instanceof Player player)) {
+		if (args.length > 0) {
 			plugin.messages().send(sender, "afk.usage");
+			return true;
+		}
+		if (!(sender instanceof Player player)) {
+			plugin.messages().send(sender, "afk.player-only");
 			return true;
 		}
 		boolean away = plugin.toggle(player.getUniqueId());
