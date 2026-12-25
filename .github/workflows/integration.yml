@@ -54,7 +54,7 @@ jobs:
           - paper: '1.21.11'
             java: '21'
             image: 'ghcr.io/itzg/minecraft-server:java21'
-          - paper: '26.2'
+          - paper: '26.4'
             java: '25'
             image: 'ghcr.io/itzg/minecraft-server:java25'
           - paper: '26.3'

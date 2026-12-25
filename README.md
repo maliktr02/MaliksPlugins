@@ -8,7 +8,7 @@ dialect and permission scheme, and can be installed **only when you actually nee
 
 <p>
   <img alt="Java 21" src="https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white">
-  <img alt="Paper 1.21.8+" src="https://img.shields.io/badge/Paper-1.21.8%20%E2%86%92%2026.3-1f8ceb">
+  <img alt="Paper 1.21.8+" src="https://img.shields.io/badge/Paper-1.21.8%20%E2%86%92%2026.4-1f8ceb">
   <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-green">
   <a href="https://github.com/maliktr02/MaliksPlugins/actions/workflows/build.yml"><img alt="Build" src="https://github.com/maliktr02/MaliksPlugins/actions/workflows/build.yml/badge.svg"></a>
   <a href="https://github.com/maliktr02/MaliksPlugins/actions/workflows/integration.yml"><img alt="Integration" src="https://github.com/maliktr02/MaliksPlugins/actions/workflows/integration.yml/badge.svg"></a>
@@ -57,7 +57,7 @@ configuration keys, placeholders and API. All commands are also on one page:
   and one database pool managed by MaliksCore.
 - **Paper-first performance.** The main thread never waits on the database; hot-path reads answer
   from in-memory snapshots. Scheduler access maps to region schedulers on Folia.
-- **One jar, wide support.** The same artifact runs on Paper **1.21.8 → 26.3**, Java 21 or 25+;
+- **One jar, wide support.** The same artifact runs on Paper **1.21.8 → 26.4**, Java 21 or 25+;
   public APIs only — no NMS, no packets, no reflection.
 - **Money and rewards that cannot double-pay.** `BigDecimal` economy with audited, idempotent
   transfers, and a claim ledger keyed by `(player, key, period)`.

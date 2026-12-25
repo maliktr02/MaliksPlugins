@@ -11,7 +11,7 @@ other module is built on top of it.
 
 | Requirement | Value |
 | --- | --- |
-| Server | Paper **1.21.8 → 26.3** (Folia supported) |
+| Server | Paper **1.21.8 → 26.4** (Folia supported) |
 | Java | 21 on 1.21.x, 25+ on 26.x |
 | Database | SQLite (default), MySQL 8+, MariaDB 10.6+, PostgreSQL 14+ |
 

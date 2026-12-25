@@ -115,5 +115,5 @@ Each new jar widens CI: the integration matrix boots four Paper versions, the sm
 jar, the release bundle grows and every module carries 31 locale files.
 
 - Every pull request boots `Core + the module under review` on all four Paper versions.
-- The full suite boots on `1.21.11` and `26.3` weekly and on every release candidate.
+- The full suite boots on `1.21.11` and `26.4` weekly and on every release candidate.
 - A pull request must stay under 30 minutes of CI.

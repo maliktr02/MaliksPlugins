@@ -52,6 +52,8 @@ notes which module changed.
 - `docs/commands.md` collects every suite command on one page; `docs/development.md` collects the
   build, layout, CI and versioning guides. The README slims to an overview with links.
 - MkDocs Material site published to GitHub Pages from `docs/` on every `main` update.
+- The site homepage (`docs/index.md`) now mirrors the README module table, so the published docs
+  list the 1.3.0 modules and MaliksBackpack instead of stopping at 1.2.0.
 
 **CI**
 
@@ -59,6 +61,7 @@ notes which module changed.
   tag set (`scripts/verify-locales.py`).
 - `api-compat.yml` runs japicmp on the Core API against the latest release tag, so binary
   incompatible public API changes fail the build.
+- The integration matrix verifies Paper `26.4` alongside `26.3`; `26.2` rotated out.
 
 ### Changed
 

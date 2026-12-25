@@ -91,7 +91,7 @@ Paper specifics.
 | Workflow | What it does |
 | --- | --- |
 | `build.yml` | Format check, unit tests and shaded jar builds on JDK 21 |
-| `integration.yml` | Boots real Paper servers (1.21.8, 1.21.11, 26.2, 26.3) in Docker, loads every jar and asserts commands work over RCON |
+| `integration.yml` | Boots real Paper servers (1.21.8, 1.21.11, 26.3, 26.4) in Docker, loads every jar and asserts commands work over RCON |
 | `locales.yml` | Verifies every bundled locale file matches its `en_us` key set and MiniMessage tag set (`scripts/verify-locales.py`) |
 | `api-compat.yml` | japicmp of `maliks-core/api` against the latest release tag; binary-incompatible API changes fail |
 | `docs.yml` | Builds the MkDocs Material site from `docs/` and publishes it to GitHub Pages |

@@ -151,7 +151,7 @@ Follow the layout used by `maliks-rewards`, `maliks-perms` and the older modules
 - Economy, storage, permissions and concurrency changes must cover race conditions and failure
   paths, not just the happy path.
 - Real-server verification: `./scripts/smoke-test.ps1` (Windows, builds everything first) or the
-  `integration.yml` GitHub Actions workflow (Linux, Paper 1.21.8 / 1.21.11 / 26.2 / 26.3).
+  `integration.yml` GitHub Actions workflow (Linux, Paper 1.21.8 / 1.21.11 / 26.3 / 26.4).
 - The integration workflow runs on pull requests that touch module/build paths,
   `workflow_dispatch` and a weekly schedule; a plain push to `main` does **not** trigger it. Run it
   manually when validating a release wave.

@@ -4,9 +4,10 @@ A modular, high-performance plugin suite for modern Paper servers, designed from
 instead of being bolted onto a legacy all-in-one plugin.
 
 Every module owns a single problem domain, shares the same code quality bar, configuration
-dialect and permission scheme, and can be installed **only when you actually need it**. The same
-artifact runs on **Paper 1.21.8 → 26.3** with Java 21 or 25+, on Paper, Purpur and Folia — with
-public APIs only: no NMS, no packets, no reflection.
+dialect and permission scheme, and can be installed **only when you actually need it**. The suite
+tracks Minecraft as it rolls: the same artifacts run on **Paper 1.21.8 → 26.4** — and on every
+minor in between — with Java 21 or 25+, on Paper, Purpur and Folia, using only public
+Paper/Bukkit APIs: no NMS, no reflection, no version-specific code.
 
 To run a module you only need **MaliksCore** plus that module's jar. Modules never depend on each
 other at compile time; optional integrations are discovered at runtime through the
@@ -26,6 +27,14 @@ other at compile time; optional integrations are discovered at runtime through t
 | [MaliksTab](modules/tab.md) | Animated tab header/footer and group prefixes/suffixes via scoreboard teams, public APIs only | ✅ v1.2 |
 | [MaliksShop](modules/shop.md) | Menu-driven buy/sell with dynamic market prices and per-player purchase limits | ✅ v1.2 |
 | [MaliksNpc](modules/npc.md) | Armour-stand NPCs with player-head skins and click actions, public APIs only | ✅ v1.2 |
+| [MaliksStats](modules/stats.md) | Buffered activity counters, leaderboards, playtime clock and `%maliksstats_*%` placeholders | ✅ v1.3 |
+| [MaliksScoreboard](modules/scoreboard.md) | Animated per-player sidebars with per-group layouts and async-fed `%balance%`/`%maliksstats_*%` values | ✅ v1.3 |
+| [MaliksAFK](modules/afk.md) | Idle detection that pauses the Stats playtime clock and announces away/return, bypass-perm aware | ✅ v1.3 |
+| [MaliksJobs](modules/jobs.md) | XP jobs fed by Stats activity with Vault pay, per-level bonuses and leaderboards | ✅ v1.3 |
+| [MaliksMail](modules/mail.md) | Offline messaging with money attachments; payouts are claimed exactly once, 31 locales | ✅ v1.3 |
+| [MaliksAuction](modules/auction.md) | Escrowed player market: buy-now and timed auctions, items stored in database rows, 31 locales | ✅ v1.3 |
+| [MaliksChat](modules/chat.md) | Permission-gated channels, per-group formats, radius chat and @mentions on the vanilla event | ✅ v1.3 |
+| [MaliksBackpack](modules/backpack.md) | Database-backed storage chests with free item movement, sized by config, 31 locales | ✅ v1.4 |
 | [MaliksBridge](modules/bridge.md) | DiscordSRV-soft punishment and chat feeds; no bot token of its own | ✅ v1.2 |
 | [MaliksModeration](modules/moderation.md) | Punishments, chat filter, player history, punishment API for the anti-cheat | ✅ v1.1 |
 | [MaliksOpt](modules/opt.md) | Per-chunk entity caps, hopper throttling, TPS/MSPT diagnostics | ✅ v1.1 |
